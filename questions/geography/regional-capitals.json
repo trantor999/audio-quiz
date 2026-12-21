@@ -1,0 +1,5819 @@
+[
+{
+"id": "geo-rcap-Q1166",
+"t": "Regional capitals",
+"q": "What is the capital of Michigan, in the United States?",
+"a": "Lansing",
+"alt": [
+"Lansing, MI",
+"Lansing, Michigan"
+],
+"d": 2,
+"src": "wikidata:Q1166 P36"
+},
+{
+"id": "geo-rcap-Q11703",
+"t": "Regional capitals",
+"q": "What is the capital of United States Virgin Islands, in the United States?",
+"a": "Charlotte Amalie",
+"alt": [
+"Charlotte Amalie, United States Virgin Islands",
+"Charlotte Amalie, St. Thomas, U.S. Virgin Islands",
+"Taphus",
+"Charlotte Amalie, American Virgin Islands",
+"Charlotte Amalie, U.S. Virgin Islands"
+],
+"d": 2,
+"src": "wikidata:Q11703 P36"
+},
+{
+"id": "geo-rcap-Q1183",
+"t": "Regional capitals",
+"q": "What is the capital of Puerto Rico, in the United States?",
+"a": "San Juan",
+"alt": [
+"San Juan, Puerto Rico",
+"San Juan Bautista de Puerto Rico",
+"San Juan de Puerto Rico",
+"San Juan Bautista",
+"San Juan Municipio",
+"San Juan PR",
+"San Juan, PR"
+],
+"d": 2,
+"src": "wikidata:Q1183 P36"
+},
+{
+"id": "geo-rcap-Q1204",
+"t": "Regional capitals",
+"q": "What is the capital of Illinois, in the United States?",
+"a": "Springfield",
+"alt": [
+"Calhoun",
+"Springfield, Illinois",
+"Springfield, IL"
+],
+"d": 2,
+"src": "wikidata:Q1204 P36"
+},
+{
+"id": "geo-rcap-Q1207",
+"t": "Regional capitals",
+"q": "What is the capital of North Dakota, in the United States?",
+"a": "Bismarck",
+"alt": [
+"West Bismarck, North Dakota",
+"Bismarck, ND",
+"Edwinton, North Dakota",
+"Edwinton, ND",
+"Bismarck, North Dakota"
+],
+"d": 2,
+"src": "wikidata:Q1207 P36"
+},
+{
+"id": "geo-rcap-Q1211",
+"t": "Regional capitals",
+"q": "What is the capital of South Dakota, in the United States?",
+"a": "Pierre",
+"alt": [
+"Pierre, South Dakota",
+"Pierre, SD"
+],
+"d": 2,
+"src": "wikidata:Q1211 P36"
+},
+{
+"id": "geo-rcap-Q1212",
+"t": "Regional capitals",
+"q": "What is the capital of Montana, in the United States?",
+"a": "Helena",
+"alt": [
+"Helena, MT",
+"Helena, Montana"
+],
+"d": 2,
+"src": "wikidata:Q1212 P36"
+},
+{
+"id": "geo-rcap-Q1214",
+"t": "Regional capitals",
+"q": "What is the capital of Wyoming, in the United States?",
+"a": "Cheyenne",
+"alt": [
+"Cheyenne, WY",
+"Cheyenne, Wyoming"
+],
+"d": 2,
+"src": "wikidata:Q1214 P36"
+},
+{
+"id": "geo-rcap-Q1221",
+"t": "Regional capitals",
+"q": "What is the capital of Idaho, in the United States?",
+"a": "Boise",
+"alt": [
+"Boise, Idaho",
+"Boise, ID",
+"City of Trees"
+],
+"d": 2,
+"src": "wikidata:Q1221 P36"
+},
+{
+"id": "geo-rcap-Q1223",
+"t": "Regional capitals",
+"q": "What is the capital of Washington, in the United States?",
+"a": "Olympia",
+"alt": [
+"Olympia, Washington",
+"Olympia, WA"
+],
+"d": 2,
+"src": "wikidata:Q1223 P36"
+},
+{
+"id": "geo-rcap-Q1227",
+"t": "Regional capitals",
+"q": "What is the capital of Nevada, in the United States?",
+"a": "Carson City",
+"alt": [
+"Consolidated Municipality of Carson City",
+"Carson City, Nevada",
+"Carson City, NV"
+],
+"d": 2,
+"src": "wikidata:Q1227 P36"
+},
+{
+"id": "geo-rcap-Q1261",
+"t": "Regional capitals",
+"q": "What is the capital of Colorado, in the United States?",
+"a": "Denver",
+"alt": [
+"Mile High City",
+"Denver, Colorado",
+"Queen City of the Plains",
+"Queen City of the West",
+"City and County of Denver",
+"Denver, CO"
+],
+"d": 1,
+"src": "wikidata:Q1261 P36"
+},
+{
+"id": "geo-rcap-Q1370",
+"t": "Regional capitals",
+"q": "What is the capital of Virginia, in the United States?",
+"a": "Richmond",
+"alt": [
+"Richmond, Virginia",
+"Richmond City",
+"Richmond, VA"
+],
+"d": 2,
+"src": "wikidata:Q1370 P36"
+},
+{
+"id": "geo-rcap-Q1371",
+"t": "Regional capitals",
+"q": "What is the capital of West Virginia, in the United States?",
+"a": "Charleston",
+"alt": [
+"Charleston, W.Va.",
+"Charleston, WV",
+"Charleston, West Virginia"
+],
+"d": 2,
+"src": "wikidata:Q1371 P36"
+},
+{
+"id": "geo-rcap-Q1384",
+"t": "Regional capitals",
+"q": "What is the capital of New York, in the United States?",
+"a": "Albany",
+"alt": [
+"Albany, NY",
+"Albany, New York"
+],
+"d": 2,
+"src": "wikidata:Q1384 P36"
+},
+{
+"id": "geo-rcap-Q1387",
+"t": "Regional capitals",
+"q": "What is the capital of Rhode Island, in the United States?",
+"a": "Providence",
+"alt": [
+"Providence, R.I.",
+"City of Providence, Rhode Island",
+"Providence, RI"
+],
+"d": 2,
+"src": "wikidata:Q1387 P36"
+},
+{
+"id": "geo-rcap-Q1391",
+"t": "Regional capitals",
+"q": "What is the capital of Maryland, in the United States?",
+"a": "Annapolis",
+"alt": [
+"Providence, Maryland",
+"Anne Arundel's Towne",
+"Annapolis, Maryland",
+"Annapolis, MD"
+],
+"d": 2,
+"src": "wikidata:Q1391 P36"
+},
+{
+"id": "geo-rcap-Q1393",
+"t": "Regional capitals",
+"q": "What is the capital of Delaware, in the United States?",
+"a": "Dover",
+"alt": [
+"Dover, Delaware",
+"Dover, DE"
+],
+"d": 2,
+"src": "wikidata:Q1393 P36"
+},
+{
+"id": "geo-rcap-Q1397",
+"t": "Regional capitals",
+"q": "What is the capital of Ohio, in the United States?",
+"a": "Columbus",
+"alt": [
+"Indie Art Capital",
+"Columbus, OH",
+"The Biggest Small Town in America",
+"Kolumbus",
+"Cowtown",
+"Cbus",
+"The Discovery City",
+"Arch City"
+],
+"d": 1,
+"src": "wikidata:Q1397 P36"
+},
+{
+"id": "geo-rcap-Q1400",
+"t": "Regional capitals",
+"q": "What is the capital of Pennsylvania, in the United States?",
+"a": "Harrisburg",
+"alt": [
+"Harrisburg, PA"
+],
+"d": 2,
+"src": "wikidata:Q1400 P36"
+},
+{
+"id": "geo-rcap-Q1408",
+"t": "Regional capitals",
+"q": "What is the capital of New Jersey, in the United States?",
+"a": "Trenton",
+"alt": [
+"Trenton Township, Mercer County, New Jersey",
+"Trenton, New Jersey",
+"Western New Jersey",
+"Trenton, NJ",
+"Trenton Township, New Jersey",
+"Trenton City, New Jersey",
+"Trenton City, Mercer County, New Jersey"
+],
+"d": 2,
+"src": "wikidata:Q1408 P36"
+},
+{
+"id": "geo-rcap-Q1415",
+"t": "Regional capitals",
+"q": "What is the capital of Indiana, in the United States?",
+"a": "Indianapolis",
+"alt": [
+"India-no-place",
+"Crossroads of America",
+"Railroad City",
+"Indianapolis, Ind.",
+"Amateur Sports Capital of the World",
+"Racing Capital of the World",
+"Indianapolis, IN",
+"Naptown",
+"INDPLS",
+"Circle City",
+"Indy"
+],
+"d": 1,
+"src": "wikidata:Q1415 P36"
+},
+{
+"id": "geo-rcap-Q1428",
+"t": "Regional capitals",
+"q": "What is the capital of Georgia, in the United States?",
+"a": "Atlanta",
+"alt": [
+"Hotlanta",
+"Marthasville",
+"The ATL",
+"The Big Peach",
+"The A",
+"Atlanta, GA",
+"Marthasville, Georgia",
+"Terminus"
+],
+"d": 1,
+"src": "wikidata:Q1428 P36"
+},
+{
+"id": "geo-rcap-Q1439",
+"t": "Regional capitals",
+"q": "What is the capital of Texas, in the United States?",
+"a": "Austin",
+"alt": [
+"Austin, Texas",
+"Austin, TX"
+],
+"d": 1,
+"src": "wikidata:Q1439 P36"
+},
+{
+"id": "geo-rcap-Q1454",
+"t": "Regional capitals",
+"q": "What is the capital of North Carolina, in the United States?",
+"a": "Raleigh",
+"alt": [
+"Raleigh, North Carolina",
+"Raleigh, NC",
+"Raleigh, N.C."
+],
+"d": 2,
+"src": "wikidata:Q1454 P36"
+},
+{
+"id": "geo-rcap-Q1456",
+"t": "Regional capitals",
+"q": "What is the capital of South Carolina, in the United States?",
+"a": "Columbia",
+"alt": [
+"Columbia, South Carolina",
+"Cola",
+"Columbia, SC",
+"Soda City",
+"City of Columbia"
+],
+"d": 2,
+"src": "wikidata:Q1456 P36"
+},
+{
+"id": "geo-rcap-Q1494",
+"t": "Regional capitals",
+"q": "What is the capital of Mississippi, in the United States?",
+"a": "Jackson",
+"alt": [
+"Jackson, MS",
+"Jackson, Mississippi",
+"City of Jackson"
+],
+"d": 2,
+"src": "wikidata:Q1494 P36"
+},
+{
+"id": "geo-rcap-Q1509",
+"t": "Regional capitals",
+"q": "What is the capital of Tennessee, in the United States?",
+"a": "Nashville",
+"alt": [
+"Metropolitan Government of Nashville and Davidson County",
+"Nashville, Tenn.",
+"Nashville, TN"
+],
+"d": 1,
+"src": "wikidata:Q1509 P36"
+},
+{
+"id": "geo-rcap-Q1522",
+"t": "Regional capitals",
+"q": "What is the capital of New Mexico, in the United States?",
+"a": "Santa Fe",
+"alt": [
+"Cua-po-oge",
+"White Shell Water Place",
+"Apoge",
+"Santa Fe, NM",
+"Kuapooge",
+"Cua-P'ho-o-ge",
+"O gah Po'geh",
+"Og-a-p'o-ge",
+"Po-o-ge",
+"Cua P'Hoge",
+"Cua-Po-o-que",
+"Yootó",
+"Apoga",
+"Kua-p'o-o-ge",
+"SFNM",
+"Poga",
+"Oghá P'o'oge",
+"Poge",
+"Oga P'Hoge",
+"Royal City of the Holy Faith of St. Francis of Assisi"
+],
+"d": 2,
+"src": "wikidata:Q1522 P36"
+},
+{
+"id": "geo-rcap-Q1527",
+"t": "Regional capitals",
+"q": "What is the capital of Minnesota, in the United States?",
+"a": "Saint Paul",
+"alt": [
+"St. Paul",
+"St Paul",
+"St. Paul, MN",
+"Saint Paul, MN",
+"Saint Paul, Ramsey, Minnesota, United States",
+"St. Paul, Minnesota",
+"Saint Paul, Minnesota",
+"St Paul, Minnesota"
+],
+"d": 2,
+"src": "wikidata:Q1527 P36"
+},
+{
+"id": "geo-rcap-Q1537",
+"t": "Regional capitals",
+"q": "What is the capital of Wisconsin, in the United States?",
+"a": "Madison",
+"alt": [
+"Madison, Wisconsin",
+"Madison, WI",
+"City of Madison"
+],
+"d": 2,
+"src": "wikidata:Q1537 P36"
+},
+{
+"id": "geo-rcap-Q1546",
+"t": "Regional capitals",
+"q": "What is the capital of Iowa, in the United States?",
+"a": "Des Moines",
+"alt": [
+"Des Moines, IA",
+"Des Moines, Iowa"
+],
+"d": 2,
+"src": "wikidata:Q1546 P36"
+},
+{
+"id": "geo-rcap-Q1553",
+"t": "Regional capitals",
+"q": "What is the capital of Nebraska, in the United States?",
+"a": "Lincoln",
+"alt": [
+"Lincoln, NE",
+"Lincoln, Nebraska"
+],
+"d": 2,
+"src": "wikidata:Q1553 P36"
+},
+{
+"id": "geo-rcap-Q1558",
+"t": "Regional capitals",
+"q": "What is the capital of Kansas, in the United States?",
+"a": "Topeka",
+"alt": [
+"Topeka, KS",
+"Topeka, Kansas"
+],
+"d": 2,
+"src": "wikidata:Q1558 P36"
+},
+{
+"id": "geo-rcap-Q1581",
+"t": "Regional capitals",
+"q": "What is the capital of Missouri, in the United States?",
+"a": "Jefferson City",
+"alt": [
+"Jefferson",
+"Jefferson City, Missouri",
+"Jefferson City, MO",
+"Jefferson, Missouri",
+"Jeff City"
+],
+"d": 2,
+"src": "wikidata:Q1581 P36"
+},
+{
+"id": "geo-rcap-Q1588",
+"t": "Regional capitals",
+"q": "What is the capital of Louisiana, in the United States?",
+"a": "Baton Rouge",
+"alt": [
+"Baton Rouge, LA",
+"Baton Rouge, Louisiana"
+],
+"d": 2,
+"src": "wikidata:Q1588 P36"
+},
+{
+"id": "geo-rcap-Q1603",
+"t": "Regional capitals",
+"q": "What is the capital of Kentucky, in the United States?",
+"a": "Frankfort",
+"alt": [
+"Frankfort, KY",
+"Frankfort, Kentucky"
+],
+"d": 2,
+"src": "wikidata:Q1603 P36"
+},
+{
+"id": "geo-rcap-Q1612",
+"t": "Regional capitals",
+"q": "What is the capital of Arkansas, in the United States?",
+"a": "Little Rock",
+"alt": [
+"Little Rock, Ark.",
+"Little Rock, AR",
+"Little Rock, Arkansas",
+"the Little Rock"
+],
+"d": 2,
+"src": "wikidata:Q1612 P36"
+},
+{
+"id": "geo-rcap-Q16551",
+"t": "Regional capitals",
+"q": "What is the capital of Vermont, in the United States?",
+"a": "Montpelier",
+"alt": [
+"Montpelier, Vermont",
+"Montpelier, VT"
+],
+"d": 2,
+"src": "wikidata:Q16551 P36"
+},
+{
+"id": "geo-rcap-Q16635",
+"t": "Regional capitals",
+"q": "What is the capital of Guam, in the United States?",
+"a": "Hagåtña",
+"alt": [
+"Hagatna, GU",
+"Hagatna, Guam",
+"Agaña, Guam",
+"San Ignacio de Agaña",
+"Agaña"
+],
+"d": 2,
+"src": "wikidata:Q16635 P36"
+},
+{
+"id": "geo-rcap-Q16641",
+"t": "Regional capitals",
+"q": "What is the capital of American Samoa, in the United States?",
+"a": "Pago Pago",
+"d": 2,
+"src": "wikidata:Q16641 P36"
+},
+{
+"id": "geo-rcap-Q16644",
+"t": "Regional capitals",
+"q": "What is the capital of Northern Mariana Islands, in the United States?",
+"a": "Saipan",
+"d": 3,
+"src": "wikidata:Q16644 P36"
+},
+{
+"id": "geo-rcap-Q173",
+"t": "Regional capitals",
+"q": "What is the capital of Alabama, in the United States?",
+"a": "Montgomery",
+"alt": [
+"Montgomery, AL",
+"Montgomery, Alabama"
+],
+"d": 2,
+"src": "wikidata:Q173 P36"
+},
+{
+"id": "geo-rcap-Q3551781",
+"t": "Regional capitals",
+"q": "What is the capital of District of Columbia, in the United States?",
+"a": "Washington, D.C.",
+"alt": [
+"D.C. Washington",
+"The District",
+"City of Washington, D.C.",
+"Federal City (D.C.)",
+"District of Columbia",
+"Washington, District of Columbia",
+"D.C.",
+"Washington City, D.C.",
+"Nation's Capital (D.C.)"
+],
+"d": 1,
+"src": "wikidata:Q3551781 P36"
+},
+{
+"id": "geo-rcap-Q724",
+"t": "Regional capitals",
+"q": "What is the capital of Maine, in the United States?",
+"a": "Augusta",
+"alt": [
+"Augusta, Maine",
+"Augusta, ME"
+],
+"d": 2,
+"src": "wikidata:Q724 P36"
+},
+{
+"id": "geo-rcap-Q759",
+"t": "Regional capitals",
+"q": "What is the capital of New Hampshire, in the United States?",
+"a": "Concord",
+"alt": [
+"Concord NH",
+"Concord N.H.",
+"Concord, NH",
+"Concord, New Hampshire"
+],
+"d": 2,
+"src": "wikidata:Q759 P36"
+},
+{
+"id": "geo-rcap-Q771",
+"t": "Regional capitals",
+"q": "What is the capital of Massachusetts, in the United States?",
+"a": "Boston",
+"alt": [
+"The Cradle of Liberty",
+"Boston, Mass",
+"Bean Town",
+"The Cradle of Modern America",
+"The Walking City",
+"The Hub of the Universe",
+"Boston, USA",
+"Boston (MA)",
+"City of Boston",
+"The Hub",
+"Boston, United States",
+"Puritan City",
+"Boston, Mass.",
+"The hub of the universe",
+"Boston, Massachusetts, US",
+"Capital of Massachusetts",
+"Boston, Massachusetts, United States",
+"Boston MA, United States",
+"Beantown",
+"Boston, Massachusetts, United States of America",
+"The Athens of America",
+"Boston, MA",
+"Bostonia"
+],
+"d": 1,
+"src": "wikidata:Q771 P36"
+},
+{
+"id": "geo-rcap-Q779",
+"t": "Regional capitals",
+"q": "What is the capital of Connecticut, in the United States?",
+"a": "Hartford",
+"alt": [
+"Capital of Connecticut",
+"City of Hartford, Connecticut",
+"Hartford, Hartford County, Connecticut",
+"Hartford, USA",
+"Hartford, Conn.",
+"Hartford, CT",
+"Hartford (Connecticut)",
+"Hartford, Connecticut",
+"Hartford (CT)",
+"Hartford CT"
+],
+"d": 2,
+"src": "wikidata:Q779 P36"
+},
+{
+"id": "geo-rcap-Q782",
+"t": "Regional capitals",
+"q": "What is the capital of Hawaii, in the United States?",
+"a": "Honolulu",
+"alt": [
+"Honolulu, HI",
+"Honolulu CDP",
+"Urban Honolulu",
+"Hanarourou"
+],
+"d": 1,
+"src": "wikidata:Q782 P36"
+},
+{
+"id": "geo-rcap-Q812",
+"t": "Regional capitals",
+"q": "What is the capital of Florida, in the United States?",
+"a": "Tallahassee",
+"alt": [
+"Tallahassee, Florida",
+"Tallahassee, FL"
+],
+"d": 2,
+"src": "wikidata:Q812 P36"
+},
+{
+"id": "geo-rcap-Q816",
+"t": "Regional capitals",
+"q": "What is the capital of Arizona, in the United States?",
+"a": "Phoenix",
+"alt": [
+"Phoenix, Arizona",
+"Phoenix, AZ",
+"Valley of the Sun",
+"Phœnix",
+"City of Phoenix"
+],
+"d": 1,
+"src": "wikidata:Q816 P36"
+},
+{
+"id": "geo-rcap-Q824",
+"t": "Regional capitals",
+"q": "What is the capital of Oregon, in the United States?",
+"a": "Salem",
+"alt": [
+"Salem, Oregon",
+"Salem, OR"
+],
+"d": 2,
+"src": "wikidata:Q824 P36"
+},
+{
+"id": "geo-rcap-Q829",
+"t": "Regional capitals",
+"q": "What is the capital of Utah, in the United States?",
+"a": "Salt Lake City",
+"alt": [
+"Salt Lake City, UT",
+"Salt Lake City, Utah",
+"Salt Lake"
+],
+"d": 1,
+"src": "wikidata:Q829 P36"
+},
+{
+"id": "geo-rcap-Q99",
+"t": "Regional capitals",
+"q": "What is the capital of California, in the United States?",
+"a": "Sacramento",
+"alt": [
+"City of Trees",
+"City of Sacramento",
+"Camellia City",
+"Sac-Town",
+"The Big Tomato",
+"Sacramento, CA",
+"Sacramento, California",
+"The Indomitable City",
+"Sac",
+"River City",
+"The Capitol City"
+],
+"d": 1,
+"src": "wikidata:Q99 P36"
+},
+{
+"id": "geo-rcap-Q1904",
+"t": "Regional capitals",
+"q": "What is the capital of Ontario, in Canada?",
+"a": "Toronto",
+"alt": [
+"Hogtown",
+"City of Toronto",
+"Toronto, ON",
+"Toronto, Ontario",
+"The Six",
+"Toronto, Canada",
+"T-O"
+],
+"d": 1,
+"src": "wikidata:Q1904 P36"
+},
+{
+"id": "geo-rcap-Q1948",
+"t": "Regional capitals",
+"q": "What is the capital of Manitoba, in Canada?",
+"a": "Winnipeg",
+"alt": [
+"City of Winnipeg",
+"Winnipeg, MB",
+"Winnipeg, Manitoba"
+],
+"d": 2,
+"src": "wikidata:Q1948 P36"
+},
+{
+"id": "geo-rcap-Q1951",
+"t": "Regional capitals",
+"q": "What is the capital of Alberta, in Canada?",
+"a": "Edmonton",
+"alt": [
+"City of Edmonton",
+"Edmonton, Alberta",
+"Edmonton, AB"
+],
+"d": 2,
+"src": "wikidata:Q1951 P36"
+},
+{
+"id": "geo-rcap-Q1952",
+"t": "Regional capitals",
+"q": "What is the capital of Nova Scotia, in Canada?",
+"a": "Halifax",
+"alt": [
+"Halifax, Nova Scotia",
+"Halifax Regional Municipality",
+"Halifax, NS"
+],
+"d": 2,
+"src": "wikidata:Q1952 P36"
+},
+{
+"id": "geo-rcap-Q1965",
+"t": "Regional capitals",
+"q": "What is the capital of New Brunswick, in Canada?",
+"a": "Fredericton",
+"alt": [
+"Fredericton, NB",
+"Fredericton, New Brunswick"
+],
+"d": 2,
+"src": "wikidata:Q1965 P36"
+},
+{
+"id": "geo-rcap-Q1973",
+"t": "Regional capitals",
+"q": "What is the capital of British Columbia, in Canada?",
+"a": "Victoria",
+"alt": [
+"Victoria, BC",
+"Victoria BC",
+"Capital of British Columbia",
+"Victoria, BC, Canada",
+"Victoria, British Columbia",
+"Victoria (British Columbia)",
+"Victoria Canada",
+"Victoria, B.C.",
+"UN/LOCODE:CAVIC",
+"Victoria, British Columbia, Canada",
+"Victoria, Canada"
+],
+"d": 2,
+"src": "wikidata:Q1973 P36"
+},
+{
+"id": "geo-rcap-Q1978",
+"t": "Regional capitals",
+"q": "What is the capital of Prince Edward Island, in Canada?",
+"a": "Charlottetown",
+"alt": [
+"Charlottetown, PEI",
+"Charlottetown, Prince Edward Island"
+],
+"d": 2,
+"src": "wikidata:Q1978 P36"
+},
+{
+"id": "geo-rcap-Q1989",
+"t": "Regional capitals",
+"q": "What is the capital of Saskatchewan, in Canada?",
+"a": "Regina",
+"alt": [
+"Regina, Saskatchewan",
+"Regina, SK"
+],
+"d": 2,
+"src": "wikidata:Q1989 P36"
+},
+{
+"id": "geo-rcap-Q2003",
+"t": "Regional capitals",
+"q": "What is the capital of Newfoundland and Labrador, in Canada?",
+"a": "St. John's",
+"alt": [
+"St. John's of Newfoundland",
+"St Johns, Newfoundland",
+"Saint John's of Newfoundland",
+"St. John's, Newfoundland and Labrador",
+"Saint Johns",
+"St Johns",
+"St. Johns, Newfoundland",
+"St John's, Newfoundland",
+"Saint John's",
+"St. Johns"
+],
+"d": 2,
+"src": "wikidata:Q2003 P36"
+},
+{
+"id": "geo-rcap-Q2007",
+"t": "Regional capitals",
+"q": "What is the capital of Northwest Territories, in Canada?",
+"a": "Yellowknife",
+"alt": [
+"Yellowknife, NWT",
+"Yellowknife, Northwest Territories"
+],
+"d": 2,
+"src": "wikidata:Q2007 P36"
+},
+{
+"id": "geo-rcap-Q2009",
+"t": "Regional capitals",
+"q": "What is the capital of Yukon, in Canada?",
+"a": "Whitehorse",
+"alt": [
+"Whitehorse, Yukon",
+"Whitehorse, YT"
+],
+"d": 2,
+"src": "wikidata:Q2009 P36"
+},
+{
+"id": "geo-rcap-Q2023",
+"t": "Regional capitals",
+"q": "What is the capital of Nunavut, in Canada?",
+"a": "Iqaluit",
+"alt": [
+"Iqaluit, NU",
+"Iqaluit, Nunavut",
+"Frobisher Bay"
+],
+"d": 2,
+"src": "wikidata:Q2023 P36"
+},
+{
+"id": "geo-rcap-Q31057",
+"t": "Regional capitals",
+"q": "What is the capital of Norfolk Island, in Australia?",
+"a": "Kingston",
+"alt": [
+"Kingston, Norfolk Island"
+],
+"d": 3,
+"src": "wikidata:Q31057 P36"
+},
+{
+"id": "geo-rcap-Q31063",
+"t": "Regional capitals",
+"q": "What is the capital of Christmas Island, in Australia?",
+"a": "Flying Fish Cove",
+"alt": [
+"The Settlement",
+"Settlement"
+],
+"d": 3,
+"src": "wikidata:Q31063 P36"
+},
+{
+"id": "geo-rcap-Q3206",
+"t": "Regional capitals",
+"q": "What is the capital of Western Australia, in Australia?",
+"a": "Perth",
+"alt": [
+"Perth, Western Australia",
+"Boorloo",
+"Boorloo, Western Australia",
+"Perth, W.A.",
+"Perth, Australia",
+"Perth, AUS"
+],
+"d": 1,
+"src": "wikidata:Q3206 P36"
+},
+{
+"id": "geo-rcap-Q3224",
+"t": "Regional capitals",
+"q": "What is the capital of New South Wales, in Australia?",
+"a": "Sydney",
+"alt": [
+"Warrane",
+"Sydney, N. S. W.",
+"Gadigal",
+"Gadi",
+"Sydney, N.S.W.",
+"Emerald City",
+"Sydney, New South Wales",
+"Eora",
+"Greater Sydney",
+"Sydney, NSW, Australia",
+"Sydney, Australia",
+"Port Jackson",
+"Sydney, New South Wales, Australia",
+"Sydney, NSW",
+"Harbour City"
+],
+"d": 1,
+"src": "wikidata:Q3224 P36"
+},
+{
+"id": "geo-rcap-Q3235",
+"t": "Regional capitals",
+"q": "What is the capital of Northern Territory, in Australia?",
+"a": "Darwin",
+"alt": [
+"Darwin, Australia",
+"Van Diemen's Land",
+"Garramilla",
+"Darwin, Northern Territory, Australia",
+"Darwin, Northern Territory"
+],
+"d": 2,
+"src": "wikidata:Q3235 P36"
+},
+{
+"id": "geo-rcap-Q3258",
+"t": "Regional capitals",
+"q": "What is the capital of Australian Capital Territory, in Australia?",
+"a": "Canberra",
+"alt": [
+"Canberra, Australian Capital Territory",
+"Canberra, Australia"
+],
+"d": 1,
+"src": "wikidata:Q3258 P36"
+},
+{
+"id": "geo-rcap-Q34366",
+"t": "Regional capitals",
+"q": "What is the capital of Tasmania, in Australia?",
+"a": "Hobart",
+"alt": [
+"Greater Hobart",
+"Hobarton",
+"Hobart, Tasmania",
+"Hobart Town",
+"Hobart, Tas."
+],
+"d": 2,
+"src": "wikidata:Q34366 P36"
+},
+{
+"id": "geo-rcap-Q35715",
+"t": "Regional capitals",
+"q": "What is the capital of South Australia, in Australia?",
+"a": "Adelaide",
+"alt": [
+"Adelaide, Australia",
+"Adelaide, SA",
+"Adelaide, South Australia",
+"Adelaide, S. Aust."
+],
+"d": 1,
+"src": "wikidata:Q35715 P36"
+},
+{
+"id": "geo-rcap-Q36004",
+"t": "Regional capitals",
+"q": "What is the capital of Cocos (Keeling) Islands, in Australia?",
+"a": "West Island",
+"alt": [
+"West Island, Other Territories, Australia",
+"West Keeling Island",
+"West Island, Cocos (Keeling) Islands",
+"West Island, Other Territories"
+],
+"d": 3,
+"src": "wikidata:Q36004 P36"
+},
+{
+"id": "geo-rcap-Q36074",
+"t": "Regional capitals",
+"q": "What is the capital of Queensland, in Australia?",
+"a": "Brisbane",
+"alt": [
+"Maganjin",
+"Meanjin",
+"Meaanjin",
+"Magandjin",
+"Brisbane, QLD",
+"Brisbane, Queensland"
+],
+"d": 1,
+"src": "wikidata:Q36074 P36"
+},
+{
+"id": "geo-rcap-Q36687",
+"t": "Regional capitals",
+"q": "What is the capital of Victoria, in Australia?",
+"a": "Melbourne",
+"alt": [
+"Melbs",
+"Melbourne, Australia",
+"Greater Melbourne",
+"Naarm",
+"Melbourne, Victoria, Australia",
+"Melbourne, AUS",
+"Narrm",
+"Melbourne, VIC",
+"Melbourne, VIC, Australia",
+"Melbourne, Victoria"
+],
+"d": 1,
+"src": "wikidata:Q36687 P36"
+},
+{
+"id": "geo-rcap-Q1061",
+"t": "Regional capitals",
+"q": "What is the capital of Gujarat, in India?",
+"a": "Gandhinagar",
+"d": 2,
+"src": "wikidata:Q1061 P36"
+},
+{
+"id": "geo-rcap-Q1159",
+"t": "Regional capitals",
+"q": "What is the capital of Andhra Pradesh, in India?",
+"a": "Amaravati",
+"alt": [
+"Amaravati city"
+],
+"d": 3,
+"src": "wikidata:Q1159 P36"
+},
+{
+"id": "geo-rcap-Q1162",
+"t": "Regional capitals",
+"q": "What is the capital of Arunachal Pradesh, in India?",
+"a": "Itanagar",
+"alt": [
+"the land of dawn-lit mountains"
+],
+"d": 2,
+"src": "wikidata:Q1162 P36"
+},
+{
+"id": "geo-rcap-Q1164",
+"t": "Regional capitals",
+"q": "What is the capital of Assam, in India?",
+"a": "Dispur",
+"alt": [
+"Guwahati Tea Auction Centre"
+],
+"d": 2,
+"src": "wikidata:Q1164 P36"
+},
+{
+"id": "geo-rcap-Q1165",
+"t": "Regional capitals",
+"q": "What is the capital of Bihar, in India?",
+"a": "Patna",
+"alt": [
+"Pataliputra",
+"Pātaliputra",
+"Pātaliputta",
+"Patan",
+"Batana",
+"Pataliputta"
+],
+"d": 2,
+"src": "wikidata:Q1165 P36"
+},
+{
+"id": "geo-rcap-Q1168",
+"t": "Regional capitals",
+"q": "What is the capital of Chhattisgarh, in India?",
+"a": "Raipur",
+"alt": [
+"Raipoor",
+"Ryepoor"
+],
+"d": 2,
+"src": "wikidata:Q1168 P36"
+},
+{
+"id": "geo-rcap-Q1171",
+"t": "Regional capitals",
+"q": "What is the capital of Goa, in India?",
+"a": "Panaji",
+"alt": [
+"Nova Goa",
+"Panjim",
+"Pangim",
+"Ponnje"
+],
+"d": 2,
+"src": "wikidata:Q1171 P36"
+},
+{
+"id": "geo-rcap-Q1174",
+"t": "Regional capitals",
+"q": "What is the capital of Haryana, in India?",
+"a": "Chandigarh",
+"alt": [
+"The city beautiful"
+],
+"d": 2,
+"src": "wikidata:Q1174 P36"
+},
+{
+"id": "geo-rcap-Q1177",
+"t": "Regional capitals",
+"q": "What is the capital of Himachal Pradesh, in India?",
+"a": "Shimla",
+"alt": [
+"Simla",
+"Queen of Hills"
+],
+"d": 2,
+"src": "wikidata:Q1177 P36"
+},
+{
+"id": "geo-rcap-Q1184",
+"t": "Regional capitals",
+"q": "What is the capital of Jharkhand, in India?",
+"a": "Ranchi",
+"d": 2,
+"src": "wikidata:Q1184 P36"
+},
+{
+"id": "geo-rcap-Q1186",
+"t": "Regional capitals",
+"q": "What is the capital of Kerala, in India?",
+"a": "Thiruvananthapuram",
+"alt": [
+"Thiruvanathapuram",
+"Trivandrum"
+],
+"d": 2,
+"src": "wikidata:Q1186 P36"
+},
+{
+"id": "geo-rcap-Q1188",
+"t": "Regional capitals",
+"q": "What is the capital of Madhya Pradesh, in India?",
+"a": "Bhopal",
+"alt": [
+"Bhupal",
+"Bhoopal",
+"Bhojpal",
+"City of Lakes"
+],
+"d": 2,
+"src": "wikidata:Q1188 P36"
+},
+{
+"id": "geo-rcap-Q1193",
+"t": "Regional capitals",
+"q": "What is the capital of Manipur, in India?",
+"a": "Imphal",
+"d": 2,
+"src": "wikidata:Q1193 P36"
+},
+{
+"id": "geo-rcap-Q1195",
+"t": "Regional capitals",
+"q": "What is the capital of Meghalaya, in India?",
+"a": "Shillong",
+"d": 2,
+"src": "wikidata:Q1195 P36"
+},
+{
+"id": "geo-rcap-Q1356",
+"t": "Regional capitals",
+"q": "What is the capital of West Bengal, in India?",
+"a": "Kolkata",
+"alt": [
+"City of Palaces",
+"Cal",
+"City of Joy",
+"City of Processions",
+"Kol"
+],
+"d": 1,
+"src": "wikidata:Q1356 P36"
+},
+{
+"id": "geo-rcap-Q1363",
+"t": "Regional capitals",
+"q": "What is the capital of Tripura, in India?",
+"a": "Agartala",
+"d": 2,
+"src": "wikidata:Q1363 P36"
+},
+{
+"id": "geo-rcap-Q1437",
+"t": "Regional capitals",
+"q": "What is the capital of Rajasthan, in India?",
+"a": "Jaipur",
+"alt": [
+"Pink City"
+],
+"d": 2,
+"src": "wikidata:Q1437 P36"
+},
+{
+"id": "geo-rcap-Q1445",
+"t": "Regional capitals",
+"q": "What is the capital of Tamil Nadu, in India?",
+"a": "Chennai",
+"alt": [
+"Madras"
+],
+"d": 1,
+"src": "wikidata:Q1445 P36"
+},
+{
+"id": "geo-rcap-Q1498",
+"t": "Regional capitals",
+"q": "What is the capital of Uttar Pradesh, in India?",
+"a": "Lucknow",
+"alt": [
+"Lucnow",
+"Golden City of India",
+"Constantinople of the East",
+"City of Nawabs",
+"Lakhnau",
+"Shiraz-i-Hind"
+],
+"d": 2,
+"src": "wikidata:Q1498 P36"
+},
+{
+"id": "geo-rcap-Q1502",
+"t": "Regional capitals",
+"q": "What is the capital of Mizoram, in India?",
+"a": "Aizawl",
+"alt": [
+"Aijal"
+],
+"d": 2,
+"src": "wikidata:Q1502 P36"
+},
+{
+"id": "geo-rcap-Q1505",
+"t": "Regional capitals",
+"q": "What is the capital of Sikkim, in India?",
+"a": "Gangtok",
+"d": 2,
+"src": "wikidata:Q1505 P36"
+},
+{
+"id": "geo-rcap-Q1599",
+"t": "Regional capitals",
+"q": "What is the capital of Nagaland, in India?",
+"a": "Kohima",
+"d": 2,
+"src": "wikidata:Q1599 P36"
+},
+{
+"id": "geo-rcap-Q22048",
+"t": "Regional capitals",
+"q": "What is the capital of Odisha, in India?",
+"a": "Bhubaneswar",
+"alt": [
+"Bhubaneshwar",
+"BBSR"
+],
+"d": 2,
+"src": "wikidata:Q22048 P36"
+},
+{
+"id": "geo-rcap-Q22424",
+"t": "Regional capitals",
+"q": "What is the capital of Punjab, in India?",
+"a": "Chandigarh",
+"alt": [
+"The city beautiful"
+],
+"d": 2,
+"src": "wikidata:Q22424 P36"
+},
+{
+"id": "geo-rcap-Q26927",
+"t": "Regional capitals",
+"q": "What is the capital of Lakshadweep, in India?",
+"a": "Kavaratti",
+"d": 3,
+"src": "wikidata:Q26927 P36"
+},
+{
+"id": "geo-rcap-Q40888",
+"t": "Regional capitals",
+"q": "What is the capital of Andaman and Nicobar Islands, in India?",
+"a": "Srivijayapuram",
+"alt": [
+"Port Blair",
+"Sri Vijay Puram",
+"Sri Vijaya Puram"
+],
+"d": 2,
+"src": "wikidata:Q40888 P36"
+},
+{
+"id": "geo-rcap-Q66743",
+"t": "Regional capitals",
+"q": "What is the capital of Puducherry, in India?",
+"a": "Pondicherry",
+"alt": [
+"Puducherry"
+],
+"d": 2,
+"src": "wikidata:Q66743 P36"
+},
+{
+"id": "geo-rcap-Q677037",
+"t": "Regional capitals",
+"q": "What is the capital of Telangana, in India?",
+"a": "Hyderabad",
+"alt": [
+"Hyderabad, India",
+"Hyd",
+"City of Pearls",
+"Haidarābād"
+],
+"d": 2,
+"src": "wikidata:Q677037 P36"
+},
+{
+"id": "geo-rcap-Q119158",
+"t": "Regional capitals",
+"q": "What is the capital of Federal District, in Brazil?",
+"a": "Brasília",
+"d": 1,
+"src": "wikidata:Q119158 P36"
+},
+{
+"id": "geo-rcap-Q15499",
+"t": "Regional capitals",
+"q": "What is the capital of Paraná, in Brazil?",
+"a": "Curitiba",
+"alt": [
+"Curityba do Parana",
+"Corityba",
+"Coritiba",
+"Curitiba, Brazil",
+"Curityba"
+],
+"d": 1,
+"src": "wikidata:Q15499 P36"
+},
+{
+"id": "geo-rcap-Q38088",
+"t": "Regional capitals",
+"q": "What is the capital of Paraíba, in Brazil?",
+"a": "João Pessoa",
+"alt": [
+"Paraiba",
+"Paraíba"
+],
+"d": 2,
+"src": "wikidata:Q38088 P36"
+},
+{
+"id": "geo-rcap-Q39109",
+"t": "Regional capitals",
+"q": "What is the capital of Minas Gerais, in Brazil?",
+"a": "Belo Horizonte",
+"alt": [
+"White Horizon"
+],
+"d": 2,
+"src": "wikidata:Q39109 P36"
+},
+{
+"id": "geo-rcap-Q39517",
+"t": "Regional capitals",
+"q": "What is the capital of Pará, in Brazil?",
+"a": "Belém",
+"d": 2,
+"src": "wikidata:Q39517 P36"
+},
+{
+"id": "geo-rcap-Q40030",
+"t": "Regional capitals",
+"q": "What is the capital of Rio Grande do Sul, in Brazil?",
+"a": "Porto Alegre",
+"alt": [
+"Porto Alegre, Brazil"
+],
+"d": 2,
+"src": "wikidata:Q40030 P36"
+},
+{
+"id": "geo-rcap-Q40040",
+"t": "Regional capitals",
+"q": "What is the capital of Amazonas, in Brazil?",
+"a": "Manaus",
+"alt": [
+"Mother of Gods",
+"Paris of the Tropics"
+],
+"d": 2,
+"src": "wikidata:Q40040 P36"
+},
+{
+"id": "geo-rcap-Q40123",
+"t": "Regional capitals",
+"q": "What is the capital of Ceará, in Brazil?",
+"a": "Fortaleza",
+"alt": [
+"Ceara"
+],
+"d": 2,
+"src": "wikidata:Q40123 P36"
+},
+{
+"id": "geo-rcap-Q40130",
+"t": "Regional capitals",
+"q": "What is the capital of Amapá, in Brazil?",
+"a": "Macapá",
+"alt": [
+"Sam Joze de Macapá",
+"São José de Macapá"
+],
+"d": 2,
+"src": "wikidata:Q40130 P36"
+},
+{
+"id": "geo-rcap-Q40430",
+"t": "Regional capitals",
+"q": "What is the capital of Bahia, in Brazil?",
+"a": "Salvador",
+"alt": [
+"São Salvador da Bahia de Todos os Santos",
+"Bahia"
+],
+"d": 2,
+"src": "wikidata:Q40430 P36"
+},
+{
+"id": "geo-rcap-Q40780",
+"t": "Regional capitals",
+"q": "What is the capital of Acre, in Brazil?",
+"a": "Rio Branco",
+"d": 2,
+"src": "wikidata:Q40780 P36"
+},
+{
+"id": "geo-rcap-Q40885",
+"t": "Regional capitals",
+"q": "What is the capital of Alagoas, in Brazil?",
+"a": "Maceió",
+"alt": [
+"Maceió, Alagoas",
+"Maceió, Brazil"
+],
+"d": 2,
+"src": "wikidata:Q40885 P36"
+},
+{
+"id": "geo-rcap-Q41115",
+"t": "Regional capitals",
+"q": "What is the capital of Santa Catarina, in Brazil?",
+"a": "Florianópolis",
+"alt": [
+"Florianópolis, Brazil",
+"Florianópolis, Santa Catarina"
+],
+"d": 2,
+"src": "wikidata:Q41115 P36"
+},
+{
+"id": "geo-rcap-Q41587",
+"t": "Regional capitals",
+"q": "What is the capital of Goiás, in Brazil?",
+"a": "Goiânia",
+"d": 2,
+"src": "wikidata:Q41587 P36"
+},
+{
+"id": "geo-rcap-Q42362",
+"t": "Regional capitals",
+"q": "What is the capital of Maranhão, in Brazil?",
+"a": "São Luís",
+"d": 2,
+"src": "wikidata:Q42362 P36"
+},
+{
+"id": "geo-rcap-Q42508",
+"t": "Regional capitals",
+"q": "What is the capital of Roraima, in Brazil?",
+"a": "Boa Vista",
+"d": 2,
+"src": "wikidata:Q42508 P36"
+},
+{
+"id": "geo-rcap-Q42722",
+"t": "Regional capitals",
+"q": "What is the capital of Piauí, in Brazil?",
+"a": "Teresina",
+"d": 2,
+"src": "wikidata:Q42722 P36"
+},
+{
+"id": "geo-rcap-Q42824",
+"t": "Regional capitals",
+"q": "What is the capital of Mato Grosso, in Brazil?",
+"a": "Cuiabá",
+"d": 2,
+"src": "wikidata:Q42824 P36"
+},
+{
+"id": "geo-rcap-Q43233",
+"t": "Regional capitals",
+"q": "What is the capital of Espírito Santo, in Brazil?",
+"a": "Vitória",
+"alt": [
+"Vitória, Espírito Santo"
+],
+"d": 2,
+"src": "wikidata:Q43233 P36"
+},
+{
+"id": "geo-rcap-Q43235",
+"t": "Regional capitals",
+"q": "What is the capital of Rondônia, in Brazil?",
+"a": "Porto Velho",
+"d": 2,
+"src": "wikidata:Q43235 P36"
+},
+{
+"id": "geo-rcap-Q43255",
+"t": "Regional capitals",
+"q": "What is the capital of Rio Grande do Norte, in Brazil?",
+"a": "Natal",
+"alt": [
+"Natal, Rio Grande do Norte"
+],
+"d": 2,
+"src": "wikidata:Q43255 P36"
+},
+{
+"id": "geo-rcap-Q43319",
+"t": "Regional capitals",
+"q": "What is the capital of Mato Grosso do Sul, in Brazil?",
+"a": "Campo Grande",
+"alt": [
+"Cidade Morena, Campão, CG"
+],
+"d": 2,
+"src": "wikidata:Q43319 P36"
+},
+{
+"id": "geo-rcap-Q43783",
+"t": "Regional capitals",
+"q": "What is the capital of Sergipe, in Brazil?",
+"a": "Aracaju",
+"d": 2,
+"src": "wikidata:Q43783 P36"
+},
+{
+"id": "geo-rcap-Q13160",
+"t": "Regional capitals",
+"q": "What is the capital of Jalisco, in Mexico?",
+"a": "Guadalajara",
+"alt": [
+"Guadalajara, Jalisco, Mexico",
+"Guadalajara, México",
+"Guadalajara, Mexico",
+"Guadalajara, Jalisco"
+],
+"d": 1,
+"src": "wikidata:Q13160 P36"
+},
+{
+"id": "geo-rcap-Q15282",
+"t": "Regional capitals",
+"q": "What is the capital of Nuevo León, in Mexico?",
+"a": "Monterrey",
+"d": 2,
+"src": "wikidata:Q15282 P36"
+},
+{
+"id": "geo-rcap-Q46422",
+"t": "Regional capitals",
+"q": "What is the capital of Sonora, in Mexico?",
+"a": "Hermosillo",
+"alt": [
+"Pitic"
+],
+"d": 2,
+"src": "wikidata:Q46422 P36"
+},
+{
+"id": "geo-rcap-Q46508",
+"t": "Regional capitals",
+"q": "What is the capital of Baja California Sur, in Mexico?",
+"a": "La Paz",
+"d": 3,
+"src": "wikidata:Q46508 P36"
+},
+{
+"id": "geo-rcap-Q53079",
+"t": "Regional capitals",
+"q": "What is the capital of Coahuila, in Mexico?",
+"a": "Saltillo",
+"d": 2,
+"src": "wikidata:Q53079 P36"
+},
+{
+"id": "geo-rcap-Q58731",
+"t": "Regional capitals",
+"q": "What is the capital of Baja California, in Mexico?",
+"a": "Mexicali",
+"d": 2,
+"src": "wikidata:Q58731 P36"
+},
+{
+"id": "geo-rcap-Q60123",
+"t": "Regional capitals",
+"q": "What is the capital of Chiapas, in Mexico?",
+"a": "Tuxtla Gutiérrez",
+"alt": [
+"Tuxtla"
+],
+"d": 3,
+"src": "wikidata:Q60123 P36"
+},
+{
+"id": "geo-rcap-Q60130",
+"t": "Regional capitals",
+"q": "What is the capital of Veracruz, in Mexico?",
+"a": "Xalapa",
+"alt": [
+"Xalapa-Enríquez",
+"Jalapa",
+"Jalapa Enríquez"
+],
+"d": 2,
+"src": "wikidata:Q60130 P36"
+},
+{
+"id": "geo-rcap-Q60158",
+"t": "Regional capitals",
+"q": "What is the capital of Guerrero, in Mexico?",
+"a": "Chilpancingo",
+"alt": [
+"Chilpancingo de Bravo"
+],
+"d": 3,
+"src": "wikidata:Q60158 P36"
+},
+{
+"id": "geo-rcap-Q60176",
+"t": "Regional capitals",
+"q": "What is the capital of Yucatán, in Mexico?",
+"a": "Mérida",
+"alt": [
+"Mérida, Yucatán"
+],
+"d": 2,
+"src": "wikidata:Q60176 P36"
+},
+{
+"id": "geo-rcap-Q66117",
+"t": "Regional capitals",
+"q": "What is the capital of Morelos, in Mexico?",
+"a": "Cuernavaca",
+"d": 2,
+"src": "wikidata:Q66117 P36"
+},
+{
+"id": "geo-rcap-Q79861",
+"t": "Regional capitals",
+"q": "What is the capital of Michoacán, in Mexico?",
+"a": "Morelia",
+"d": 2,
+"src": "wikidata:Q79861 P36"
+},
+{
+"id": "geo-rcap-Q79920",
+"t": "Regional capitals",
+"q": "What is the capital of Nayarit, in Mexico?",
+"a": "Tepic",
+"alt": [
+"Tepic de Nervo"
+],
+"d": 3,
+"src": "wikidata:Q79920 P36"
+},
+{
+"id": "geo-rcap-Q80245",
+"t": "Regional capitals",
+"q": "What is the capital of Quintana Roo, in Mexico?",
+"a": "Chetumal",
+"alt": [
+"Payo Obispo"
+],
+"d": 3,
+"src": "wikidata:Q80245 P36"
+},
+{
+"id": "geo-rcap-Q80252",
+"t": "Regional capitals",
+"q": "What is the capital of Sinaloa, in Mexico?",
+"a": "Culiacán",
+"alt": [
+"Culiacán Rosales",
+"Culiacan de Rosales",
+"Culiacán de Rosales",
+"Culiacan Rosales"
+],
+"d": 2,
+"src": "wikidata:Q80252 P36"
+},
+{
+"id": "geo-rcap-Q80903",
+"t": "Regional capitals",
+"q": "What is the capital of Hidalgo, in Mexico?",
+"a": "Pachuca",
+"alt": [
+"Pachuca de Soto"
+],
+"d": 2,
+"src": "wikidata:Q80903 P36"
+},
+{
+"id": "geo-rcap-Q80914",
+"t": "Regional capitals",
+"q": "What is the capital of Tabasco, in Mexico?",
+"a": "Villahermosa",
+"d": 3,
+"src": "wikidata:Q80914 P36"
+},
+{
+"id": "geo-rcap-Q1194",
+"t": "Regional capitals",
+"q": "What is the capital of Schleswig-Holstein, in Germany?",
+"a": "Kiel",
+"d": 2,
+"src": "wikidata:Q1194 P36"
+},
+{
+"id": "geo-rcap-Q1196",
+"t": "Regional capitals",
+"q": "What is the capital of Mecklenburg-Vorpommern, in Germany?",
+"a": "Schwerin",
+"d": 2,
+"src": "wikidata:Q1196 P36"
+},
+{
+"id": "geo-rcap-Q1197",
+"t": "Regional capitals",
+"q": "What is the capital of Lower Saxony, in Germany?",
+"a": "Hanover",
+"alt": [
+"Hanover, Germany",
+"Hannover, Germany",
+"Hannober",
+"Hannover"
+],
+"d": 1,
+"src": "wikidata:Q1197 P36"
+},
+{
+"id": "geo-rcap-Q1198",
+"t": "Regional capitals",
+"q": "What is the capital of North Rhine-Westphalia, in Germany?",
+"a": "Düsseldorf",
+"alt": [
+"Duesseldorf"
+],
+"d": 1,
+"src": "wikidata:Q1198 P36"
+},
+{
+"id": "geo-rcap-Q1199",
+"t": "Regional capitals",
+"q": "What is the capital of Hesse, in Germany?",
+"a": "Wiesbaden",
+"d": 1,
+"src": "wikidata:Q1199 P36"
+},
+{
+"id": "geo-rcap-Q1200",
+"t": "Regional capitals",
+"q": "What is the capital of Rhineland-Palatinate, in Germany?",
+"a": "Mainz",
+"alt": [
+"Mayence",
+"Mogontiacum",
+"Maguncia"
+],
+"d": 1,
+"src": "wikidata:Q1200 P36"
+},
+{
+"id": "geo-rcap-Q1201",
+"t": "Regional capitals",
+"q": "What is the capital of Saarland, in Germany?",
+"a": "Saarbrücken",
+"alt": [
+"Saarbrück"
+],
+"d": 2,
+"src": "wikidata:Q1201 P36"
+},
+{
+"id": "geo-rcap-Q1202",
+"t": "Regional capitals",
+"q": "What is the capital of Saxony, in Germany?",
+"a": "Dresden",
+"alt": [
+"Drezda",
+"Kreisfreie Stadt Dresden"
+],
+"d": 1,
+"src": "wikidata:Q1202 P36"
+},
+{
+"id": "geo-rcap-Q1205",
+"t": "Regional capitals",
+"q": "What is the capital of Thuringia, in Germany?",
+"a": "Erfurt",
+"d": 2,
+"src": "wikidata:Q1205 P36"
+},
+{
+"id": "geo-rcap-Q1206",
+"t": "Regional capitals",
+"q": "What is the capital of Saxony-Anhalt, in Germany?",
+"a": "Magdeburg",
+"d": 2,
+"src": "wikidata:Q1206 P36"
+},
+{
+"id": "geo-rcap-Q1208",
+"t": "Regional capitals",
+"q": "What is the capital of Brandenburg, in Germany?",
+"a": "Potsdam",
+"alt": [
+"Imperial City of Potsdam"
+],
+"d": 1,
+"src": "wikidata:Q1208 P36"
+},
+{
+"id": "geo-rcap-Q980",
+"t": "Regional capitals",
+"q": "What is the capital of Bavaria, in Germany?",
+"a": "Munich",
+"alt": [
+"Muenchen",
+"Monachium",
+"Munich, Germany"
+],
+"d": 1,
+"src": "wikidata:Q980 P36"
+},
+{
+"id": "geo-rcap-Q985",
+"t": "Regional capitals",
+"q": "What is the capital of Baden-Württemberg, in Germany?",
+"a": "Stuttgart",
+"d": 1,
+"src": "wikidata:Q985 P36"
+},
+{
+"id": "geo-rcap-Q15175",
+"t": "Regional capitals",
+"q": "What is the capital of Guangdong, in China?",
+"a": "Guangzhou",
+"alt": [
+"P'an-yü",
+"Kwangchow",
+"Panyu",
+"Kuang-chou",
+"Kwang",
+"Yang-cheng",
+"Kwangtong",
+"Pan-yu",
+"Yangcheng",
+"Guangzhou Shi",
+"Kwongchow",
+"Guang Zhou Shi",
+"Canton",
+"Pun-yü",
+"Can-ton",
+"Pan",
+"Yang-ch'eng",
+"Kuang",
+"Guang",
+"P'an",
+"P'an-yu",
+"Punyü",
+"Kwang-tong",
+"Pan-yü"
+],
+"d": 1,
+"src": "wikidata:Q15175 P36"
+},
+{
+"id": "geo-rcap-Q15176",
+"t": "Regional capitals",
+"q": "What is the capital of Guangxi, in China?",
+"a": "Nanning",
+"d": 2,
+"src": "wikidata:Q15176 P36"
+},
+{
+"id": "geo-rcap-Q16963",
+"t": "Regional capitals",
+"q": "What is the capital of Jiangsu, in China?",
+"a": "Nanjing",
+"alt": [
+"Kiangning",
+"Nan Jing",
+"Kiang-ning",
+"Nan-king",
+"Nankin",
+"Jiangning"
+],
+"d": 2,
+"src": "wikidata:Q16963 P36"
+},
+{
+"id": "geo-rcap-Q16967",
+"t": "Regional capitals",
+"q": "What is the capital of Zhejiang, in China?",
+"a": "Hangzhou",
+"alt": [
+"Hang-tchew",
+"Hangchou",
+"Yuch",
+"Kinsay",
+"Hangchew",
+"Quinsay",
+"Khanzai",
+"Lin'an",
+"Quinzai",
+"Hang-chou",
+"Hang Chou",
+"Kinsai",
+"Hangzhou City",
+"Hangzhou Municipality",
+"Hangchow",
+"Hang-chau Fu",
+"Quinzay",
+"Khansa",
+"Quinsai",
+"Hang-ch'eng",
+"Hang-Chow",
+"Hangzhou Fu",
+"Hang-chau",
+"Campsay",
+"Khinzai",
+"Hangcheng",
+"Linan",
+"Khansá",
+"Khinsa",
+"Hang",
+"Hanceu",
+"Cansay",
+"Hangchau",
+"Han-chau",
+"Hangzhoufu",
+"Hang-chau-fu",
+"Hangzhou fu",
+"Lin-ngan",
+"Cassay",
+"Hang-chow",
+"Khinsá",
+"Hangtchew"
+],
+"d": 2,
+"src": "wikidata:Q16967 P36"
+},
+{
+"id": "geo-rcap-Q17269",
+"t": "Regional capitals",
+"q": "What is the capital of Tibet Autonomous, in China?",
+"a": "Lhasa",
+"alt": [
+"Lhassa",
+"Lasa",
+"Lla-Ssa",
+"Barantola",
+"Lhasa City",
+"Lhasa Prefecture",
+"Lassa",
+"Lhasa Prefecture-Level City",
+"Lhasa, Tibet"
+],
+"d": 2,
+"src": "wikidata:Q17269 P36"
+},
+{
+"id": "geo-rcap-Q19206",
+"t": "Regional capitals",
+"q": "What is the capital of Heilongjiang, in China?",
+"a": "Harbin",
+"alt": [
+"Haerbin",
+"Har-bin"
+],
+"d": 2,
+"src": "wikidata:Q19206 P36"
+},
+{
+"id": "geo-rcap-Q19770",
+"t": "Regional capitals",
+"q": "What is the capital of Sichuan, in China?",
+"a": "Chengdu",
+"alt": [
+"Chengtu",
+"Baghshūr",
+"Chengdou",
+"Tchingtou",
+"Tchengtou",
+"Cheng-tu",
+"Cheng-tu Shih",
+"Sin-din-fu",
+"Chingtu-fu",
+"Sindafu",
+"Chengdu Shi"
+],
+"d": 2,
+"src": "wikidata:Q19770 P36"
+},
+{
+"id": "geo-rcap-Q21208",
+"t": "Regional capitals",
+"q": "What is the capital of Hebei, in China?",
+"a": "Shijiazhuang",
+"d": 2,
+"src": "wikidata:Q21208 P36"
+},
+{
+"id": "geo-rcap-Q34800",
+"t": "Regional capitals",
+"q": "What is the capital of Xinjiang, in China?",
+"a": "Ürümqi",
+"alt": [
+"Ti-hua-ch'eng",
+"Ti-hua-ch'êng",
+"Wulumuqi",
+"Ti-hua-cheng",
+"Wu-lu-mu-chi-shih",
+"Wu-lu-mu-ch'i",
+"Wu-lu-mu-chi",
+"Wu-lu-mu-chi Shih",
+"Ouroumtsi",
+"Wulumuqishi",
+"Wu-lu-mu-ch'i Shih",
+"Wu-lu-mu-ch'i-shih",
+"Tihwa",
+"Urumtsi",
+"Wulumuqi Shi",
+"Dihua",
+"Ti-hua",
+"Dihuacheng"
+],
+"d": 2,
+"src": "wikidata:Q34800 P36"
+},
+{
+"id": "geo-rcap-Q40956",
+"t": "Regional capitals",
+"q": "What is the capital of Anhui, in China?",
+"a": "Hefei",
+"alt": [
+"Hofei",
+"Luzhou"
+],
+"d": 2,
+"src": "wikidata:Q40956 P36"
+},
+{
+"id": "geo-rcap-Q41079",
+"t": "Regional capitals",
+"q": "What is the capital of Inner Mongolia, in China?",
+"a": "Hohhot",
+"alt": [
+"Höh Hot",
+"Höh hot",
+"Kuku Khoto",
+"Kwei-sui",
+"Kweihua",
+"Khökh Khot",
+"Huhehaote",
+"Kuku-khoto",
+"Kwei-hwa-ching",
+"Kui-hua-cheng",
+"Guihua",
+"Kwei-hwa",
+"Hushi",
+"Kwei-kwa-cheng",
+"Kwei-hwa-cheng",
+"Kui-hua",
+"Qingshi",
+"Guisui"
+],
+"d": 2,
+"src": "wikidata:Q41079 P36"
+},
+{
+"id": "geo-rcap-Q41705",
+"t": "Regional capitals",
+"q": "What is the capital of Fujian, in China?",
+"a": "Fuzhou",
+"alt": [
+"Rongcheng",
+"Fu Zhou Shi",
+"Banyan City",
+"Fu-chou-fu",
+"Jung",
+"Fuchew-fu",
+"Hockchew",
+"Jung-cheng",
+"Fuchou",
+"Fou-tchew",
+"Ch'ang-lo",
+"Fuzhoufu",
+"Jung-ch'eng",
+"Foochow",
+"Yeh",
+"Fu-chou Fu",
+"Foochow Foo",
+"Changle",
+"Fuchew",
+"Hocsieu",
+"Foutchew",
+"Fu-chou",
+"Rong",
+"Fuzhou Fu"
+],
+"d": 2,
+"src": "wikidata:Q41705 P36"
+},
+{
+"id": "geo-rcap-Q42200",
+"t": "Regional capitals",
+"q": "What is the capital of Hainan, in China?",
+"a": "Haikou",
+"alt": [
+"Hoihow",
+"Hoi Hao",
+"Hoihaou",
+"Haikou City",
+"Hai Kou",
+"Hoi Haou"
+],
+"d": 2,
+"src": "wikidata:Q42200 P36"
+},
+{
+"id": "geo-rcap-Q42392",
+"t": "Regional capitals",
+"q": "What is the capital of Gansu, in China?",
+"a": "Lanzhou",
+"alt": [
+"Lantcheou",
+"Lanchow",
+"Lan-chow-fu",
+"Lan-chow",
+"Lan-chou-fu",
+"Lan-chou"
+],
+"d": 2,
+"src": "wikidata:Q42392 P36"
+},
+{
+"id": "geo-rcap-Q43194",
+"t": "Regional capitals",
+"q": "What is the capital of Yunnan, in China?",
+"a": "Kunming",
+"alt": [
+"Kunming City"
+],
+"d": 2,
+"src": "wikidata:Q43194 P36"
+},
+{
+"id": "geo-rcap-Q43407",
+"t": "Regional capitals",
+"q": "What is the capital of Shandong, in China?",
+"a": "Jinan",
+"alt": [
+"P'ing-yuen",
+"Tse-nan Foo",
+"Luo",
+"Chi-nan",
+"Po-hai",
+"Lin-tsze",
+"Linzi",
+"Tse-nan Fu",
+"Luoyi",
+"Chingli",
+"Tse",
+"Lixia",
+"Chi-nan Fu",
+"Tse-nan",
+"Tsi-nan",
+"Chi-nan-foo",
+"Qizhou",
+"Chinangli",
+"Chi-nan-fu",
+"Tsinan",
+"Ts'ien-sh'ing"
+],
+"d": 2,
+"src": "wikidata:Q43407 P36"
+},
+{
+"id": "geo-rcap-Q43684",
+"t": "Regional capitals",
+"q": "What is the capital of Henan, in China?",
+"a": "Zhengzhou",
+"alt": [
+"Cheng-chow"
+],
+"d": 2,
+"src": "wikidata:Q43684 P36"
+},
+{
+"id": "geo-rcap-Q43934",
+"t": "Regional capitals",
+"q": "What is the capital of Liaoning, in China?",
+"a": "Shenyang",
+"alt": [
+"Sheng jing",
+"Shen Yang",
+"Shengjing",
+"Feng Tian Fu",
+"Muk-den",
+"Mukden",
+"Fengtian Fu"
+],
+"d": 2,
+"src": "wikidata:Q43934 P36"
+},
+{
+"id": "geo-rcap-Q45208",
+"t": "Regional capitals",
+"q": "What is the capital of Jilin, in China?",
+"a": "Changchun",
+"alt": [
+"Xinjing",
+"Hsinking"
+],
+"d": 2,
+"src": "wikidata:Q45208 P36"
+},
+{
+"id": "geo-rcap-Q45761",
+"t": "Regional capitals",
+"q": "What is the capital of Hunan, in China?",
+"a": "Changsha",
+"alt": [
+"Ch'ang-sha",
+"T'an-chou",
+"Changsha Shi",
+"Ch'ing-yang",
+"Ching-yang",
+"Changsha, China",
+"Tan",
+"Qingyang",
+"Linxiang",
+"Ch'ang-sha Shih",
+"Chang-sha",
+"Chang-sha Shih",
+"Tanzhou",
+"Lin-hsiang",
+"T'an",
+"Changsha, Hunan"
+],
+"d": 2,
+"src": "wikidata:Q45761 P36"
+},
+{
+"id": "geo-rcap-Q45833",
+"t": "Regional capitals",
+"q": "What is the capital of Qinghai, in China?",
+"a": "Xining",
+"alt": [
+"Xining Fu",
+"Qingtang cheng",
+"Sining",
+"Hsi-ning-fu",
+"Xiningfu",
+"Hsi-ning",
+"Hsi-ning Shih",
+"Sining-fu",
+"Xining Shi"
+],
+"d": 2,
+"src": "wikidata:Q45833 P36"
+},
+{
+"id": "geo-rcap-Q46862",
+"t": "Regional capitals",
+"q": "What is the capital of Hubei, in China?",
+"a": "Wuhan",
+"alt": [
+"Wuhan, Hubei Province",
+"Wu Han"
+],
+"d": 1,
+"src": "wikidata:Q46862 P36"
+},
+{
+"id": "geo-rcap-Q46913",
+"t": "Regional capitals",
+"q": "What is the capital of Shanxi, in China?",
+"a": "Taiyuan",
+"alt": [
+"Tai-yuan",
+"T'ai-yuan",
+"Taiyuan Shi",
+"T'ai-yuan-fu",
+"Tai-yuan-fu",
+"T'ai-yuan Shih",
+"Bing",
+"Tai-yuan Shih"
+],
+"d": 2,
+"src": "wikidata:Q46913 P36"
+},
+{
+"id": "geo-rcap-Q47097",
+"t": "Regional capitals",
+"q": "What is the capital of Guizhou, in China?",
+"a": "Guiyang",
+"alt": [
+"Kweiyang"
+],
+"d": 2,
+"src": "wikidata:Q47097 P36"
+},
+{
+"id": "geo-rcap-Q47974",
+"t": "Regional capitals",
+"q": "What is the capital of Shaanxi, in China?",
+"a": "Xi'an",
+"alt": [
+"Kenjanfu",
+"Si-ngan",
+"Hsi-an",
+"Kansan",
+"Chang-ngan",
+"Xian",
+"Quenzanfu",
+"Xi'an Fu",
+"Singan",
+"Singan-fu",
+"Quen-zan-fu",
+"Kenjan",
+"Hsian",
+"Xi'anfu",
+"Khumdán",
+"Xianfu",
+"Hsi-an-fu",
+"Quenzan",
+"Si-ngan Fu",
+"Quen-zan",
+"Khumdan",
+"Kingchao-fu",
+"Kingchao",
+"Sian",
+"Changan",
+"Si-ngan-fu",
+"Hsi'an"
+],
+"d": 2,
+"src": "wikidata:Q47974 P36"
+},
+{
+"id": "geo-rcap-Q57052",
+"t": "Regional capitals",
+"q": "What is the capital of Jiangxi, in China?",
+"a": "Nanchang",
+"alt": [
+"Nan-chang",
+"Nanchang Municipality",
+"Nanchang Shi",
+"Hung-chou",
+"Hongzhou",
+"Hung",
+"Hong",
+"Nanchang City",
+"Nan-ch'ang"
+],
+"d": 2,
+"src": "wikidata:Q57052 P36"
+},
+{
+"id": "geo-rcap-Q57448",
+"t": "Regional capitals",
+"q": "What is the capital of Ningxia, in China?",
+"a": "Yinchuan",
+"alt": [
+"Ningxia (town)",
+"Ningsia",
+"Yinchuan Shi",
+"Yinchuan City",
+"Ningxia",
+"City of Yinchuan",
+"Ningxia (city)",
+"Ninghia",
+"Ningsia (city)",
+"Ningsia (town)"
+],
+"d": 2,
+"src": "wikidata:Q57448 P36"
+},
+{
+"id": "geo-rcap-Q15966495",
+"t": "Regional capitals",
+"q": "What is the capital of Republic of Crimea, in Russia?",
+"a": "Simferopol",
+"alt": [
+"Akmescit",
+"Symferopil"
+],
+"d": 2,
+"src": "wikidata:Q15966495 P36"
+},
+{
+"id": "geo-rcap-Q1914",
+"t": "Regional capitals",
+"q": "What is the capital of Republic of Karelia, in Russia?",
+"a": "Petrozavodsk",
+"alt": [
+"Petroskoi"
+],
+"d": 2,
+"src": "wikidata:Q1914 P36"
+},
+{
+"id": "geo-rcap-Q2073",
+"t": "Regional capitals",
+"q": "What is the capital of Komi Republic, in Russia?",
+"a": "Syktyvkar",
+"d": 2,
+"src": "wikidata:Q2073 P36"
+},
+{
+"id": "geo-rcap-Q2164",
+"t": "Regional capitals",
+"q": "What is the capital of Nenets Autonomous Okrug, in Russia?",
+"a": "Naryan-Mar",
+"d": 2,
+"src": "wikidata:Q2164 P36"
+},
+{
+"id": "geo-rcap-Q2191",
+"t": "Regional capitals",
+"q": "What is the capital of Leningrad Oblast, in Russia?",
+"a": "Gatchina",
+"alt": [
+"Trotsk",
+"Khotchino",
+"Lindemannstadt",
+"Krasnogvardeysk"
+],
+"d": 2,
+"src": "wikidata:Q2191 P36"
+},
+{
+"id": "geo-rcap-Q2240",
+"t": "Regional capitals",
+"q": "What is the capital of Novgorod Oblast, in Russia?",
+"a": "Veliky Novgorod",
+"alt": [
+"Nowgorod-Weliki",
+"Nowgorod",
+"Velikiy Novgorod",
+"Novgorod"
+],
+"d": 2,
+"src": "wikidata:Q2240 P36"
+},
+{
+"id": "geo-rcap-Q3734",
+"t": "Regional capitals",
+"q": "What is the capital of Adygea, in Russia?",
+"a": "Maykop",
+"d": 2,
+"src": "wikidata:Q3734 P36"
+},
+{
+"id": "geo-rcap-Q3953",
+"t": "Regional capitals",
+"q": "What is the capital of Kalmykia, in Russia?",
+"a": "Elista",
+"d": 2,
+"src": "wikidata:Q3953 P36"
+},
+{
+"id": "geo-rcap-Q4341",
+"t": "Regional capitals",
+"q": "What is the capital of Primorsky Krai, in Russia?",
+"a": "Vladivostok",
+"alt": [
+"Vladyvostok",
+"Haishenwei",
+"Port-May"
+],
+"d": 1,
+"src": "wikidata:Q4341 P36"
+},
+{
+"id": "geo-rcap-Q5118",
+"t": "Regional capitals",
+"q": "What is the capital of Dagestan, in Russia?",
+"a": "Makhachkala",
+"alt": [
+"Makhachkala, Dagestan",
+"Makhachkala, Russia"
+],
+"d": 2,
+"src": "wikidata:Q5118 P36"
+},
+{
+"id": "geo-rcap-Q5187",
+"t": "Regional capitals",
+"q": "What is the capital of Chechnya, in Russia?",
+"a": "Grozny",
+"alt": [
+"Groznyy"
+],
+"d": 2,
+"src": "wikidata:Q5187 P36"
+},
+{
+"id": "geo-rcap-Q5219",
+"t": "Regional capitals",
+"q": "What is the capital of Ingushetia, in Russia?",
+"a": "Magas",
+"d": 2,
+"src": "wikidata:Q5219 P36"
+},
+{
+"id": "geo-rcap-Q5237",
+"t": "Regional capitals",
+"q": "What is the capital of North Ossetia–Alania, in Russia?",
+"a": "Vladikavkaz",
+"alt": [
+"Dzæwdžyqæw"
+],
+"d": 2,
+"src": "wikidata:Q5237 P36"
+},
+{
+"id": "geo-rcap-Q5267",
+"t": "Regional capitals",
+"q": "What is the capital of Kabardino-Balkaria, in Russia?",
+"a": "Nalchik",
+"d": 2,
+"src": "wikidata:Q5267 P36"
+},
+{
+"id": "geo-rcap-Q5328",
+"t": "Regional capitals",
+"q": "What is the capital of Karachay-Cherkessia, in Russia?",
+"a": "Cherkessk",
+"d": 2,
+"src": "wikidata:Q5328 P36"
+},
+{
+"id": "geo-rcap-Q5340",
+"t": "Regional capitals",
+"q": "What is the capital of Mordovia, in Russia?",
+"a": "Saransk",
+"d": 2,
+"src": "wikidata:Q5340 P36"
+},
+{
+"id": "geo-rcap-Q5422",
+"t": "Regional capitals",
+"q": "What is the capital of Udmurtia, in Russia?",
+"a": "Izhevsk",
+"alt": [
+"Izhkar"
+],
+"d": 2,
+"src": "wikidata:Q5422 P36"
+},
+{
+"id": "geo-rcap-Q5446",
+"t": "Regional capitals",
+"q": "What is the capital of Mari El, in Russia?",
+"a": "Yoshkar-Ola",
+"alt": [
+"Tsaryovokokshaysk",
+"Krasnokokshaysk"
+],
+"d": 2,
+"src": "wikidata:Q5446 P36"
+},
+{
+"id": "geo-rcap-Q5462",
+"t": "Regional capitals",
+"q": "What is the capital of Sverdlovsk Oblast, in Russia?",
+"a": "Yekaterinburg",
+"alt": [
+"Ekaterinburg"
+],
+"d": 1,
+"src": "wikidata:Q5462 P36"
+},
+{
+"id": "geo-rcap-Q5466",
+"t": "Regional capitals",
+"q": "What is the capital of Chuvashia, in Russia?",
+"a": "Cheboksary",
+"d": 2,
+"src": "wikidata:Q5466 P36"
+},
+{
+"id": "geo-rcap-Q5481",
+"t": "Regional capitals",
+"q": "What is the capital of Tatarstan, in Russia?",
+"a": "Kazan",
+"alt": [
+"Qazan"
+],
+"d": 1,
+"src": "wikidata:Q5481 P36"
+},
+{
+"id": "geo-rcap-Q5710",
+"t": "Regional capitals",
+"q": "What is the capital of Bashkortostan, in Russia?",
+"a": "Ufa",
+"alt": [
+"City of Three Screws"
+],
+"d": 2,
+"src": "wikidata:Q5710 P36"
+},
+{
+"id": "geo-rcap-Q5942",
+"t": "Regional capitals",
+"q": "What is the capital of Altai Krai, in Russia?",
+"a": "Barnaul",
+"d": 2,
+"src": "wikidata:Q5942 P36"
+},
+{
+"id": "geo-rcap-Q5971",
+"t": "Regional capitals",
+"q": "What is the capital of Altai Republic, in Russia?",
+"a": "Gorno-Altaysk",
+"alt": [
+"Oyrot-Tura"
+],
+"d": 2,
+"src": "wikidata:Q5971 P36"
+},
+{
+"id": "geo-rcap-Q6407",
+"t": "Regional capitals",
+"q": "What is the capital of Yamalo-Nenets Autonomous Okrug, in Russia?",
+"a": "Salekhard",
+"d": 2,
+"src": "wikidata:Q6407 P36"
+},
+{
+"id": "geo-rcap-Q6543",
+"t": "Regional capitals",
+"q": "What is the capital of Khakassia, in Russia?",
+"a": "Abakan",
+"alt": [
+"Ust-Abakanskoe"
+],
+"d": 2,
+"src": "wikidata:Q6543 P36"
+},
+{
+"id": "geo-rcap-Q6605",
+"t": "Regional capitals",
+"q": "What is the capital of Sakha Republic, in Russia?",
+"a": "Yakutsk",
+"alt": [
+"Ykt"
+],
+"d": 2,
+"src": "wikidata:Q6605 P36"
+},
+{
+"id": "geo-rcap-Q6809",
+"t": "Regional capitals",
+"q": "What is the capital of Buryatia, in Russia?",
+"a": "Ulan-Ude",
+"alt": [
+"Udinsk",
+"Udinskoye",
+"Verkheoudinsk",
+"Verkhneudinsk"
+],
+"d": 2,
+"src": "wikidata:Q6809 P36"
+},
+{
+"id": "geo-rcap-Q6838",
+"t": "Regional capitals",
+"q": "What is the capital of Zabaykalsky Krai, in Russia?",
+"a": "Chita",
+"d": 2,
+"src": "wikidata:Q6838 P36"
+},
+{
+"id": "geo-rcap-Q6886",
+"t": "Regional capitals",
+"q": "What is the capital of Amur Oblast, in Russia?",
+"a": "Blagoveshchensk",
+"alt": [
+"Blagoveschensk",
+"Hailanpao"
+],
+"d": 2,
+"src": "wikidata:Q6886 P36"
+},
+{
+"id": "geo-rcap-Q7730",
+"t": "Regional capitals",
+"q": "What is the capital of Jewish Autonomous Oblast, in Russia?",
+"a": "Birobidzhan",
+"alt": [
+"Birobidzshan",
+"Birobijan"
+],
+"d": 2,
+"src": "wikidata:Q7730 P36"
+},
+{
+"id": "geo-rcap-Q7797",
+"t": "Regional capitals",
+"q": "What is the capital of Sakhalin Oblast, in Russia?",
+"a": "Yuzhno-Sakhalinsk",
+"alt": [
+"Vladimirovka",
+"Toyohara"
+],
+"d": 2,
+"src": "wikidata:Q7797 P36"
+},
+{
+"id": "geo-rcap-Q7948",
+"t": "Regional capitals",
+"q": "What is the capital of Kamchatka Krai, in Russia?",
+"a": "Petropavlovsk-Kamchatsky",
+"alt": [
+"Petropavlovsk"
+],
+"d": 2,
+"src": "wikidata:Q7948 P36"
+},
+{
+"id": "geo-rcap-Q7984",
+"t": "Regional capitals",
+"q": "What is the capital of Chukotka Autonomous Okrug, in Russia?",
+"a": "Anadyr",
+"d": 2,
+"src": "wikidata:Q7984 P36"
+},
+{
+"id": "geo-rcap-Q960",
+"t": "Regional capitals",
+"q": "What is the capital of Tuva, in Russia?",
+"a": "Kyzyl",
+"d": 2,
+"src": "wikidata:Q960 P36"
+},
+{
+"id": "geo-rcap-Q1037393",
+"t": "Regional capitals",
+"q": "What is the capital of Hokkaido, in Japan?",
+"a": "Sapporo",
+"alt": [
+"sat poro pet"
+],
+"d": 1,
+"src": "wikidata:Q1037393 P36"
+},
+{
+"id": "geo-rcap-Q123376",
+"t": "Regional capitals",
+"q": "What is the capital of Ehime, in Japan?",
+"a": "Matsuyama",
+"alt": [
+"Matsuyama, Japan",
+"Matsuyama, Ehime"
+],
+"d": 2,
+"src": "wikidata:Q123376 P36"
+},
+{
+"id": "geo-rcap-Q127513",
+"t": "Regional capitals",
+"q": "What is the capital of Kanagawa, in Japan?",
+"a": "Yokohama",
+"alt": [
+"Yokohama City"
+],
+"d": 1,
+"src": "wikidata:Q127513 P36"
+},
+{
+"id": "geo-rcap-Q128196",
+"t": "Regional capitals",
+"q": "What is the capital of Mie, in Japan?",
+"a": "Tsu",
+"d": 3,
+"src": "wikidata:Q128196 P36"
+},
+{
+"id": "geo-rcap-Q129499",
+"t": "Regional capitals",
+"q": "What is the capital of Gunma, in Japan?",
+"a": "Maebashi",
+"d": 2,
+"src": "wikidata:Q129499 P36"
+},
+{
+"id": "geo-rcap-Q130290",
+"t": "Regional capitals",
+"q": "What is the capital of Hyōgo, in Japan?",
+"a": "Kobe",
+"alt": [
+"Kobe-shi",
+"Koube-shi",
+"Kobe City",
+"Kōbe-shi",
+"Koube"
+],
+"d": 2,
+"src": "wikidata:Q130290 P36"
+},
+{
+"id": "geo-rcap-Q131281",
+"t": "Regional capitals",
+"q": "What is the capital of Ishikawa, in Japan?",
+"a": "Kanazawa",
+"d": 2,
+"src": "wikidata:Q131281 P36"
+},
+{
+"id": "geo-rcap-Q131358",
+"t": "Regional capitals",
+"q": "What is the capital of Shiga, in Japan?",
+"a": "Ōtsu-shi",
+"alt": [
+"Otsu City",
+"Ōtsu"
+],
+"d": 2,
+"src": "wikidata:Q131358 P36"
+},
+{
+"id": "geo-rcap-Q132720",
+"t": "Regional capitals",
+"q": "What is the capital of Yamanashi, in Japan?",
+"a": "Kofu",
+"alt": [
+"Kofu-shi",
+"Kofu City",
+"Kōfu-shi"
+],
+"d": 3,
+"src": "wikidata:Q132720 P36"
+},
+{
+"id": "geo-rcap-Q132751",
+"t": "Regional capitals",
+"q": "What is the capital of Shimane, in Japan?",
+"a": "Matsue",
+"d": 3,
+"src": "wikidata:Q132751 P36"
+},
+{
+"id": "geo-rcap-Q161454",
+"t": "Regional capitals",
+"q": "What is the capital of Kagawa, in Japan?",
+"a": "Takamatsu",
+"d": 2,
+"src": "wikidata:Q161454 P36"
+},
+{
+"id": "geo-rcap-Q44843",
+"t": "Regional capitals",
+"q": "What is the capital of Tochigi, in Japan?",
+"a": "Utsunomiya",
+"d": 3,
+"src": "wikidata:Q44843 P36"
+},
+{
+"id": "geo-rcap-Q47896",
+"t": "Regional capitals",
+"q": "What is the capital of Miyagi, in Japan?",
+"a": "Sendai",
+"d": 2,
+"src": "wikidata:Q47896 P36"
+},
+{
+"id": "geo-rcap-Q48326",
+"t": "Regional capitals",
+"q": "What is the capital of Iwate, in Japan?",
+"a": "Morioka",
+"d": 2,
+"src": "wikidata:Q48326 P36"
+},
+{
+"id": "geo-rcap-Q766445",
+"t": "Regional capitals",
+"q": "What is the capital of Okinawa, in Japan?",
+"a": "Naha",
+"alt": [
+"Napa"
+],
+"d": 2,
+"src": "wikidata:Q766445 P36"
+},
+{
+"id": "geo-rcap-Q80434",
+"t": "Regional capitals",
+"q": "What is the capital of Aichi, in Japan?",
+"a": "Nagoya",
+"alt": [
+"Nagoya City",
+"Nagoya-shi"
+],
+"d": 1,
+"src": "wikidata:Q80434 P36"
+},
+{
+"id": "geo-rcap-Q83273",
+"t": "Regional capitals",
+"q": "What is the capital of Ibaraki, in Japan?",
+"a": "Mito",
+"d": 3,
+"src": "wikidata:Q83273 P36"
+},
+{
+"id": "geo-rcap-Q117714",
+"t": "Regional capitals",
+"q": "What is the capital of Anambra State, in Nigeria?",
+"a": "Awka",
+"d": 3,
+"src": "wikidata:Q117714 P36"
+},
+{
+"id": "geo-rcap-Q130626",
+"t": "Regional capitals",
+"q": "What is the capital of Borno State, in Nigeria?",
+"a": "Maiduguri",
+"alt": [
+"Yerwa"
+],
+"d": 3,
+"src": "wikidata:Q130626 P36"
+},
+{
+"id": "geo-rcap-Q145793",
+"t": "Regional capitals",
+"q": "What is the capital of Zamfara State, in Nigeria?",
+"a": "Gusau",
+"d": 3,
+"src": "wikidata:Q145793 P36"
+},
+{
+"id": "geo-rcap-Q320852",
+"t": "Regional capitals",
+"q": "What is the capital of Abia State, in Nigeria?",
+"a": "Umuahia",
+"d": 3,
+"src": "wikidata:Q320852 P36"
+},
+{
+"id": "geo-rcap-Q337514",
+"t": "Regional capitals",
+"q": "What is the capital of Adamawa State, in Nigeria?",
+"a": "Yola",
+"d": 3,
+"src": "wikidata:Q337514 P36"
+},
+{
+"id": "geo-rcap-Q387745",
+"t": "Regional capitals",
+"q": "What is the capital of Kogi State, in Nigeria?",
+"a": "Lokoja",
+"d": 3,
+"src": "wikidata:Q387745 P36"
+},
+{
+"id": "geo-rcap-Q424388",
+"t": "Regional capitals",
+"q": "What is the capital of Akwa Ibom State, in Nigeria?",
+"a": "Uyo",
+"d": 3,
+"src": "wikidata:Q424388 P36"
+},
+{
+"id": "geo-rcap-Q429908",
+"t": "Regional capitals",
+"q": "What is the capital of Benue State, in Nigeria?",
+"a": "Makurdi",
+"d": 3,
+"src": "wikidata:Q429908 P36"
+},
+{
+"id": "geo-rcap-Q463959",
+"t": "Regional capitals",
+"q": "What is the capital of Taraba State, in Nigeria?",
+"a": "Jalingo",
+"d": 3,
+"src": "wikidata:Q463959 P36"
+},
+{
+"id": "geo-rcap-Q464953",
+"t": "Regional capitals",
+"q": "What is the capital of Kwara State, in Nigeria?",
+"a": "Ilorin",
+"alt": [
+"Geri Alimi"
+],
+"d": 3,
+"src": "wikidata:Q464953 P36"
+},
+{
+"id": "geo-rcap-Q503905",
+"t": "Regional capitals",
+"q": "What is the capital of Oyo State, in Nigeria?",
+"a": "Ibadan",
+"d": 2,
+"src": "wikidata:Q503905 P36"
+},
+{
+"id": "geo-rcap-Q503910",
+"t": "Regional capitals",
+"q": "What is the capital of Delta State, in Nigeria?",
+"a": "Asaba",
+"d": 3,
+"src": "wikidata:Q503910 P36"
+},
+{
+"id": "geo-rcap-Q503923",
+"t": "Regional capitals",
+"q": "What is the capital of Rivers State, in Nigeria?",
+"a": "Port Harcourt",
+"alt": [
+"Port Harcourt Town, Port Harcourt, Nigeria",
+"Port Harcourt, Nigeria",
+"Port Harcourt, Rivers State",
+"Port Harcourt, Rivers",
+"Pitakwa"
+],
+"d": 2,
+"src": "wikidata:Q503923 P36"
+},
+{
+"id": "geo-rcap-Q503928",
+"t": "Regional capitals",
+"q": "What is the capital of Plateau State, in Nigeria?",
+"a": "Jos",
+"d": 3,
+"src": "wikidata:Q503928 P36"
+},
+{
+"id": "geo-rcap-Q503932",
+"t": "Regional capitals",
+"q": "What is the capital of Niger State, in Nigeria?",
+"a": "Minna",
+"d": 3,
+"src": "wikidata:Q503932 P36"
+},
+{
+"id": "geo-rcap-Q506808",
+"t": "Regional capitals",
+"q": "What is the capital of Ebonyi State, in Nigeria?",
+"a": "Abakaliki",
+"alt": [
+"Abakiliki"
+],
+"d": 3,
+"src": "wikidata:Q506808 P36"
+},
+{
+"id": "geo-rcap-Q509300",
+"t": "Regional capitals",
+"q": "What is the capital of Federal Capital Territory, in Nigeria?",
+"a": "Abuja",
+"d": 1,
+"src": "wikidata:Q509300 P36"
+},
+{
+"id": "geo-rcap-Q532153",
+"t": "Regional capitals",
+"q": "What is the capital of Bayelsa State, in Nigeria?",
+"a": "Yenegoa",
+"alt": [
+"Yenagoa"
+],
+"d": 3,
+"src": "wikidata:Q532153 P36"
+},
+{
+"id": "geo-rcap-Q534917",
+"t": "Regional capitals",
+"q": "What is the capital of Ekiti State, in Nigeria?",
+"a": "Ado Ekiti",
+"d": 3,
+"src": "wikidata:Q534917 P36"
+},
+{
+"id": "geo-rcap-Q682691",
+"t": "Regional capitals",
+"q": "What is the capital of Jigawa State, in Nigeria?",
+"a": "Dutse",
+"d": 3,
+"src": "wikidata:Q682691 P36"
+},
+{
+"id": "geo-rcap-Q682704",
+"t": "Regional capitals",
+"q": "What is the capital of Edo State, in Nigeria?",
+"a": "Benin City",
+"d": 2,
+"src": "wikidata:Q682704 P36"
+},
+{
+"id": "geo-rcap-Q682721",
+"t": "Regional capitals",
+"q": "What is the capital of Osun State, in Nigeria?",
+"a": "Osogbo",
+"alt": [
+"Oshogbo"
+],
+"d": 3,
+"src": "wikidata:Q682721 P36"
+},
+{
+"id": "geo-rcap-Q682777",
+"t": "Regional capitals",
+"q": "What is the capital of Yobe State, in Nigeria?",
+"a": "Damaturu",
+"d": 3,
+"src": "wikidata:Q682777 P36"
+},
+{
+"id": "geo-rcap-Q739676",
+"t": "Regional capitals",
+"q": "What is the capital of Cross River State, in Nigeria?",
+"a": "Calabar",
+"alt": [
+"Canaan City",
+"Akwa Akpa"
+],
+"d": 3,
+"src": "wikidata:Q739676 P36"
+},
+{
+"id": "geo-rcap-Q748523",
+"t": "Regional capitals",
+"q": "What is the capital of Kebbi State, in Nigeria?",
+"a": "Birnin Kebbi",
+"d": 3,
+"src": "wikidata:Q748523 P36"
+},
+{
+"id": "geo-rcap-Q815913",
+"t": "Regional capitals",
+"q": "What is the capital of Lagos State, in Nigeria?",
+"a": "Ikeja",
+"d": 3,
+"src": "wikidata:Q815913 P36"
+},
+{
+"id": "geo-rcap-Q836645",
+"t": "Regional capitals",
+"q": "What is the capital of Nasarawa State, in Nigeria?",
+"a": "Lafia",
+"d": 3,
+"src": "wikidata:Q836645 P36"
+},
+{
+"id": "geo-rcap-Q836654",
+"t": "Regional capitals",
+"q": "What is the capital of Ondo State, in Nigeria?",
+"a": "Akure",
+"d": 3,
+"src": "wikidata:Q836654 P36"
+},
+{
+"id": "geo-rcap-Q836657",
+"t": "Regional capitals",
+"q": "What is the capital of Ogun State, in Nigeria?",
+"a": "Abeokuta",
+"alt": [
+"Egba"
+],
+"d": 3,
+"src": "wikidata:Q836657 P36"
+},
+{
+"id": "geo-rcap-Q842939",
+"t": "Regional capitals",
+"q": "What is the capital of Imo State, in Nigeria?",
+"a": "Owerri",
+"d": 3,
+"src": "wikidata:Q842939 P36"
+},
+{
+"id": "geo-rcap-Q44754",
+"t": "Regional capitals",
+"q": "What is the capital of Buenos Aires, in Argentina?",
+"a": "La Plata",
+"d": 2,
+"src": "wikidata:Q44754 P36"
+},
+{
+"id": "geo-rcap-Q44756",
+"t": "Regional capitals",
+"q": "What is the capital of Catamarca, in Argentina?",
+"a": "San Fernando del Valle de Catamarca",
+"d": 3,
+"src": "wikidata:Q44756 P36"
+},
+{
+"id": "geo-rcap-Q44757",
+"t": "Regional capitals",
+"q": "What is the capital of Chaco, in Argentina?",
+"a": "Resistencia",
+"alt": [
+"Sculptures City"
+],
+"d": 3,
+"src": "wikidata:Q44757 P36"
+},
+{
+"id": "geo-rcap-Q44762",
+"t": "Regional capitals",
+"q": "What is the capital of Entre Ríos, in Argentina?",
+"a": "Paraná",
+"alt": [
+"Paraná, Argentina",
+"Paraná, Entre Ríos"
+],
+"d": 2,
+"src": "wikidata:Q44762 P36"
+},
+{
+"id": "geo-rcap-Q44764",
+"t": "Regional capitals",
+"q": "What is the capital of Jujuy, in Argentina?",
+"a": "San Salvador de Jujuy",
+"alt": [
+"Jujuy"
+],
+"d": 3,
+"src": "wikidata:Q44764 P36"
+},
+{
+"id": "geo-rcap-Q44795",
+"t": "Regional capitals",
+"q": "What is the capital of La Pampa, in Argentina?",
+"a": "Santa Rosa",
+"alt": [
+"Santa Rosa, La Pampa"
+],
+"d": 3,
+"src": "wikidata:Q44795 P36"
+},
+{
+"id": "geo-rcap-Q44798",
+"t": "Regional capitals",
+"q": "What is the capital of Misiones, in Argentina?",
+"a": "Posadas",
+"alt": [
+"Posadas, Misiones",
+"Posadas, Argentina"
+],
+"d": 3,
+"src": "wikidata:Q44798 P36"
+},
+{
+"id": "geo-rcap-Q44802",
+"t": "Regional capitals",
+"q": "What is the capital of Río Negro, in Argentina?",
+"a": "Viedma",
+"d": 3,
+"src": "wikidata:Q44802 P36"
+},
+{
+"id": "geo-rcap-Q44821",
+"t": "Regional capitals",
+"q": "What is the capital of Santa Cruz, in Argentina?",
+"a": "Río Gallegos",
+"d": 3,
+"src": "wikidata:Q44821 P36"
+},
+{
+"id": "geo-rcap-Q44829",
+"t": "Regional capitals",
+"q": "What is the capital of Tucumán, in Argentina?",
+"a": "San Miguel de Tucumán",
+"alt": [
+"Tucumán",
+"Tucuman"
+],
+"d": 2,
+"src": "wikidata:Q44829 P36"
+},
+{
+"id": "geo-rcap-Q44832",
+"t": "Regional capitals",
+"q": "What is the capital of Tierra del Fuego, in Argentina?",
+"a": "Ushuaia",
+"d": 2,
+"src": "wikidata:Q44832 P36"
+},
+{
+"id": "geo-rcap-Q45007",
+"t": "Regional capitals",
+"q": "What is the capital of Chubut, in Argentina?",
+"a": "Rawson",
+"alt": [
+"Rawson, Chubut"
+],
+"d": 3,
+"src": "wikidata:Q45007 P36"
+},
+{
+"id": "geo-rcap-Q107356467",
+"t": "Regional capitals",
+"q": "What is the capital of Balearic Islands, in Spain?",
+"a": "Palma de Mallorca",
+"alt": [
+"Palma"
+],
+"d": 2,
+"src": "wikidata:Q107356467 P36"
+},
+{
+"id": "geo-rcap-Q3908",
+"t": "Regional capitals",
+"q": "What is the capital of Galicia, in Spain?",
+"a": "Santiago de Compostela",
+"d": 1,
+"src": "wikidata:Q3908 P36"
+},
+{
+"id": "geo-rcap-Q3934",
+"t": "Regional capitals",
+"q": "What is the capital of Asturias, in Spain?",
+"a": "Oviedo City",
+"alt": [
+"city of Oviedo",
+"Oviedo",
+"Uviéu"
+],
+"d": 3,
+"src": "wikidata:Q3934 P36"
+},
+{
+"id": "geo-rcap-Q3946",
+"t": "Regional capitals",
+"q": "What is the capital of Cantabria, in Spain?",
+"a": "Santander",
+"alt": [
+"Santander, Spain"
+],
+"d": 2,
+"src": "wikidata:Q3946 P36"
+},
+{
+"id": "geo-rcap-Q3995",
+"t": "Regional capitals",
+"q": "What is the capital of Basque Country, in Spain?",
+"a": "Vitoria-Gasteiz",
+"alt": [
+"Vittoria",
+"Vitoria Gasteiz Spain",
+"Vitoria-Gasteiz Spain"
+],
+"d": 2,
+"src": "wikidata:Q3995 P36"
+},
+{
+"id": "geo-rcap-Q4018",
+"t": "Regional capitals",
+"q": "What is the capital of Navarre, in Spain?",
+"a": "Pamplona",
+"alt": [
+"Iruñea",
+"Pampelune",
+"Pampeluna",
+"Iruña"
+],
+"d": 2,
+"src": "wikidata:Q4018 P36"
+},
+{
+"id": "geo-rcap-Q5705",
+"t": "Regional capitals",
+"q": "What is the capital of Catalonia, in Spain?",
+"a": "Barcelona",
+"alt": [
+"City of Barcelona",
+"B'na",
+"Barcelona, Catalonia",
+"Barcelona City",
+"Barcelona, Spain"
+],
+"d": 1,
+"src": "wikidata:Q5705 P36"
+},
+{
+"id": "geo-rcap-Q5727",
+"t": "Regional capitals",
+"q": "What is the capital of La Rioja, in Spain?",
+"a": "Logroño",
+"alt": [
+"Logroño City",
+"City of Logroño"
+],
+"d": 3,
+"src": "wikidata:Q5727 P36"
+},
+{
+"id": "geo-rcap-Q5748",
+"t": "Regional capitals",
+"q": "What is the capital of Castilla–La Mancha, in Spain?",
+"a": "Toledo",
+"alt": [
+"Municipality of Toledo",
+"Toledo Municipality",
+"Toledo municipality",
+"Toledo, Castile-La Mancha",
+"Toledo, Spain"
+],
+"d": 2,
+"src": "wikidata:Q5748 P36"
+},
+{
+"id": "geo-rcap-Q5777",
+"t": "Regional capitals",
+"q": "What is the capital of Extremadura, in Spain?",
+"a": "Mérida",
+"d": 2,
+"src": "wikidata:Q5777 P36"
+},
+{
+"id": "geo-rcap-Q5783",
+"t": "Regional capitals",
+"q": "What is the capital of Andalusia, in Spain?",
+"a": "Seville",
+"alt": [
+"Ixbiliya",
+"Ishbiliya",
+"Seville, Spain"
+],
+"d": 1,
+"src": "wikidata:Q5783 P36"
+},
+{
+"id": "geo-rcap-Q1210",
+"t": "Regional capitals",
+"q": "What is the capital of Lombardy, in Italy?",
+"a": "Milan",
+"alt": [
+"Milan, Lombardy",
+"Milan, Italy",
+"Milano, Italy",
+"Mailand"
+],
+"d": 1,
+"src": "wikidata:Q1210 P36"
+},
+{
+"id": "geo-rcap-Q1216",
+"t": "Regional capitals",
+"q": "What is the capital of Piedmont, in Italy?",
+"a": "Turin",
+"alt": [
+"Turin, Italy"
+],
+"d": 1,
+"src": "wikidata:Q1216 P36"
+},
+{
+"id": "geo-rcap-Q1237",
+"t": "Regional capitals",
+"q": "What is the capital of Trentino-South Tyrol, in Italy?",
+"a": "Trento",
+"alt": [
+"Trento, Italy",
+"Trient",
+"Trent"
+],
+"d": 2,
+"src": "wikidata:Q1237 P36"
+},
+{
+"id": "geo-rcap-Q1243",
+"t": "Regional capitals",
+"q": "What is the capital of Veneto, in Italy?",
+"a": "Venice",
+"alt": [
+"Venetia",
+"Venexia",
+"Venice, Italy",
+"Serenissima"
+],
+"d": 1,
+"src": "wikidata:Q1243 P36"
+},
+{
+"id": "geo-rcap-Q1250",
+"t": "Regional capitals",
+"q": "What is the capital of Friuli Venezia Giulia, in Italy?",
+"a": "Trieste",
+"alt": [
+"Trst"
+],
+"d": 2,
+"src": "wikidata:Q1250 P36"
+},
+{
+"id": "geo-rcap-Q1256",
+"t": "Regional capitals",
+"q": "What is the capital of Liguria, in Italy?",
+"a": "Genoa",
+"alt": [
+"Genova, Italy",
+"Genoa, Italy",
+"Zena"
+],
+"d": 1,
+"src": "wikidata:Q1256 P36"
+},
+{
+"id": "geo-rcap-Q1263",
+"t": "Regional capitals",
+"q": "What is the capital of Emilia-Romagna, in Italy?",
+"a": "Bologna",
+"alt": [
+"Bologna, Italy"
+],
+"d": 1,
+"src": "wikidata:Q1263 P36"
+},
+{
+"id": "geo-rcap-Q1273",
+"t": "Regional capitals",
+"q": "What is the capital of Tuscany, in Italy?",
+"a": "Florence",
+"alt": [
+"Florence, Italy",
+"Florence Municipality",
+"Florence, Tuscany"
+],
+"d": 1,
+"src": "wikidata:Q1273 P36"
+},
+{
+"id": "geo-rcap-Q1279",
+"t": "Regional capitals",
+"q": "What is the capital of Marche, in Italy?",
+"a": "Ancona",
+"d": 2,
+"src": "wikidata:Q1279 P36"
+},
+{
+"id": "geo-rcap-Q1280",
+"t": "Regional capitals",
+"q": "What is the capital of Umbria, in Italy?",
+"a": "Perugia",
+"d": 2,
+"src": "wikidata:Q1280 P36"
+},
+{
+"id": "geo-rcap-Q1282",
+"t": "Regional capitals",
+"q": "What is the capital of Lazio, in Italy?",
+"a": "Rome",
+"alt": [
+"Rome, Italy",
+"City of Marble",
+"Eternal City",
+"The Eternal City",
+"City of Seven Hills",
+"Capital of the World",
+"The City of Marble",
+"The Capital of the World"
+],
+"d": 1,
+"src": "wikidata:Q1282 P36"
+},
+{
+"id": "geo-rcap-Q1284",
+"t": "Regional capitals",
+"q": "What is the capital of Abruzzo, in Italy?",
+"a": "L'Aquila",
+"alt": [
+"Aquila",
+"Aquila degli Abruzzi"
+],
+"d": 2,
+"src": "wikidata:Q1284 P36"
+},
+{
+"id": "geo-rcap-Q1438",
+"t": "Regional capitals",
+"q": "What is the capital of Campania, in Italy?",
+"a": "Naples",
+"d": 1,
+"src": "wikidata:Q1438 P36"
+},
+{
+"id": "geo-rcap-Q1443",
+"t": "Regional capitals",
+"q": "What is the capital of Molise, in Italy?",
+"a": "Campobasso",
+"d": 2,
+"src": "wikidata:Q1443 P36"
+},
+{
+"id": "geo-rcap-Q1447",
+"t": "Regional capitals",
+"q": "What is the capital of Apulia, in Italy?",
+"a": "Bari",
+"alt": [
+"Bare"
+],
+"d": 2,
+"src": "wikidata:Q1447 P36"
+},
+{
+"id": "geo-rcap-Q1452",
+"t": "Regional capitals",
+"q": "What is the capital of Basilicata, in Italy?",
+"a": "Potenza",
+"d": 2,
+"src": "wikidata:Q1452 P36"
+},
+{
+"id": "geo-rcap-Q1458",
+"t": "Regional capitals",
+"q": "What is the capital of Calabria, in Italy?",
+"a": "Catanzaro",
+"d": 2,
+"src": "wikidata:Q1458 P36"
+},
+{
+"id": "geo-rcap-Q1460",
+"t": "Regional capitals",
+"q": "What is the capital of Sicily, in Italy?",
+"a": "Palermo",
+"alt": [
+"Palermo, Italy"
+],
+"d": 1,
+"src": "wikidata:Q1460 P36"
+},
+{
+"id": "geo-rcap-Q1462",
+"t": "Regional capitals",
+"q": "What is the capital of Sardinia, in Italy?",
+"a": "Cagliari",
+"alt": [
+"Mint of Caralis",
+"Casteddu de Càlaris",
+"Caralis"
+],
+"d": 2,
+"src": "wikidata:Q1462 P36"
+},
+{
+"id": "geo-rcap-Q12130",
+"t": "Regional capitals",
+"q": "What is the capital of Brittany, in France?",
+"a": "Rennes",
+"alt": [
+"City of Rennes",
+"Roazhon",
+"Rennes, France"
+],
+"d": 2,
+"src": "wikidata:Q12130 P36"
+},
+{
+"id": "geo-rcap-Q126125",
+"t": "Regional capitals",
+"q": "What is the capital of Saint-Martin, in France?",
+"a": "Marigot",
+"d": 3,
+"src": "wikidata:Q126125 P36"
+},
+{
+"id": "geo-rcap-Q129003",
+"t": "Regional capitals",
+"q": "What is the capital of French Southern and Antarctic Lands, in France?",
+"a": "Port-aux-Français",
+"d": 3,
+"src": "wikidata:Q129003 P36"
+},
+{
+"id": "geo-rcap-Q13917",
+"t": "Regional capitals",
+"q": "What is the capital of Île-de-France, in France?",
+"a": "Paris",
+"alt": [
+"Lutetia",
+"City of Light",
+"City of Love"
+],
+"d": 1,
+"src": "wikidata:Q13917 P36"
+},
+{
+"id": "geo-rcap-Q13947",
+"t": "Regional capitals",
+"q": "What is the capital of Centre-Val de Loire, in France?",
+"a": "Orléans",
+"alt": [
+"civitas Aurelianensis",
+"civitas Aurelianorum",
+"Genabum",
+"Orelianum",
+"Orliens",
+"Cenabum"
+],
+"d": 2,
+"src": "wikidata:Q13947 P36"
+},
+{
+"id": "geo-rcap-Q14112",
+"t": "Regional capitals",
+"q": "What is the capital of Corsica, in France?",
+"a": "Ajaccio",
+"alt": [
+"Aghjacciu",
+"Aiaccio"
+],
+"d": 2,
+"src": "wikidata:Q14112 P36"
+},
+{
+"id": "geo-rcap-Q15104",
+"t": "Regional capitals",
+"q": "What is the capital of Provence-Alpes-Côte d'Azur, in France?",
+"a": "Marseille",
+"alt": [
+"Marsaille",
+"City of Marseille",
+"Marsielles",
+"Massaliotes",
+"Marseille, France",
+"Marsielle",
+"Marseille City",
+"Marsailles"
+],
+"d": 1,
+"src": "wikidata:Q15104 P36"
+},
+{
+"id": "geo-rcap-Q16994",
+"t": "Regional capitals",
+"q": "What is the capital of Pays de la Loire, in France?",
+"a": "Nantes",
+"alt": [
+"Naunnt",
+"Naoned"
+],
+"d": 1,
+"src": "wikidata:Q16994 P36"
+},
+{
+"id": "geo-rcap-Q17012",
+"t": "Regional capitals",
+"q": "What is the capital of Guadeloupe, in France?",
+"a": "Basse-Terre",
+"alt": [
+"Bastè"
+],
+"d": 2,
+"src": "wikidata:Q17012 P36"
+},
+{
+"id": "geo-rcap-Q17054",
+"t": "Regional capitals",
+"q": "What is the capital of Martinique, in France?",
+"a": "Fort-de-France",
+"alt": [
+"Fort of France",
+"Fodfwans",
+"Fort-Royal"
+],
+"d": 2,
+"src": "wikidata:Q17054 P36"
+},
+{
+"id": "geo-rcap-Q17063",
+"t": "Regional capitals",
+"q": "What is the capital of Mayotte, in France?",
+"a": "Mamoudzou",
+"alt": [
+"Mamutzu",
+"Momoju",
+"Mambutzou",
+"Mamoutzou"
+],
+"d": 2,
+"src": "wikidata:Q17063 P36"
+},
+{
+"id": "geo-rcap-Q17070",
+"t": "Regional capitals",
+"q": "What is the capital of Réunion, in France?",
+"a": "Saint-Denis",
+"alt": [
+"Saint-Denis-de-la-Réunion",
+"Saint-Denis de La Réunion",
+"Saint Denis, Réunion"
+],
+"d": 2,
+"src": "wikidata:Q17070 P36"
+},
+{
+"id": "geo-rcap-Q18338206",
+"t": "Regional capitals",
+"q": "What is the capital of Auvergne-Rhône-Alpes, in France?",
+"a": "Lyon",
+"alt": [
+"Commune-Affranchie",
+"City of Lyon"
+],
+"d": 1,
+"src": "wikidata:Q18338206 P36"
+},
+{
+"id": "geo-rcap-Q18677875",
+"t": "Regional capitals",
+"q": "What is the capital of Normandy, in France?",
+"a": "Rouen",
+"alt": [
+"Rotomagus"
+],
+"d": 1,
+"src": "wikidata:Q18677875 P36"
+},
+{
+"id": "geo-rcap-Q18677983",
+"t": "Regional capitals",
+"q": "What is the capital of Grand Est, in France?",
+"a": "Strasbourg",
+"alt": [
+"Strosburi",
+"Strasburg",
+"Schdroosburi",
+"Strossburig"
+],
+"d": 1,
+"src": "wikidata:Q18677983 P36"
+},
+{
+"id": "geo-rcap-Q18678082",
+"t": "Regional capitals",
+"q": "What is the capital of Nouvelle-Aquitaine, in France?",
+"a": "Bordeaux",
+"alt": [
+"Commune-Franklin",
+"Burdigala",
+"Bordèu",
+"Bordeu",
+"Bordele"
+],
+"d": 1,
+"src": "wikidata:Q18678082 P36"
+},
+{
+"id": "geo-rcap-Q18678265",
+"t": "Regional capitals",
+"q": "What is the capital of Occitania, in France?",
+"a": "Toulouse",
+"alt": [
+"Pink City",
+"Toulouse, France",
+"Toulouse, Occitania"
+],
+"d": 1,
+"src": "wikidata:Q18678265 P36"
+},
+{
+"id": "geo-rcap-Q25362",
+"t": "Regional capitals",
+"q": "What is the capital of Saint Barthélemy, in France?",
+"a": "Gustavia",
+"d": 3,
+"src": "wikidata:Q25362 P36"
+},
+{
+"id": "geo-rcap-Q30971",
+"t": "Regional capitals",
+"q": "What is the capital of French Polynesia, in France?",
+"a": "Papeete",
+"d": 2,
+"src": "wikidata:Q30971 P36"
+},
+{
+"id": "geo-rcap-Q33788",
+"t": "Regional capitals",
+"q": "What is the capital of New Caledonia, in France?",
+"a": "Nouméa",
+"d": 2,
+"src": "wikidata:Q33788 P36"
+},
+{
+"id": "geo-rcap-Q35555",
+"t": "Regional capitals",
+"q": "What is the capital of Wallis and Futuna, in France?",
+"a": "Mata-Utu",
+"d": 2,
+"src": "wikidata:Q35555 P36"
+},
+{
+"id": "geo-rcap-Q3769",
+"t": "Regional capitals",
+"q": "What is the capital of French Guiana, in France?",
+"a": "Cayenne",
+"d": 2,
+"src": "wikidata:Q3769 P36"
+},
+{
+"id": "geo-rcap-Q127167",
+"t": "Regional capitals",
+"q": "What is the capital of Western Cape, in South Africa?",
+"a": "Cape Town",
+"alt": [
+"Mother City",
+"Kaap",
+"Tavern of the Seas",
+"iKapa",
+"Cape Town, South Africa",
+"West side",
+"Cape"
+],
+"d": 1,
+"src": "wikidata:Q127167 P36"
+},
+{
+"id": "geo-rcap-Q130840",
+"t": "Regional capitals",
+"q": "What is the capital of Eastern Cape, in South Africa?",
+"a": "Bhisho",
+"alt": [
+"Bisho"
+],
+"d": 3,
+"src": "wikidata:Q130840 P36"
+},
+{
+"id": "geo-rcap-Q132410",
+"t": "Regional capitals",
+"q": "What is the capital of Mpumalanga, in South Africa?",
+"a": "Mbombela",
+"alt": [
+"Nelspruit (formerly)"
+],
+"d": 2,
+"src": "wikidata:Q132410 P36"
+},
+{
+"id": "geo-rcap-Q132418",
+"t": "Regional capitals",
+"q": "What is the capital of Northern Cape, in South Africa?",
+"a": "Kimberley",
+"alt": [
+"De Beer's New Rush"
+],
+"d": 2,
+"src": "wikidata:Q132418 P36"
+},
+{
+"id": "geo-rcap-Q133083",
+"t": "Regional capitals",
+"q": "What is the capital of Gauteng, in South Africa?",
+"a": "Johannesburg",
+"alt": [
+"Johannesburg, Gauteng, South Africa",
+"Jo'burg",
+"Johannesburg, South Africa",
+"ZAJNB",
+"joburg",
+"Johannesburg, Gauteng",
+"eGoli"
+],
+"d": 1,
+"src": "wikidata:Q133083 P36"
+},
+{
+"id": "geo-rcap-Q134907",
+"t": "Regional capitals",
+"q": "What is the capital of Limpopo, in South Africa?",
+"a": "Polokwane",
+"alt": [
+"Pietersburg"
+],
+"d": 2,
+"src": "wikidata:Q134907 P36"
+},
+{
+"id": "geo-rcap-Q160284",
+"t": "Regional capitals",
+"q": "What is the capital of Free State, in South Africa?",
+"a": "Bloemfontein",
+"d": 2,
+"src": "wikidata:Q160284 P36"
+},
+{
+"id": "geo-rcap-Q165956",
+"t": "Regional capitals",
+"q": "What is the capital of North West, in South Africa?",
+"a": "Mahikeng",
+"alt": [
+"Mafikeng",
+"Mafeking"
+],
+"d": 2,
+"src": "wikidata:Q165956 P36"
+},
+{
+"id": "geo-rcap-Q81725",
+"t": "Regional capitals",
+"q": "What is the capital of KwaZulu-Natal, in South Africa?",
+"a": "Pietermaritzburg",
+"d": 2,
+"src": "wikidata:Q81725 P36"
+},
+{
+"id": "geo-rcap-Q163239",
+"t": "Regional capitals",
+"q": "What is the capital of Balochistan, in Pakistan?",
+"a": "Quetta",
+"d": 2,
+"src": "wikidata:Q163239 P36"
+},
+{
+"id": "geo-rcap-Q183314",
+"t": "Regional capitals",
+"q": "What is the capital of Khyber Pakhtunkhwa, in Pakistan?",
+"a": "Peshawar",
+"alt": [
+"Peshawer",
+"Peshawur",
+"Pekhawar",
+"Pechaver"
+],
+"d": 2,
+"src": "wikidata:Q183314 P36"
+},
+{
+"id": "geo-rcap-Q200130",
+"t": "Regional capitals",
+"q": "What is the capital of Azad Kashmir, in Pakistan?",
+"a": "Muzaffarabad",
+"alt": [
+"Muzafarabad",
+"Muzaffar Abad"
+],
+"d": 3,
+"src": "wikidata:Q200130 P36"
+},
+{
+"id": "geo-rcap-Q37211",
+"t": "Regional capitals",
+"q": "What is the capital of Sindh, in Pakistan?",
+"a": "Karachi",
+"alt": [
+"Heart of Pakistan",
+"Karatchi",
+"The Lighting City",
+"Kurrachee",
+"Crotchey"
+],
+"d": 1,
+"src": "wikidata:Q37211 P36"
+},
+{
+"id": "geo-rcap-Q4478",
+"t": "Regional capitals",
+"q": "What is the capital of Punjab, in Pakistan?",
+"a": "Lahore",
+"d": 2,
+"src": "wikidata:Q4478 P36"
+},
+{
+"id": "geo-rcap-Q11925",
+"t": "Regional capitals",
+"q": "What is the capital of Grisons, in Switzerland?",
+"a": "Chur",
+"alt": [
+"Chur GR",
+"Coire"
+],
+"d": 2,
+"src": "wikidata:Q11925 P36"
+},
+{
+"id": "geo-rcap-Q11972",
+"t": "Regional capitals",
+"q": "What is the capital of Aargau, in Switzerland?",
+"a": "Aarau",
+"alt": [
+"city of Aarau",
+"Aarau AG"
+],
+"d": 2,
+"src": "wikidata:Q11972 P36"
+},
+{
+"id": "geo-rcap-Q12146",
+"t": "Regional capitals",
+"q": "What is the capital of Basel-Landschaft, in Switzerland?",
+"a": "Liestal",
+"alt": [
+"Liestal BL"
+],
+"d": 2,
+"src": "wikidata:Q12146 P36"
+},
+{
+"id": "geo-rcap-Q12404",
+"t": "Regional capitals",
+"q": "What is the capital of Uri, in Switzerland?",
+"a": "Altdorf",
+"alt": [
+"Altorf",
+"Altdorf (Switzerland)",
+"Altdorf UR",
+"Altdorf, Uri"
+],
+"d": 2,
+"src": "wikidata:Q12404 P36"
+},
+{
+"id": "geo-rcap-Q12573",
+"t": "Regional capitals",
+"q": "What is the capital of Obwalden, in Switzerland?",
+"a": "Sarnen",
+"alt": [
+"Sarnen OW"
+],
+"d": 3,
+"src": "wikidata:Q12573 P36"
+},
+{
+"id": "geo-rcap-Q12592",
+"t": "Regional capitals",
+"q": "What is the capital of Nidwalden, in Switzerland?",
+"a": "Stans",
+"alt": [
+"Stans NW"
+],
+"d": 3,
+"src": "wikidata:Q12592 P36"
+},
+{
+"id": "geo-rcap-Q12713",
+"t": "Regional capitals",
+"q": "What is the capital of Thurgau, in Switzerland?",
+"a": "Frauenfeld",
+"alt": [
+"Stadt Frauenfeld",
+"Frauenfeld TG"
+],
+"d": 2,
+"src": "wikidata:Q12713 P36"
+},
+{
+"id": "geo-rcap-Q12724",
+"t": "Regional capitals",
+"q": "What is the capital of Ticino, in Switzerland?",
+"a": "Bellinzona",
+"alt": [
+"Bellinzona TI"
+],
+"d": 2,
+"src": "wikidata:Q12724 P36"
+},
+{
+"id": "geo-rcap-Q12755",
+"t": "Regional capitals",
+"q": "What is the capital of Jura, in Switzerland?",
+"a": "Delémont",
+"alt": [
+"Delemont JU",
+"Delémont JU"
+],
+"d": 2,
+"src": "wikidata:Q12755 P36"
+},
+{
+"id": "geo-rcap-Q12771",
+"t": "Regional capitals",
+"q": "What is the capital of Vaud, in Switzerland?",
+"a": "Lausanne",
+"alt": [
+"Olympic Capital",
+"Lausanne VD",
+"City of Lausanne"
+],
+"d": 2,
+"src": "wikidata:Q12771 P36"
+},
+{
+"id": "geo-rcap-Q834",
+"t": "Regional capitals",
+"q": "What is the capital of Valais, in Switzerland?",
+"a": "Sion",
+"alt": [
+"Sion VS",
+"Sitten"
+],
+"d": 2,
+"src": "wikidata:Q834 P36"
+},
+{
+"id": "geo-rcap-Q37985",
+"t": "Regional capitals",
+"q": "What is the capital of Carinthia, in Austria?",
+"a": "Klagenfurt am Wörthersee",
+"d": 2,
+"src": "wikidata:Q37985 P36"
+},
+{
+"id": "geo-rcap-Q38981",
+"t": "Regional capitals",
+"q": "What is the capital of Vorarlberg, in Austria?",
+"a": "Bregenz",
+"d": 3,
+"src": "wikidata:Q38981 P36"
+},
+{
+"id": "geo-rcap-Q41358",
+"t": "Regional capitals",
+"q": "What is the capital of Styria, in Austria?",
+"a": "Graz",
+"alt": [
+"Gratz",
+"Bayrisch-Grätz",
+"Graecia",
+"Grätz",
+"Gradec",
+"Bairisch-Grätz",
+"Grez"
+],
+"d": 1,
+"src": "wikidata:Q41358 P36"
+},
+{
+"id": "geo-rcap-Q41967",
+"t": "Regional capitals",
+"q": "What is the capital of Upper Austria, in Austria?",
+"a": "Linz",
+"d": 2,
+"src": "wikidata:Q41967 P36"
+},
+{
+"id": "geo-rcap-Q42497",
+"t": "Regional capitals",
+"q": "What is the capital of Lower Austria, in Austria?",
+"a": "St. Pölten",
+"d": 2,
+"src": "wikidata:Q42497 P36"
+},
+{
+"id": "geo-rcap-Q42880",
+"t": "Regional capitals",
+"q": "What is the capital of Tyrol, in Austria?",
+"a": "Innsbruck",
+"alt": [
+"Landeshauptstadt Innsbruck",
+"Innsbruck Stadt"
+],
+"d": 1,
+"src": "wikidata:Q42880 P36"
+},
+{
+"id": "geo-rcap-Q43210",
+"t": "Regional capitals",
+"q": "What is the capital of Burgenland, in Austria?",
+"a": "Eisenstadt",
+"alt": [
+"Kismarton",
+"Željezno"
+],
+"d": 2,
+"src": "wikidata:Q43210 P36"
+},
+{
+"id": "geo-rcap-Q1093",
+"t": "Regional capitals",
+"q": "What is the capital of Limburg, in the Netherlands?",
+"a": "Maastricht",
+"d": 2,
+"src": "wikidata:Q1093 P36"
+},
+{
+"id": "geo-rcap-Q1101",
+"t": "Regional capitals",
+"q": "What is the capital of North Brabant, in the Netherlands?",
+"a": "'s-Hertogenbosch",
+"d": 2,
+"src": "wikidata:Q1101 P36"
+},
+{
+"id": "geo-rcap-Q25396",
+"t": "Regional capitals",
+"q": "What is the capital of Bonaire, in the Netherlands?",
+"a": "Kralendijk",
+"d": 3,
+"src": "wikidata:Q25396 P36"
+},
+{
+"id": "geo-rcap-Q25528",
+"t": "Regional capitals",
+"q": "What is the capital of Saba, in the Netherlands?",
+"a": "The Bottom",
+"alt": [
+"The Bowl",
+"De Botte",
+"Botte"
+],
+"d": 3,
+"src": "wikidata:Q25528 P36"
+},
+{
+"id": "geo-rcap-Q26180",
+"t": "Regional capitals",
+"q": "What is the capital of Sint Eustatius, in the Netherlands?",
+"a": "Oranjestad",
+"d": 3,
+"src": "wikidata:Q26180 P36"
+},
+{
+"id": "geo-rcap-Q694",
+"t": "Regional capitals",
+"q": "What is the capital of South Holland, in the Netherlands?",
+"a": "The Hague",
+"alt": [
+"Den Haag",
+"La Haye"
+],
+"d": 1,
+"src": "wikidata:Q694 P36"
+},
+{
+"id": "geo-rcap-Q701",
+"t": "Regional capitals",
+"q": "What is the capital of North Holland, in the Netherlands?",
+"a": "Haarlem",
+"alt": [
+"Haarlem, North Holland"
+],
+"d": 2,
+"src": "wikidata:Q701 P36"
+},
+{
+"id": "geo-rcap-Q705",
+"t": "Regional capitals",
+"q": "What is the capital of Zeeland, in the Netherlands?",
+"a": "Middelburg",
+"d": 2,
+"src": "wikidata:Q705 P36"
+},
+{
+"id": "geo-rcap-Q707",
+"t": "Regional capitals",
+"q": "What is the capital of Flevoland, in the Netherlands?",
+"a": "Lelystad",
+"d": 2,
+"src": "wikidata:Q707 P36"
+},
+{
+"id": "geo-rcap-Q770",
+"t": "Regional capitals",
+"q": "What is the capital of Friesland, in the Netherlands?",
+"a": "Leeuwarden",
+"d": 2,
+"src": "wikidata:Q770 P36"
+},
+{
+"id": "geo-rcap-Q772",
+"t": "Regional capitals",
+"q": "What is the capital of Drenthe, in the Netherlands?",
+"a": "Assen",
+"d": 2,
+"src": "wikidata:Q772 P36"
+},
+{
+"id": "geo-rcap-Q773",
+"t": "Regional capitals",
+"q": "What is the capital of Overijssel, in the Netherlands?",
+"a": "Zwolle",
+"alt": [
+"Zwolle, Overijssel"
+],
+"d": 2,
+"src": "wikidata:Q773 P36"
+},
+{
+"id": "geo-rcap-Q775",
+"t": "Regional capitals",
+"q": "What is the capital of Gelderland, in the Netherlands?",
+"a": "Arnhem",
+"d": 2,
+"src": "wikidata:Q775 P36"
+},
+{
+"id": "geo-rcap-Q54150",
+"t": "Regional capitals",
+"q": "What is the capital of Lower Silesian, in Poland?",
+"a": "Wrocław",
+"alt": [
+"Brassel"
+],
+"d": 1,
+"src": "wikidata:Q54150 P36"
+},
+{
+"id": "geo-rcap-Q54157",
+"t": "Regional capitals",
+"q": "What is the capital of Lubusz, in Poland?",
+"a": "Gorzów Wielkopolski",
+"alt": [
+"Landsberg",
+"Lãdzberch",
+"Gorzów",
+"Landsberg an der Warthe"
+],
+"d": 2,
+"src": "wikidata:Q54157 P36"
+},
+{
+"id": "geo-rcap-Q54159",
+"t": "Regional capitals",
+"q": "What is the capital of Lesser Poland, in Poland?",
+"a": "Kraków",
+"alt": [
+"Krakiv",
+"Krakuv",
+"Royal City of Kraków",
+"Royal Capital City of Kraków",
+"Krakov",
+"Krakova",
+"Cracovie",
+"Krakoy",
+"Kroke",
+"Krakkó",
+"Krako"
+],
+"d": 1,
+"src": "wikidata:Q54159 P36"
+},
+{
+"id": "geo-rcap-Q54169",
+"t": "Regional capitals",
+"q": "What is the capital of Masovian, in Poland?",
+"a": "Warsaw",
+"d": 1,
+"src": "wikidata:Q54169 P36"
+},
+{
+"id": "geo-rcap-Q54175",
+"t": "Regional capitals",
+"q": "What is the capital of Podkarpackie, in Poland?",
+"a": "Rzeszów",
+"alt": [
+"Raysha",
+"Raishov",
+"Zheshuv",
+"Řešov",
+"Řesov",
+"Rayshe",
+"Reichshof",
+"Žesova",
+"Žešova",
+"Zheshov",
+"J-Town",
+"Zhezhov",
+"Risha",
+"Resovia",
+"Reisha",
+"Riashiv"
+],
+"d": 2,
+"src": "wikidata:Q54175 P36"
+},
+{
+"id": "geo-rcap-Q54177",
+"t": "Regional capitals",
+"q": "What is the capital of Podlaskie, in Poland?",
+"a": "Białystok",
+"alt": [
+"Balstogė",
+"Bjalistok",
+"Biełastok",
+"Baltstogė",
+"Bialystok",
+"Byelastok",
+"Byelostok",
+"Byalistok"
+],
+"d": 2,
+"src": "wikidata:Q54177 P36"
+},
+{
+"id": "geo-rcap-Q54181",
+"t": "Regional capitals",
+"q": "What is the capital of Silesian, in Poland?",
+"a": "Katowice",
+"alt": [
+"Kattowitz"
+],
+"d": 1,
+"src": "wikidata:Q54181 P36"
+},
+{
+"id": "geo-rcap-Q54183",
+"t": "Regional capitals",
+"q": "What is the capital of Świętokrzyskie, in Poland?",
+"a": "Kielce",
+"alt": [
+"Kel'tsy",
+"Kiltz",
+"Keltz",
+"Kilts",
+"Kel'tse",
+"Kelts"
+],
+"d": 2,
+"src": "wikidata:Q54183 P36"
+},
+{
+"id": "geo-rcap-Q54184",
+"t": "Regional capitals",
+"q": "What is the capital of Warmian–Masurian, in Poland?",
+"a": "Olsztyn",
+"alt": [
+"Allenstein",
+"Dajtki"
+],
+"d": 2,
+"src": "wikidata:Q54184 P36"
+},
+{
+"id": "geo-rcap-Q54187",
+"t": "Regional capitals",
+"q": "What is the capital of Greater Poland, in Poland?",
+"a": "Poznań",
+"d": 2,
+"src": "wikidata:Q54187 P36"
+},
+{
+"id": "geo-rcap-Q54188",
+"t": "Regional capitals",
+"q": "What is the capital of West Pomeranian, in Poland?",
+"a": "Szczecin",
+"d": 2,
+"src": "wikidata:Q54188 P36"
+},
+{
+"id": "geo-rcap-Q170462",
+"t": "Regional capitals",
+"q": "What is the capital of Sarawak, in Malaysia?",
+"a": "Kuching",
+"alt": [
+"Kuching City",
+"City of Kuching"
+],
+"d": 2,
+"src": "wikidata:Q170462 P36"
+},
+{
+"id": "geo-rcap-Q179029",
+"t": "Regional capitals",
+"q": "What is the capital of Sabah, in Malaysia?",
+"a": "Kota Kinabalu",
+"alt": [
+"Jesselton",
+"Nature Resort City"
+],
+"d": 2,
+"src": "wikidata:Q179029 P36"
+},
+{
+"id": "geo-rcap-Q185944",
+"t": "Regional capitals",
+"q": "What is the capital of Kelantan, in Malaysia?",
+"a": "Kota Bharu",
+"d": 3,
+"src": "wikidata:Q185944 P36"
+},
+{
+"id": "geo-rcap-Q188096",
+"t": "Regional capitals",
+"q": "What is the capital of Penang, in Malaysia?",
+"a": "George Town",
+"alt": [
+"Penang City"
+],
+"d": 2,
+"src": "wikidata:Q188096 P36"
+},
+{
+"id": "geo-rcap-Q188947",
+"t": "Regional capitals",
+"q": "What is the capital of Kedah, in Malaysia?",
+"a": "Alor Setar",
+"d": 3,
+"src": "wikidata:Q188947 P36"
+},
+{
+"id": "geo-rcap-Q188953",
+"t": "Regional capitals",
+"q": "What is the capital of Perak, in Malaysia?",
+"a": "Ipoh",
+"d": 2,
+"src": "wikidata:Q188953 P36"
+},
+{
+"id": "geo-rcap-Q189701",
+"t": "Regional capitals",
+"q": "What is the capital of Terengganu, in Malaysia?",
+"a": "Kuala Terengganu",
+"d": 3,
+"src": "wikidata:Q189701 P36"
+},
+{
+"id": "geo-rcap-Q189710",
+"t": "Regional capitals",
+"q": "What is the capital of Selangor, in Malaysia?",
+"a": "Shah Alam",
+"d": 3,
+"src": "wikidata:Q189710 P36"
+},
+{
+"id": "geo-rcap-Q191346",
+"t": "Regional capitals",
+"q": "What is the capital of Pahang, in Malaysia?",
+"a": "Kuantan",
+"d": 3,
+"src": "wikidata:Q191346 P36"
+},
+{
+"id": "geo-rcap-Q213467",
+"t": "Regional capitals",
+"q": "What is the capital of Perlis, in Malaysia?",
+"a": "Kangar",
+"d": 3,
+"src": "wikidata:Q213467 P36"
+},
+{
+"id": "geo-rcap-Q213893",
+"t": "Regional capitals",
+"q": "What is the capital of Negeri Sembilan, in Malaysia?",
+"a": "Seremban",
+"alt": [
+"Seremban City"
+],
+"d": 3,
+"src": "wikidata:Q213893 P36"
+},
+{
+"id": "geo-rcap-Q214504",
+"t": "Regional capitals",
+"q": "What is the capital of Labuan, in Malaysia?",
+"a": "Victoria",
+"alt": [
+"Victoria, Labuan",
+"Bandar Labuan",
+"Victoria Town",
+"Labuan Port"
+],
+"d": 3,
+"src": "wikidata:Q214504 P36"
+},
+{
+"id": "geo-rcap-Q170453",
+"t": "Regional capitals",
+"q": "What is the capital of Amazonas, in Venezuela?",
+"a": "Puerto Ayacucho",
+"d": 3,
+"src": "wikidata:Q170453 P36"
+},
+{
+"id": "geo-rcap-Q190687",
+"t": "Regional capitals",
+"q": "What is the capital of Aragua, in Venezuela?",
+"a": "Maracay",
+"d": 3,
+"src": "wikidata:Q190687 P36"
+},
+{
+"id": "geo-rcap-Q191164",
+"t": "Regional capitals",
+"q": "What is the capital of Bolívar, in Venezuela?",
+"a": "Ciudad Bolívar",
+"alt": [
+"Angostura"
+],
+"d": 3,
+"src": "wikidata:Q191164 P36"
+},
+{
+"id": "geo-rcap-Q191174",
+"t": "Regional capitals",
+"q": "What is the capital of Miranda, in Venezuela?",
+"a": "Los Teques",
+"d": 3,
+"src": "wikidata:Q191174 P36"
+},
+{
+"id": "geo-rcap-Q191186",
+"t": "Regional capitals",
+"q": "What is the capital of Carabobo, in Venezuela?",
+"a": "Valencia",
+"alt": [
+"Nueva Valencia del Rey",
+"Valencia, Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q191186 P36"
+},
+{
+"id": "geo-rcap-Q201121",
+"t": "Regional capitals",
+"q": "What is the capital of Yaracuy, in Venezuela?",
+"a": "San Felipe",
+"alt": [
+"San Felipe, Yaracuy"
+],
+"d": 3,
+"src": "wikidata:Q201121 P36"
+},
+{
+"id": "geo-rcap-Q201137",
+"t": "Regional capitals",
+"q": "What is the capital of Delta Amacuro, in Venezuela?",
+"a": "Tucupita",
+"d": 3,
+"src": "wikidata:Q201137 P36"
+},
+{
+"id": "geo-rcap-Q202071",
+"t": "Regional capitals",
+"q": "What is the capital of Falcón, in Venezuela?",
+"a": "Coro",
+"alt": [
+"Santa Ana de Coro"
+],
+"d": 3,
+"src": "wikidata:Q202071 P36"
+},
+{
+"id": "geo-rcap-Q202075",
+"t": "Regional capitals",
+"q": "What is the capital of Guárico, in Venezuela?",
+"a": "San Juan de Los Morros",
+"alt": [
+"calabozo edo guarico"
+],
+"d": 3,
+"src": "wikidata:Q202075 P36"
+},
+{
+"id": "geo-rcap-Q204876",
+"t": "Regional capitals",
+"q": "What is the capital of Nueva Esparta, in Venezuela?",
+"a": "La Asunción",
+"d": 3,
+"src": "wikidata:Q204876 P36"
+},
+{
+"id": "geo-rcap-Q205460",
+"t": "Regional capitals",
+"q": "What is the capital of Cojedes, in Venezuela?",
+"a": "San Carlos",
+"alt": [
+"mi pueblito",
+"Capital de la velocidad y Ciudad del mango."
+],
+"d": 3,
+"src": "wikidata:Q205460 P36"
+},
+{
+"id": "geo-rcap-Q205776",
+"t": "Regional capitals",
+"q": "What is the capital of Monagas, in Venezuela?",
+"a": "Maturín",
+"d": 3,
+"src": "wikidata:Q205776 P36"
+},
+{
+"id": "geo-rcap-Q205784",
+"t": "Regional capitals",
+"q": "What is the capital of Portuguesa, in Venezuela?",
+"a": "Guanare",
+"d": 3,
+"src": "wikidata:Q205784 P36"
+},
+{
+"id": "geo-rcap-Q205796",
+"t": "Regional capitals",
+"q": "What is the capital of Lara, in Venezuela?",
+"a": "Barquisimeto",
+"alt": [
+"Bqto",
+"Barquisimeto, Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q205796 P36"
+},
+{
+"id": "geo-rcap-Q205824",
+"t": "Regional capitals",
+"q": "What is the capital of Sucre, in Venezuela?",
+"a": "Cumaná",
+"alt": [
+"Santa Inés de Cumaná"
+],
+"d": 3,
+"src": "wikidata:Q205824 P36"
+},
+{
+"id": "geo-rcap-Q41144",
+"t": "Regional capitals",
+"q": "What is the capital of Táchira, in Venezuela?",
+"a": "San Cristóbal",
+"alt": [
+"San Cristobal City (Cordiality City)"
+],
+"d": 3,
+"src": "wikidata:Q41144 P36"
+},
+{
+"id": "geo-rcap-Q41146",
+"t": "Regional capitals",
+"q": "What is the capital of Apure, in Venezuela?",
+"a": "San Fernando de Apure",
+"alt": [
+"San Fernando Apure",
+"San Fernando"
+],
+"d": 3,
+"src": "wikidata:Q41146 P36"
+},
+{
+"id": "geo-rcap-Q43269",
+"t": "Regional capitals",
+"q": "What is the capital of Zulia, in Venezuela?",
+"a": "Maracaibo",
+"alt": [
+"Maracaibo, Zulia",
+"Maracaibo, Venezuela",
+"Maracaybo"
+],
+"d": 2,
+"src": "wikidata:Q43269 P36"
+},
+{
+"id": "geo-rcap-Q492791",
+"t": "Regional capitals",
+"q": "What is the capital of Capital District, in Venezuela?",
+"a": "Caracas",
+"alt": [
+"Santiago de León de Caracas",
+"Carracas"
+],
+"d": 1,
+"src": "wikidata:Q492791 P36"
+},
+{
+"id": "geo-rcap-Q121233",
+"t": "Regional capitals",
+"q": "What is the capital of Boyacá, in Colombia?",
+"a": "Tunja",
+"d": 3,
+"src": "wikidata:Q121233 P36"
+},
+{
+"id": "geo-rcap-Q123304",
+"t": "Regional capitals",
+"q": "What is the capital of Antioquia, in Colombia?",
+"a": "Medellín",
+"alt": [
+"City of Eternal Spring",
+"Municipality of Medellín",
+"Town of Our Lady of Candelaria of Medellín"
+],
+"d": 1,
+"src": "wikidata:Q123304 P36"
+},
+{
+"id": "geo-rcap-Q13984",
+"t": "Regional capitals",
+"q": "What is the capital of Casanare, in Colombia?",
+"a": "Yopal",
+"d": 3,
+"src": "wikidata:Q13984 P36"
+},
+{
+"id": "geo-rcap-Q13985",
+"t": "Regional capitals",
+"q": "What is the capital of Caquetá, in Colombia?",
+"a": "Florencia",
+"d": 3,
+"src": "wikidata:Q13985 P36"
+},
+{
+"id": "geo-rcap-Q13990",
+"t": "Regional capitals",
+"q": "What is the capital of Valle del Cauca, in Colombia?",
+"a": "Cali",
+"alt": [
+"Cali, Columbia",
+"Kali",
+"Santiago de Cali"
+],
+"d": 2,
+"src": "wikidata:Q13990 P36"
+},
+{
+"id": "geo-rcap-Q13993",
+"t": "Regional capitals",
+"q": "What is the capital of Risaralda, in Colombia?",
+"a": "Pereira",
+"d": 2,
+"src": "wikidata:Q13993 P36"
+},
+{
+"id": "geo-rcap-Q13995",
+"t": "Regional capitals",
+"q": "What is the capital of Quindío, in Colombia?",
+"a": "Armenia",
+"d": 3,
+"src": "wikidata:Q13995 P36"
+},
+{
+"id": "geo-rcap-Q199910",
+"t": "Regional capitals",
+"q": "What is the capital of Magdalena, in Colombia?",
+"a": "Santa Marta",
+"d": 2,
+"src": "wikidata:Q199910 P36"
+},
+{
+"id": "geo-rcap-Q230217",
+"t": "Regional capitals",
+"q": "What is the capital of Nariño, in Colombia?",
+"a": "Pasto",
+"alt": [
+"San Juan de Pasto"
+],
+"d": 3,
+"src": "wikidata:Q230217 P36"
+},
+{
+"id": "geo-rcap-Q230584",
+"t": "Regional capitals",
+"q": "What is the capital of Chocó, in Colombia?",
+"a": "Quibdó",
+"d": 3,
+"src": "wikidata:Q230584 P36"
+},
+{
+"id": "geo-rcap-Q230602",
+"t": "Regional capitals",
+"q": "What is the capital of Cauca, in Colombia?",
+"a": "Popayán",
+"d": 3,
+"src": "wikidata:Q230602 P36"
+},
+{
+"id": "geo-rcap-Q230607",
+"t": "Regional capitals",
+"q": "What is the capital of Caldas, in Colombia?",
+"a": "Manizales",
+"d": 3,
+"src": "wikidata:Q230607 P36"
+},
+{
+"id": "geo-rcap-Q230882",
+"t": "Regional capitals",
+"q": "What is the capital of Atlántico, in Colombia?",
+"a": "Barranquilla",
+"alt": [
+"Barranquilla, Colombia",
+"Colombia's Golden Gate",
+"Quilla"
+],
+"d": 2,
+"src": "wikidata:Q230882 P36"
+},
+{
+"id": "geo-rcap-Q232564",
+"t": "Regional capitals",
+"q": "What is the capital of Cundinamarca, in Colombia?",
+"a": "Bogotá",
+"alt": [
+"Bogota, Colombia",
+"Bogotá, D.C.",
+"Santafé de Bogotá"
+],
+"d": 1,
+"src": "wikidata:Q232564 P36"
+},
+{
+"id": "geo-rcap-Q232953",
+"t": "Regional capitals",
+"q": "What is the capital of Putumayo, in Colombia?",
+"a": "Mocoa",
+"alt": [
+"Ciudad Capital"
+],
+"d": 3,
+"src": "wikidata:Q232953 P36"
+},
+{
+"id": "geo-rcap-Q234501",
+"t": "Regional capitals",
+"q": "What is the capital of Tolima, in Colombia?",
+"a": "Ibagué",
+"alt": [
+"Musical capital of Colombia"
+],
+"d": 3,
+"src": "wikidata:Q234501 P36"
+},
+{
+"id": "geo-rcap-Q234505",
+"t": "Regional capitals",
+"q": "What is the capital of Vaupés, in Colombia?",
+"a": "Mitú",
+"d": 3,
+"src": "wikidata:Q234505 P36"
+},
+{
+"id": "geo-rcap-Q234912",
+"t": "Regional capitals",
+"q": "What is the capital of Córdoba, in Colombia?",
+"a": "Montería",
+"d": 3,
+"src": "wikidata:Q234912 P36"
+},
+{
+"id": "geo-rcap-Q234916",
+"t": "Regional capitals",
+"q": "What is the capital of Cesar, in Colombia?",
+"a": "Valledupar",
+"d": 3,
+"src": "wikidata:Q234916 P36"
+},
+{
+"id": "geo-rcap-Q234920",
+"t": "Regional capitals",
+"q": "What is the capital of Huila, in Colombia?",
+"a": "Neiva",
+"d": 3,
+"src": "wikidata:Q234920 P36"
+},
+{
+"id": "geo-rcap-Q235166",
+"t": "Regional capitals",
+"q": "What is the capital of Santander, in Colombia?",
+"a": "Bucaramanga",
+"d": 2,
+"src": "wikidata:Q235166 P36"
+},
+{
+"id": "geo-rcap-Q235188",
+"t": "Regional capitals",
+"q": "What is the capital of Sucre, in Colombia?",
+"a": "Sincelejo",
+"d": 3,
+"src": "wikidata:Q235188 P36"
+},
+{
+"id": "geo-rcap-Q238629",
+"t": "Regional capitals",
+"q": "What is the capital of Meta, in Colombia?",
+"a": "Villavicencio",
+"alt": [
+"Villavo"
+],
+"d": 3,
+"src": "wikidata:Q238629 P36"
+},
+{
+"id": "geo-rcap-Q238645",
+"t": "Regional capitals",
+"q": "What is the capital of Guainía, in Colombia?",
+"a": "Inírida",
+"alt": [
+"Puerto Inírida"
+],
+"d": 3,
+"src": "wikidata:Q238645 P36"
+},
+{
+"id": "geo-rcap-Q272747",
+"t": "Regional capitals",
+"q": "What is the capital of La Guajira, in Colombia?",
+"a": "Riohacha",
+"d": 3,
+"src": "wikidata:Q272747 P36"
+},
+{
+"id": "geo-rcap-Q272885",
+"t": "Regional capitals",
+"q": "What is the capital of Guaviare, in Colombia?",
+"a": "San José del Guaviare",
+"d": 3,
+"src": "wikidata:Q272885 P36"
+},
+{
+"id": "geo-rcap-Q44724",
+"t": "Regional capitals",
+"q": "What is the capital of Amazonas, in Colombia?",
+"a": "Leticia",
+"alt": [
+"Letizia",
+"City of Leticia"
+],
+"d": 3,
+"src": "wikidata:Q44724 P36"
+},
+{
+"id": "geo-rcap-Q2114",
+"t": "Regional capitals",
+"q": "What is the capital of Tarapacá, in Chile?",
+"a": "Iquique",
+"d": 2,
+"src": "wikidata:Q2114 P36"
+},
+{
+"id": "geo-rcap-Q2120",
+"t": "Regional capitals",
+"q": "What is the capital of Atacama, in Chile?",
+"a": "Copiapó",
+"d": 2,
+"src": "wikidata:Q2120 P36"
+},
+{
+"id": "geo-rcap-Q2121",
+"t": "Regional capitals",
+"q": "What is the capital of Coquimbo, in Chile?",
+"a": "La Serena",
+"d": 2,
+"src": "wikidata:Q2121 P36"
+},
+{
+"id": "geo-rcap-Q2133",
+"t": "Regional capitals",
+"q": "What is the capital of O'Higgins, in Chile?",
+"a": "Rancagua",
+"alt": [
+"Santa Cruz de Triana",
+"Rgua"
+],
+"d": 2,
+"src": "wikidata:Q2133 P36"
+},
+{
+"id": "geo-rcap-Q2170",
+"t": "Regional capitals",
+"q": "What is the capital of Biobío, in Chile?",
+"a": "Concepción",
+"alt": [
+"Concepcion, Chile",
+"Conception"
+],
+"d": 1,
+"src": "wikidata:Q2170 P36"
+},
+{
+"id": "geo-rcap-Q2176",
+"t": "Regional capitals",
+"q": "What is the capital of Araucanía, in Chile?",
+"a": "Temuco",
+"d": 2,
+"src": "wikidata:Q2176 P36"
+},
+{
+"id": "geo-rcap-Q2177",
+"t": "Regional capitals",
+"q": "What is the capital of Los Ríos, in Chile?",
+"a": "Valdivia",
+"d": 2,
+"src": "wikidata:Q2177 P36"
+},
+{
+"id": "geo-rcap-Q2178",
+"t": "Regional capitals",
+"q": "What is the capital of Los Lagos, in Chile?",
+"a": "Puerto Montt",
+"d": 2,
+"src": "wikidata:Q2178 P36"
+},
+{
+"id": "geo-rcap-Q2181",
+"t": "Regional capitals",
+"q": "What is the capital of Aysén, in Chile?",
+"a": "Coyhaique",
+"d": 2,
+"src": "wikidata:Q2181 P36"
+},
+{
+"id": "geo-rcap-Q2189",
+"t": "Regional capitals",
+"q": "What is the capital of Magellan and the Chilean Antarctic, in Chile?",
+"a": "Punta Arenas",
+"d": 2,
+"src": "wikidata:Q2189 P36"
+},
+{
+"id": "geo-rcap-Q24076693",
+"t": "Regional capitals",
+"q": "What is the capital of Ñuble, in Chile?",
+"a": "Chillán",
+"d": 2,
+"src": "wikidata:Q24076693 P36"
+},
+{
+"id": "geo-rcap-Q115253263",
+"t": "Regional capitals",
+"q": "What is the capital of Southwest Papua, in Indonesia?",
+"a": "Sorong",
+"alt": [
+"Sorong City"
+],
+"d": 3,
+"src": "wikidata:Q115253263 P36"
+},
+{
+"id": "geo-rcap-Q1823",
+"t": "Regional capitals",
+"q": "What is the capital of Aceh, in Indonesia?",
+"a": "Banda Aceh",
+"alt": [
+"Banda Aceh City",
+"Kutaraja"
+],
+"d": 2,
+"src": "wikidata:Q1823 P36"
+},
+{
+"id": "geo-rcap-Q1866",
+"t": "Regional capitals",
+"q": "What is the capital of Bangka Belitung Islands, in Indonesia?",
+"a": "Pangkal Pinang",
+"alt": [
+"Pangkal Pinang City",
+"Pangkalpinang"
+],
+"d": 3,
+"src": "wikidata:Q1866 P36"
+},
+{
+"id": "geo-rcap-Q2110",
+"t": "Regional capitals",
+"q": "What is the capital of Lampung, in Indonesia?",
+"a": "Bandar Lampung",
+"alt": [
+"Bandar Lampung City"
+],
+"d": 3,
+"src": "wikidata:Q2110 P36"
+},
+{
+"id": "geo-rcap-Q2140",
+"t": "Regional capitals",
+"q": "What is the capital of North Sumatra, in Indonesia?",
+"a": "Medan",
+"alt": [
+"Medan City"
+],
+"d": 2,
+"src": "wikidata:Q2140 P36"
+},
+{
+"id": "geo-rcap-Q2175",
+"t": "Regional capitals",
+"q": "What is the capital of Riau, in Indonesia?",
+"a": "Pekanbaru",
+"alt": [
+"Pekanbaru City"
+],
+"d": 2,
+"src": "wikidata:Q2175 P36"
+},
+{
+"id": "geo-rcap-Q2223",
+"t": "Regional capitals",
+"q": "What is the capital of Riau Islands, in Indonesia?",
+"a": "Tanjungpinang",
+"alt": [
+"Tanjung Pinang City",
+"Tanjungpinang City"
+],
+"d": 3,
+"src": "wikidata:Q2223 P36"
+},
+{
+"id": "geo-rcap-Q2271",
+"t": "Regional capitals",
+"q": "What is the capital of South Sumatra, in Indonesia?",
+"a": "Palembang",
+"alt": [
+"Palembang City"
+],
+"d": 2,
+"src": "wikidata:Q2271 P36"
+},
+{
+"id": "geo-rcap-Q2772",
+"t": "Regional capitals",
+"q": "What is the capital of West Sumatra, in Indonesia?",
+"a": "Padang",
+"alt": [
+"Padang City",
+"Kota Padang"
+],
+"d": 2,
+"src": "wikidata:Q2772 P36"
+},
+{
+"id": "geo-rcap-Q3540",
+"t": "Regional capitals",
+"q": "What is the capital of Banten, in Indonesia?",
+"a": "Serang",
+"alt": [
+"Serang City"
+],
+"d": 3,
+"src": "wikidata:Q3540 P36"
+},
+{
+"id": "geo-rcap-Q3557",
+"t": "Regional capitals",
+"q": "What is the capital of Central Java, in Indonesia?",
+"a": "Semarang",
+"alt": [
+"Semarang City",
+"Samarang"
+],
+"d": 2,
+"src": "wikidata:Q3557 P36"
+},
+{
+"id": "geo-rcap-Q3586",
+"t": "Regional capitals",
+"q": "What is the capital of East Java, in Indonesia?",
+"a": "Surabaya",
+"alt": [
+"Surabaya Town",
+"Heroes Town",
+"Surabaya City"
+],
+"d": 2,
+"src": "wikidata:Q3586 P36"
+},
+{
+"id": "geo-rcap-Q3724",
+"t": "Regional capitals",
+"q": "What is the capital of West Java, in Indonesia?",
+"a": "Bandung",
+"alt": [
+"Bandung City",
+"Bandung City, West Java, Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q3724 P36"
+},
+{
+"id": "geo-rcap-Q3899",
+"t": "Regional capitals",
+"q": "What is the capital of East Kalimantan, in Indonesia?",
+"a": "Samarinda",
+"alt": [
+"smr",
+"Borneo Samarinda",
+"Samarinda, Borneo",
+"Samarinda City"
+],
+"d": 3,
+"src": "wikidata:Q3899 P36"
+},
+{
+"id": "geo-rcap-Q3903",
+"t": "Regional capitals",
+"q": "What is the capital of North Kalimantan, in Indonesia?",
+"a": "Tanjung Selor",
+"d": 3,
+"src": "wikidata:Q3903 P36"
+},
+{
+"id": "geo-rcap-Q3906",
+"t": "Regional capitals",
+"q": "What is the capital of South Kalimantan, in Indonesia?",
+"a": "Banjarbaru",
+"alt": [
+"Banjarbaru City"
+],
+"d": 3,
+"src": "wikidata:Q3906 P36"
+},
+{
+"id": "geo-rcap-Q3916",
+"t": "Regional capitals",
+"q": "What is the capital of West Kalimantan, in Indonesia?",
+"a": "Pontianak",
+"alt": [
+"Pontianak City",
+"Kota Pontianak"
+],
+"d": 3,
+"src": "wikidata:Q3916 P36"
+},
+{
+"id": "geo-rcap-Q5061",
+"t": "Regional capitals",
+"q": "What is the capital of East Nusa Tenggara, in Indonesia?",
+"a": "Kupang",
+"alt": [
+"Kota Kupang",
+"Kupang City"
+],
+"d": 2,
+"src": "wikidata:Q5061 P36"
+},
+{
+"id": "geo-rcap-Q5062",
+"t": "Regional capitals",
+"q": "What is the capital of West Nusa Tenggara, in Indonesia?",
+"a": "Mataram",
+"alt": [
+"Mataram City",
+"Mataram, West Nusa Tenggara",
+"Metropolitan Mataram Raya"
+],
+"d": 3,
+"src": "wikidata:Q5062 P36"
+},
+{
+"id": "geo-rcap-Q5065",
+"t": "Regional capitals",
+"q": "What is the capital of Central Sulawesi, in Indonesia?",
+"a": "Palu",
+"alt": [
+"Palu City"
+],
+"d": 3,
+"src": "wikidata:Q5065 P36"
+},
+{
+"id": "geo-rcap-Q5068",
+"t": "Regional capitals",
+"q": "What is the capital of North Sulawesi, in Indonesia?",
+"a": "Manado",
+"alt": [
+"Kota Menado",
+"Manado City",
+"Menado"
+],
+"d": 2,
+"src": "wikidata:Q5068 P36"
+},
+{
+"id": "geo-rcap-Q5078",
+"t": "Regional capitals",
+"q": "What is the capital of South Sulawesi, in Indonesia?",
+"a": "Makassar",
+"alt": [
+"Ujungpandang",
+"Makassar City",
+"Macassar",
+"Kota Makassar"
+],
+"d": 2,
+"src": "wikidata:Q5078 P36"
+},
+{
+"id": "geo-rcap-Q5082",
+"t": "Regional capitals",
+"q": "What is the capital of West Sulawesi, in Indonesia?",
+"a": "Mamuju",
+"d": 3,
+"src": "wikidata:Q5082 P36"
+},
+{
+"id": "geo-rcap-Q5093",
+"t": "Regional capitals",
+"q": "What is the capital of Maluku, in Indonesia?",
+"a": "Ambon",
+"alt": [
+"Kota Ambon",
+"Amboyna",
+"Ambon City"
+],
+"d": 3,
+"src": "wikidata:Q5093 P36"
+},
+{
+"id": "geo-rcap-Q5094",
+"t": "Regional capitals",
+"q": "What is the capital of North Maluku, in Indonesia?",
+"a": "Sofifi",
+"d": 3,
+"src": "wikidata:Q5094 P36"
+},
+{
+"id": "geo-rcap-Q5095",
+"t": "Regional capitals",
+"q": "What is the capital of Papua, in Indonesia?",
+"a": "Jayapura",
+"alt": [
+"Jayapura City",
+"Hollandia"
+],
+"d": 2,
+"src": "wikidata:Q5095 P36"
+},
+{
+"id": "geo-rcap-Q5096",
+"t": "Regional capitals",
+"q": "What is the capital of West Papua, in Indonesia?",
+"a": "Manokwari",
+"d": 3,
+"src": "wikidata:Q5096 P36"
+},
+{
+"id": "geo-rcap-Q1070673",
+"t": "Regional capitals",
+"q": "What is the capital of Sidama, in Ethiopia?",
+"a": "Hawaasa",
+"alt": [
+"sidaamu afoo",
+"Hawaasa/Hawassa"
+],
+"d": 3,
+"src": "wikidata:Q1070673 P36"
+},
+{
+"id": "geo-rcap-Q109788993",
+"t": "Regional capitals",
+"q": "What is the capital of Southwest Ethiopia Regional State, in Ethiopia?",
+"a": "Bonga",
+"d": 3,
+"src": "wikidata:Q109788993 P36"
+},
+{
+"id": "geo-rcap-Q122148951",
+"t": "Regional capitals",
+"q": "What is the capital of South Ethiopia Regional State, in Ethiopia?",
+"a": "Wolaita Sodo",
+"alt": [
+"Soddo",
+"Wolayita Sodo",
+"Sodo",
+"Wolayta Sodo"
+],
+"d": 3,
+"src": "wikidata:Q122148951 P36"
+},
+{
+"id": "geo-rcap-Q122415622",
+"t": "Regional capitals",
+"q": "What is the capital of Central Ethiopia Regional State, in Ethiopia?",
+"a": "Hosaena",
+"alt": [
+"Hosanna",
+"Hosana",
+"Hosaina"
+],
+"d": 3,
+"src": "wikidata:Q122415622 P36"
+},
+{
+"id": "geo-rcap-Q193494",
+"t": "Regional capitals",
+"q": "What is the capital of Afar, in Ethiopia?",
+"a": "Semera",
+"d": 3,
+"src": "wikidata:Q193494 P36"
+},
+{
+"id": "geo-rcap-Q200127",
+"t": "Regional capitals",
+"q": "What is the capital of Tigray, in Ethiopia?",
+"a": "Mekele",
+"alt": [
+"Mek'elē",
+"Makale",
+"Mekelle",
+"Meqele"
+],
+"d": 2,
+"src": "wikidata:Q200127 P36"
+},
+{
+"id": "geo-rcap-Q202800",
+"t": "Regional capitals",
+"q": "What is the capital of Somali, in Ethiopia?",
+"a": "Jijiga",
+"d": 3,
+"src": "wikidata:Q202800 P36"
+},
+{
+"id": "geo-rcap-Q203009",
+"t": "Regional capitals",
+"q": "What is the capital of Amhara, in Ethiopia?",
+"a": "Bahir Dar",
+"d": 3,
+"src": "wikidata:Q203009 P36"
+},
+{
+"id": "geo-rcap-Q207635",
+"t": "Regional capitals",
+"q": "What is the capital of Benishangul-Gumuz, in Ethiopia?",
+"a": "Asosa",
+"alt": [
+"Inzing"
+],
+"d": 3,
+"src": "wikidata:Q207635 P36"
+},
+{
+"id": "geo-rcap-Q167859",
+"t": "Regional capitals",
+"q": "What is the capital of Volyn Oblast, in Ukraine?",
+"a": "Lutsk",
+"alt": [
+"Luc'k",
+"Luceoria",
+"Lutzk",
+"Loetsk",
+"Lucka",
+"Luck",
+"Łuck",
+"Luckas",
+"Luzk",
+"Luytsk",
+"Łućk",
+"Luts'k"
+],
+"d": 2,
+"src": "wikidata:Q167859 P36"
+},
+{
+"id": "geo-rcap-Q170213",
+"t": "Regional capitals",
+"q": "What is the capital of Zakarpattia Oblast, in Ukraine?",
+"a": "Uzhhorod",
+"alt": [
+"Ugohrad",
+"Užhorod",
+"Ungvár",
+"Ungwar",
+"Uzhgorod"
+],
+"d": 2,
+"src": "wikidata:Q170213 P36"
+},
+{
+"id": "geo-rcap-Q180981",
+"t": "Regional capitals",
+"q": "What is the capital of Kirovohrad Oblast, in Ukraine?",
+"a": "Kropyvnytskyi",
+"alt": [
+"Zynovivsk",
+"Lysavethrad",
+"Zynovievsk",
+"Kropyvnytskiy",
+"Kirovohrad",
+"Zinovievsk",
+"Zinovïvsk",
+"Kirovograd",
+"Kropyvnytsky",
+"Yelisavetgrad",
+"Yelysavethrad",
+"Zinovivsk"
+],
+"d": 2,
+"src": "wikidata:Q180981 P36"
+},
+{
+"id": "geo-rcap-Q756294",
+"t": "Regional capitals",
+"q": "What is the capital of Autonomous Republic of Crimea, in Ukraine?",
+"a": "Simferopol",
+"alt": [
+"Akmescit",
+"Symferopil"
+],
+"d": 2,
+"src": "wikidata:Q756294 P36"
+}
+]

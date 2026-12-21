@@ -1,0 +1,1777 @@
+[
+{
+"id": "geo-nb-Q1005",
+"t": "Neighbours",
+"q": "Which country borders the Gambia?",
+"a": "Senegal",
+"alt": [
+"Republic of Senegal"
+],
+"d": 2,
+"src": "wikidata:Q1005 P47"
+},
+{
+"id": "geo-nb-Q1007",
+"t": "Neighbours",
+"q": "Name a country that borders Guinea-Bissau?",
+"a": "Guinea or Senegal",
+"alt": [
+"Guinea",
+"Republic of Guinea",
+"Guinea-Conakry",
+"Senegal",
+"Republic of Senegal"
+],
+"d": 2,
+"src": "wikidata:Q1007 P47"
+},
+{
+"id": "geo-nb-Q1013",
+"t": "Neighbours",
+"q": "Which country borders Lesotho?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 2,
+"src": "wikidata:Q1013 P47"
+},
+{
+"id": "geo-nb-Q1014",
+"t": "Neighbours",
+"q": "Name a country that borders Liberia?",
+"a": "Guinea, Ivory Coast or Sierra Leone",
+"alt": [
+"Guinea",
+"Republic of Guinea",
+"Guinea-Conakry",
+"Ivory Coast",
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire",
+"Sierra Leone",
+"Republic of Sierra Leone"
+],
+"d": 2,
+"src": "wikidata:Q1014 P47"
+},
+{
+"id": "geo-nb-Q1020",
+"t": "Neighbours",
+"q": "Name a country that borders Malawi?",
+"a": "Mozambique, Tanzania or Zambia",
+"alt": [
+"Mozambique",
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique",
+"Tanzania",
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza",
+"Zambia",
+"Zed",
+"Republic of Zambia"
+],
+"d": 2,
+"src": "wikidata:Q1020 P47"
+},
+{
+"id": "geo-nb-Q1025",
+"t": "Neighbours",
+"q": "Name a country that borders Mauritania?",
+"a": "Senegal, Algeria or Mali",
+"alt": [
+"Senegal",
+"Republic of Senegal",
+"Algeria",
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer",
+"Mali",
+"Republic of Mali"
+],
+"d": 2,
+"src": "wikidata:Q1025 P47"
+},
+{
+"id": "geo-nb-Q1028",
+"t": "Neighbours",
+"q": "Name a country that borders Morocco?",
+"a": "Algeria or Spain",
+"alt": [
+"Algeria",
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer",
+"Spain",
+"Kingdom of Spain"
+],
+"d": 2,
+"src": "wikidata:Q1028 P47"
+},
+{
+"id": "geo-nb-Q1030",
+"t": "Neighbours",
+"q": "Name a country that borders Namibia?",
+"a": "South Africa, Angola, Zambia or Botswana",
+"alt": [
+"South Africa",
+"Republic of South Africa",
+"R.S.A.",
+"zaf",
+"Angola",
+"Republic of Angola",
+"Ngola",
+"Zambia",
+"Zed",
+"Republic of Zambia",
+"Botswana",
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"d": 2,
+"src": "wikidata:Q1030 P47"
+},
+{
+"id": "geo-nb-Q1037",
+"t": "Neighbours",
+"q": "Name a country that borders Rwanda?",
+"a": "Uganda, Tanzania, Burundi or Democratic Republic of the Congo",
+"alt": [
+"Uganda",
+"Pearl of Africa",
+"Ouganda",
+"The Republic of Uganda",
+"Ugandah",
+"Republic of Uganda",
+"Tanzania",
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza",
+"Burundi",
+"Gouvernement du Burundi",
+"Republika y'Uburundi",
+"Republic of Burundi",
+"Democratic Republic of the Congo",
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 2,
+"src": "wikidata:Q1037 P47"
+},
+{
+"id": "geo-nb-Q1044",
+"t": "Neighbours",
+"q": "Name a country that borders Sierra Leone?",
+"a": "Guinea or Liberia",
+"alt": [
+"Guinea",
+"Republic of Guinea",
+"Guinea-Conakry",
+"Liberia",
+"Liber",
+"Republic of Liberia"
+],
+"d": 2,
+"src": "wikidata:Q1044 P47"
+},
+{
+"id": "geo-nb-Q1045",
+"t": "Neighbours",
+"q": "Name a country that borders Somalia?",
+"a": "Kenya, Ethiopia or Djibouti",
+"alt": [
+"Kenya",
+"Republic of Kenya",
+"Ethiopia",
+"Federal Democratic Republic of Ethiopia",
+"Djibouti",
+"Republic of Djibouti",
+"Gabuuti",
+"Jabuuti",
+"Jībūtī"
+],
+"d": 2,
+"src": "wikidata:Q1045 P47"
+},
+{
+"id": "geo-nb-Q1050",
+"t": "Neighbours",
+"q": "Name a country that borders Eswatini?",
+"a": "Mozambique or South Africa",
+"alt": [
+"Mozambique",
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique",
+"South Africa",
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 2,
+"src": "wikidata:Q1050 P47"
+},
+{
+"id": "geo-nb-Q117",
+"t": "Neighbours",
+"q": "Name a country that borders Ghana?",
+"a": "Ivory Coast, Togo or Burkina Faso",
+"alt": [
+"Ivory Coast",
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire",
+"Togo",
+"Togolese Republic",
+"Burkina Faso",
+"Republic of Burkina Faso"
+],
+"d": 2,
+"src": "wikidata:Q117 P47"
+},
+{
+"id": "geo-nb-Q1246",
+"t": "Neighbours",
+"q": "Name a country that borders Kosovo?",
+"a": "North Macedonia, Albania, Montenegro or Serbia",
+"alt": [
+"North Macedonia",
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia",
+"Albania",
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania",
+"Montenegro",
+"Republic of Montenegro",
+"Cernogoria",
+"Serbia",
+"Republic of Serbia"
+],
+"d": 2,
+"src": "wikidata:Q1246 P47"
+},
+{
+"id": "geo-nb-Q145",
+"t": "Neighbours",
+"q": "Name a country that borders the United Kingdom?",
+"a": "France, Germany or Ireland",
+"alt": [
+"France",
+"French Republic",
+"Germany",
+"Federal Republic of Germany",
+"Ireland",
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"d": 2,
+"src": "wikidata:Q145 P47"
+},
+{
+"id": "geo-nb-Q16",
+"t": "Neighbours",
+"q": "Name a country that borders Canada?",
+"a": "United States or Denmark",
+"alt": [
+"United States",
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America",
+"Denmark",
+"Danmarkip Naalagaaffik",
+"Danish Realm",
+"Danmarkar Ríki",
+"Kongsríki Danmarkar",
+"Realm of Denmark",
+"Kongeriget Danmark",
+"Danish Commonwealth",
+"Kunngeqarfik Danmarki",
+"Danmarks Rige"
+],
+"d": 2,
+"src": "wikidata:Q16 P47"
+},
+{
+"id": "geo-nb-Q191",
+"t": "Neighbours",
+"q": "Name a country that borders Estonia?",
+"a": "Russia or Latvia",
+"alt": [
+"Russia",
+"Russian Federation",
+"Latvia",
+"Latveja",
+"Latvejas Republika",
+"Latvija",
+"Latvian Republic",
+"Republic of Latvia",
+"Latvijas Republika"
+],
+"d": 2,
+"src": "wikidata:Q191 P47"
+},
+{
+"id": "geo-nb-Q20",
+"t": "Neighbours",
+"q": "Name a country that borders Norway?",
+"a": "Russia, Finland or Sweden",
+"alt": [
+"Russia",
+"Russian Federation",
+"Finland",
+"Finnia",
+"Suomen tasavalta",
+"Republic of Finland",
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Sweden",
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 2,
+"src": "wikidata:Q20 P47"
+},
+{
+"id": "geo-nb-Q213",
+"t": "Neighbours",
+"q": "Name a country that borders the Czech Republic?",
+"a": "Germany, Slovakia, Poland or Austria",
+"alt": [
+"Germany",
+"Federal Republic of Germany",
+"Slovakia",
+"Slovak Republic",
+"Poland",
+"Republic of Poland",
+"Austria",
+"Republic of Austria"
+],
+"d": 2,
+"src": "wikidata:Q213 P47"
+},
+{
+"id": "geo-nb-Q215",
+"t": "Neighbours",
+"q": "Name a country that borders Slovenia?",
+"a": "Croatia, Hungary, Italy or Austria",
+"alt": [
+"Croatia",
+"Republic of Croatia",
+"Hungary",
+"Italy",
+"Italian Republic",
+"Republic of Italy",
+"Austria",
+"Republic of Austria"
+],
+"d": 2,
+"src": "wikidata:Q215 P47"
+},
+{
+"id": "geo-nb-Q217",
+"t": "Neighbours",
+"q": "Name a country that borders Moldova?",
+"a": "Ukraine or Romania",
+"alt": [
+"Ukraine",
+"Ukr.",
+"Ukrainia",
+"Ukraïna",
+"Romania",
+"Rumania",
+"Roumania"
+],
+"d": 2,
+"src": "wikidata:Q217 P47"
+},
+{
+"id": "geo-nb-Q225",
+"t": "Neighbours",
+"q": "Name a country that borders Bosnia and Herzegovina?",
+"a": "Croatia, Montenegro or Serbia",
+"alt": [
+"Croatia",
+"Republic of Croatia",
+"Montenegro",
+"Republic of Montenegro",
+"Cernogoria",
+"Serbia",
+"Republic of Serbia"
+],
+"d": 2,
+"src": "wikidata:Q225 P47"
+},
+{
+"id": "geo-nb-Q228",
+"t": "Neighbours",
+"q": "Name a country that borders Andorra?",
+"a": "France or Spain",
+"alt": [
+"France",
+"French Republic",
+"Spain",
+"Kingdom of Spain"
+],
+"d": 2,
+"src": "wikidata:Q228 P47"
+},
+{
+"id": "geo-nb-Q230",
+"t": "Neighbours",
+"q": "Name a country that borders Georgia?",
+"a": "Russia, Azerbaijan, Armenia or Turkey",
+"alt": [
+"Russia",
+"Russian Federation",
+"Azerbaijan",
+"Republic of Azerbaijan",
+"Armenia",
+"Republic of Armenia",
+"Turkey",
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q230 P47"
+},
+{
+"id": "geo-nb-Q235",
+"t": "Neighbours",
+"q": "Which country borders Monaco?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 2,
+"src": "wikidata:Q235 P47"
+},
+{
+"id": "geo-nb-Q237",
+"t": "Neighbours",
+"q": "Which country borders Vatican City?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 2,
+"src": "wikidata:Q237 P47"
+},
+{
+"id": "geo-nb-Q238",
+"t": "Neighbours",
+"q": "Which country borders San Marino?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 2,
+"src": "wikidata:Q238 P47"
+},
+{
+"id": "geo-nb-Q242",
+"t": "Neighbours",
+"q": "Name a country that borders Belize?",
+"a": "Guatemala or Mexico",
+"alt": [
+"Guatemala",
+"Republic of Guatemala",
+"Mexico",
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q242 P47"
+},
+{
+"id": "geo-nb-Q27",
+"t": "Neighbours",
+"q": "Which country borders Ireland?",
+"a": "United Kingdom",
+"alt": [
+"the United Kingdom",
+"G B",
+"the UK",
+"Great Britain",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 2,
+"src": "wikidata:Q27 P47"
+},
+{
+"id": "geo-nb-Q298",
+"t": "Neighbours",
+"q": "Name a country that borders Chile?",
+"a": "Argentina, Peru or Bolivia",
+"alt": [
+"Argentina",
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic",
+"Peru",
+"Republic of Peru",
+"per",
+"Republica del Peru",
+"Bolivia",
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 2,
+"src": "wikidata:Q298 P47"
+},
+{
+"id": "geo-nb-Q29999",
+"t": "Neighbours",
+"q": "Name a country that borders the Netherlands?",
+"a": "France, Germany or Belgium",
+"alt": [
+"France",
+"French Republic",
+"Germany",
+"Federal Republic of Germany",
+"Belgium",
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q29999 P47"
+},
+{
+"id": "geo-nb-Q31",
+"t": "Neighbours",
+"q": "Name a country that borders Belgium?",
+"a": "France, Germany, Netherlands or Luxembourg",
+"alt": [
+"France",
+"French Republic",
+"Germany",
+"Federal Republic of Germany",
+"Netherlands",
+"the Netherlands",
+"Nederlanden",
+"Kingdom of Netherlands",
+"Holland",
+"Luxembourg",
+"Grand Duchy of Luxembourg"
+],
+"d": 2,
+"src": "wikidata:Q31 P47"
+},
+{
+"id": "geo-nb-Q32",
+"t": "Neighbours",
+"q": "Name a country that borders Luxembourg?",
+"a": "France, Germany or Belgium",
+"alt": [
+"France",
+"French Republic",
+"Germany",
+"Federal Republic of Germany",
+"Belgium",
+"Kingdom of Belgium"
+],
+"d": 2,
+"src": "wikidata:Q32 P47"
+},
+{
+"id": "geo-nb-Q33",
+"t": "Neighbours",
+"q": "Name a country that borders Finland?",
+"a": "Russia, Norway or Sweden",
+"alt": [
+"Russia",
+"Russian Federation",
+"Norway",
+"Kingdom of Norway",
+"Sweden",
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 2,
+"src": "wikidata:Q33 P47"
+},
+{
+"id": "geo-nb-Q347",
+"t": "Neighbours",
+"q": "Name a country that borders Liechtenstein?",
+"a": "Switzerland or Austria",
+"alt": [
+"Switzerland",
+"Swiss Confederation",
+"Confoederatio Helvetica",
+"Swiss",
+"Austria",
+"Republic of Austria"
+],
+"d": 2,
+"src": "wikidata:Q347 P47"
+},
+{
+"id": "geo-nb-Q399",
+"t": "Neighbours",
+"q": "Name a country that borders Armenia?",
+"a": "Azerbaijan, Georgia, Turkey or Iran",
+"alt": [
+"Azerbaijan",
+"Republic of Azerbaijan",
+"Georgia",
+"Georgia (Sakartvelo)",
+"Sakartvelo",
+"Republic of Georgia",
+"Georgia (country)",
+"Turkey",
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye",
+"Iran",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 2,
+"src": "wikidata:Q399 P47"
+},
+{
+"id": "geo-nb-Q41",
+"t": "Neighbours",
+"q": "Name a country that borders Greece?",
+"a": "Bulgaria, North Macedonia, Albania or Turkey",
+"alt": [
+"Bulgaria",
+"Republic of Bulgaria",
+"Bulgarian Republic",
+"North Macedonia",
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia",
+"Albania",
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania",
+"Turkey",
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q41 P47"
+},
+{
+"id": "geo-nb-Q423",
+"t": "Neighbours",
+"q": "Name a country that borders North Korea?",
+"a": "China, Russia or South Korea",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"Russia",
+"Russian Federation",
+"South Korea",
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q423 P47"
+},
+{
+"id": "geo-nb-Q424",
+"t": "Neighbours",
+"q": "Name a country that borders Cambodia?",
+"a": "Laos, Thailand or Vietnam",
+"alt": [
+"Laos",
+"Lao People's Democratic Republic",
+"Lao PDR",
+"Thailand",
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Thai",
+"Ratcha-anachak Thai",
+"Prathet Thai",
+"The Kingdom of Siam",
+"Vietnam",
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q424 P47"
+},
+{
+"id": "geo-nb-Q45",
+"t": "Neighbours",
+"q": "Which country borders Portugal?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 2,
+"src": "wikidata:Q45 P47"
+},
+{
+"id": "geo-nb-Q574",
+"t": "Neighbours",
+"q": "Which country borders Timor-Leste?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q574 P47"
+},
+{
+"id": "geo-nb-Q685",
+"t": "Neighbours",
+"q": "Name a country that borders the Solomon Islands?",
+"a": "France, Australia, Vanuatu or Fiji",
+"alt": [
+"France",
+"French Republic",
+"Australia",
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under",
+"Vanuatu",
+"vut",
+"van",
+"Republic of Vanuatu",
+"Fiji",
+"Republic of Fiji",
+"Matanitu Tugalala o Viti",
+"Republic of the Fiji Islands",
+"Viti"
+],
+"d": 2,
+"src": "wikidata:Q685 P47"
+},
+{
+"id": "geo-nb-Q691",
+"t": "Neighbours",
+"q": "Which country borders Papua New Guinea?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q691 P47"
+},
+{
+"id": "geo-nb-Q711",
+"t": "Neighbours",
+"q": "Name a country that borders Mongolia?",
+"a": "China or Russia",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"Russia",
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q711 P47"
+},
+{
+"id": "geo-nb-Q717",
+"t": "Neighbours",
+"q": "Name a country that borders Venezuela?",
+"a": "Brazil, Guyana or Colombia",
+"alt": [
+"Brazil",
+"Federative Republic of Brazil",
+"Guyana",
+"Republic of Guyana",
+"Co-operative Republic of Guyana",
+"Colombia",
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 2,
+"src": "wikidata:Q717 P47"
+},
+{
+"id": "geo-nb-Q730",
+"t": "Neighbours",
+"q": "Name a country that borders Suriname?",
+"a": "France, Brazil or Guyana",
+"alt": [
+"France",
+"French Republic",
+"Brazil",
+"Federative Republic of Brazil",
+"Guyana",
+"Republic of Guyana",
+"Co-operative Republic of Guyana"
+],
+"d": 2,
+"src": "wikidata:Q730 P47"
+},
+{
+"id": "geo-nb-Q733",
+"t": "Neighbours",
+"q": "Name a country that borders Paraguay?",
+"a": "Brazil, Argentina or Bolivia",
+"alt": [
+"Brazil",
+"Federative Republic of Brazil",
+"Argentina",
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic",
+"Bolivia",
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 2,
+"src": "wikidata:Q733 P47"
+},
+{
+"id": "geo-nb-Q734",
+"t": "Neighbours",
+"q": "Name a country that borders Guyana?",
+"a": "Brazil, Venezuela or Suriname",
+"alt": [
+"Brazil",
+"Federative Republic of Brazil",
+"Venezuela",
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela",
+"Suriname",
+"Republic of Suriname",
+"Dutch Guiana",
+"Republic of Surinam",
+"Surinam",
+"Surrinam"
+],
+"d": 2,
+"src": "wikidata:Q734 P47"
+},
+{
+"id": "geo-nb-Q736",
+"t": "Neighbours",
+"q": "Name a country that borders Ecuador?",
+"a": "Peru or Colombia",
+"alt": [
+"Peru",
+"Republic of Peru",
+"per",
+"Republica del Peru",
+"Colombia",
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 2,
+"src": "wikidata:Q736 P47"
+},
+{
+"id": "geo-nb-Q756617",
+"t": "Neighbours",
+"q": "Name a country that borders Denmark?",
+"a": "Canada or Germany",
+"alt": [
+"Canada",
+"Germany",
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q756617 P47"
+},
+{
+"id": "geo-nb-Q77",
+"t": "Neighbours",
+"q": "Name a country that borders Uruguay?",
+"a": "Brazil or Argentina",
+"alt": [
+"Brazil",
+"Federative Republic of Brazil",
+"Argentina",
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"d": 2,
+"src": "wikidata:Q77 P47"
+},
+{
+"id": "geo-nb-Q774",
+"t": "Neighbours",
+"q": "Name a country that borders Guatemala?",
+"a": "Belize, Honduras, El Salvador or Mexico",
+"alt": [
+"Belize",
+"Honduras",
+"Republic of Honduras",
+"Honduran Republic",
+"El Salvador",
+"Republic of El Salvador",
+"Salvador",
+"Mexico",
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q774 P47"
+},
+{
+"id": "geo-nb-Q783",
+"t": "Neighbours",
+"q": "Name a country that borders Honduras?",
+"a": "Guatemala, El Salvador or Nicaragua",
+"alt": [
+"Guatemala",
+"Republic of Guatemala",
+"El Salvador",
+"Republic of El Salvador",
+"Salvador",
+"Nicaragua",
+"Republic of Nicaragua"
+],
+"d": 2,
+"src": "wikidata:Q783 P47"
+},
+{
+"id": "geo-nb-Q786",
+"t": "Neighbours",
+"q": "Which country borders the Dominican Republic?",
+"a": "Haiti",
+"alt": [
+"Republic of Haiti",
+"Haitian Republic",
+"Ayiti",
+"Hayti"
+],
+"d": 2,
+"src": "wikidata:Q786 P47"
+},
+{
+"id": "geo-nb-Q79",
+"t": "Neighbours",
+"q": "Name a country that borders Egypt?",
+"a": "Libya, Sudan or Israel",
+"alt": [
+"Libya",
+"State of Libya",
+"Sudan",
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan",
+"Israel",
+"Yisrael",
+"State of Israel"
+],
+"d": 2,
+"src": "wikidata:Q79 P47"
+},
+{
+"id": "geo-nb-Q790",
+"t": "Neighbours",
+"q": "Which country borders Haiti?",
+"a": "Dominican Republic",
+"alt": [
+"Republica Dominicana",
+"DomRep",
+"República Dominicana",
+"Dominicana"
+],
+"d": 2,
+"src": "wikidata:Q790 P47"
+},
+{
+"id": "geo-nb-Q792",
+"t": "Neighbours",
+"q": "Name a country that borders El Salvador?",
+"a": "Guatemala or Honduras",
+"alt": [
+"Guatemala",
+"Republic of Guatemala",
+"Honduras",
+"Republic of Honduras",
+"Honduran Republic"
+],
+"d": 2,
+"src": "wikidata:Q792 P47"
+},
+{
+"id": "geo-nb-Q800",
+"t": "Neighbours",
+"q": "Name a country that borders Costa Rica?",
+"a": "Panama or Nicaragua",
+"alt": [
+"Panama",
+"Republic of Panama",
+"Nicaragua",
+"Republic of Nicaragua"
+],
+"d": 2,
+"src": "wikidata:Q800 P47"
+},
+{
+"id": "geo-nb-Q804",
+"t": "Neighbours",
+"q": "Name a country that borders Panama?",
+"a": "Colombia or Costa Rica",
+"alt": [
+"Colombia",
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia",
+"Costa Rica",
+"Republic of Costa Rica"
+],
+"d": 2,
+"src": "wikidata:Q804 P47"
+},
+{
+"id": "geo-nb-Q805",
+"t": "Neighbours",
+"q": "Name a country that borders Yemen?",
+"a": "Oman or Saudi Arabia",
+"alt": [
+"Oman",
+"omn",
+"Uman",
+"Sultanate of Oman",
+"Saudi Arabia",
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 2,
+"src": "wikidata:Q805 P47"
+},
+{
+"id": "geo-nb-Q810",
+"t": "Neighbours",
+"q": "Name a country that borders Jordan?",
+"a": "Iraq, Israel, Saudi Arabia or Syria",
+"alt": [
+"Iraq",
+"Republic of Iraq",
+"Israel",
+"Yisrael",
+"State of Israel",
+"Saudi Arabia",
+"Saudi",
+"Kingdom of Saudi Arabia",
+"Syria",
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 2,
+"src": "wikidata:Q810 P47"
+},
+{
+"id": "geo-nb-Q811",
+"t": "Neighbours",
+"q": "Name a country that borders Nicaragua?",
+"a": "Honduras or Costa Rica",
+"alt": [
+"Honduras",
+"Republic of Honduras",
+"Honduran Republic",
+"Costa Rica",
+"Republic of Costa Rica"
+],
+"d": 2,
+"src": "wikidata:Q811 P47"
+},
+{
+"id": "geo-nb-Q813",
+"t": "Neighbours",
+"q": "Name a country that borders Kyrgyzstan?",
+"a": "China, Kazakhstan, Uzbekistan or Tajikistan",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"Kazakhstan",
+"Republic of Kazakhstan",
+"Republic of Qazaqstan",
+"Uzbekistan",
+"Republic of Uzbekistan",
+"Tajikistan",
+"Republic of Tajikistan"
+],
+"d": 2,
+"src": "wikidata:Q813 P47"
+},
+{
+"id": "geo-nb-Q817",
+"t": "Neighbours",
+"q": "Name a country that borders Kuwait?",
+"a": "Iraq or Saudi Arabia",
+"alt": [
+"Iraq",
+"Republic of Iraq",
+"Saudi Arabia",
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 2,
+"src": "wikidata:Q817 P47"
+},
+{
+"id": "geo-nb-Q822",
+"t": "Neighbours",
+"q": "Name a country that borders Lebanon?",
+"a": "Israel or Syria",
+"alt": [
+"Israel",
+"Yisrael",
+"State of Israel",
+"Syria",
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 2,
+"src": "wikidata:Q822 P47"
+},
+{
+"id": "geo-nb-Q837",
+"t": "Neighbours",
+"q": "Name a country that borders Nepal?",
+"a": "China or India",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"India",
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q837 P47"
+},
+{
+"id": "geo-nb-Q842",
+"t": "Neighbours",
+"q": "Name a country that borders Oman?",
+"a": "Yemen, Saudi Arabia or United Arab Emirates",
+"alt": [
+"Yemen",
+"Republic of Yemen",
+"Rep. Yemen",
+"Saudi Arabia",
+"Saudi",
+"Kingdom of Saudi Arabia",
+"United Arab Emirates",
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"d": 2,
+"src": "wikidata:Q842 P47"
+},
+{
+"id": "geo-nb-Q843",
+"t": "Neighbours",
+"q": "Name a country that borders Pakistan?",
+"a": "China, India, Iran or Afghanistan",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"India",
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata",
+"Iran",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran",
+"Afghanistan",
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"d": 2,
+"src": "wikidata:Q843 P47"
+},
+{
+"id": "geo-nb-Q846",
+"t": "Neighbours",
+"q": "Which country borders Qatar?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 2,
+"src": "wikidata:Q846 P47"
+},
+{
+"id": "geo-nb-Q863",
+"t": "Neighbours",
+"q": "Name a country that borders Tajikistan?",
+"a": "China, Uzbekistan, Kyrgyzstan or Afghanistan",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"Uzbekistan",
+"Republic of Uzbekistan",
+"Kyrgyzstan",
+"Kyrgyz Republic",
+"Afghanistan",
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"d": 2,
+"src": "wikidata:Q863 P47"
+},
+{
+"id": "geo-nb-Q869",
+"t": "Neighbours",
+"q": "Name a country that borders Thailand?",
+"a": "Cambodia, Laos, Malaysia or Myanmar",
+"alt": [
+"Cambodia",
+"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
+"Kamboja",
+"Kambodzha",
+"Campuchia",
+"Laos",
+"Lao People's Democratic Republic",
+"Lao PDR",
+"Malaysia",
+"Federation of Malaysia",
+"Malaysia Federation",
+"Myanmar",
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 2,
+"src": "wikidata:Q869 P47"
+},
+{
+"id": "geo-nb-Q874",
+"t": "Neighbours",
+"q": "Name a country that borders Turkmenistan?",
+"a": "Kazakhstan, Uzbekistan, Iran or Afghanistan",
+"alt": [
+"Kazakhstan",
+"Republic of Kazakhstan",
+"Republic of Qazaqstan",
+"Uzbekistan",
+"Republic of Uzbekistan",
+"Iran",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran",
+"Afghanistan",
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"d": 2,
+"src": "wikidata:Q874 P47"
+},
+{
+"id": "geo-nb-Q878",
+"t": "Neighbours",
+"q": "Name a country that borders the United Arab Emirates?",
+"a": "Oman or Saudi Arabia",
+"alt": [
+"Oman",
+"omn",
+"Uman",
+"Sultanate of Oman",
+"Saudi Arabia",
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 2,
+"src": "wikidata:Q878 P47"
+},
+{
+"id": "geo-nb-Q881",
+"t": "Neighbours",
+"q": "Name a country that borders Vietnam?",
+"a": "China, Cambodia or Laos",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"Cambodia",
+"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
+"Kamboja",
+"Kambodzha",
+"Campuchia",
+"Laos",
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"d": 2,
+"src": "wikidata:Q881 P47"
+},
+{
+"id": "geo-nb-Q884",
+"t": "Neighbours",
+"q": "Which country borders South Korea?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"d": 2,
+"src": "wikidata:Q884 P47"
+},
+{
+"id": "geo-nb-Q902",
+"t": "Neighbours",
+"q": "Name a country that borders Bangladesh?",
+"a": "India or Myanmar",
+"alt": [
+"India",
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata",
+"Myanmar",
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 2,
+"src": "wikidata:Q902 P47"
+},
+{
+"id": "geo-nb-Q917",
+"t": "Neighbours",
+"q": "Name a country that borders Bhutan?",
+"a": "China or India",
+"alt": [
+"China",
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR",
+"India",
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q917 P47"
+},
+{
+"id": "geo-nb-Q921",
+"t": "Neighbours",
+"q": "Which country borders Brunei?",
+"a": "Malaysia",
+"alt": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"d": 2,
+"src": "wikidata:Q921 P47"
+},
+{
+"id": "geo-nb-Q945",
+"t": "Neighbours",
+"q": "Name a country that borders Togo?",
+"a": "Ghana, Benin or Burkina Faso",
+"alt": [
+"Ghana",
+"Benin",
+"Republic of Benin",
+"Burkina Faso",
+"Republic of Burkina Faso"
+],
+"d": 2,
+"src": "wikidata:Q945 P47"
+},
+{
+"id": "geo-nb-Q948",
+"t": "Neighbours",
+"q": "Name a country that borders Tunisia?",
+"a": "Libya or Algeria",
+"alt": [
+"Libya",
+"State of Libya",
+"Algeria",
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer"
+],
+"d": 2,
+"src": "wikidata:Q948 P47"
+},
+{
+"id": "geo-nb-Q954",
+"t": "Neighbours",
+"q": "Name a country that borders Zimbabwe?",
+"a": "Mozambique, South Africa, Zambia or Botswana",
+"alt": [
+"Mozambique",
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique",
+"South Africa",
+"Republic of South Africa",
+"R.S.A.",
+"zaf",
+"Zambia",
+"Zed",
+"Republic of Zambia",
+"Botswana",
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"d": 2,
+"src": "wikidata:Q954 P47"
+},
+{
+"id": "geo-nb-Q96",
+"t": "Neighbours",
+"q": "Name a country that borders Mexico?",
+"a": "Belize, United States or Guatemala",
+"alt": [
+"Belize",
+"United States",
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America",
+"Guatemala",
+"Republic of Guatemala"
+],
+"d": 2,
+"src": "wikidata:Q96 P47"
+},
+{
+"id": "geo-nb-Q962",
+"t": "Neighbours",
+"q": "Name a country that borders Benin?",
+"a": "Niger, Nigeria, Togo or Burkina Faso",
+"alt": [
+"Niger",
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger",
+"Nigeria",
+"Federal Republic of Nigeria",
+"Naija",
+"Togo",
+"Togolese Republic",
+"Burkina Faso",
+"Republic of Burkina Faso"
+],
+"d": 2,
+"src": "wikidata:Q962 P47"
+},
+{
+"id": "geo-nb-Q963",
+"t": "Neighbours",
+"q": "Name a country that borders Botswana?",
+"a": "Namibia, South Africa, Zambia or Zimbabwe",
+"alt": [
+"Namibia",
+"Republic of Namibia",
+"South Africa",
+"Republic of South Africa",
+"R.S.A.",
+"zaf",
+"Zambia",
+"Zed",
+"Republic of Zambia",
+"Zimbabwe",
+"Zimbabwe Rhodesia",
+"Rhodesia",
+"Republic of Zimbabwe",
+"Southern Rhodesia"
+],
+"d": 2,
+"src": "wikidata:Q963 P47"
+},
+{
+"id": "geo-nb-Q967",
+"t": "Neighbours",
+"q": "Name a country that borders Burundi?",
+"a": "Rwanda, Tanzania or Democratic Republic of the Congo",
+"alt": [
+"Rwanda",
+"Republic of Rwanda",
+"The Land of a Thousand Hills",
+"Tanzania",
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza",
+"Democratic Republic of the Congo",
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 2,
+"src": "wikidata:Q967 P47"
+},
+{
+"id": "geo-nb-Q977",
+"t": "Neighbours",
+"q": "Name a country that borders Djibouti?",
+"a": "Somalia, Ethiopia or Eritrea",
+"alt": [
+"Somalia",
+"Federal Republic of Somalia",
+"Ethiopia",
+"Federal Democratic Republic of Ethiopia",
+"Eritrea",
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"d": 2,
+"src": "wikidata:Q977 P47"
+},
+{
+"id": "geo-nb-Q983",
+"t": "Neighbours",
+"q": "Name a country that borders Equatorial Guinea?",
+"a": "Gabon or Cameroon",
+"alt": [
+"Gabon",
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise",
+"Cameroon",
+"Republic of Cameroon"
+],
+"d": 2,
+"src": "wikidata:Q983 P47"
+},
+{
+"id": "geo-nb-Q986",
+"t": "Neighbours",
+"q": "Name a country that borders Eritrea?",
+"a": "Sudan, Ethiopia or Djibouti",
+"alt": [
+"Sudan",
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan",
+"Ethiopia",
+"Federal Democratic Republic of Ethiopia",
+"Djibouti",
+"Republic of Djibouti",
+"Gabuuti",
+"Jabuuti",
+"Jībūtī"
+],
+"d": 2,
+"src": "wikidata:Q986 P47"
+}
+]

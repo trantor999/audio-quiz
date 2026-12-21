@@ -1,0 +1,27 @@
+{
+  "subjects": [
+    {
+      "id": "geography",
+      "name": "Geography",
+      "files": [
+        "big-cities.json",
+        "currencies.json",
+        "dialling-codes.json",
+        "heritage-sites.json",
+        "highest-points.json",
+        "internet-domains.json",
+        "islands.json",
+        "lakes.json",
+        "languages.json",
+        "mountains.json",
+        "neighbours.json",
+        "regional-capitals-reverse.json",
+        "regional-capitals.json",
+        "river-mouths.json",
+        "rivers-through-cities.json",
+        "world-capitals-reverse.json",
+        "world-capitals.json"
+      ]
+    }
+  ]
+}

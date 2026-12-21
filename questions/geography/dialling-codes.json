@@ -1,0 +1,4938 @@
+[
+{
+"id": "geo-dial-Q1000",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +241?",
+"a": "Gabon",
+"alt": [
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise"
+],
+"say": "Which country has the international dialling code plus 2 4 1?",
+"d": 3,
+"src": "wikidata:Q1000 P474"
+},
+{
+"id": "geo-dialr-Q1000",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Gabon?",
+"a": "241",
+"alt": [
+"00241"
+],
+"sayA": "2 4 1",
+"d": 3,
+"src": "wikidata:Q1000 P474"
+},
+{
+"id": "geo-dial-Q1005",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +220?",
+"a": "Gambia",
+"alt": [
+"Republic of the Gambia",
+"Islamic Republic of the Gambia"
+],
+"say": "Which country has the international dialling code plus 2 2 0?",
+"d": 3,
+"src": "wikidata:Q1005 P474"
+},
+{
+"id": "geo-dialr-Q1005",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Gambia?",
+"a": "220",
+"alt": [
+"00220"
+],
+"sayA": "2 2 0",
+"d": 3,
+"src": "wikidata:Q1005 P474"
+},
+{
+"id": "geo-dial-Q1006",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +224?",
+"a": "Guinea",
+"alt": [
+"Republic of Guinea",
+"Guinea-Conakry"
+],
+"say": "Which country has the international dialling code plus 2 2 4?",
+"d": 3,
+"src": "wikidata:Q1006 P474"
+},
+{
+"id": "geo-dialr-Q1006",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Guinea?",
+"a": "224",
+"alt": [
+"00224"
+],
+"sayA": "2 2 4",
+"d": 3,
+"src": "wikidata:Q1006 P474"
+},
+{
+"id": "geo-dial-Q1007",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +245?",
+"a": "Guinea-Bissau",
+"alt": [
+"Republic of Guinea-Bissau"
+],
+"say": "Which country has the international dialling code plus 2 4 5?",
+"d": 3,
+"src": "wikidata:Q1007 P474"
+},
+{
+"id": "geo-dialr-Q1007",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Guinea-Bissau?",
+"a": "245",
+"alt": [
+"00245"
+],
+"sayA": "2 4 5",
+"d": 3,
+"src": "wikidata:Q1007 P474"
+},
+{
+"id": "geo-dial-Q1008",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +225?",
+"a": "Ivory Coast",
+"alt": [
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire"
+],
+"say": "Which country has the international dialling code plus 2 2 5?",
+"d": 3,
+"src": "wikidata:Q1008 P474"
+},
+{
+"id": "geo-dialr-Q1008",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ivory Coast?",
+"a": "225",
+"alt": [
+"00225"
+],
+"sayA": "2 2 5",
+"d": 3,
+"src": "wikidata:Q1008 P474"
+},
+{
+"id": "geo-dial-Q1009",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +237?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"say": "Which country has the international dialling code plus 2 3 7?",
+"d": 3,
+"src": "wikidata:Q1009 P474"
+},
+{
+"id": "geo-dialr-Q1009",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Cameroon?",
+"a": "237",
+"alt": [
+"00237"
+],
+"sayA": "2 3 7",
+"d": 3,
+"src": "wikidata:Q1009 P474"
+},
+{
+"id": "geo-dial-Q1011",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +238?",
+"a": "Cape Verde",
+"alt": [
+"Republic of Cape Verde",
+"Republic of Cabo Verde",
+"Cape Verde Islands",
+"Cabo Verde"
+],
+"say": "Which country has the international dialling code plus 2 3 8?",
+"d": 3,
+"src": "wikidata:Q1011 P474"
+},
+{
+"id": "geo-dialr-Q1011",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Cape Verde?",
+"a": "238",
+"alt": [
+"00238"
+],
+"sayA": "2 3 8",
+"d": 3,
+"src": "wikidata:Q1011 P474"
+},
+{
+"id": "geo-dial-Q1013",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +266?",
+"a": "Lesotho",
+"alt": [
+"Kingdom of Lesotho",
+"The Mountain Kingdom"
+],
+"say": "Which country has the international dialling code plus 2 6 6?",
+"d": 3,
+"src": "wikidata:Q1013 P474"
+},
+{
+"id": "geo-dialr-Q1013",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Lesotho?",
+"a": "266",
+"alt": [
+"00266"
+],
+"sayA": "2 6 6",
+"d": 3,
+"src": "wikidata:Q1013 P474"
+},
+{
+"id": "geo-dial-Q1014",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +231?",
+"a": "Liberia",
+"alt": [
+"Liber",
+"Republic of Liberia"
+],
+"say": "Which country has the international dialling code plus 2 3 1?",
+"d": 3,
+"src": "wikidata:Q1014 P474"
+},
+{
+"id": "geo-dialr-Q1014",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Liberia?",
+"a": "231",
+"alt": [
+"00231"
+],
+"sayA": "2 3 1",
+"d": 3,
+"src": "wikidata:Q1014 P474"
+},
+{
+"id": "geo-dial-Q1016",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +218?",
+"a": "Libya",
+"alt": [
+"State of Libya"
+],
+"say": "Which country has the international dialling code plus 2 1 8?",
+"d": 3,
+"src": "wikidata:Q1016 P474"
+},
+{
+"id": "geo-dialr-Q1016",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Libya?",
+"a": "218",
+"alt": [
+"00218"
+],
+"sayA": "2 1 8",
+"d": 3,
+"src": "wikidata:Q1016 P474"
+},
+{
+"id": "geo-dial-Q1019",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +261?",
+"a": "Madagascar",
+"alt": [
+"Republic of Madagascar",
+"Malagascar",
+"Malagaskar"
+],
+"say": "Which country has the international dialling code plus 2 6 1?",
+"d": 3,
+"src": "wikidata:Q1019 P474"
+},
+{
+"id": "geo-dialr-Q1019",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Madagascar?",
+"a": "261",
+"alt": [
+"00261"
+],
+"sayA": "2 6 1",
+"d": 3,
+"src": "wikidata:Q1019 P474"
+},
+{
+"id": "geo-dial-Q1020",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +265?",
+"a": "Malawi",
+"alt": [
+"Republic of Malawi"
+],
+"say": "Which country has the international dialling code plus 2 6 5?",
+"d": 3,
+"src": "wikidata:Q1020 P474"
+},
+{
+"id": "geo-dialr-Q1020",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Malawi?",
+"a": "265",
+"alt": [
+"00265"
+],
+"sayA": "2 6 5",
+"d": 3,
+"src": "wikidata:Q1020 P474"
+},
+{
+"id": "geo-dial-Q1025",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +222?",
+"a": "Mauritania",
+"alt": [
+"Islamic Republic of Mauritania",
+"Gannaar",
+"Moritani",
+"Agawej",
+"Gànnaar",
+"Murutaane",
+"Muritanya",
+"Mauretania"
+],
+"say": "Which country has the international dialling code plus 2 2 2?",
+"d": 3,
+"src": "wikidata:Q1025 P474"
+},
+{
+"id": "geo-dialr-Q1025",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mauritania?",
+"a": "222",
+"alt": [
+"00222"
+],
+"sayA": "2 2 2",
+"d": 3,
+"src": "wikidata:Q1025 P474"
+},
+{
+"id": "geo-dial-Q1027",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +230?",
+"a": "Mauritius",
+"alt": [
+"Republic of Mauritius",
+"Moris",
+"Maurice"
+],
+"say": "Which country has the international dialling code plus 2 3 0?",
+"d": 3,
+"src": "wikidata:Q1027 P474"
+},
+{
+"id": "geo-dialr-Q1027",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mauritius?",
+"a": "230",
+"alt": [
+"00230"
+],
+"sayA": "2 3 0",
+"d": 3,
+"src": "wikidata:Q1027 P474"
+},
+{
+"id": "geo-dial-Q1028",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +212?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"say": "Which country has the international dialling code plus 2 1 2?",
+"d": 3,
+"src": "wikidata:Q1028 P474"
+},
+{
+"id": "geo-dialr-Q1028",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Morocco?",
+"a": "212",
+"alt": [
+"00212"
+],
+"sayA": "2 1 2",
+"d": 3,
+"src": "wikidata:Q1028 P474"
+},
+{
+"id": "geo-dial-Q1029",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +258?",
+"a": "Mozambique",
+"alt": [
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique"
+],
+"say": "Which country has the international dialling code plus 2 5 8?",
+"d": 3,
+"src": "wikidata:Q1029 P474"
+},
+{
+"id": "geo-dialr-Q1029",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mozambique?",
+"a": "258",
+"alt": [
+"00258"
+],
+"sayA": "2 5 8",
+"d": 3,
+"src": "wikidata:Q1029 P474"
+},
+{
+"id": "geo-dial-Q1030",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +264?",
+"a": "Namibia",
+"alt": [
+"Republic of Namibia"
+],
+"say": "Which country has the international dialling code plus 2 6 4?",
+"d": 3,
+"src": "wikidata:Q1030 P474"
+},
+{
+"id": "geo-dialr-Q1030",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Namibia?",
+"a": "264",
+"alt": [
+"00264"
+],
+"sayA": "2 6 4",
+"d": 3,
+"src": "wikidata:Q1030 P474"
+},
+{
+"id": "geo-dial-Q1032",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +227?",
+"a": "Niger",
+"alt": [
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger"
+],
+"say": "Which country has the international dialling code plus 2 2 7?",
+"d": 3,
+"src": "wikidata:Q1032 P474"
+},
+{
+"id": "geo-dialr-Q1032",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Niger?",
+"a": "227",
+"alt": [
+"00227"
+],
+"sayA": "2 2 7",
+"d": 3,
+"src": "wikidata:Q1032 P474"
+},
+{
+"id": "geo-dial-Q1033",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +234?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"say": "Which country has the international dialling code plus 2 3 4?",
+"d": 3,
+"src": "wikidata:Q1033 P474"
+},
+{
+"id": "geo-dialr-Q1033",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Nigeria?",
+"a": "234",
+"alt": [
+"00234"
+],
+"sayA": "2 3 4",
+"d": 3,
+"src": "wikidata:Q1033 P474"
+},
+{
+"id": "geo-dial-Q1036",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +256?",
+"a": "Uganda",
+"alt": [
+"Pearl of Africa",
+"Ouganda",
+"The Republic of Uganda",
+"Ugandah",
+"Republic of Uganda"
+],
+"say": "Which country has the international dialling code plus 2 5 6?",
+"d": 3,
+"src": "wikidata:Q1036 P474"
+},
+{
+"id": "geo-dialr-Q1036",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Uganda?",
+"a": "256",
+"alt": [
+"00256"
+],
+"sayA": "2 5 6",
+"d": 3,
+"src": "wikidata:Q1036 P474"
+},
+{
+"id": "geo-dial-Q1037",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +250?",
+"a": "Rwanda",
+"alt": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"say": "Which country has the international dialling code plus 2 5 0?",
+"d": 3,
+"src": "wikidata:Q1037 P474"
+},
+{
+"id": "geo-dialr-Q1037",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Rwanda?",
+"a": "250",
+"alt": [
+"00250"
+],
+"sayA": "2 5 0",
+"d": 3,
+"src": "wikidata:Q1037 P474"
+},
+{
+"id": "geo-dial-Q1039",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +239?",
+"a": "São Tomé and Príncipe",
+"alt": [
+"Democratic Republic of São Tomé and Príncipe",
+"Sao Tome & Principe",
+"São Tomé og Príncipe"
+],
+"say": "Which country has the international dialling code plus 2 3 9?",
+"d": 3,
+"src": "wikidata:Q1039 P474"
+},
+{
+"id": "geo-dialr-Q1039",
+"t": "Dialling codes",
+"q": "What is the international dialling code for São Tomé and Príncipe?",
+"a": "239",
+"alt": [
+"00239"
+],
+"sayA": "2 3 9",
+"d": 3,
+"src": "wikidata:Q1039 P474"
+},
+{
+"id": "geo-dial-Q1041",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +221?",
+"a": "Senegal",
+"alt": [
+"Republic of Senegal"
+],
+"say": "Which country has the international dialling code plus 2 2 1?",
+"d": 3,
+"src": "wikidata:Q1041 P474"
+},
+{
+"id": "geo-dialr-Q1041",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Senegal?",
+"a": "221",
+"alt": [
+"00221"
+],
+"sayA": "2 2 1",
+"d": 3,
+"src": "wikidata:Q1041 P474"
+},
+{
+"id": "geo-dial-Q1042",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +248?",
+"a": "Seychelles",
+"alt": [
+"Republic of Seychelles"
+],
+"say": "Which country has the international dialling code plus 2 4 8?",
+"d": 3,
+"src": "wikidata:Q1042 P474"
+},
+{
+"id": "geo-dialr-Q1042",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Seychelles?",
+"a": "248",
+"alt": [
+"00248"
+],
+"sayA": "2 4 8",
+"d": 3,
+"src": "wikidata:Q1042 P474"
+},
+{
+"id": "geo-dial-Q1044",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +232?",
+"a": "Sierra Leone",
+"alt": [
+"Republic of Sierra Leone"
+],
+"say": "Which country has the international dialling code plus 2 3 2?",
+"d": 3,
+"src": "wikidata:Q1044 P474"
+},
+{
+"id": "geo-dialr-Q1044",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Sierra Leone?",
+"a": "232",
+"alt": [
+"00232"
+],
+"sayA": "2 3 2",
+"d": 3,
+"src": "wikidata:Q1044 P474"
+},
+{
+"id": "geo-dial-Q1045",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +252?",
+"a": "Somalia",
+"alt": [
+"Federal Republic of Somalia"
+],
+"say": "Which country has the international dialling code plus 2 5 2?",
+"d": 3,
+"src": "wikidata:Q1045 P474"
+},
+{
+"id": "geo-dialr-Q1045",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Somalia?",
+"a": "252",
+"alt": [
+"00252"
+],
+"sayA": "2 5 2",
+"d": 3,
+"src": "wikidata:Q1045 P474"
+},
+{
+"id": "geo-dial-Q1049",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +249?",
+"a": "Sudan",
+"alt": [
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan"
+],
+"say": "Which country has the international dialling code plus 2 4 9?",
+"d": 3,
+"src": "wikidata:Q1049 P474"
+},
+{
+"id": "geo-dialr-Q1049",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Sudan?",
+"a": "249",
+"alt": [
+"00249"
+],
+"sayA": "2 4 9",
+"d": 3,
+"src": "wikidata:Q1049 P474"
+},
+{
+"id": "geo-dial-Q1050",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +268?",
+"a": "Eswatini",
+"alt": [
+"Umbuso weSwatini",
+"Kingdom of Swaziland",
+"Swaziland"
+],
+"say": "Which country has the international dialling code plus 2 6 8?",
+"d": 3,
+"src": "wikidata:Q1050 P474"
+},
+{
+"id": "geo-dialr-Q1050",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Eswatini?",
+"a": "268",
+"alt": [
+"00268"
+],
+"sayA": "2 6 8",
+"d": 3,
+"src": "wikidata:Q1050 P474"
+},
+{
+"id": "geo-dial-Q114",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +254?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"say": "Which country has the international dialling code plus 2 5 4?",
+"d": 3,
+"src": "wikidata:Q114 P474"
+},
+{
+"id": "geo-dialr-Q114",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Kenya?",
+"a": "254",
+"alt": [
+"00254"
+],
+"sayA": "2 5 4",
+"d": 3,
+"src": "wikidata:Q114 P474"
+},
+{
+"id": "geo-dial-Q115",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +251?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"say": "Which country has the international dialling code plus 2 5 1?",
+"d": 3,
+"src": "wikidata:Q115 P474"
+},
+{
+"id": "geo-dialr-Q115",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ethiopia?",
+"a": "251",
+"alt": [
+"00251"
+],
+"sayA": "2 5 1",
+"d": 3,
+"src": "wikidata:Q115 P474"
+},
+{
+"id": "geo-dial-Q117",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +233?",
+"a": "Ghana",
+"say": "Which country has the international dialling code plus 2 3 3?",
+"d": 3,
+"src": "wikidata:Q117 P474"
+},
+{
+"id": "geo-dialr-Q117",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ghana?",
+"a": "233",
+"alt": [
+"00233"
+],
+"sayA": "2 3 3",
+"d": 3,
+"src": "wikidata:Q117 P474"
+},
+{
+"id": "geo-dial-Q1246",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +383?",
+"a": "Kosovo",
+"alt": [
+"Republic of Kosovo"
+],
+"say": "Which country has the international dialling code plus 3 8 3?",
+"d": 3,
+"src": "wikidata:Q1246 P474"
+},
+{
+"id": "geo-dialr-Q1246",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Kosovo?",
+"a": "383",
+"alt": [
+"00383"
+],
+"sayA": "3 8 3",
+"d": 3,
+"src": "wikidata:Q1246 P474"
+},
+{
+"id": "geo-dial-Q142",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +33?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"say": "Which country has the international dialling code plus 3 3?",
+"d": 3,
+"src": "wikidata:Q142 P474"
+},
+{
+"id": "geo-dialr-Q142",
+"t": "Dialling codes",
+"q": "What is the international dialling code for France?",
+"a": "33",
+"alt": [
+"0033"
+],
+"sayA": "3 3",
+"d": 3,
+"src": "wikidata:Q142 P474"
+},
+{
+"id": "geo-dial-Q145",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +44?",
+"a": "United Kingdom",
+"alt": [
+"the United Kingdom",
+"G B",
+"the UK",
+"Great Britain",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"Britain"
+],
+"say": "Which country has the international dialling code plus 4 4?",
+"d": 3,
+"src": "wikidata:Q145 P474"
+},
+{
+"id": "geo-dialr-Q145",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the United Kingdom?",
+"a": "44",
+"alt": [
+"0044"
+],
+"sayA": "4 4",
+"d": 3,
+"src": "wikidata:Q145 P474"
+},
+{
+"id": "geo-dial-Q148",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +86?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"say": "Which country has the international dialling code plus 8 6?",
+"d": 3,
+"src": "wikidata:Q148 P474"
+},
+{
+"id": "geo-dialr-Q148",
+"t": "Dialling codes",
+"q": "What is the international dialling code for China?",
+"a": "86",
+"alt": [
+"0086"
+],
+"sayA": "8 6",
+"d": 3,
+"src": "wikidata:Q148 P474"
+},
+{
+"id": "geo-dial-Q155",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +55?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"say": "Which country has the international dialling code plus 5 5?",
+"d": 3,
+"src": "wikidata:Q155 P474"
+},
+{
+"id": "geo-dialr-Q155",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Brazil?",
+"a": "55",
+"alt": [
+"0055"
+],
+"sayA": "5 5",
+"d": 3,
+"src": "wikidata:Q155 P474"
+},
+{
+"id": "geo-dial-Q17",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +81?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"say": "Which country has the international dialling code plus 8 1?",
+"d": 3,
+"src": "wikidata:Q17 P474"
+},
+{
+"id": "geo-dialr-Q17",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Japan?",
+"a": "81",
+"alt": [
+"0081"
+],
+"sayA": "8 1",
+"d": 3,
+"src": "wikidata:Q17 P474"
+},
+{
+"id": "geo-dial-Q183",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +49?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"say": "Which country has the international dialling code plus 4 9?",
+"d": 3,
+"src": "wikidata:Q183 P474"
+},
+{
+"id": "geo-dialr-Q183",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Germany?",
+"a": "49",
+"alt": [
+"0049"
+],
+"sayA": "4 9",
+"d": 3,
+"src": "wikidata:Q183 P474"
+},
+{
+"id": "geo-dial-Q184",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +375?",
+"a": "Belarus",
+"alt": [
+"Bielorussia",
+"Republic of Belarus",
+"Byelorussia",
+"Belorussia",
+"White Ruthenia",
+"White Russia",
+"Bielaruś",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"Byeloruss"
+],
+"say": "Which country has the international dialling code plus 3 7 5?",
+"d": 3,
+"src": "wikidata:Q184 P474"
+},
+{
+"id": "geo-dialr-Q184",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Belarus?",
+"a": "375",
+"alt": [
+"00375"
+],
+"sayA": "3 7 5",
+"d": 3,
+"src": "wikidata:Q184 P474"
+},
+{
+"id": "geo-dial-Q189",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +354?",
+"a": "Iceland",
+"alt": [
+"Ysland",
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland"
+],
+"say": "Which country has the international dialling code plus 3 5 4?",
+"d": 3,
+"src": "wikidata:Q189 P474"
+},
+{
+"id": "geo-dialr-Q189",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Iceland?",
+"a": "354",
+"alt": [
+"00354"
+],
+"sayA": "3 5 4",
+"d": 3,
+"src": "wikidata:Q189 P474"
+},
+{
+"id": "geo-dial-Q191",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +372?",
+"a": "Estonia",
+"alt": [
+"Estland",
+"Republic of Estonia",
+"Eesti Vabariik"
+],
+"say": "Which country has the international dialling code plus 3 7 2?",
+"d": 3,
+"src": "wikidata:Q191 P474"
+},
+{
+"id": "geo-dialr-Q191",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Estonia?",
+"a": "372",
+"alt": [
+"00372"
+],
+"sayA": "3 7 2",
+"d": 3,
+"src": "wikidata:Q191 P474"
+},
+{
+"id": "geo-dial-Q20",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +47?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"say": "Which country has the international dialling code plus 4 7?",
+"d": 3,
+"src": "wikidata:Q20 P474"
+},
+{
+"id": "geo-dialr-Q20",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Norway?",
+"a": "47",
+"alt": [
+"0047"
+],
+"sayA": "4 7",
+"d": 3,
+"src": "wikidata:Q20 P474"
+},
+{
+"id": "geo-dial-Q211",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +371?",
+"a": "Latvia",
+"alt": [
+"Latveja",
+"Latvejas Republika",
+"Latvija",
+"Latvian Republic",
+"Republic of Latvia",
+"Latvijas Republika"
+],
+"say": "Which country has the international dialling code plus 3 7 1?",
+"d": 3,
+"src": "wikidata:Q211 P474"
+},
+{
+"id": "geo-dialr-Q211",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Latvia?",
+"a": "371",
+"alt": [
+"00371"
+],
+"sayA": "3 7 1",
+"d": 3,
+"src": "wikidata:Q211 P474"
+},
+{
+"id": "geo-dial-Q212",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +380?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"say": "Which country has the international dialling code plus 3 8 0?",
+"d": 3,
+"src": "wikidata:Q212 P474"
+},
+{
+"id": "geo-dialr-Q212",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ukraine?",
+"a": "380",
+"alt": [
+"00380"
+],
+"sayA": "3 8 0",
+"d": 3,
+"src": "wikidata:Q212 P474"
+},
+{
+"id": "geo-dial-Q213",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +420?",
+"a": "Czech Republic",
+"alt": [
+"Czechia",
+"the Czech Republic"
+],
+"say": "Which country has the international dialling code plus 4 2 0?",
+"d": 3,
+"src": "wikidata:Q213 P474"
+},
+{
+"id": "geo-dialr-Q213",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Czech Republic?",
+"a": "420",
+"alt": [
+"00420"
+],
+"sayA": "4 2 0",
+"d": 3,
+"src": "wikidata:Q213 P474"
+},
+{
+"id": "geo-dial-Q214",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +421?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"say": "Which country has the international dialling code plus 4 2 1?",
+"d": 3,
+"src": "wikidata:Q214 P474"
+},
+{
+"id": "geo-dialr-Q214",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Slovakia?",
+"a": "421",
+"alt": [
+"00421"
+],
+"sayA": "4 2 1",
+"d": 3,
+"src": "wikidata:Q214 P474"
+},
+{
+"id": "geo-dial-Q215",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +386?",
+"a": "Slovenia",
+"alt": [
+"slo",
+"Republic of Slovenia",
+"Slovenija",
+"svn"
+],
+"say": "Which country has the international dialling code plus 3 8 6?",
+"d": 3,
+"src": "wikidata:Q215 P474"
+},
+{
+"id": "geo-dialr-Q215",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Slovenia?",
+"a": "386",
+"alt": [
+"00386"
+],
+"sayA": "3 8 6",
+"d": 3,
+"src": "wikidata:Q215 P474"
+},
+{
+"id": "geo-dial-Q217",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +373?",
+"a": "Moldova",
+"alt": [
+"Republic of Moldova"
+],
+"say": "Which country has the international dialling code plus 3 7 3?",
+"d": 3,
+"src": "wikidata:Q217 P474"
+},
+{
+"id": "geo-dialr-Q217",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Moldova?",
+"a": "373",
+"alt": [
+"00373"
+],
+"sayA": "3 7 3",
+"d": 3,
+"src": "wikidata:Q217 P474"
+},
+{
+"id": "geo-dial-Q218",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +40?",
+"a": "Romania",
+"alt": [
+"Rumania",
+"Roumania"
+],
+"say": "Which country has the international dialling code plus 4 0?",
+"d": 3,
+"src": "wikidata:Q218 P474"
+},
+{
+"id": "geo-dialr-Q218",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Romania?",
+"a": "40",
+"alt": [
+"0040"
+],
+"sayA": "4 0",
+"d": 3,
+"src": "wikidata:Q218 P474"
+},
+{
+"id": "geo-dial-Q219",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +359?",
+"a": "Bulgaria",
+"alt": [
+"Republic of Bulgaria",
+"Bulgarian Republic"
+],
+"say": "Which country has the international dialling code plus 3 5 9?",
+"d": 3,
+"src": "wikidata:Q219 P474"
+},
+{
+"id": "geo-dialr-Q219",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bulgaria?",
+"a": "359",
+"alt": [
+"00359"
+],
+"sayA": "3 5 9",
+"d": 3,
+"src": "wikidata:Q219 P474"
+},
+{
+"id": "geo-dial-Q221",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +389?",
+"a": "North Macedonia",
+"alt": [
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia"
+],
+"say": "Which country has the international dialling code plus 3 8 9?",
+"d": 3,
+"src": "wikidata:Q221 P474"
+},
+{
+"id": "geo-dialr-Q221",
+"t": "Dialling codes",
+"q": "What is the international dialling code for North Macedonia?",
+"a": "389",
+"alt": [
+"00389"
+],
+"sayA": "3 8 9",
+"d": 3,
+"src": "wikidata:Q221 P474"
+},
+{
+"id": "geo-dial-Q222",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +355?",
+"a": "Albania",
+"alt": [
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania"
+],
+"say": "Which country has the international dialling code plus 3 5 5?",
+"d": 3,
+"src": "wikidata:Q222 P474"
+},
+{
+"id": "geo-dialr-Q222",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Albania?",
+"a": "355",
+"alt": [
+"00355"
+],
+"sayA": "3 5 5",
+"d": 3,
+"src": "wikidata:Q222 P474"
+},
+{
+"id": "geo-dial-Q224",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +385?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"say": "Which country has the international dialling code plus 3 8 5?",
+"d": 3,
+"src": "wikidata:Q224 P474"
+},
+{
+"id": "geo-dialr-Q224",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Croatia?",
+"a": "385",
+"alt": [
+"00385"
+],
+"sayA": "3 8 5",
+"d": 3,
+"src": "wikidata:Q224 P474"
+},
+{
+"id": "geo-dial-Q225",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +387?",
+"a": "Bosnia and Herzegovina",
+"alt": [
+"Bosnia & Herzegovina",
+"Bosnia-Herzegovina",
+"B&H",
+"Bosnia and Hercegovina"
+],
+"say": "Which country has the international dialling code plus 3 8 7?",
+"d": 3,
+"src": "wikidata:Q225 P474"
+},
+{
+"id": "geo-dialr-Q225",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bosnia and Herzegovina?",
+"a": "387",
+"alt": [
+"00387"
+],
+"sayA": "3 8 7",
+"d": 3,
+"src": "wikidata:Q225 P474"
+},
+{
+"id": "geo-dial-Q227",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +994?",
+"a": "Azerbaijan",
+"alt": [
+"Republic of Azerbaijan"
+],
+"say": "Which country has the international dialling code plus 9 9 4?",
+"d": 3,
+"src": "wikidata:Q227 P474"
+},
+{
+"id": "geo-dialr-Q227",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Azerbaijan?",
+"a": "994",
+"alt": [
+"00994"
+],
+"sayA": "9 9 4",
+"d": 3,
+"src": "wikidata:Q227 P474"
+},
+{
+"id": "geo-dial-Q228",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +376?",
+"a": "Andorra",
+"alt": [
+"Principality of the Valleys of Andorra",
+"Principality of Andorra"
+],
+"say": "Which country has the international dialling code plus 3 7 6?",
+"d": 3,
+"src": "wikidata:Q228 P474"
+},
+{
+"id": "geo-dialr-Q228",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Andorra?",
+"a": "376",
+"alt": [
+"00376"
+],
+"sayA": "3 7 6",
+"d": 3,
+"src": "wikidata:Q228 P474"
+},
+{
+"id": "geo-dial-Q229",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +357?",
+"a": "Cyprus",
+"alt": [
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
+],
+"say": "Which country has the international dialling code plus 3 5 7?",
+"d": 3,
+"src": "wikidata:Q229 P474"
+},
+{
+"id": "geo-dialr-Q229",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Cyprus?",
+"a": "357",
+"alt": [
+"00357"
+],
+"sayA": "3 5 7",
+"d": 3,
+"src": "wikidata:Q229 P474"
+},
+{
+"id": "geo-dial-Q230",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +995?",
+"a": "Georgia",
+"alt": [
+"Georgia (Sakartvelo)",
+"Sakartvelo",
+"Republic of Georgia",
+"Georgia (country)"
+],
+"say": "Which country has the international dialling code plus 9 9 5?",
+"d": 3,
+"src": "wikidata:Q230 P474"
+},
+{
+"id": "geo-dialr-Q230",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Georgia?",
+"a": "995",
+"alt": [
+"00995"
+],
+"sayA": "9 9 5",
+"d": 3,
+"src": "wikidata:Q230 P474"
+},
+{
+"id": "geo-dial-Q233",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +356?",
+"a": "Malta",
+"alt": [
+"Republic of Malta"
+],
+"say": "Which country has the international dialling code plus 3 5 6?",
+"d": 3,
+"src": "wikidata:Q233 P474"
+},
+{
+"id": "geo-dialr-Q233",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Malta?",
+"a": "356",
+"alt": [
+"00356"
+],
+"sayA": "3 5 6",
+"d": 3,
+"src": "wikidata:Q233 P474"
+},
+{
+"id": "geo-dial-Q235",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +377?",
+"a": "Monaco",
+"alt": [
+"Prinçipatu de Mùnegu",
+"Principality and Diocese of Monaco",
+"Fort-Hercule",
+"Principality of Monaco",
+"Principato di Monaco",
+"Principauté de Monaco",
+"Principatu de Mu̍negu",
+"Mùnegu"
+],
+"say": "Which country has the international dialling code plus 3 7 7?",
+"d": 3,
+"src": "wikidata:Q235 P474"
+},
+{
+"id": "geo-dialr-Q235",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Monaco?",
+"a": "377",
+"alt": [
+"00377"
+],
+"sayA": "3 7 7",
+"d": 3,
+"src": "wikidata:Q235 P474"
+},
+{
+"id": "geo-dial-Q236",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +382?",
+"a": "Montenegro",
+"alt": [
+"Republic of Montenegro",
+"Cernogoria"
+],
+"say": "Which country has the international dialling code plus 3 8 2?",
+"d": 3,
+"src": "wikidata:Q236 P474"
+},
+{
+"id": "geo-dialr-Q236",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Montenegro?",
+"a": "382",
+"alt": [
+"00382"
+],
+"sayA": "3 8 2",
+"d": 3,
+"src": "wikidata:Q236 P474"
+},
+{
+"id": "geo-dial-Q237",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +379?",
+"a": "Vatican City",
+"alt": [
+"Vatican City State",
+"The Vatican",
+"Città del Vaticano",
+"State of Vatican City",
+"Vatican",
+"Holy See",
+"Stato della Città del Vaticano",
+"Papal State",
+"Status Civitatis Vaticanae"
+],
+"say": "Which country has the international dialling code plus 3 7 9?",
+"d": 3,
+"src": "wikidata:Q237 P474"
+},
+{
+"id": "geo-dialr-Q237",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Vatican City?",
+"a": "379",
+"alt": [
+"00379"
+],
+"sayA": "3 7 9",
+"d": 3,
+"src": "wikidata:Q237 P474"
+},
+{
+"id": "geo-dial-Q241",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +53?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"say": "Which country has the international dialling code plus 5 3?",
+"d": 3,
+"src": "wikidata:Q241 P474"
+},
+{
+"id": "geo-dialr-Q241",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Cuba?",
+"a": "53",
+"alt": [
+"0053"
+],
+"sayA": "5 3",
+"d": 3,
+"src": "wikidata:Q241 P474"
+},
+{
+"id": "geo-dial-Q242",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +501?",
+"a": "Belize",
+"say": "Which country has the international dialling code plus 5 0 1?",
+"d": 3,
+"src": "wikidata:Q242 P474"
+},
+{
+"id": "geo-dialr-Q242",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Belize?",
+"a": "501",
+"alt": [
+"00501"
+],
+"sayA": "5 0 1",
+"d": 3,
+"src": "wikidata:Q242 P474"
+},
+{
+"id": "geo-dial-Q244",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1246?",
+"a": "Barbados",
+"alt": [
+"Barbadoes"
+],
+"say": "Which country has the international dialling code plus 1 2 4 6?",
+"d": 3,
+"src": "wikidata:Q244 P474"
+},
+{
+"id": "geo-dialr-Q244",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Barbados?",
+"a": "1246",
+"alt": [
+"001246"
+],
+"sayA": "1 2 4 6",
+"d": 3,
+"src": "wikidata:Q244 P474"
+},
+{
+"id": "geo-dial-Q252",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +62?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"say": "Which country has the international dialling code plus 6 2?",
+"d": 3,
+"src": "wikidata:Q252 P474"
+},
+{
+"id": "geo-dialr-Q252",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Indonesia?",
+"a": "62",
+"alt": [
+"0062"
+],
+"sayA": "6 2",
+"d": 3,
+"src": "wikidata:Q252 P474"
+},
+{
+"id": "geo-dial-Q258",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +27?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"say": "Which country has the international dialling code plus 2 7?",
+"d": 3,
+"src": "wikidata:Q258 P474"
+},
+{
+"id": "geo-dialr-Q258",
+"t": "Dialling codes",
+"q": "What is the international dialling code for South Africa?",
+"a": "27",
+"alt": [
+"0027"
+],
+"sayA": "2 7",
+"d": 3,
+"src": "wikidata:Q258 P474"
+},
+{
+"id": "geo-dial-Q262",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +213?",
+"a": "Algeria",
+"alt": [
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer"
+],
+"say": "Which country has the international dialling code plus 2 1 3?",
+"d": 3,
+"src": "wikidata:Q262 P474"
+},
+{
+"id": "geo-dialr-Q262",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Algeria?",
+"a": "213",
+"alt": [
+"00213"
+],
+"sayA": "2 1 3",
+"d": 3,
+"src": "wikidata:Q262 P474"
+},
+{
+"id": "geo-dial-Q265",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +998?",
+"a": "Uzbekistan",
+"alt": [
+"Republic of Uzbekistan"
+],
+"say": "Which country has the international dialling code plus 9 9 8?",
+"d": 3,
+"src": "wikidata:Q265 P474"
+},
+{
+"id": "geo-dialr-Q265",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Uzbekistan?",
+"a": "998",
+"alt": [
+"00998"
+],
+"sayA": "9 9 8",
+"d": 3,
+"src": "wikidata:Q265 P474"
+},
+{
+"id": "geo-dial-Q27",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +353?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"say": "Which country has the international dialling code plus 3 5 3?",
+"d": 3,
+"src": "wikidata:Q27 P474"
+},
+{
+"id": "geo-dialr-Q27",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ireland?",
+"a": "353",
+"alt": [
+"00353"
+],
+"sayA": "3 5 3",
+"d": 3,
+"src": "wikidata:Q27 P474"
+},
+{
+"id": "geo-dial-Q28",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +36?",
+"a": "Hungary",
+"say": "Which country has the international dialling code plus 3 6?",
+"d": 3,
+"src": "wikidata:Q28 P474"
+},
+{
+"id": "geo-dialr-Q28",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Hungary?",
+"a": "36",
+"alt": [
+"0036"
+],
+"sayA": "3 6",
+"d": 3,
+"src": "wikidata:Q28 P474"
+},
+{
+"id": "geo-dial-Q29",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +34?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"say": "Which country has the international dialling code plus 3 4?",
+"d": 3,
+"src": "wikidata:Q29 P474"
+},
+{
+"id": "geo-dialr-Q29",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Spain?",
+"a": "34",
+"alt": [
+"0034"
+],
+"sayA": "3 4",
+"d": 3,
+"src": "wikidata:Q29 P474"
+},
+{
+"id": "geo-dial-Q298",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +56?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"say": "Which country has the international dialling code plus 5 6?",
+"d": 3,
+"src": "wikidata:Q298 P474"
+},
+{
+"id": "geo-dialr-Q298",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Chile?",
+"a": "56",
+"alt": [
+"0056"
+],
+"sayA": "5 6",
+"d": 3,
+"src": "wikidata:Q298 P474"
+},
+{
+"id": "geo-dial-Q29999",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +31?",
+"a": "Netherlands",
+"alt": [
+"the Netherlands",
+"Nederlanden",
+"Kingdom of Netherlands",
+"Holland"
+],
+"say": "Which country has the international dialling code plus 3 1?",
+"d": 3,
+"src": "wikidata:Q29999 P474"
+},
+{
+"id": "geo-dialr-Q29999",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Netherlands?",
+"a": "31",
+"alt": [
+"0031"
+],
+"sayA": "3 1",
+"d": 3,
+"src": "wikidata:Q29999 P474"
+},
+{
+"id": "geo-dial-Q31",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +32?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"say": "Which country has the international dialling code plus 3 2?",
+"d": 3,
+"src": "wikidata:Q31 P474"
+},
+{
+"id": "geo-dialr-Q31",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Belgium?",
+"a": "32",
+"alt": [
+"0032"
+],
+"sayA": "3 2",
+"d": 3,
+"src": "wikidata:Q31 P474"
+},
+{
+"id": "geo-dial-Q32",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +352?",
+"a": "Luxembourg",
+"alt": [
+"Grand Duchy of Luxembourg"
+],
+"say": "Which country has the international dialling code plus 3 5 2?",
+"d": 3,
+"src": "wikidata:Q32 P474"
+},
+{
+"id": "geo-dialr-Q32",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Luxembourg?",
+"a": "352",
+"alt": [
+"00352"
+],
+"sayA": "3 5 2",
+"d": 3,
+"src": "wikidata:Q32 P474"
+},
+{
+"id": "geo-dial-Q33",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +358?",
+"a": "Finland",
+"alt": [
+"Finnia",
+"Suomen tasavalta",
+"Republic of Finland",
+"Land of Thousand Lakes",
+"Republiken Finland"
+],
+"say": "Which country has the international dialling code plus 3 5 8?",
+"d": 3,
+"src": "wikidata:Q33 P474"
+},
+{
+"id": "geo-dialr-Q33",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Finland?",
+"a": "358",
+"alt": [
+"00358"
+],
+"sayA": "3 5 8",
+"d": 3,
+"src": "wikidata:Q33 P474"
+},
+{
+"id": "geo-dial-Q334",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +65?",
+"a": "Singapore",
+"alt": [
+"Singapore City",
+"S'pore",
+"Lion City",
+"Republic of Singapore",
+"Garden City"
+],
+"say": "Which country has the international dialling code plus 6 5?",
+"d": 3,
+"src": "wikidata:Q334 P474"
+},
+{
+"id": "geo-dialr-Q334",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Singapore?",
+"a": "65",
+"alt": [
+"0065"
+],
+"sayA": "6 5",
+"d": 3,
+"src": "wikidata:Q334 P474"
+},
+{
+"id": "geo-dial-Q34",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +46?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"say": "Which country has the international dialling code plus 4 6?",
+"d": 3,
+"src": "wikidata:Q34 P474"
+},
+{
+"id": "geo-dialr-Q34",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Sweden?",
+"a": "46",
+"alt": [
+"0046"
+],
+"sayA": "4 6",
+"d": 3,
+"src": "wikidata:Q34 P474"
+},
+{
+"id": "geo-dial-Q347",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +423?",
+"a": "Liechtenstein",
+"alt": [
+"Principality of Liechtenstein"
+],
+"say": "Which country has the international dialling code plus 4 2 3?",
+"d": 3,
+"src": "wikidata:Q347 P474"
+},
+{
+"id": "geo-dialr-Q347",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Liechtenstein?",
+"a": "423",
+"alt": [
+"00423"
+],
+"sayA": "4 2 3",
+"d": 3,
+"src": "wikidata:Q347 P474"
+},
+{
+"id": "geo-dial-Q36",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +48?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"say": "Which country has the international dialling code plus 4 8?",
+"d": 3,
+"src": "wikidata:Q36 P474"
+},
+{
+"id": "geo-dialr-Q36",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Poland?",
+"a": "48",
+"alt": [
+"0048"
+],
+"sayA": "4 8",
+"d": 3,
+"src": "wikidata:Q36 P474"
+},
+{
+"id": "geo-dial-Q37",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +370?",
+"a": "Lithuania",
+"alt": [
+"Republic of Lithuania"
+],
+"say": "Which country has the international dialling code plus 3 7 0?",
+"d": 3,
+"src": "wikidata:Q37 P474"
+},
+{
+"id": "geo-dialr-Q37",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Lithuania?",
+"a": "370",
+"alt": [
+"00370"
+],
+"sayA": "3 7 0",
+"d": 3,
+"src": "wikidata:Q37 P474"
+},
+{
+"id": "geo-dial-Q38",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +39?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"say": "Which country has the international dialling code plus 3 9?",
+"d": 3,
+"src": "wikidata:Q38 P474"
+},
+{
+"id": "geo-dialr-Q38",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Italy?",
+"a": "39",
+"alt": [
+"0039"
+],
+"sayA": "3 9",
+"d": 3,
+"src": "wikidata:Q38 P474"
+},
+{
+"id": "geo-dial-Q39",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +41?",
+"a": "Switzerland",
+"alt": [
+"Swiss Confederation",
+"Confoederatio Helvetica",
+"Swiss"
+],
+"say": "Which country has the international dialling code plus 4 1?",
+"d": 3,
+"src": "wikidata:Q39 P474"
+},
+{
+"id": "geo-dialr-Q39",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Switzerland?",
+"a": "41",
+"alt": [
+"0041"
+],
+"sayA": "4 1",
+"d": 3,
+"src": "wikidata:Q39 P474"
+},
+{
+"id": "geo-dial-Q398",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +973?",
+"a": "Bahrain",
+"alt": [
+"Dawlat al-Bahrain",
+"Bahrein Islands",
+"Kingdom of Bahrain"
+],
+"say": "Which country has the international dialling code plus 9 7 3?",
+"d": 3,
+"src": "wikidata:Q398 P474"
+},
+{
+"id": "geo-dialr-Q398",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bahrain?",
+"a": "973",
+"alt": [
+"00973"
+],
+"sayA": "9 7 3",
+"d": 3,
+"src": "wikidata:Q398 P474"
+},
+{
+"id": "geo-dial-Q399",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +374?",
+"a": "Armenia",
+"alt": [
+"Republic of Armenia"
+],
+"say": "Which country has the international dialling code plus 3 7 4?",
+"d": 3,
+"src": "wikidata:Q399 P474"
+},
+{
+"id": "geo-dialr-Q399",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Armenia?",
+"a": "374",
+"alt": [
+"00374"
+],
+"sayA": "3 7 4",
+"d": 3,
+"src": "wikidata:Q399 P474"
+},
+{
+"id": "geo-dial-Q40",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +43?",
+"a": "Austria",
+"alt": [
+"Republic of Austria"
+],
+"say": "Which country has the international dialling code plus 4 3?",
+"d": 3,
+"src": "wikidata:Q40 P474"
+},
+{
+"id": "geo-dialr-Q40",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Austria?",
+"a": "43",
+"alt": [
+"0043"
+],
+"sayA": "4 3",
+"d": 3,
+"src": "wikidata:Q40 P474"
+},
+{
+"id": "geo-dial-Q403",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +381?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"say": "Which country has the international dialling code plus 3 8 1?",
+"d": 3,
+"src": "wikidata:Q403 P474"
+},
+{
+"id": "geo-dialr-Q403",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Serbia?",
+"a": "381",
+"alt": [
+"00381"
+],
+"sayA": "3 8 1",
+"d": 3,
+"src": "wikidata:Q403 P474"
+},
+{
+"id": "geo-dial-Q408",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +61?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"say": "Which country has the international dialling code plus 6 1?",
+"d": 3,
+"src": "wikidata:Q408 P474"
+},
+{
+"id": "geo-dialr-Q408",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Australia?",
+"a": "61",
+"alt": [
+"0061"
+],
+"sayA": "6 1",
+"d": 3,
+"src": "wikidata:Q408 P474"
+},
+{
+"id": "geo-dial-Q41",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +30?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Hellenic Republic",
+"Greek Republic"
+],
+"say": "Which country has the international dialling code plus 3 0?",
+"d": 3,
+"src": "wikidata:Q41 P474"
+},
+{
+"id": "geo-dialr-Q41",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Greece?",
+"a": "30",
+"alt": [
+"0030"
+],
+"sayA": "3 0",
+"d": 3,
+"src": "wikidata:Q41 P474"
+},
+{
+"id": "geo-dial-Q414",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +54?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"say": "Which country has the international dialling code plus 5 4?",
+"d": 3,
+"src": "wikidata:Q414 P474"
+},
+{
+"id": "geo-dialr-Q414",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Argentina?",
+"a": "54",
+"alt": [
+"0054"
+],
+"sayA": "5 4",
+"d": 3,
+"src": "wikidata:Q414 P474"
+},
+{
+"id": "geo-dial-Q419",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +51?",
+"a": "Peru",
+"alt": [
+"Republic of Peru",
+"per",
+"Republica del Peru"
+],
+"say": "Which country has the international dialling code plus 5 1?",
+"d": 3,
+"src": "wikidata:Q419 P474"
+},
+{
+"id": "geo-dialr-Q419",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Peru?",
+"a": "51",
+"alt": [
+"0051"
+],
+"sayA": "5 1",
+"d": 3,
+"src": "wikidata:Q419 P474"
+},
+{
+"id": "geo-dial-Q423",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +850?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"say": "Which country has the international dialling code plus 8 5 0?",
+"d": 3,
+"src": "wikidata:Q423 P474"
+},
+{
+"id": "geo-dialr-Q423",
+"t": "Dialling codes",
+"q": "What is the international dialling code for North Korea?",
+"a": "850",
+"alt": [
+"00850"
+],
+"sayA": "8 5 0",
+"d": 3,
+"src": "wikidata:Q423 P474"
+},
+{
+"id": "geo-dial-Q424",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +855?",
+"a": "Cambodia",
+"alt": [
+"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
+"Kamboja",
+"Kambodzha",
+"Campuchia"
+],
+"say": "Which country has the international dialling code plus 8 5 5?",
+"d": 3,
+"src": "wikidata:Q424 P474"
+},
+{
+"id": "geo-dialr-Q424",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Cambodia?",
+"a": "855",
+"alt": [
+"00855"
+],
+"sayA": "8 5 5",
+"d": 3,
+"src": "wikidata:Q424 P474"
+},
+{
+"id": "geo-dial-Q43",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +90?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"say": "Which country has the international dialling code plus 9 0?",
+"d": 3,
+"src": "wikidata:Q43 P474"
+},
+{
+"id": "geo-dialr-Q43",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Turkey?",
+"a": "90",
+"alt": [
+"0090"
+],
+"sayA": "9 0",
+"d": 3,
+"src": "wikidata:Q43 P474"
+},
+{
+"id": "geo-dial-Q45",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +351?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"say": "Which country has the international dialling code plus 3 5 1?",
+"d": 3,
+"src": "wikidata:Q45 P474"
+},
+{
+"id": "geo-dialr-Q45",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Portugal?",
+"a": "351",
+"alt": [
+"00351"
+],
+"sayA": "3 5 1",
+"d": 3,
+"src": "wikidata:Q45 P474"
+},
+{
+"id": "geo-dial-Q574",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +670?",
+"a": "Timor-Leste",
+"alt": [
+"East Timor",
+"Democratic Republic of Timor-Leste"
+],
+"say": "Which country has the international dialling code plus 6 7 0?",
+"d": 3,
+"src": "wikidata:Q574 P474"
+},
+{
+"id": "geo-dialr-Q574",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Timor-Leste?",
+"a": "670",
+"alt": [
+"00670"
+],
+"sayA": "6 7 0",
+"d": 3,
+"src": "wikidata:Q574 P474"
+},
+{
+"id": "geo-dial-Q657",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +235?",
+"a": "Chad",
+"alt": [
+"Republic of Chad"
+],
+"say": "Which country has the international dialling code plus 2 3 5?",
+"d": 3,
+"src": "wikidata:Q657 P474"
+},
+{
+"id": "geo-dialr-Q657",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Chad?",
+"a": "235",
+"alt": [
+"00235"
+],
+"sayA": "2 3 5",
+"d": 3,
+"src": "wikidata:Q657 P474"
+},
+{
+"id": "geo-dial-Q664",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +64?",
+"a": "New Zealand",
+"alt": [
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
+],
+"say": "Which country has the international dialling code plus 6 4?",
+"d": 3,
+"src": "wikidata:Q664 P474"
+},
+{
+"id": "geo-dialr-Q664",
+"t": "Dialling codes",
+"q": "What is the international dialling code for New Zealand?",
+"a": "64",
+"alt": [
+"0064"
+],
+"sayA": "6 4",
+"d": 3,
+"src": "wikidata:Q664 P474"
+},
+{
+"id": "geo-dial-Q668",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +91?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"say": "Which country has the international dialling code plus 9 1?",
+"d": 3,
+"src": "wikidata:Q668 P474"
+},
+{
+"id": "geo-dialr-Q668",
+"t": "Dialling codes",
+"q": "What is the international dialling code for India?",
+"a": "91",
+"alt": [
+"0091"
+],
+"sayA": "9 1",
+"d": 3,
+"src": "wikidata:Q668 P474"
+},
+{
+"id": "geo-dial-Q672",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +688?",
+"a": "Tuvalu",
+"alt": [
+"Ellice Islands"
+],
+"say": "Which country has the international dialling code plus 6 8 8?",
+"d": 3,
+"src": "wikidata:Q672 P474"
+},
+{
+"id": "geo-dialr-Q672",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Tuvalu?",
+"a": "688",
+"alt": [
+"00688"
+],
+"sayA": "6 8 8",
+"d": 3,
+"src": "wikidata:Q672 P474"
+},
+{
+"id": "geo-dial-Q678",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +676?",
+"a": "Tonga",
+"alt": [
+"Friendly Islands",
+"Tonga Islands",
+"Kingdom of Tonga"
+],
+"say": "Which country has the international dialling code plus 6 7 6?",
+"d": 3,
+"src": "wikidata:Q678 P474"
+},
+{
+"id": "geo-dialr-Q678",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Tonga?",
+"a": "676",
+"alt": [
+"00676"
+],
+"sayA": "6 7 6",
+"d": 3,
+"src": "wikidata:Q678 P474"
+},
+{
+"id": "geo-dial-Q683",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +685?",
+"a": "Samoa",
+"alt": [
+"Western Samoa",
+"Independent State of Samoa"
+],
+"say": "Which country has the international dialling code plus 6 8 5?",
+"d": 3,
+"src": "wikidata:Q683 P474"
+},
+{
+"id": "geo-dialr-Q683",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Samoa?",
+"a": "685",
+"alt": [
+"00685"
+],
+"sayA": "6 8 5",
+"d": 3,
+"src": "wikidata:Q683 P474"
+},
+{
+"id": "geo-dial-Q685",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +677?",
+"a": "Solomon Islands",
+"alt": [
+"the Solomon Islands"
+],
+"say": "Which country has the international dialling code plus 6 7 7?",
+"d": 3,
+"src": "wikidata:Q685 P474"
+},
+{
+"id": "geo-dialr-Q685",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Solomon Islands?",
+"a": "677",
+"alt": [
+"00677"
+],
+"sayA": "6 7 7",
+"d": 3,
+"src": "wikidata:Q685 P474"
+},
+{
+"id": "geo-dial-Q686",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +678?",
+"a": "Vanuatu",
+"alt": [
+"vut",
+"van",
+"Republic of Vanuatu"
+],
+"say": "Which country has the international dialling code plus 6 7 8?",
+"d": 3,
+"src": "wikidata:Q686 P474"
+},
+{
+"id": "geo-dialr-Q686",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Vanuatu?",
+"a": "678",
+"alt": [
+"00678"
+],
+"sayA": "6 7 8",
+"d": 3,
+"src": "wikidata:Q686 P474"
+},
+{
+"id": "geo-dial-Q691",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +675?",
+"a": "Papua New Guinea",
+"alt": [
+"Independent State of Papua New Guinea"
+],
+"say": "Which country has the international dialling code plus 6 7 5?",
+"d": 3,
+"src": "wikidata:Q691 P474"
+},
+{
+"id": "geo-dialr-Q691",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Papua New Guinea?",
+"a": "675",
+"alt": [
+"00675"
+],
+"sayA": "6 7 5",
+"d": 3,
+"src": "wikidata:Q691 P474"
+},
+{
+"id": "geo-dial-Q695",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +680?",
+"a": "Palau",
+"alt": [
+"Belau",
+"Peeloo",
+"Pellew",
+"Pelew islands",
+"Pelew",
+"Republic of Belau",
+"Republic of Palau"
+],
+"say": "Which country has the international dialling code plus 6 8 0?",
+"d": 3,
+"src": "wikidata:Q695 P474"
+},
+{
+"id": "geo-dialr-Q695",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Palau?",
+"a": "680",
+"alt": [
+"00680"
+],
+"sayA": "6 8 0",
+"d": 3,
+"src": "wikidata:Q695 P474"
+},
+{
+"id": "geo-dial-Q697",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +674?",
+"a": "Nauru",
+"alt": [
+"Naoero",
+"Republic of Nauru",
+"Republic of Naoero",
+"Pleasant Island"
+],
+"say": "Which country has the international dialling code plus 6 7 4?",
+"d": 3,
+"src": "wikidata:Q697 P474"
+},
+{
+"id": "geo-dialr-Q697",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Nauru?",
+"a": "674",
+"alt": [
+"00674"
+],
+"sayA": "6 7 4",
+"d": 3,
+"src": "wikidata:Q697 P474"
+},
+{
+"id": "geo-dial-Q702",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +691?",
+"a": "Micronesia",
+"alt": [
+"Federated States of Micronesia, FSM",
+"Fed. Sts. Micronesia",
+"Fed. Sts. of Micronesia"
+],
+"say": "Which country has the international dialling code plus 6 9 1?",
+"d": 3,
+"src": "wikidata:Q702 P474"
+},
+{
+"id": "geo-dialr-Q702",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Micronesia?",
+"a": "691",
+"alt": [
+"00691"
+],
+"sayA": "6 9 1",
+"d": 3,
+"src": "wikidata:Q702 P474"
+},
+{
+"id": "geo-dial-Q709",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +692?",
+"a": "Marshall Islands",
+"alt": [
+"Republic of the Marshall Islands"
+],
+"say": "Which country has the international dialling code plus 6 9 2?",
+"d": 3,
+"src": "wikidata:Q709 P474"
+},
+{
+"id": "geo-dialr-Q709",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Marshall Islands?",
+"a": "692",
+"alt": [
+"00692"
+],
+"sayA": "6 9 2",
+"d": 3,
+"src": "wikidata:Q709 P474"
+},
+{
+"id": "geo-dial-Q710",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +686?",
+"a": "Kiribati",
+"alt": [
+"Republic of Kiribati"
+],
+"say": "Which country has the international dialling code plus 6 8 6?",
+"d": 3,
+"src": "wikidata:Q710 P474"
+},
+{
+"id": "geo-dialr-Q710",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Kiribati?",
+"a": "686",
+"alt": [
+"00686"
+],
+"sayA": "6 8 6",
+"d": 3,
+"src": "wikidata:Q710 P474"
+},
+{
+"id": "geo-dial-Q711",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +976?",
+"a": "Mongolia",
+"alt": [
+"State of Mongolia",
+"Mongol State"
+],
+"say": "Which country has the international dialling code plus 9 7 6?",
+"d": 3,
+"src": "wikidata:Q711 P474"
+},
+{
+"id": "geo-dialr-Q711",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mongolia?",
+"a": "976",
+"alt": [
+"00976"
+],
+"sayA": "9 7 6",
+"d": 3,
+"src": "wikidata:Q711 P474"
+},
+{
+"id": "geo-dial-Q712",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +679?",
+"a": "Fiji",
+"alt": [
+"Republic of Fiji",
+"Matanitu Tugalala o Viti",
+"Republic of the Fiji Islands",
+"Viti"
+],
+"say": "Which country has the international dialling code plus 6 7 9?",
+"d": 3,
+"src": "wikidata:Q712 P474"
+},
+{
+"id": "geo-dialr-Q712",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Fiji?",
+"a": "679",
+"alt": [
+"00679"
+],
+"sayA": "6 7 9",
+"d": 3,
+"src": "wikidata:Q712 P474"
+},
+{
+"id": "geo-dial-Q717",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +58?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"say": "Which country has the international dialling code plus 5 8?",
+"d": 3,
+"src": "wikidata:Q717 P474"
+},
+{
+"id": "geo-dialr-Q717",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Venezuela?",
+"a": "58",
+"alt": [
+"0058"
+],
+"sayA": "5 8",
+"d": 3,
+"src": "wikidata:Q717 P474"
+},
+{
+"id": "geo-dial-Q730",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +597?",
+"a": "Suriname",
+"alt": [
+"Republic of Suriname",
+"Dutch Guiana",
+"Republic of Surinam",
+"Surinam",
+"Surrinam"
+],
+"say": "Which country has the international dialling code plus 5 9 7?",
+"d": 3,
+"src": "wikidata:Q730 P474"
+},
+{
+"id": "geo-dialr-Q730",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Suriname?",
+"a": "597",
+"alt": [
+"00597"
+],
+"sayA": "5 9 7",
+"d": 3,
+"src": "wikidata:Q730 P474"
+},
+{
+"id": "geo-dial-Q733",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +595?",
+"a": "Paraguay",
+"alt": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"say": "Which country has the international dialling code plus 5 9 5?",
+"d": 3,
+"src": "wikidata:Q733 P474"
+},
+{
+"id": "geo-dialr-Q733",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Paraguay?",
+"a": "595",
+"alt": [
+"00595"
+],
+"sayA": "5 9 5",
+"d": 3,
+"src": "wikidata:Q733 P474"
+},
+{
+"id": "geo-dial-Q734",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +592?",
+"a": "Guyana",
+"alt": [
+"Republic of Guyana",
+"Co-operative Republic of Guyana"
+],
+"say": "Which country has the international dialling code plus 5 9 2?",
+"d": 3,
+"src": "wikidata:Q734 P474"
+},
+{
+"id": "geo-dialr-Q734",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Guyana?",
+"a": "592",
+"alt": [
+"00592"
+],
+"sayA": "5 9 2",
+"d": 3,
+"src": "wikidata:Q734 P474"
+},
+{
+"id": "geo-dial-Q736",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +593?",
+"a": "Ecuador",
+"alt": [
+"Republic of Equator",
+"The Ecuadorian State",
+"Republic of the Equator",
+"Republic of Ecuador"
+],
+"say": "Which country has the international dialling code plus 5 9 3?",
+"d": 3,
+"src": "wikidata:Q736 P474"
+},
+{
+"id": "geo-dialr-Q736",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Ecuador?",
+"a": "593",
+"alt": [
+"00593"
+],
+"sayA": "5 9 3",
+"d": 3,
+"src": "wikidata:Q736 P474"
+},
+{
+"id": "geo-dial-Q739",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +57?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"say": "Which country has the international dialling code plus 5 7?",
+"d": 3,
+"src": "wikidata:Q739 P474"
+},
+{
+"id": "geo-dialr-Q739",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Colombia?",
+"a": "57",
+"alt": [
+"0057"
+],
+"sayA": "5 7",
+"d": 3,
+"src": "wikidata:Q739 P474"
+},
+{
+"id": "geo-dial-Q750",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +591?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"say": "Which country has the international dialling code plus 5 9 1?",
+"d": 3,
+"src": "wikidata:Q750 P474"
+},
+{
+"id": "geo-dialr-Q750",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bolivia?",
+"a": "591",
+"alt": [
+"00591"
+],
+"sayA": "5 9 1",
+"d": 3,
+"src": "wikidata:Q750 P474"
+},
+{
+"id": "geo-dial-Q754",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1868?",
+"a": "Trinidad and Tobago",
+"alt": [
+"Republic of Trinidad and Tobago",
+"Trinidad & Tobago"
+],
+"say": "Which country has the international dialling code plus 1 8 6 8?",
+"d": 3,
+"src": "wikidata:Q754 P474"
+},
+{
+"id": "geo-dialr-Q754",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Trinidad and Tobago?",
+"a": "1868",
+"alt": [
+"001868"
+],
+"sayA": "1 8 6 8",
+"d": 3,
+"src": "wikidata:Q754 P474"
+},
+{
+"id": "geo-dial-Q757",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1784?",
+"a": "Saint Vincent and the Grenadines",
+"alt": [
+"vct",
+"St Vincent",
+"St. Vincent and the Grenadines",
+"St Vincent and the Grenadines",
+"Saint Vincent",
+"St. Vincent"
+],
+"say": "Which country has the international dialling code plus 1 7 8 4?",
+"d": 3,
+"src": "wikidata:Q757 P474"
+},
+{
+"id": "geo-dialr-Q757",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Saint Vincent and the Grenadines?",
+"a": "1784",
+"alt": [
+"001784"
+],
+"sayA": "1 7 8 4",
+"d": 3,
+"src": "wikidata:Q757 P474"
+},
+{
+"id": "geo-dial-Q760",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1758?",
+"a": "Saint Lucia",
+"alt": [
+"lca",
+"St Lucia",
+"Iyonola",
+"St. Lucia",
+"Hewanorra"
+],
+"say": "Which country has the international dialling code plus 1 7 5 8?",
+"d": 3,
+"src": "wikidata:Q760 P474"
+},
+{
+"id": "geo-dialr-Q760",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Saint Lucia?",
+"a": "1758",
+"alt": [
+"001758"
+],
+"sayA": "1 7 5 8",
+"d": 3,
+"src": "wikidata:Q760 P474"
+},
+{
+"id": "geo-dial-Q763",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1869?",
+"a": "Saint Kitts and Nevis",
+"alt": [
+"Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St. Kitts and Nevis",
+"Kitts and Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"Federation of Saint Kitts and Nevis",
+"St Kitts & Nevis",
+"Saint Christopher and Nevis"
+],
+"say": "Which country has the international dialling code plus 1 8 6 9?",
+"d": 3,
+"src": "wikidata:Q763 P474"
+},
+{
+"id": "geo-dialr-Q763",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Saint Kitts and Nevis?",
+"a": "1869",
+"alt": [
+"001869"
+],
+"sayA": "1 8 6 9",
+"d": 3,
+"src": "wikidata:Q763 P474"
+},
+{
+"id": "geo-dial-Q766",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1876?",
+"a": "Jamaica",
+"alt": [
+"Commonwealth of Jamaica"
+],
+"say": "Which country has the international dialling code plus 1 8 7 6?",
+"d": 3,
+"src": "wikidata:Q766 P474"
+},
+{
+"id": "geo-dialr-Q766",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Jamaica?",
+"a": "1876",
+"alt": [
+"001876"
+],
+"sayA": "1 8 7 6",
+"d": 3,
+"src": "wikidata:Q766 P474"
+},
+{
+"id": "geo-dial-Q769",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1473?",
+"a": "Grenada",
+"say": "Which country has the international dialling code plus 1 4 7 3?",
+"d": 3,
+"src": "wikidata:Q769 P474"
+},
+{
+"id": "geo-dialr-Q769",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Grenada?",
+"a": "1473",
+"alt": [
+"001473"
+],
+"sayA": "1 4 7 3",
+"d": 3,
+"src": "wikidata:Q769 P474"
+},
+{
+"id": "geo-dial-Q77",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +598?",
+"a": "Uruguay",
+"alt": [
+"Oriental Republic of Uruguay",
+"Eastern Republic of Uruguay"
+],
+"say": "Which country has the international dialling code plus 5 9 8?",
+"d": 3,
+"src": "wikidata:Q77 P474"
+},
+{
+"id": "geo-dialr-Q77",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Uruguay?",
+"a": "598",
+"alt": [
+"00598"
+],
+"sayA": "5 9 8",
+"d": 3,
+"src": "wikidata:Q77 P474"
+},
+{
+"id": "geo-dial-Q774",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +502?",
+"a": "Guatemala",
+"alt": [
+"Republic of Guatemala"
+],
+"say": "Which country has the international dialling code plus 5 0 2?",
+"d": 3,
+"src": "wikidata:Q774 P474"
+},
+{
+"id": "geo-dialr-Q774",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Guatemala?",
+"a": "502",
+"alt": [
+"00502"
+],
+"sayA": "5 0 2",
+"d": 3,
+"src": "wikidata:Q774 P474"
+},
+{
+"id": "geo-dial-Q778",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1242?",
+"a": "Bahamas",
+"alt": [
+"Commonwealth of the Bahamas",
+"Commonwealth of The Bahamas",
+"Bahamas, The",
+"Bahama Islands"
+],
+"say": "Which country has the international dialling code plus 1 2 4 2?",
+"d": 3,
+"src": "wikidata:Q778 P474"
+},
+{
+"id": "geo-dialr-Q778",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Bahamas?",
+"a": "1242",
+"alt": [
+"001242"
+],
+"sayA": "1 2 4 2",
+"d": 3,
+"src": "wikidata:Q778 P474"
+},
+{
+"id": "geo-dial-Q781",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1268?",
+"a": "Antigua and Barbuda",
+"alt": [
+"Antigua & Barbuda",
+"Antigua-Barbuda"
+],
+"say": "Which country has the international dialling code plus 1 2 6 8?",
+"d": 3,
+"src": "wikidata:Q781 P474"
+},
+{
+"id": "geo-dialr-Q781",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Antigua and Barbuda?",
+"a": "1268",
+"alt": [
+"001268"
+],
+"sayA": "1 2 6 8",
+"d": 3,
+"src": "wikidata:Q781 P474"
+},
+{
+"id": "geo-dial-Q783",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +504?",
+"a": "Honduras",
+"alt": [
+"Republic of Honduras",
+"Honduran Republic"
+],
+"say": "Which country has the international dialling code plus 5 0 4?",
+"d": 3,
+"src": "wikidata:Q783 P474"
+},
+{
+"id": "geo-dialr-Q783",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Honduras?",
+"a": "504",
+"alt": [
+"00504"
+],
+"sayA": "5 0 4",
+"d": 3,
+"src": "wikidata:Q783 P474"
+},
+{
+"id": "geo-dial-Q784",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +1767?",
+"a": "Dominica",
+"alt": [
+"Island of Dominica",
+"Commonwealth of Dominica",
+"The Commonwealth of Dominica",
+"Wai'tu kubuli"
+],
+"say": "Which country has the international dialling code plus 1 7 6 7?",
+"d": 3,
+"src": "wikidata:Q784 P474"
+},
+{
+"id": "geo-dialr-Q784",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Dominica?",
+"a": "1767",
+"alt": [
+"001767"
+],
+"sayA": "1 7 6 7",
+"d": 3,
+"src": "wikidata:Q784 P474"
+},
+{
+"id": "geo-dial-Q79",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +20?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"say": "Which country has the international dialling code plus 2 0?",
+"d": 3,
+"src": "wikidata:Q79 P474"
+},
+{
+"id": "geo-dialr-Q79",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Egypt?",
+"a": "20",
+"alt": [
+"0020"
+],
+"sayA": "2 0",
+"d": 3,
+"src": "wikidata:Q79 P474"
+},
+{
+"id": "geo-dial-Q790",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +509?",
+"a": "Haiti",
+"alt": [
+"Republic of Haiti",
+"Haitian Republic",
+"Ayiti",
+"Hayti"
+],
+"say": "Which country has the international dialling code plus 5 0 9?",
+"d": 3,
+"src": "wikidata:Q790 P474"
+},
+{
+"id": "geo-dialr-Q790",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Haiti?",
+"a": "509",
+"alt": [
+"00509"
+],
+"sayA": "5 0 9",
+"d": 3,
+"src": "wikidata:Q790 P474"
+},
+{
+"id": "geo-dial-Q792",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +503?",
+"a": "El Salvador",
+"alt": [
+"Republic of El Salvador",
+"Salvador"
+],
+"say": "Which country has the international dialling code plus 5 0 3?",
+"d": 3,
+"src": "wikidata:Q792 P474"
+},
+{
+"id": "geo-dialr-Q792",
+"t": "Dialling codes",
+"q": "What is the international dialling code for El Salvador?",
+"a": "503",
+"alt": [
+"00503"
+],
+"sayA": "5 0 3",
+"d": 3,
+"src": "wikidata:Q792 P474"
+},
+{
+"id": "geo-dial-Q794",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +98?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"say": "Which country has the international dialling code plus 9 8?",
+"d": 3,
+"src": "wikidata:Q794 P474"
+},
+{
+"id": "geo-dialr-Q794",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Iran?",
+"a": "98",
+"alt": [
+"0098"
+],
+"sayA": "9 8",
+"d": 3,
+"src": "wikidata:Q794 P474"
+},
+{
+"id": "geo-dial-Q796",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +964?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"say": "Which country has the international dialling code plus 9 6 4?",
+"d": 3,
+"src": "wikidata:Q796 P474"
+},
+{
+"id": "geo-dialr-Q796",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Iraq?",
+"a": "964",
+"alt": [
+"00964"
+],
+"sayA": "9 6 4",
+"d": 3,
+"src": "wikidata:Q796 P474"
+},
+{
+"id": "geo-dial-Q800",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +506?",
+"a": "Costa Rica",
+"alt": [
+"Republic of Costa Rica"
+],
+"say": "Which country has the international dialling code plus 5 0 6?",
+"d": 3,
+"src": "wikidata:Q800 P474"
+},
+{
+"id": "geo-dialr-Q800",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Costa Rica?",
+"a": "506",
+"alt": [
+"00506"
+],
+"sayA": "5 0 6",
+"d": 3,
+"src": "wikidata:Q800 P474"
+},
+{
+"id": "geo-dial-Q801",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +972?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"say": "Which country has the international dialling code plus 9 7 2?",
+"d": 3,
+"src": "wikidata:Q801 P474"
+},
+{
+"id": "geo-dialr-Q801",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Israel?",
+"a": "972",
+"alt": [
+"00972"
+],
+"sayA": "9 7 2",
+"d": 3,
+"src": "wikidata:Q801 P474"
+},
+{
+"id": "geo-dial-Q804",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +507?",
+"a": "Panama",
+"alt": [
+"Republic of Panama"
+],
+"say": "Which country has the international dialling code plus 5 0 7?",
+"d": 3,
+"src": "wikidata:Q804 P474"
+},
+{
+"id": "geo-dialr-Q804",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Panama?",
+"a": "507",
+"alt": [
+"00507"
+],
+"sayA": "5 0 7",
+"d": 3,
+"src": "wikidata:Q804 P474"
+},
+{
+"id": "geo-dial-Q805",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +967?",
+"a": "Yemen",
+"alt": [
+"Republic of Yemen",
+"Rep. Yemen"
+],
+"say": "Which country has the international dialling code plus 9 6 7?",
+"d": 3,
+"src": "wikidata:Q805 P474"
+},
+{
+"id": "geo-dialr-Q805",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Yemen?",
+"a": "967",
+"alt": [
+"00967"
+],
+"sayA": "9 6 7",
+"d": 3,
+"src": "wikidata:Q805 P474"
+},
+{
+"id": "geo-dial-Q810",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +962?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Hashemite Kingdom of Jordan"
+],
+"say": "Which country has the international dialling code plus 9 6 2?",
+"d": 3,
+"src": "wikidata:Q810 P474"
+},
+{
+"id": "geo-dialr-Q810",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Jordan?",
+"a": "962",
+"alt": [
+"00962"
+],
+"sayA": "9 6 2",
+"d": 3,
+"src": "wikidata:Q810 P474"
+},
+{
+"id": "geo-dial-Q811",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +505?",
+"a": "Nicaragua",
+"alt": [
+"Republic of Nicaragua"
+],
+"say": "Which country has the international dialling code plus 5 0 5?",
+"d": 3,
+"src": "wikidata:Q811 P474"
+},
+{
+"id": "geo-dialr-Q811",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Nicaragua?",
+"a": "505",
+"alt": [
+"00505"
+],
+"sayA": "5 0 5",
+"d": 3,
+"src": "wikidata:Q811 P474"
+},
+{
+"id": "geo-dial-Q813",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +996?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"say": "Which country has the international dialling code plus 9 9 6?",
+"d": 3,
+"src": "wikidata:Q813 P474"
+},
+{
+"id": "geo-dialr-Q813",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Kyrgyzstan?",
+"a": "996",
+"alt": [
+"00996"
+],
+"sayA": "9 9 6",
+"d": 3,
+"src": "wikidata:Q813 P474"
+},
+{
+"id": "geo-dial-Q817",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +965?",
+"a": "Kuwait",
+"alt": [
+"State of Kuwait"
+],
+"say": "Which country has the international dialling code plus 9 6 5?",
+"d": 3,
+"src": "wikidata:Q817 P474"
+},
+{
+"id": "geo-dialr-Q817",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Kuwait?",
+"a": "965",
+"alt": [
+"00965"
+],
+"sayA": "9 6 5",
+"d": 3,
+"src": "wikidata:Q817 P474"
+},
+{
+"id": "geo-dial-Q819",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +856?",
+"a": "Laos",
+"alt": [
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"say": "Which country has the international dialling code plus 8 5 6?",
+"d": 3,
+"src": "wikidata:Q819 P474"
+},
+{
+"id": "geo-dialr-Q819",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Laos?",
+"a": "856",
+"alt": [
+"00856"
+],
+"sayA": "8 5 6",
+"d": 3,
+"src": "wikidata:Q819 P474"
+},
+{
+"id": "geo-dial-Q822",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +961?",
+"a": "Lebanon",
+"alt": [
+"Lebanese Republic",
+"State of Lebanon",
+"Lubnan",
+"Republic of Lebanon"
+],
+"say": "Which country has the international dialling code plus 9 6 1?",
+"d": 3,
+"src": "wikidata:Q822 P474"
+},
+{
+"id": "geo-dialr-Q822",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Lebanon?",
+"a": "961",
+"alt": [
+"00961"
+],
+"sayA": "9 6 1",
+"d": 3,
+"src": "wikidata:Q822 P474"
+},
+{
+"id": "geo-dial-Q826",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +960?",
+"a": "Maldives",
+"alt": [
+"Republic of Maldives"
+],
+"say": "Which country has the international dialling code plus 9 6 0?",
+"d": 3,
+"src": "wikidata:Q826 P474"
+},
+{
+"id": "geo-dialr-Q826",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Maldives?",
+"a": "960",
+"alt": [
+"00960"
+],
+"sayA": "9 6 0",
+"d": 3,
+"src": "wikidata:Q826 P474"
+},
+{
+"id": "geo-dial-Q833",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +60?",
+"a": "Malaysia",
+"alt": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"say": "Which country has the international dialling code plus 6 0?",
+"d": 3,
+"src": "wikidata:Q833 P474"
+},
+{
+"id": "geo-dialr-Q833",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Malaysia?",
+"a": "60",
+"alt": [
+"0060"
+],
+"sayA": "6 0",
+"d": 3,
+"src": "wikidata:Q833 P474"
+},
+{
+"id": "geo-dial-Q836",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +95?",
+"a": "Myanmar",
+"alt": [
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"say": "Which country has the international dialling code plus 9 5?",
+"d": 3,
+"src": "wikidata:Q836 P474"
+},
+{
+"id": "geo-dialr-Q836",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Myanmar?",
+"a": "95",
+"alt": [
+"0095"
+],
+"sayA": "9 5",
+"d": 3,
+"src": "wikidata:Q836 P474"
+},
+{
+"id": "geo-dial-Q837",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +977?",
+"a": "Nepal",
+"alt": [
+"Nei-pal",
+"Nehpal",
+"Bal-po'i yul",
+"Nercerri",
+"Ni-po-louo",
+"Paï-pou",
+"Naipál",
+"Nekpal",
+"Pai-pou",
+"Palpou",
+"Ni-po-lo",
+"Bal-bo",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Necbal",
+"Ne-pel",
+"Niepal",
+"Pa-eul-pou",
+"Naipala",
+"Nipal",
+"Nepaul",
+"Palpa",
+"Balpo",
+"Balpo-yul",
+"Nepall",
+"Federal Democratic Republic of Nepal",
+"Balbo",
+"Bal-yul",
+"Népaal",
+"Naipála",
+"Nekbal"
+],
+"say": "Which country has the international dialling code plus 9 7 7?",
+"d": 3,
+"src": "wikidata:Q837 P474"
+},
+{
+"id": "geo-dialr-Q837",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Nepal?",
+"a": "977",
+"alt": [
+"00977"
+],
+"sayA": "9 7 7",
+"d": 3,
+"src": "wikidata:Q837 P474"
+},
+{
+"id": "geo-dial-Q842",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +968?",
+"a": "Oman",
+"alt": [
+"omn",
+"Uman",
+"Sultanate of Oman"
+],
+"say": "Which country has the international dialling code plus 9 6 8?",
+"d": 3,
+"src": "wikidata:Q842 P474"
+},
+{
+"id": "geo-dialr-Q842",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Oman?",
+"a": "968",
+"alt": [
+"00968"
+],
+"sayA": "9 6 8",
+"d": 3,
+"src": "wikidata:Q842 P474"
+},
+{
+"id": "geo-dial-Q843",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +92?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"say": "Which country has the international dialling code plus 9 2?",
+"d": 3,
+"src": "wikidata:Q843 P474"
+},
+{
+"id": "geo-dialr-Q843",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Pakistan?",
+"a": "92",
+"alt": [
+"0092"
+],
+"sayA": "9 2",
+"d": 3,
+"src": "wikidata:Q843 P474"
+},
+{
+"id": "geo-dial-Q846",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +974?",
+"a": "Qatar",
+"alt": [
+"State of Qatar",
+"qat"
+],
+"say": "Which country has the international dialling code plus 9 7 4?",
+"d": 3,
+"src": "wikidata:Q846 P474"
+},
+{
+"id": "geo-dialr-Q846",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Qatar?",
+"a": "974",
+"alt": [
+"00974"
+],
+"sayA": "9 7 4",
+"d": 3,
+"src": "wikidata:Q846 P474"
+},
+{
+"id": "geo-dial-Q851",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +966?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"say": "Which country has the international dialling code plus 9 6 6?",
+"d": 3,
+"src": "wikidata:Q851 P474"
+},
+{
+"id": "geo-dialr-Q851",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Saudi Arabia?",
+"a": "966",
+"alt": [
+"00966"
+],
+"sayA": "9 6 6",
+"d": 3,
+"src": "wikidata:Q851 P474"
+},
+{
+"id": "geo-dial-Q854",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +94?",
+"a": "Sri Lanka",
+"alt": [
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka",
+"Ceylan",
+"sri",
+"Serendib",
+"Lanka, Sri",
+"Taprobane",
+"lke"
+],
+"say": "Which country has the international dialling code plus 9 4?",
+"d": 3,
+"src": "wikidata:Q854 P474"
+},
+{
+"id": "geo-dialr-Q854",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Sri Lanka?",
+"a": "94",
+"alt": [
+"0094"
+],
+"sayA": "9 4",
+"d": 3,
+"src": "wikidata:Q854 P474"
+},
+{
+"id": "geo-dial-Q858",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +963?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"say": "Which country has the international dialling code plus 9 6 3?",
+"d": 3,
+"src": "wikidata:Q858 P474"
+},
+{
+"id": "geo-dialr-Q858",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Syria?",
+"a": "963",
+"alt": [
+"00963"
+],
+"sayA": "9 6 3",
+"d": 3,
+"src": "wikidata:Q858 P474"
+},
+{
+"id": "geo-dial-Q863",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +992?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"say": "Which country has the international dialling code plus 9 9 2?",
+"d": 3,
+"src": "wikidata:Q863 P474"
+},
+{
+"id": "geo-dialr-Q863",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Tajikistan?",
+"a": "992",
+"alt": [
+"00992"
+],
+"sayA": "9 9 2",
+"d": 3,
+"src": "wikidata:Q863 P474"
+},
+{
+"id": "geo-dial-Q865",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +886?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"say": "Which country has the international dialling code plus 8 8 6?",
+"d": 3,
+"src": "wikidata:Q865 P474"
+},
+{
+"id": "geo-dialr-Q865",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Taiwan?",
+"a": "886",
+"alt": [
+"00886"
+],
+"sayA": "8 8 6",
+"d": 3,
+"src": "wikidata:Q865 P474"
+},
+{
+"id": "geo-dial-Q869",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +66?",
+"a": "Thailand",
+"alt": [
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Thai",
+"Ratcha-anachak Thai",
+"Prathet Thai",
+"The Kingdom of Siam"
+],
+"say": "Which country has the international dialling code plus 6 6?",
+"d": 3,
+"src": "wikidata:Q869 P474"
+},
+{
+"id": "geo-dialr-Q869",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Thailand?",
+"a": "66",
+"alt": [
+"0066"
+],
+"sayA": "6 6",
+"d": 3,
+"src": "wikidata:Q869 P474"
+},
+{
+"id": "geo-dial-Q874",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +993?",
+"a": "Turkmenistan",
+"alt": [
+"Turkmenia"
+],
+"say": "Which country has the international dialling code plus 9 9 3?",
+"d": 3,
+"src": "wikidata:Q874 P474"
+},
+{
+"id": "geo-dialr-Q874",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Turkmenistan?",
+"a": "993",
+"alt": [
+"00993"
+],
+"sayA": "9 9 3",
+"d": 3,
+"src": "wikidata:Q874 P474"
+},
+{
+"id": "geo-dial-Q878",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +971?",
+"a": "United Arab Emirates",
+"alt": [
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"say": "Which country has the international dialling code plus 9 7 1?",
+"d": 3,
+"src": "wikidata:Q878 P474"
+},
+{
+"id": "geo-dialr-Q878",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the United Arab Emirates?",
+"a": "971",
+"alt": [
+"00971"
+],
+"sayA": "9 7 1",
+"d": 3,
+"src": "wikidata:Q878 P474"
+},
+{
+"id": "geo-dial-Q881",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +84?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"say": "Which country has the international dialling code plus 8 4?",
+"d": 3,
+"src": "wikidata:Q881 P474"
+},
+{
+"id": "geo-dialr-Q881",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Vietnam?",
+"a": "84",
+"alt": [
+"0084"
+],
+"sayA": "8 4",
+"d": 3,
+"src": "wikidata:Q881 P474"
+},
+{
+"id": "geo-dial-Q884",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +82?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"say": "Which country has the international dialling code plus 8 2?",
+"d": 3,
+"src": "wikidata:Q884 P474"
+},
+{
+"id": "geo-dialr-Q884",
+"t": "Dialling codes",
+"q": "What is the international dialling code for South Korea?",
+"a": "82",
+"alt": [
+"0082"
+],
+"sayA": "8 2",
+"d": 3,
+"src": "wikidata:Q884 P474"
+},
+{
+"id": "geo-dial-Q889",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +93?",
+"a": "Afghanistan",
+"alt": [
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"say": "Which country has the international dialling code plus 9 3?",
+"d": 3,
+"src": "wikidata:Q889 P474"
+},
+{
+"id": "geo-dialr-Q889",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Afghanistan?",
+"a": "93",
+"alt": [
+"0093"
+],
+"sayA": "9 3",
+"d": 3,
+"src": "wikidata:Q889 P474"
+},
+{
+"id": "geo-dial-Q902",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +880?",
+"a": "Bangladesh",
+"alt": [
+"Bangla Desh",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"Country of Bengal"
+],
+"say": "Which country has the international dialling code plus 8 8 0?",
+"d": 3,
+"src": "wikidata:Q902 P474"
+},
+{
+"id": "geo-dialr-Q902",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bangladesh?",
+"a": "880",
+"alt": [
+"00880"
+],
+"sayA": "8 8 0",
+"d": 3,
+"src": "wikidata:Q902 P474"
+},
+{
+"id": "geo-dial-Q912",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +223?",
+"a": "Mali",
+"alt": [
+"Republic of Mali"
+],
+"say": "Which country has the international dialling code plus 2 2 3?",
+"d": 3,
+"src": "wikidata:Q912 P474"
+},
+{
+"id": "geo-dialr-Q912",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mali?",
+"a": "223",
+"alt": [
+"00223"
+],
+"sayA": "2 2 3",
+"d": 3,
+"src": "wikidata:Q912 P474"
+},
+{
+"id": "geo-dial-Q916",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +244?",
+"a": "Angola",
+"alt": [
+"Republic of Angola",
+"Ngola"
+],
+"say": "Which country has the international dialling code plus 2 4 4?",
+"d": 3,
+"src": "wikidata:Q916 P474"
+},
+{
+"id": "geo-dialr-Q916",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Angola?",
+"a": "244",
+"alt": [
+"00244"
+],
+"sayA": "2 4 4",
+"d": 3,
+"src": "wikidata:Q916 P474"
+},
+{
+"id": "geo-dial-Q917",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +975?",
+"a": "Bhutan",
+"alt": [
+"Kingdom of Bhutan"
+],
+"say": "Which country has the international dialling code plus 9 7 5?",
+"d": 3,
+"src": "wikidata:Q917 P474"
+},
+{
+"id": "geo-dialr-Q917",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Bhutan?",
+"a": "975",
+"alt": [
+"00975"
+],
+"sayA": "9 7 5",
+"d": 3,
+"src": "wikidata:Q917 P474"
+},
+{
+"id": "geo-dial-Q921",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +673?",
+"a": "Brunei",
+"alt": [
+"Negara Brunei Darussalam",
+"Nation of Brunei, the Abode of Peace"
+],
+"say": "Which country has the international dialling code plus 6 7 3?",
+"d": 3,
+"src": "wikidata:Q921 P474"
+},
+{
+"id": "geo-dialr-Q921",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Brunei?",
+"a": "673",
+"alt": [
+"00673"
+],
+"sayA": "6 7 3",
+"d": 3,
+"src": "wikidata:Q921 P474"
+},
+{
+"id": "geo-dial-Q924",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +255?",
+"a": "Tanzania",
+"alt": [
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza"
+],
+"say": "Which country has the international dialling code plus 2 5 5?",
+"d": 3,
+"src": "wikidata:Q924 P474"
+},
+{
+"id": "geo-dialr-Q924",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Tanzania?",
+"a": "255",
+"alt": [
+"00255"
+],
+"sayA": "2 5 5",
+"d": 3,
+"src": "wikidata:Q924 P474"
+},
+{
+"id": "geo-dial-Q928",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +63?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"say": "Which country has the international dialling code plus 6 3?",
+"d": 3,
+"src": "wikidata:Q928 P474"
+},
+{
+"id": "geo-dialr-Q928",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Philippines?",
+"a": "63",
+"alt": [
+"0063"
+],
+"sayA": "6 3",
+"d": 3,
+"src": "wikidata:Q928 P474"
+},
+{
+"id": "geo-dial-Q929",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +236?",
+"a": "Central African Republic",
+"alt": [
+"Central Africa"
+],
+"say": "Which country has the international dialling code plus 2 3 6?",
+"d": 3,
+"src": "wikidata:Q929 P474"
+},
+{
+"id": "geo-dialr-Q929",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Central African Republic?",
+"a": "236",
+"alt": [
+"00236"
+],
+"sayA": "2 3 6",
+"d": 3,
+"src": "wikidata:Q929 P474"
+},
+{
+"id": "geo-dial-Q945",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +228?",
+"a": "Togo",
+"alt": [
+"Togolese Republic"
+],
+"say": "Which country has the international dialling code plus 2 2 8?",
+"d": 3,
+"src": "wikidata:Q945 P474"
+},
+{
+"id": "geo-dialr-Q945",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Togo?",
+"a": "228",
+"alt": [
+"00228"
+],
+"sayA": "2 2 8",
+"d": 3,
+"src": "wikidata:Q945 P474"
+},
+{
+"id": "geo-dial-Q948",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +216?",
+"a": "Tunisia",
+"alt": [
+"Tunisian Republic",
+"Republic of Tunisia"
+],
+"say": "Which country has the international dialling code plus 2 1 6?",
+"d": 3,
+"src": "wikidata:Q948 P474"
+},
+{
+"id": "geo-dialr-Q948",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Tunisia?",
+"a": "216",
+"alt": [
+"00216"
+],
+"sayA": "2 1 6",
+"d": 3,
+"src": "wikidata:Q948 P474"
+},
+{
+"id": "geo-dial-Q953",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +260?",
+"a": "Zambia",
+"alt": [
+"Zed",
+"Republic of Zambia"
+],
+"say": "Which country has the international dialling code plus 2 6 0?",
+"d": 3,
+"src": "wikidata:Q953 P474"
+},
+{
+"id": "geo-dialr-Q953",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Zambia?",
+"a": "260",
+"alt": [
+"00260"
+],
+"sayA": "2 6 0",
+"d": 3,
+"src": "wikidata:Q953 P474"
+},
+{
+"id": "geo-dial-Q954",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +263?",
+"a": "Zimbabwe",
+"alt": [
+"Zimbabwe Rhodesia",
+"Rhodesia",
+"Republic of Zimbabwe",
+"Southern Rhodesia"
+],
+"say": "Which country has the international dialling code plus 2 6 3?",
+"d": 3,
+"src": "wikidata:Q954 P474"
+},
+{
+"id": "geo-dialr-Q954",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Zimbabwe?",
+"a": "263",
+"alt": [
+"00263"
+],
+"sayA": "2 6 3",
+"d": 3,
+"src": "wikidata:Q954 P474"
+},
+{
+"id": "geo-dial-Q958",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +211?",
+"a": "South Sudan",
+"alt": [
+"Southern Sudan",
+"Republic of South Sudan"
+],
+"say": "Which country has the international dialling code plus 2 1 1?",
+"d": 3,
+"src": "wikidata:Q958 P474"
+},
+{
+"id": "geo-dialr-Q958",
+"t": "Dialling codes",
+"q": "What is the international dialling code for South Sudan?",
+"a": "211",
+"alt": [
+"00211"
+],
+"sayA": "2 1 1",
+"d": 3,
+"src": "wikidata:Q958 P474"
+},
+{
+"id": "geo-dial-Q96",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +52?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"say": "Which country has the international dialling code plus 5 2?",
+"d": 3,
+"src": "wikidata:Q96 P474"
+},
+{
+"id": "geo-dialr-Q96",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Mexico?",
+"a": "52",
+"alt": [
+"0052"
+],
+"sayA": "5 2",
+"d": 3,
+"src": "wikidata:Q96 P474"
+},
+{
+"id": "geo-dial-Q962",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +229?",
+"a": "Benin",
+"alt": [
+"Republic of Benin"
+],
+"say": "Which country has the international dialling code plus 2 2 9?",
+"d": 3,
+"src": "wikidata:Q962 P474"
+},
+{
+"id": "geo-dialr-Q962",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Benin?",
+"a": "229",
+"alt": [
+"00229"
+],
+"sayA": "2 2 9",
+"d": 3,
+"src": "wikidata:Q962 P474"
+},
+{
+"id": "geo-dial-Q963",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +267?",
+"a": "Botswana",
+"alt": [
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"say": "Which country has the international dialling code plus 2 6 7?",
+"d": 3,
+"src": "wikidata:Q963 P474"
+},
+{
+"id": "geo-dialr-Q963",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Botswana?",
+"a": "267",
+"alt": [
+"00267"
+],
+"sayA": "2 6 7",
+"d": 3,
+"src": "wikidata:Q963 P474"
+},
+{
+"id": "geo-dial-Q965",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +226?",
+"a": "Burkina Faso",
+"alt": [
+"Republic of Burkina Faso"
+],
+"say": "Which country has the international dialling code plus 2 2 6?",
+"d": 3,
+"src": "wikidata:Q965 P474"
+},
+{
+"id": "geo-dialr-Q965",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Burkina Faso?",
+"a": "226",
+"alt": [
+"00226"
+],
+"sayA": "2 2 6",
+"d": 3,
+"src": "wikidata:Q965 P474"
+},
+{
+"id": "geo-dial-Q967",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +257?",
+"a": "Burundi",
+"alt": [
+"Gouvernement du Burundi",
+"Republika y'Uburundi",
+"Republic of Burundi"
+],
+"say": "Which country has the international dialling code plus 2 5 7?",
+"d": 3,
+"src": "wikidata:Q967 P474"
+},
+{
+"id": "geo-dialr-Q967",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Burundi?",
+"a": "257",
+"alt": [
+"00257"
+],
+"sayA": "2 5 7",
+"d": 3,
+"src": "wikidata:Q967 P474"
+},
+{
+"id": "geo-dial-Q970",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +269?",
+"a": "Comoros",
+"alt": [
+"Massiwa ya komori",
+"Juzur al-Qamar",
+"Union of the Comoros",
+"Udzima wa Komori",
+"Union des Comores",
+"ouvoimoja wakomori",
+"the Comoros",
+"Juzur al-Qumur"
+],
+"say": "Which country has the international dialling code plus 2 6 9?",
+"d": 3,
+"src": "wikidata:Q970 P474"
+},
+{
+"id": "geo-dialr-Q970",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Comoros?",
+"a": "269",
+"alt": [
+"00269"
+],
+"sayA": "2 6 9",
+"d": 3,
+"src": "wikidata:Q970 P474"
+},
+{
+"id": "geo-dial-Q971",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +242?",
+"a": "Republic of the Congo",
+"alt": [
+"Republic of Congo",
+"Congo Republic",
+"Rep. Congo",
+"Congo (Brazzaville)",
+"Republique du Congo",
+"République du Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"say": "Which country has the international dialling code plus 2 4 2?",
+"d": 3,
+"src": "wikidata:Q971 P474"
+},
+{
+"id": "geo-dialr-Q971",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Republic of the Congo?",
+"a": "242",
+"alt": [
+"00242"
+],
+"sayA": "2 4 2",
+"d": 3,
+"src": "wikidata:Q971 P474"
+},
+{
+"id": "geo-dial-Q974",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +243?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"say": "Which country has the international dialling code plus 2 4 3?",
+"d": 3,
+"src": "wikidata:Q974 P474"
+},
+{
+"id": "geo-dialr-Q974",
+"t": "Dialling codes",
+"q": "What is the international dialling code for the Democratic Republic of the Congo?",
+"a": "243",
+"alt": [
+"00243"
+],
+"sayA": "2 4 3",
+"d": 3,
+"src": "wikidata:Q974 P474"
+},
+{
+"id": "geo-dial-Q977",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +253?",
+"a": "Djibouti",
+"alt": [
+"Republic of Djibouti",
+"Gabuuti",
+"Jabuuti",
+"Jībūtī"
+],
+"say": "Which country has the international dialling code plus 2 5 3?",
+"d": 3,
+"src": "wikidata:Q977 P474"
+},
+{
+"id": "geo-dialr-Q977",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Djibouti?",
+"a": "253",
+"alt": [
+"00253"
+],
+"sayA": "2 5 3",
+"d": 3,
+"src": "wikidata:Q977 P474"
+},
+{
+"id": "geo-dial-Q983",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +240?",
+"a": "Equatorial Guinea",
+"alt": [
+"Republic of Equatorial Guinea"
+],
+"say": "Which country has the international dialling code plus 2 4 0?",
+"d": 3,
+"src": "wikidata:Q983 P474"
+},
+{
+"id": "geo-dialr-Q983",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Equatorial Guinea?",
+"a": "240",
+"alt": [
+"00240"
+],
+"sayA": "2 4 0",
+"d": 3,
+"src": "wikidata:Q983 P474"
+},
+{
+"id": "geo-dial-Q986",
+"t": "Dialling codes",
+"q": "Which country has the international dialling code +291?",
+"a": "Eritrea",
+"alt": [
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"say": "Which country has the international dialling code plus 2 9 1?",
+"d": 3,
+"src": "wikidata:Q986 P474"
+},
+{
+"id": "geo-dialr-Q986",
+"t": "Dialling codes",
+"q": "What is the international dialling code for Eritrea?",
+"a": "291",
+"alt": [
+"00291"
+],
+"sayA": "2 9 1",
+"d": 3,
+"src": "wikidata:Q986 P474"
+}
+]

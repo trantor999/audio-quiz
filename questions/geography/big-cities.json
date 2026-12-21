@@ -1,0 +1,3807 @@
+[
+{
+"id": "geo-city-Q60",
+"t": "Cities",
+"q": "In which country is the city of New York City?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q60 P17"
+},
+{
+"id": "geo-city-Q8646",
+"t": "Cities",
+"q": "In which country is the city of Hong Kong?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 1,
+"src": "wikidata:Q8646 P17"
+},
+{
+"id": "geo-city-Q406",
+"t": "Cities",
+"q": "In which country is the city of Istanbul?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 1,
+"src": "wikidata:Q406 P17"
+},
+{
+"id": "geo-city-Q1297",
+"t": "Cities",
+"q": "In which country is the city of Chicago?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q1297 P17"
+},
+{
+"id": "geo-city-Q3130",
+"t": "Cities",
+"q": "In which country is the city of Sydney?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 1,
+"src": "wikidata:Q3130 P17"
+},
+{
+"id": "geo-city-Q34600",
+"t": "Cities",
+"q": "In which country is the city of Kyoto?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q34600 P17"
+},
+{
+"id": "geo-city-Q4361",
+"t": "Cities",
+"q": "In which country is the city of Curitiba?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 1,
+"src": "wikidata:Q4361 P17"
+},
+{
+"id": "geo-city-Q1854",
+"t": "Cities",
+"q": "In which country is the city of Ho Chi Minh City?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 1,
+"src": "wikidata:Q1854 P17"
+},
+{
+"id": "geo-city-Q174",
+"t": "Cities",
+"q": "In which country is the city of São Paulo?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 1,
+"src": "wikidata:Q174 P17"
+},
+{
+"id": "geo-city-Q8686",
+"t": "Cities",
+"q": "In which country is the city of Shanghai?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 1,
+"src": "wikidata:Q8686 P17"
+},
+{
+"id": "geo-city-Q1492",
+"t": "Cities",
+"q": "In which country is the city of Barcelona?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 1,
+"src": "wikidata:Q1492 P17"
+},
+{
+"id": "geo-city-Q1726",
+"t": "Cities",
+"q": "In which country is the city of Munich?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 1,
+"src": "wikidata:Q1726 P17"
+},
+{
+"id": "geo-city-Q1156",
+"t": "Cities",
+"q": "In which country is the city of Mumbai?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q1156 P17"
+},
+{
+"id": "geo-city-Q1055",
+"t": "Cities",
+"q": "In which country is the city of Hamburg?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 1,
+"src": "wikidata:Q1055 P17"
+},
+{
+"id": "geo-city-Q490",
+"t": "Cities",
+"q": "In which country is the city of Milan?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 1,
+"src": "wikidata:Q490 P17"
+},
+{
+"id": "geo-city-Q3646",
+"t": "Cities",
+"q": "In which country is the city of Krasnodar?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 1,
+"src": "wikidata:Q3646 P17"
+},
+{
+"id": "geo-city-Q172",
+"t": "Cities",
+"q": "In which country is the city of Toronto?",
+"a": "Canada",
+"d": 1,
+"src": "wikidata:Q172 P17"
+},
+{
+"id": "geo-city-Q612",
+"t": "Cities",
+"q": "In which country is the city of Dubai?",
+"a": "United Arab Emirates",
+"alt": [
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"d": 1,
+"src": "wikidata:Q612 P17"
+},
+{
+"id": "geo-city-Q3141",
+"t": "Cities",
+"q": "In which country is the city of Melbourne?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 1,
+"src": "wikidata:Q3141 P17"
+},
+{
+"id": "geo-city-Q1348",
+"t": "Cities",
+"q": "In which country is the city of Kolkata?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q1348 P17"
+},
+{
+"id": "geo-city-Q1353",
+"t": "Cities",
+"q": "In which country is the city of Delhi?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q1353 P17"
+},
+{
+"id": "geo-city-Q8660",
+"t": "Cities",
+"q": "In which country is the city of Karachi?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 1,
+"src": "wikidata:Q8660 P17"
+},
+{
+"id": "geo-city-Q35765",
+"t": "Cities",
+"q": "In which country is the city of Osaka?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q35765 P17"
+},
+{
+"id": "geo-city-Q340",
+"t": "Cities",
+"q": "In which country is the city of Montreal?",
+"a": "Canada",
+"d": 1,
+"src": "wikidata:Q340 P17"
+},
+{
+"id": "geo-city-Q16555",
+"t": "Cities",
+"q": "In which country is the city of Houston?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q16555 P17"
+},
+{
+"id": "geo-city-Q8673",
+"t": "Cities",
+"q": "In which country is the city of Lagos?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 1,
+"src": "wikidata:Q8673 P17"
+},
+{
+"id": "geo-city-Q365",
+"t": "Cities",
+"q": "In which country is the city of Cologne?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 1,
+"src": "wikidata:Q365 P17"
+},
+{
+"id": "geo-city-Q34647",
+"t": "Cities",
+"q": "In which country is the city of Johannesburg?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 1,
+"src": "wikidata:Q34647 P17"
+},
+{
+"id": "geo-city-Q9022",
+"t": "Cities",
+"q": "In which country is the city of Guadalajara?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 1,
+"src": "wikidata:Q9022 P17"
+},
+{
+"id": "geo-city-Q16556",
+"t": "Cities",
+"q": "In which country is the city of Phoenix?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q16556 P17"
+},
+{
+"id": "geo-city-Q11746",
+"t": "Cities",
+"q": "In which country is the city of Wuhan?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 1,
+"src": "wikidata:Q11746 P17"
+},
+{
+"id": "geo-city-Q87",
+"t": "Cities",
+"q": "In which country is the city of Alexandria?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"d": 1,
+"src": "wikidata:Q87 P17"
+},
+{
+"id": "geo-city-Q3183",
+"t": "Cities",
+"q": "In which country is the city of Perth?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 1,
+"src": "wikidata:Q3183 P17"
+},
+{
+"id": "geo-city-Q1874",
+"t": "Cities",
+"q": "In which country is the city of Odesa?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 1,
+"src": "wikidata:Q1874 P17"
+},
+{
+"id": "geo-city-Q16557",
+"t": "Cities",
+"q": "In which country is the city of Dallas?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q16557 P17"
+},
+{
+"id": "geo-city-Q16572",
+"t": "Cities",
+"q": "In which country is the city of Guangzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 1,
+"src": "wikidata:Q16572 P17"
+},
+{
+"id": "geo-city-Q42308",
+"t": "Cities",
+"q": "In which country is the city of Kharkiv?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 1,
+"src": "wikidata:Q42308 P17"
+},
+{
+"id": "geo-city-Q38283",
+"t": "Cities",
+"q": "In which country is the city of Yokohama?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q38283 P17"
+},
+{
+"id": "geo-city-Q34932",
+"t": "Cities",
+"q": "In which country is the city of Brisbane?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 1,
+"src": "wikidata:Q34932 P17"
+},
+{
+"id": "geo-city-Q1355",
+"t": "Cities",
+"q": "In which country is the city of Bengaluru?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q1355 P17"
+},
+{
+"id": "geo-city-Q35997",
+"t": "Cities",
+"q": "In which country is the city of İzmir?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 1,
+"src": "wikidata:Q35997 P17"
+},
+{
+"id": "geo-city-Q900",
+"t": "Cities",
+"q": "In which country is the city of Kazan?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 1,
+"src": "wikidata:Q900 P17"
+},
+{
+"id": "geo-city-Q35484",
+"t": "Cities",
+"q": "In which country is the city of Medina?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 1,
+"src": "wikidata:Q35484 P17"
+},
+{
+"id": "geo-city-Q374365",
+"t": "Cities",
+"q": "In which country is the city of Jeddah?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 1,
+"src": "wikidata:Q374365 P17"
+},
+{
+"id": "geo-city-Q2256",
+"t": "Cities",
+"q": "In which country is the city of Birmingham?",
+"a": "United Kingdom",
+"alt": [
+"the United Kingdom",
+"G B",
+"the UK",
+"Great Britain",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 1,
+"src": "wikidata:Q2256 P17"
+},
+{
+"id": "geo-city-Q16552",
+"t": "Cities",
+"q": "In which country is the city of San Diego?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q16552 P17"
+},
+{
+"id": "geo-city-Q1352",
+"t": "Cities",
+"q": "In which country is the city of Chennai?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q1352 P17"
+},
+{
+"id": "geo-city-Q37100",
+"t": "Cities",
+"q": "In which country is the city of Auckland?",
+"a": "New Zealand",
+"alt": [
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
+],
+"d": 1,
+"src": "wikidata:Q37100 P17"
+},
+{
+"id": "geo-city-Q37951",
+"t": "Cities",
+"q": "In which country is the city of Sapporo?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q37951 P17"
+},
+{
+"id": "geo-city-Q11751",
+"t": "Cities",
+"q": "In which country is the city of Nagoya?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q11751 P17"
+},
+{
+"id": "geo-city-Q5112",
+"t": "Cities",
+"q": "In which country is the city of Adelaide?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 1,
+"src": "wikidata:Q5112 P17"
+},
+{
+"id": "geo-city-Q914",
+"t": "Cities",
+"q": "In which country is the city of Volgograd?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q914 P17"
+},
+{
+"id": "geo-city-Q883",
+"t": "Cities",
+"q": "In which country is the city of Novosibirsk?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q883 P17"
+},
+{
+"id": "geo-city-Q34664",
+"t": "Cities",
+"q": "In which country is the city of Hiroshima?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q34664 P17"
+},
+{
+"id": "geo-city-Q1515",
+"t": "Cities",
+"q": "In which country is the city of Abidjan?",
+"a": "Ivory Coast",
+"alt": [
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire"
+],
+"d": 2,
+"src": "wikidata:Q1515 P17"
+},
+{
+"id": "geo-city-Q11736",
+"t": "Cities",
+"q": "In which country is the city of Tianjin?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q11736 P17"
+},
+{
+"id": "geo-city-Q11725",
+"t": "Cities",
+"q": "In which country is the city of Chongqing?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q11725 P17"
+},
+{
+"id": "geo-city-Q35493",
+"t": "Cities",
+"q": "In which country is the city of Almaty?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"d": 2,
+"src": "wikidata:Q35493 P17"
+},
+{
+"id": "geo-city-Q7903",
+"t": "Cities",
+"q": "In which country is the city of Casablanca?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"d": 2,
+"src": "wikidata:Q7903 P17"
+},
+{
+"id": "geo-city-Q37995",
+"t": "Cities",
+"q": "In which country is the city of Yangon?",
+"a": "Myanmar",
+"alt": [
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 2,
+"src": "wikidata:Q37995 P17"
+},
+{
+"id": "geo-city-Q975",
+"t": "Cities",
+"q": "In which country is the city of San Antonio?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 2,
+"src": "wikidata:Q975 P17"
+},
+{
+"id": "geo-city-Q41183",
+"t": "Cities",
+"q": "In which country is the city of Aleppo?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 2,
+"src": "wikidata:Q41183 P17"
+},
+{
+"id": "geo-city-Q48278",
+"t": "Cities",
+"q": "In which country is the city of Medellín?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 2,
+"src": "wikidata:Q48278 P17"
+},
+{
+"id": "geo-city-Q887",
+"t": "Cities",
+"q": "In which country is the city of Yekaterinburg?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q887 P17"
+},
+{
+"id": "geo-city-Q1361",
+"t": "Cities",
+"q": "In which country is the city of Hyderabad?",
+"a": "India or Pakistan",
+"alt": [
+"India",
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata",
+"Pakistan",
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q1361 P17"
+},
+{
+"id": "geo-city-Q36312",
+"t": "Cities",
+"q": "In which country is the city of Calgary?",
+"a": "Canada",
+"d": 2,
+"src": "wikidata:Q36312 P17"
+},
+{
+"id": "geo-city-Q891",
+"t": "Cities",
+"q": "In which country is the city of Nizhny Novgorod?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q891 P17"
+},
+{
+"id": "geo-city-Q66485",
+"t": "Cities",
+"q": "In which country is the city of Jaipur?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q66485 P17"
+},
+{
+"id": "geo-city-Q1070",
+"t": "Cities",
+"q": "In which country is the city of Ahmedabad?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q1070 P17"
+},
+{
+"id": "geo-city-Q16520",
+"t": "Cities",
+"q": "In which country is the city of Busan?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q16520 P17"
+},
+{
+"id": "geo-city-Q5826",
+"t": "Cities",
+"q": "In which country is the city of Xi'an?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q5826 P17"
+},
+{
+"id": "geo-city-Q16666",
+"t": "Cities",
+"q": "In which country is the city of Nanjing?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q16666 P17"
+},
+{
+"id": "geo-city-Q42053",
+"t": "Cities",
+"q": "In which country is the city of Isfahan?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 2,
+"src": "wikidata:Q42053 P17"
+},
+{
+"id": "geo-city-Q908",
+"t": "Cities",
+"q": "In which country is the city of Rostov-on-Don?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q908 P17"
+},
+{
+"id": "geo-city-Q25282",
+"t": "Cities",
+"q": "In which country is the city of Da Nang?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q25282 P17"
+},
+{
+"id": "geo-city-Q101625",
+"t": "Cities",
+"q": "In which country is the city of Marrakech?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"d": 2,
+"src": "wikidata:Q101625 P17"
+},
+{
+"id": "geo-city-Q1960",
+"t": "Cities",
+"q": "In which country is the city of Dar es Salaam?",
+"a": "Tanzania",
+"alt": [
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza"
+],
+"d": 2,
+"src": "wikidata:Q1960 P17"
+},
+{
+"id": "geo-city-Q42941",
+"t": "Cities",
+"q": "In which country is the city of Agra?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q42941 P17"
+},
+{
+"id": "geo-city-Q15174",
+"t": "Cities",
+"q": "In which country is the city of Shenzhen?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q15174 P17"
+},
+{
+"id": "geo-city-Q30340",
+"t": "Cities",
+"q": "In which country is the city of Zhengzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q30340 P17"
+},
+{
+"id": "geo-city-Q40738",
+"t": "Cities",
+"q": "In which country is the city of Bursa?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q40738 P17"
+},
+{
+"id": "geo-city-Q898",
+"t": "Cities",
+"q": "In which country is the city of Omsk?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q898 P17"
+},
+{
+"id": "geo-city-Q36947",
+"t": "Cities",
+"q": "In which country is the city of Salvador?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q36947 P17"
+},
+{
+"id": "geo-city-Q42800",
+"t": "Cities",
+"q": "In which country is the city of Belo Horizonte?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q42800 P17"
+},
+{
+"id": "geo-city-Q894",
+"t": "Cities",
+"q": "In which country is the city of Samara?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q894 P17"
+},
+{
+"id": "geo-city-Q2096",
+"t": "Cities",
+"q": "In which country is the city of Edmonton?",
+"a": "Canada",
+"d": 2,
+"src": "wikidata:Q2096 P17"
+},
+{
+"id": "geo-city-Q6487",
+"t": "Cities",
+"q": "In which country is the city of Antalya?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q6487 P17"
+},
+{
+"id": "geo-city-Q915",
+"t": "Cities",
+"q": "In which country is the city of Perm?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q915 P17"
+},
+{
+"id": "geo-city-Q30002",
+"t": "Cities",
+"q": "In which country is the city of Chengdu?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q30002 P17"
+},
+{
+"id": "geo-city-Q48320",
+"t": "Cities",
+"q": "In which country is the city of Kobe?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q48320 P17"
+},
+{
+"id": "geo-city-Q79980",
+"t": "Cities",
+"q": "In which country is the city of Varanasi?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q79980 P17"
+},
+{
+"id": "geo-city-Q42956",
+"t": "Cities",
+"q": "In which country is the city of Harbin?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q42956 P17"
+},
+{
+"id": "geo-city-Q4970",
+"t": "Cities",
+"q": "In which country is the city of Hangzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q4970 P17"
+},
+{
+"id": "geo-city-Q1538",
+"t": "Cities",
+"q": "In which country is the city of Pune?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q1538 P17"
+},
+{
+"id": "geo-city-Q48344",
+"t": "Cities",
+"q": "In which country is the city of Recife?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q48344 P17"
+},
+{
+"id": "geo-city-Q38545",
+"t": "Cities",
+"q": "In which country is the city of Adana?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q38545 P17"
+},
+{
+"id": "geo-city-Q40236",
+"t": "Cities",
+"q": "In which country is the city of Manaus?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q40236 P17"
+},
+{
+"id": "geo-city-Q26600",
+"t": "Cities",
+"q": "In which country is the city of Fukuoka?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q26600 P17"
+},
+{
+"id": "geo-city-Q40269",
+"t": "Cities",
+"q": "In which country is the city of Porto Alegre?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q40269 P17"
+},
+{
+"id": "geo-city-Q47916",
+"t": "Cities",
+"q": "In which country is the city of Lucknow?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q47916 P17"
+},
+{
+"id": "geo-city-Q126148",
+"t": "Cities",
+"q": "In which country is the city of Tangier?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"d": 2,
+"src": "wikidata:Q126148 P17"
+},
+{
+"id": "geo-city-Q80985",
+"t": "Cities",
+"q": "In which country is the city of Fez?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"d": 2,
+"src": "wikidata:Q80985 P17"
+},
+{
+"id": "geo-city-Q11462",
+"t": "Cities",
+"q": "In which country is the city of Surabaya?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q11462 P17"
+},
+{
+"id": "geo-city-Q919",
+"t": "Cities",
+"q": "In which country is the city of Krasnoyarsk?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q919 P17"
+},
+{
+"id": "geo-city-Q16959",
+"t": "Cities",
+"q": "In which country is the city of Ürümqi?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q16959 P17"
+},
+{
+"id": "geo-city-Q81033",
+"t": "Cities",
+"q": "In which country is the city of Monterrey?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q81033 P17"
+},
+{
+"id": "geo-city-Q80989",
+"t": "Cities",
+"q": "In which country is the city of Bhopal?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q80989 P17"
+},
+{
+"id": "geo-city-Q43433",
+"t": "Cities",
+"q": "In which country is the city of Chandigarh?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q43433 P17"
+},
+{
+"id": "geo-city-Q20934",
+"t": "Cities",
+"q": "In which country is the city of Incheon?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q20934 P17"
+},
+{
+"id": "geo-city-Q93338",
+"t": "Cities",
+"q": "In which country is the city of Gaziantep?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q93338 P17"
+},
+{
+"id": "geo-city-Q46747",
+"t": "Cities",
+"q": "In which country is the city of Sendai?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q46747 P17"
+},
+{
+"id": "geo-city-Q83317",
+"t": "Cities",
+"q": "In which country is the city of Mosul?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"d": 2,
+"src": "wikidata:Q83317 P17"
+},
+{
+"id": "geo-city-Q80484",
+"t": "Cities",
+"q": "In which country is the city of Patna?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q80484 P17"
+},
+{
+"id": "geo-city-Q3426",
+"t": "Cities",
+"q": "In which country is the city of Voronezh?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 2,
+"src": "wikidata:Q3426 P17"
+},
+{
+"id": "geo-city-Q225641",
+"t": "Cities",
+"q": "In which country is the city of Mombasa?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"d": 2,
+"src": "wikidata:Q225641 P17"
+},
+{
+"id": "geo-city-Q11720",
+"t": "Cities",
+"q": "In which country is the city of Shenyang?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q11720 P17"
+},
+{
+"id": "geo-city-Q43509",
+"t": "Cities",
+"q": "In which country is the city of Guayaquil?",
+"a": "Ecuador",
+"alt": [
+"Republic of Equator",
+"The Ecuadorian State",
+"Republic of the Equator",
+"Republic of Ecuador"
+],
+"d": 2,
+"src": "wikidata:Q43509 P17"
+},
+{
+"id": "geo-city-Q124739",
+"t": "Cities",
+"q": "In which country is the city of Tijuana?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q124739 P17"
+},
+{
+"id": "geo-city-Q48338",
+"t": "Cities",
+"q": "In which country is the city of Kayseri?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q48338 P17"
+},
+{
+"id": "geo-city-Q51103",
+"t": "Cities",
+"q": "In which country is the city of Cali?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 2,
+"src": "wikidata:Q51103 P17"
+},
+{
+"id": "geo-city-Q48403",
+"t": "Cities",
+"q": "In which country is the city of Amritsar?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q48403 P17"
+},
+{
+"id": "geo-city-Q162442",
+"t": "Cities",
+"q": "In which country is the city of Prayagraj?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q162442 P17"
+},
+{
+"id": "geo-city-Q81788",
+"t": "Cities",
+"q": "In which country is the city of Giza?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"d": 2,
+"src": "wikidata:Q81788 P17"
+},
+{
+"id": "geo-city-Q79857",
+"t": "Cities",
+"q": "In which country is the city of Konya?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q79857 P17"
+},
+{
+"id": "geo-city-Q52535",
+"t": "Cities",
+"q": "In which country is the city of Rosario?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"d": 2,
+"src": "wikidata:Q52535 P17"
+},
+{
+"id": "geo-city-Q10389",
+"t": "Cities",
+"q": "In which country is the city of Bandung?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q10389 P17"
+},
+{
+"id": "geo-city-Q5972",
+"t": "Cities",
+"q": "In which country is the city of Medan?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q5972 P17"
+},
+{
+"id": "geo-city-Q66568",
+"t": "Cities",
+"q": "In which country is the city of Kanpur?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q66568 P17"
+},
+{
+"id": "geo-city-Q182852",
+"t": "Cities",
+"q": "In which country is the city of Kunming?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q182852 P17"
+},
+{
+"id": "geo-city-Q1113311",
+"t": "Cities",
+"q": "In which country is the city of Peshawar?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q1113311 P17"
+},
+{
+"id": "geo-city-Q12829733",
+"t": "Cities",
+"q": "In which country is the city of Belém?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q12829733 P17"
+},
+{
+"id": "geo-city-Q4629",
+"t": "Cities",
+"q": "In which country is the city of Surat?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q4629 P17"
+},
+{
+"id": "geo-city-Q170322",
+"t": "Cities",
+"q": "In which country is the city of Qingdao?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q170322 P17"
+},
+{
+"id": "geo-city-Q44210",
+"t": "Cities",
+"q": "In which country is the city of Córdoba?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"d": 2,
+"src": "wikidata:Q44210 P17"
+},
+{
+"id": "geo-city-Q164234",
+"t": "Cities",
+"q": "In which country is the city of Kawasaki?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q164234 P17"
+},
+{
+"id": "geo-city-Q20927",
+"t": "Cities",
+"q": "In which country is the city of Daegu?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q20927 P17"
+},
+{
+"id": "geo-city-Q159273",
+"t": "Cities",
+"q": "In which country is the city of Arequipa?",
+"a": "Peru",
+"alt": [
+"Republic of Peru",
+"per",
+"Republica del Peru"
+],
+"d": 2,
+"src": "wikidata:Q159273 P17"
+},
+{
+"id": "geo-city-Q92161",
+"t": "Cities",
+"q": "In which country is the city of Changchun?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q92161 P17"
+},
+{
+"id": "geo-city-Q174091",
+"t": "Cities",
+"q": "In which country is the city of Changsha?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q174091 P17"
+},
+{
+"id": "geo-city-Q170247",
+"t": "Cities",
+"q": "In which country is the city of Jinan?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q170247 P17"
+},
+{
+"id": "geo-city-Q48195",
+"t": "Cities",
+"q": "In which country is the city of Basra?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"d": 2,
+"src": "wikidata:Q48195 P17"
+},
+{
+"id": "geo-city-Q68481",
+"t": "Cities",
+"q": "In which country is the city of Fuzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q68481 P17"
+},
+{
+"id": "geo-city-Q1513",
+"t": "Cities",
+"q": "In which country is the city of Nagpur?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q1513 P17"
+},
+{
+"id": "geo-city-Q74881",
+"t": "Cities",
+"q": "In which country is the city of Dalian?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q74881 P17"
+},
+{
+"id": "geo-city-Q62823",
+"t": "Cities",
+"q": "In which country is the city of Barranquilla?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 2,
+"src": "wikidata:Q62823 P17"
+},
+{
+"id": "geo-city-Q134635",
+"t": "Cities",
+"q": "In which country is the city of Saitama?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 2,
+"src": "wikidata:Q134635 P17"
+},
+{
+"id": "geo-city-Q132830",
+"t": "Cities",
+"q": "In which country is the city of Douala?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"d": 2,
+"src": "wikidata:Q132830 P17"
+},
+{
+"id": "geo-city-Q185518",
+"t": "Cities",
+"q": "In which country is the city of Mandalay?",
+"a": "Myanmar",
+"alt": [
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 2,
+"src": "wikidata:Q185518 P17"
+},
+{
+"id": "geo-city-Q83387",
+"t": "Cities",
+"q": "In which country is the city of Diyarbakır?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q83387 P17"
+},
+{
+"id": "geo-city-Q66616",
+"t": "Cities",
+"q": "In which country is the city of Indore?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q66616 P17"
+},
+{
+"id": "geo-city-Q36399",
+"t": "Cities",
+"q": "In which country is the city of Huế?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q36399 P17"
+},
+{
+"id": "geo-city-Q173985",
+"t": "Cities",
+"q": "In which country is the city of Faisalabad?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q173985 P17"
+},
+{
+"id": "geo-city-Q42622",
+"t": "Cities",
+"q": "In which country is the city of Suzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q42622 P17"
+},
+{
+"id": "geo-city-Q8131",
+"t": "Cities",
+"q": "In which country is the city of Palembang?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q8131 P17"
+},
+{
+"id": "geo-city-Q133118",
+"t": "Cities",
+"q": "In which country is the city of Şanlıurfa?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q133118 P17"
+},
+{
+"id": "geo-city-Q200016",
+"t": "Cities",
+"q": "In which country is the city of Visakhapatnam?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q200016 P17"
+},
+{
+"id": "geo-city-Q1475",
+"t": "Cities",
+"q": "In which country is the city of Quezon City?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 2,
+"src": "wikidata:Q1475 P17"
+},
+{
+"id": "geo-city-Q147402",
+"t": "Cities",
+"q": "In which country is the city of Zapopan?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q147402 P17"
+},
+{
+"id": "geo-city-Q183584",
+"t": "Cities",
+"q": "In which country is the city of Lanzhou?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q183584 P17"
+},
+{
+"id": "geo-city-Q14634",
+"t": "Cities",
+"q": "In which country is the city of Makassar?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q14634 P17"
+},
+{
+"id": "geo-city-Q171943",
+"t": "Cities",
+"q": "In which country is the city of Nanchang?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 2,
+"src": "wikidata:Q171943 P17"
+},
+{
+"id": "geo-city-Q485496",
+"t": "Cities",
+"q": "In which country is the city of Shymkent?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"d": 2,
+"src": "wikidata:Q485496 P17"
+},
+{
+"id": "geo-city-Q170115",
+"t": "Cities",
+"q": "In which country is the city of Srinagar?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 2,
+"src": "wikidata:Q170115 P17"
+},
+{
+"id": "geo-city-Q83189",
+"t": "Cities",
+"q": "In which country is the city of Goiânia?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q83189 P17"
+},
+{
+"id": "geo-city-Q20921",
+"t": "Cities",
+"q": "In which country is the city of Daejeon?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q20921 P17"
+},
+{
+"id": "geo-city-Q134291",
+"t": "Cities",
+"q": "In which country is the city of Mersin?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q134291 P17"
+},
+{
+"id": "geo-city-Q170366",
+"t": "Cities",
+"q": "In which country is the city of Ahvaz?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 2,
+"src": "wikidata:Q170366 P17"
+},
+{
+"id": "geo-city-Q182059",
+"t": "Cities",
+"q": "In which country is the city of Kumasi?",
+"a": "Ghana",
+"d": 2,
+"src": "wikidata:Q182059 P17"
+},
+{
+"id": "geo-city-Q83061",
+"t": "Cities",
+"q": "In which country is the city of Van?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q83061 P17"
+},
+{
+"id": "geo-city-Q171632",
+"t": "Cities",
+"q": "In which country is the city of Maracaibo?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q171632 P17"
+},
+{
+"id": "geo-city-Q52028",
+"t": "Cities",
+"q": "In which country is the city of Chiang Mai?",
+"a": "Thailand",
+"alt": [
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Thai",
+"Ratcha-anachak Thai",
+"Prathet Thai",
+"The Kingdom of Siam"
+],
+"d": 2,
+"src": "wikidata:Q52028 P17"
+},
+{
+"id": "geo-city-Q41278",
+"t": "Cities",
+"q": "In which country is the city of Ulsan?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q41278 P17"
+},
+{
+"id": "geo-city-Q170967",
+"t": "Cities",
+"q": "In which country is the city of Denizli?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q170967 P17"
+},
+{
+"id": "geo-city-Q72818",
+"t": "Cities",
+"q": "In which country is the city of Haiphong?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q72818 P17"
+},
+{
+"id": "geo-city-Q160450",
+"t": "Cities",
+"q": "In which country is the city of Samsun?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q160450 P17"
+},
+{
+"id": "geo-city-Q170688",
+"t": "Cities",
+"q": "In which country is the city of Santa Cruz de la Sierra?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 2,
+"src": "wikidata:Q170688 P17"
+},
+{
+"id": "geo-city-Q11025",
+"t": "Cities",
+"q": "In which country is the city of Semarang?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q11025 P17"
+},
+{
+"id": "geo-city-Q26590",
+"t": "Cities",
+"q": "In which country is the city of Ciudad Juárez?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q26590 P17"
+},
+{
+"id": "geo-city-Q28441",
+"t": "Cities",
+"q": "In which country is the city of São Luís?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q28441 P17"
+},
+{
+"id": "geo-city-Q182984",
+"t": "Cities",
+"q": "In which country is the city of Kano?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 2,
+"src": "wikidata:Q182984 P17"
+},
+{
+"id": "geo-city-Q289693",
+"t": "Cities",
+"q": "In which country is the city of Sharjah?",
+"a": "United Arab Emirates",
+"alt": [
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"d": 2,
+"src": "wikidata:Q289693 P17"
+},
+{
+"id": "geo-city-Q20714",
+"t": "Cities",
+"q": "In which country is the city of Suwon?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 2,
+"src": "wikidata:Q20714 P17"
+},
+{
+"id": "geo-city-Q1473",
+"t": "Cities",
+"q": "In which country is the city of Davao City?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 2,
+"src": "wikidata:Q1473 P17"
+},
+{
+"id": "geo-city-Q185458",
+"t": "Cities",
+"q": "In which country is the city of Quetta?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q185458 P17"
+},
+{
+"id": "geo-city-Q83965",
+"t": "Cities",
+"q": "In which country is the city of Kocaeli Province?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q83965 P17"
+},
+{
+"id": "geo-city-Q173270",
+"t": "Cities",
+"q": "In which country is the city of Veracruz?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q173270 P17"
+},
+{
+"id": "geo-city-Q171617",
+"t": "Cities",
+"q": "In which country is the city of Campinas?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q171617 P17"
+},
+{
+"id": "geo-city-Q216075",
+"t": "Cities",
+"q": "In which country is the city of Cần Thơ?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q216075 P17"
+},
+{
+"id": "geo-city-Q10392",
+"t": "Cities",
+"q": "In which country is the city of Bekasi?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q10392 P17"
+},
+{
+"id": "geo-city-Q140631",
+"t": "Cities",
+"q": "In which country is the city of Tainan?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"d": 2,
+"src": "wikidata:Q140631 P17"
+},
+{
+"id": "geo-city-Q81551",
+"t": "Cities",
+"q": "In which country is the city of Konya Province?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q81551 P17"
+},
+{
+"id": "geo-city-Q185453",
+"t": "Cities",
+"q": "In which country is the city of Multan?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q185453 P17"
+},
+{
+"id": "geo-city-Q245023",
+"t": "Cities",
+"q": "In which country is the city of Taichung?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"d": 2,
+"src": "wikidata:Q245023 P17"
+},
+{
+"id": "geo-city-Q189128",
+"t": "Cities",
+"q": "In which country is the city of León?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q189128 P17"
+},
+{
+"id": "geo-city-Q187593",
+"t": "Cities",
+"q": "In which country is the city of Lubumbashi?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 2,
+"src": "wikidata:Q187593 P17"
+},
+{
+"id": "geo-city-Q183298",
+"t": "Cities",
+"q": "In which country is the city of Ibadan?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 2,
+"src": "wikidata:Q183298 P17"
+},
+{
+"id": "geo-city-Q244898",
+"t": "Cities",
+"q": "In which country is the city of New Taipei City?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"d": 2,
+"src": "wikidata:Q244898 P17"
+},
+{
+"id": "geo-city-Q199723",
+"t": "Cities",
+"q": "In which country is the city of Balıkesir?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 2,
+"src": "wikidata:Q199723 P17"
+},
+{
+"id": "geo-city-Q217432",
+"t": "Cities",
+"q": "In which country is the city of Port Harcourt?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 2,
+"src": "wikidata:Q217432 P17"
+},
+{
+"id": "geo-city-Q10396",
+"t": "Cities",
+"q": "In which country is the city of Depok?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q10396 P17"
+},
+{
+"id": "geo-city-Q54880",
+"t": "Cities",
+"q": "In which country is the city of Valencia?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q54880 P17"
+},
+{
+"id": "geo-city-Q13580",
+"t": "Cities",
+"q": "In which country is the city of Metro Manila?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 2,
+"src": "wikidata:Q13580 P17"
+},
+{
+"id": "geo-city-Q10127",
+"t": "Cities",
+"q": "In which country is the city of Tangerang?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q10127 P17"
+},
+{
+"id": "geo-city-Q146723",
+"t": "Cities",
+"q": "In which country is the city of Kisangani?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 2,
+"src": "wikidata:Q146723 P17"
+},
+{
+"id": "geo-city-Q204271",
+"t": "Cities",
+"q": "In which country is the city of San Luis Potosí?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"d": 2,
+"src": "wikidata:Q204271 P17"
+},
+{
+"id": "geo-city-Q223920",
+"t": "Cities",
+"q": "In which country is the city of Pointe-Noire?",
+"a": "Republic of the Congo",
+"alt": [
+"Republic of Congo",
+"Congo Republic",
+"Rep. Congo",
+"Congo (Brazzaville)",
+"Republique du Congo",
+"République du Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"d": 2,
+"src": "wikidata:Q223920 P17"
+},
+{
+"id": "geo-city-Q11445",
+"t": "Cities",
+"q": "In which country is the city of Malang?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 2,
+"src": "wikidata:Q11445 P17"
+},
+{
+"id": "geo-city-Q184409",
+"t": "Cities",
+"q": "In which country is the city of Guarulhos?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 2,
+"src": "wikidata:Q184409 P17"
+},
+{
+"id": "geo-city-Q180921",
+"t": "Cities",
+"q": "In which country is the city of Omdurman?",
+"a": "Sudan",
+"alt": [
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan"
+],
+"d": 2,
+"src": "wikidata:Q180921 P17"
+},
+{
+"id": "geo-city-Q4709",
+"t": "Cities",
+"q": "In which country is the city of Barquisimeto?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q4709 P17"
+},
+{
+"id": "geo-city-Q320704",
+"t": "Cities",
+"q": "In which country is the city of Benin City?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 2,
+"src": "wikidata:Q320704 P17"
+},
+{
+"id": "geo-city-Q221436",
+"t": "Cities",
+"q": "In which country is the city of Maiduguri?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 3,
+"src": "wikidata:Q221436 P17"
+},
+{
+"id": "geo-city-Q243322",
+"t": "Cities",
+"q": "In which country is the city of Gujranwala?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 3,
+"src": "wikidata:Q243322 P17"
+},
+{
+"id": "geo-city-Q10103",
+"t": "Cities",
+"q": "In which country is the city of Batam?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q10103 P17"
+},
+{
+"id": "geo-city-Q243327",
+"t": "Cities",
+"q": "In which country is the city of Changwon?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 3,
+"src": "wikidata:Q243327 P17"
+},
+{
+"id": "geo-city-Q205327",
+"t": "Cities",
+"q": "In which country is the city of Kananga?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 3,
+"src": "wikidata:Q205327 P17"
+},
+{
+"id": "geo-city-Q319660",
+"t": "Cities",
+"q": "In which country is the city of Mbuji-Mayi?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 3,
+"src": "wikidata:Q319660 P17"
+},
+{
+"id": "geo-city-Q1629",
+"t": "Cities",
+"q": "In which country is the city of Zamboanga?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 3,
+"src": "wikidata:Q1629 P17"
+},
+{
+"id": "geo-city-Q194165",
+"t": "Cities",
+"q": "In which country is the city of Irbid?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Hashemite Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q194165 P17"
+},
+{
+"id": "geo-city-Q217426",
+"t": "Cities",
+"q": "In which country is the city of Soweto?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 3,
+"src": "wikidata:Q217426 P17"
+},
+{
+"id": "geo-city-Q1478",
+"t": "Cities",
+"q": "In which country is the city of Caloocan?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 3,
+"src": "wikidata:Q1478 P17"
+},
+{
+"id": "geo-city-Q8156",
+"t": "Cities",
+"q": "In which country is the city of Bandar Lampung?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q8156 P17"
+},
+{
+"id": "geo-city-Q188897",
+"t": "Cities",
+"q": "In which country is the city of Nova Iguaçu?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q188897 P17"
+},
+{
+"id": "geo-city-Q333928",
+"t": "Cities",
+"q": "In which country is the city of Maracay?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"d": 3,
+"src": "wikidata:Q333928 P17"
+},
+{
+"id": "geo-city-Q202162",
+"t": "Cities",
+"q": "In which country is the city of Aba?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 3,
+"src": "wikidata:Q202162 P17"
+},
+{
+"id": "geo-city-Q115256",
+"t": "Cities",
+"q": "In which country is the city of Taoyuan?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"d": 3,
+"src": "wikidata:Q115256 P17"
+},
+{
+"id": "geo-city-Q42061",
+"t": "Cities",
+"q": "In which country is the city of Goyang?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 3,
+"src": "wikidata:Q42061 P17"
+},
+{
+"id": "geo-city-Q33408",
+"t": "Cities",
+"q": "In which country is the city of Bắc Ninh?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q33408 P17"
+},
+{
+"id": "geo-city-Q465022",
+"t": "Cities",
+"q": "In which country is the city of Enugu?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 3,
+"src": "wikidata:Q465022 P17"
+},
+{
+"id": "geo-city-Q269960",
+"t": "Cities",
+"q": "In which country is the city of Shobra Elkhema?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"d": 3,
+"src": "wikidata:Q269960 P17"
+},
+{
+"id": "geo-city-Q33396",
+"t": "Cities",
+"q": "In which country is the city of Quảng Ninh?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q33396 P17"
+},
+{
+"id": "geo-city-Q331556",
+"t": "Cities",
+"q": "In which country is the city of Bosaso?",
+"a": "Somalia",
+"alt": [
+"Federal Republic of Somalia"
+],
+"d": 3,
+"src": "wikidata:Q331556 P17"
+},
+{
+"id": "geo-city-Q157915",
+"t": "Cities",
+"q": "In which country is the city of Garoua?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"d": 3,
+"src": "wikidata:Q157915 P17"
+},
+{
+"id": "geo-city-Q33271",
+"t": "Cities",
+"q": "In which country is the city of Đồng Nai?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q33271 P17"
+},
+{
+"id": "geo-city-Q18459",
+"t": "Cities",
+"q": "In which country is the city of Yongin?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 3,
+"src": "wikidata:Q18459 P17"
+},
+{
+"id": "geo-city-Q16665897",
+"t": "Cities",
+"q": "In which country is the city of Metropolis of Lyon?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q16665897 P17"
+},
+{
+"id": "geo-city-Q1643",
+"t": "Cities",
+"q": "In which country is the city of Taguig?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 3,
+"src": "wikidata:Q1643 P17"
+},
+{
+"id": "geo-city-Q42160",
+"t": "Cities",
+"q": "In which country is the city of Hwaseong?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 3,
+"src": "wikidata:Q42160 P17"
+},
+{
+"id": "geo-city-Q10128",
+"t": "Cities",
+"q": "In which country is the city of South Tangerang?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q10128 P17"
+},
+{
+"id": "geo-city-Q277966",
+"t": "Cities",
+"q": "In which country is the city of Tshikapa?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 3,
+"src": "wikidata:Q277966 P17"
+},
+{
+"id": "geo-city-Q852238",
+"t": "Cities",
+"q": "In which country is the city of Onitsha?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 3,
+"src": "wikidata:Q852238 P17"
+},
+{
+"id": "geo-city-Q109949",
+"t": "Cities",
+"q": "In which country is the city of Matola?",
+"a": "Mozambique",
+"alt": [
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique"
+],
+"d": 3,
+"src": "wikidata:Q109949 P17"
+},
+{
+"id": "geo-city-Q683705",
+"t": "Cities",
+"q": "In which country is the city of New York metropolitan area?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q683705 P17"
+},
+{
+"id": "geo-city-Q7473516",
+"t": "Cities",
+"q": "In which country is the city of Tokyo?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 3,
+"src": "wikidata:Q7473516 P17"
+},
+{
+"id": "geo-city-Q2460416",
+"t": "Cities",
+"q": "In which country is the city of Gazipur?",
+"a": "Bangladesh",
+"alt": [
+"Bangla Desh",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"Country of Bengal"
+],
+"d": 3,
+"src": "wikidata:Q2460416 P17"
+},
+{
+"id": "geo-city-Q601142",
+"t": "Cities",
+"q": "In which country is the city of Masvingo?",
+"a": "Zimbabwe",
+"alt": [
+"Zimbabwe Rhodesia",
+"Rhodesia",
+"Republic of Zimbabwe",
+"Southern Rhodesia"
+],
+"d": 3,
+"src": "wikidata:Q601142 P17"
+},
+{
+"id": "geo-city-Q500366",
+"t": "Cities",
+"q": "In which country is the city of Ogbomosho?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 3,
+"src": "wikidata:Q500366 P17"
+},
+{
+"id": "geo-city-Q12191144",
+"t": "Cities",
+"q": "In which country is the city of New Cairo?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"d": 3,
+"src": "wikidata:Q12191144 P17"
+},
+{
+"id": "geo-city-Q998798",
+"t": "Cities",
+"q": "In which country is the city of Greater Buenos Aires?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"d": 3,
+"src": "wikidata:Q998798 P17"
+},
+{
+"id": "geo-city-Q326891",
+"t": "Cities",
+"q": "In which country is the city of City of Ekurhuleni Metropolitan Municipality?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 3,
+"src": "wikidata:Q326891 P17"
+},
+{
+"id": "geo-city-Q1094207",
+"t": "Cities",
+"q": "In which country is the city of City of Tshwane Metropolitan Municipality?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 3,
+"src": "wikidata:Q1094207 P17"
+}
+]

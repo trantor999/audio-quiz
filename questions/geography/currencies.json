@@ -1,0 +1,2574 @@
+[
+{
+"id": "geo-cur-Q1000",
+"t": "Currencies",
+"q": "What is the currency of Gabon?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1000 P38"
+},
+{
+"id": "geo-cur-Q1005",
+"t": "Currencies",
+"q": "What is the currency of the Gambia?",
+"a": "dalasi",
+"alt": [
+"Gambian dalasi"
+],
+"d": 2,
+"src": "wikidata:Q1005 P38"
+},
+{
+"id": "geo-cur-Q1006",
+"t": "Currencies",
+"q": "What is the currency of Guinea?",
+"a": "Guinean franc",
+"alt": [
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1006 P38"
+},
+{
+"id": "geo-cur-Q1007",
+"t": "Currencies",
+"q": "What is the currency of Guinea-Bissau?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1007 P38"
+},
+{
+"id": "geo-cur-Q1008",
+"t": "Currencies",
+"q": "What is the currency of Ivory Coast?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1008 P38"
+},
+{
+"id": "geo-cur-Q1009",
+"t": "Currencies",
+"q": "What is the currency of Cameroon?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1009 P38"
+},
+{
+"id": "geo-cur-Q1011",
+"t": "Currencies",
+"q": "What is the currency of Cape Verde?",
+"a": "Cape Verdean escudo",
+"alt": [
+"Cape Verde escudo",
+"escudo"
+],
+"d": 2,
+"src": "wikidata:Q1011 P38"
+},
+{
+"id": "geo-cur-Q1013",
+"t": "Currencies",
+"q": "What is the currency of Lesotho?",
+"a": "loti or rand",
+"alt": [
+"loti",
+"Lesotho loti",
+"rand",
+"South African rand"
+],
+"d": 2,
+"src": "wikidata:Q1013 P38"
+},
+{
+"id": "geo-cur-Q1014",
+"t": "Currencies",
+"q": "What is the currency of Liberia?",
+"a": "Liberian dollar or United States dollar",
+"alt": [
+"Liberian dollar",
+"dollar",
+"United States dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q1014 P38"
+},
+{
+"id": "geo-cur-Q1016",
+"t": "Currencies",
+"q": "What is the currency of Libya?",
+"a": "Libyan dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q1016 P38"
+},
+{
+"id": "geo-cur-Q1019",
+"t": "Currencies",
+"q": "What is the currency of Madagascar?",
+"a": "ariary",
+"alt": [
+"Malagasy ariary",
+"Madagascan ariary"
+],
+"d": 2,
+"src": "wikidata:Q1019 P38"
+},
+{
+"id": "geo-cur-Q1020",
+"t": "Currencies",
+"q": "What is the currency of Malawi?",
+"a": "Malawian kwacha",
+"alt": [
+"Malawi kwacha",
+"kwacha"
+],
+"d": 2,
+"src": "wikidata:Q1020 P38"
+},
+{
+"id": "geo-cur-Q1025",
+"t": "Currencies",
+"q": "What is the currency of Mauritania?",
+"a": "Mauritanian ouguiya",
+"alt": [
+"ouguiya"
+],
+"d": 2,
+"src": "wikidata:Q1025 P38"
+},
+{
+"id": "geo-cur-Q1027",
+"t": "Currencies",
+"q": "What is the currency of Mauritius?",
+"a": "Mauritian rupee",
+"alt": [
+"Mauritius rupee",
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q1027 P38"
+},
+{
+"id": "geo-cur-Q1028",
+"t": "Currencies",
+"q": "What is the currency of Morocco?",
+"a": "Moroccan dirham",
+"alt": [
+"Maza",
+"dirham"
+],
+"d": 2,
+"src": "wikidata:Q1028 P38"
+},
+{
+"id": "geo-cur-Q1029",
+"t": "Currencies",
+"q": "What is the currency of Mozambique?",
+"a": "Mozambican metical",
+"alt": [
+"Metical",
+"metical"
+],
+"d": 2,
+"src": "wikidata:Q1029 P38"
+},
+{
+"id": "geo-cur-Q1030",
+"t": "Currencies",
+"q": "What is the currency of Namibia?",
+"a": "rand or Namibian dollar",
+"alt": [
+"rand",
+"South African rand",
+"Namibian dollar",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q1030 P38"
+},
+{
+"id": "geo-cur-Q1032",
+"t": "Currencies",
+"q": "What is the currency of Niger?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1032 P38"
+},
+{
+"id": "geo-cur-Q1033",
+"t": "Currencies",
+"q": "What is the currency of Nigeria?",
+"a": "naira",
+"alt": [
+"Nigerian naira"
+],
+"d": 2,
+"src": "wikidata:Q1033 P38"
+},
+{
+"id": "geo-cur-Q1036",
+"t": "Currencies",
+"q": "What is the currency of Uganda?",
+"a": "Ugandan shilling",
+"alt": [
+"Uganda shilling",
+"USh",
+"shilling"
+],
+"d": 2,
+"src": "wikidata:Q1036 P38"
+},
+{
+"id": "geo-cur-Q1037",
+"t": "Currencies",
+"q": "What is the currency of Rwanda?",
+"a": "Rwandan franc",
+"alt": [
+"FRw",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1037 P38"
+},
+{
+"id": "geo-cur-Q1039",
+"t": "Currencies",
+"q": "What is the currency of São Tomé and Príncipe?",
+"a": "São Tomé and Príncipe dobra",
+"alt": [
+"dobra"
+],
+"d": 2,
+"src": "wikidata:Q1039 P38"
+},
+{
+"id": "geo-cur-Q1041",
+"t": "Currencies",
+"q": "What is the currency of Senegal?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q1041 P38"
+},
+{
+"id": "geo-cur-Q1042",
+"t": "Currencies",
+"q": "What is the currency of the Seychelles?",
+"a": "Seychellois rupee",
+"alt": [
+"Rupee",
+"Seychelles Rupee",
+"SRe",
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q1042 P38"
+},
+{
+"id": "geo-cur-Q1044",
+"t": "Currencies",
+"q": "What is the currency of Sierra Leone?",
+"a": "leone",
+"alt": [
+"Sierra Leonean leone"
+],
+"d": 2,
+"src": "wikidata:Q1044 P38"
+},
+{
+"id": "geo-cur-Q1045",
+"t": "Currencies",
+"q": "What is the currency of Somalia?",
+"a": "Somali shilling",
+"alt": [
+"Currency of somalia",
+"Sh.So.",
+"shilling"
+],
+"d": 2,
+"src": "wikidata:Q1045 P38"
+},
+{
+"id": "geo-cur-Q1049",
+"t": "Currencies",
+"q": "What is the currency of Sudan?",
+"a": "Sudanese pound",
+"alt": [
+"pound"
+],
+"d": 2,
+"src": "wikidata:Q1049 P38"
+},
+{
+"id": "geo-cur-Q1050",
+"t": "Currencies",
+"q": "What is the currency of Eswatini?",
+"a": "lilangeni",
+"alt": [
+"Eswatini lilangeni",
+"Swazi lilangeni",
+"emalangeni",
+"Swaziland lilangeni"
+],
+"d": 2,
+"src": "wikidata:Q1050 P38"
+},
+{
+"id": "geo-cur-Q114",
+"t": "Currencies",
+"q": "What is the currency of Kenya?",
+"a": "Kenyan shilling",
+"alt": [
+"Shilling",
+"shilling"
+],
+"d": 2,
+"src": "wikidata:Q114 P38"
+},
+{
+"id": "geo-cur-Q115",
+"t": "Currencies",
+"q": "What is the currency of Ethiopia?",
+"a": "bir",
+"alt": [
+"Ethiopian birr",
+"Ethiopian dollar"
+],
+"d": 2,
+"src": "wikidata:Q115 P38"
+},
+{
+"id": "geo-cur-Q117",
+"t": "Currencies",
+"q": "What is the currency of Ghana?",
+"a": "Ghana cedi or Ghana Pesewa",
+"alt": [
+"Ghana cedi",
+"cedi",
+"Ghana Pesewa",
+"pesewa",
+"pesewas",
+"Pesewa"
+],
+"d": 2,
+"src": "wikidata:Q117 P38"
+},
+{
+"id": "geo-cur-Q1246",
+"t": "Currencies",
+"q": "What is the currency of Kosovo?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q1246 P38"
+},
+{
+"id": "geo-cur-Q142",
+"t": "Currencies",
+"q": "What is the currency of France?",
+"a": "CFP Franc or euro",
+"alt": [
+"CFP Franc",
+"Franc Pacifique",
+"Pacific Franc",
+"franc",
+"Franc",
+"euro"
+],
+"d": 1,
+"src": "wikidata:Q142 P38"
+},
+{
+"id": "geo-cur-Q145",
+"t": "Currencies",
+"q": "What is the currency of the United Kingdom?",
+"a": "pound sterling",
+"alt": [
+"British pound",
+"livre sterling",
+"sterling",
+"penny",
+"pounds",
+"pound",
+"Great British pound",
+"pence",
+"quid"
+],
+"d": 1,
+"src": "wikidata:Q145 P38"
+},
+{
+"id": "geo-cur-Q148",
+"t": "Currencies",
+"q": "What is the currency of China?",
+"a": "renminbi",
+"alt": [
+"yuan renminbi",
+"yuan RMB",
+"Chinese Yuan",
+"yuan"
+],
+"d": 2,
+"src": "wikidata:Q148 P38"
+},
+{
+"id": "geo-cur-Q155",
+"t": "Currencies",
+"q": "What is the currency of Brazil?",
+"a": "Brazilian real",
+"alt": [
+"real"
+],
+"d": 2,
+"src": "wikidata:Q155 P38"
+},
+{
+"id": "geo-cur-Q159",
+"t": "Currencies",
+"q": "What is the currency of Russia?",
+"a": "Russian ruble",
+"alt": [
+"ruble"
+],
+"d": 2,
+"src": "wikidata:Q159 P38"
+},
+{
+"id": "geo-cur-Q16",
+"t": "Currencies",
+"q": "What is the currency of Canada?",
+"a": "Canadian dollar",
+"alt": [
+"dollar of Canada",
+"CA$",
+"CAN$",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q16 P38"
+},
+{
+"id": "geo-cur-Q17",
+"t": "Currencies",
+"q": "What is the currency of Japan?",
+"a": "yen",
+"alt": [
+"Japanese yen"
+],
+"d": 2,
+"src": "wikidata:Q17 P38"
+},
+{
+"id": "geo-cur-Q183",
+"t": "Currencies",
+"q": "What is the currency of Germany?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q183 P38"
+},
+{
+"id": "geo-cur-Q184",
+"t": "Currencies",
+"q": "What is the currency of Belarus?",
+"a": "Belarusian ruble",
+"alt": [
+"third Belarusian ruble",
+"ruble"
+],
+"d": 2,
+"src": "wikidata:Q184 P38"
+},
+{
+"id": "geo-cur-Q189",
+"t": "Currencies",
+"q": "What is the currency of Iceland?",
+"a": "Icelandic króna",
+"alt": [
+"króna"
+],
+"d": 2,
+"src": "wikidata:Q189 P38"
+},
+{
+"id": "geo-cur-Q191",
+"t": "Currencies",
+"q": "What is the currency of Estonia?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q191 P38"
+},
+{
+"id": "geo-cur-Q20",
+"t": "Currencies",
+"q": "What is the currency of Norway?",
+"a": "Norwegian krone",
+"alt": [
+"krone"
+],
+"d": 2,
+"src": "wikidata:Q20 P38"
+},
+{
+"id": "geo-cur-Q211",
+"t": "Currencies",
+"q": "What is the currency of Latvia?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q211 P38"
+},
+{
+"id": "geo-cur-Q212",
+"t": "Currencies",
+"q": "What is the currency of Ukraine?",
+"a": "hryvnia",
+"alt": [
+"Ukrainian hryvnia",
+"hryvnya"
+],
+"d": 2,
+"src": "wikidata:Q212 P38"
+},
+{
+"id": "geo-cur-Q213",
+"t": "Currencies",
+"q": "What is the currency of the Czech Republic?",
+"a": "Czech koruna",
+"alt": [
+"koruna"
+],
+"d": 2,
+"src": "wikidata:Q213 P38"
+},
+{
+"id": "geo-cur-Q214",
+"t": "Currencies",
+"q": "What is the currency of Slovakia?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q214 P38"
+},
+{
+"id": "geo-cur-Q215",
+"t": "Currencies",
+"q": "What is the currency of Slovenia?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q215 P38"
+},
+{
+"id": "geo-cur-Q217",
+"t": "Currencies",
+"q": "What is the currency of Moldova?",
+"a": "Moldovan leu",
+"alt": [
+"leu"
+],
+"d": 2,
+"src": "wikidata:Q217 P38"
+},
+{
+"id": "geo-cur-Q218",
+"t": "Currencies",
+"q": "What is the currency of Romania?",
+"a": "Romanian leu",
+"alt": [
+"leu românesc",
+"leu"
+],
+"d": 2,
+"src": "wikidata:Q218 P38"
+},
+{
+"id": "geo-cur-Q219",
+"t": "Currencies",
+"q": "What is the currency of Bulgaria?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q219 P38"
+},
+{
+"id": "geo-cur-Q221",
+"t": "Currencies",
+"q": "What is the currency of North Macedonia?",
+"a": "Macedonian denar",
+"alt": [
+"denar",
+"North Macedonian denar"
+],
+"d": 2,
+"src": "wikidata:Q221 P38"
+},
+{
+"id": "geo-cur-Q222",
+"t": "Currencies",
+"q": "What is the currency of Albania?",
+"a": "Albanian lek",
+"alt": [
+"Lek",
+"lek"
+],
+"d": 2,
+"src": "wikidata:Q222 P38"
+},
+{
+"id": "geo-cur-Q224",
+"t": "Currencies",
+"q": "What is the currency of Croatia?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q224 P38"
+},
+{
+"id": "geo-cur-Q225",
+"t": "Currencies",
+"q": "What is the currency of Bosnia and Herzegovina?",
+"a": "convertible mark",
+"alt": [
+"mark"
+],
+"d": 2,
+"src": "wikidata:Q225 P38"
+},
+{
+"id": "geo-cur-Q227",
+"t": "Currencies",
+"q": "What is the currency of Azerbaijan?",
+"a": "Azerbaijani manat",
+"alt": [
+"Azerbaijan manat",
+"manat"
+],
+"d": 2,
+"src": "wikidata:Q227 P38"
+},
+{
+"id": "geo-cur-Q228",
+"t": "Currencies",
+"q": "What is the currency of Andorra?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q228 P38"
+},
+{
+"id": "geo-cur-Q229",
+"t": "Currencies",
+"q": "What is the currency of Cyprus?",
+"a": "All-Russian Classifier of Currencies or euro",
+"alt": [
+"All-Russian Classifier of Currencies",
+"Currencies",
+"euro"
+],
+"d": 1,
+"src": "wikidata:Q229 P38"
+},
+{
+"id": "geo-cur-Q230",
+"t": "Currencies",
+"q": "What is the currency of Georgia?",
+"a": "Georgian lari",
+"alt": [
+"Lari",
+"lari"
+],
+"d": 2,
+"src": "wikidata:Q230 P38"
+},
+{
+"id": "geo-cur-Q232",
+"t": "Currencies",
+"q": "What is the currency of Kazakhstan?",
+"a": "Kazakhstani tenge",
+"alt": [
+"tenge"
+],
+"d": 2,
+"src": "wikidata:Q232 P38"
+},
+{
+"id": "geo-cur-Q233",
+"t": "Currencies",
+"q": "What is the currency of Malta?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q233 P38"
+},
+{
+"id": "geo-cur-Q235",
+"t": "Currencies",
+"q": "What is the currency of Monaco?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q235 P38"
+},
+{
+"id": "geo-cur-Q236",
+"t": "Currencies",
+"q": "What is the currency of Montenegro?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q236 P38"
+},
+{
+"id": "geo-cur-Q237",
+"t": "Currencies",
+"q": "What is the currency of Vatican City?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q237 P38"
+},
+{
+"id": "geo-cur-Q238",
+"t": "Currencies",
+"q": "What is the currency of San Marino?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q238 P38"
+},
+{
+"id": "geo-cur-Q241",
+"t": "Currencies",
+"q": "What is the currency of Cuba?",
+"a": "Cuban peso",
+"alt": [
+"peso"
+],
+"d": 2,
+"src": "wikidata:Q241 P38"
+},
+{
+"id": "geo-cur-Q242",
+"t": "Currencies",
+"q": "What is the currency of Belize?",
+"a": "Belize dollar",
+"alt": [
+"BZ$",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q242 P38"
+},
+{
+"id": "geo-cur-Q244",
+"t": "Currencies",
+"q": "What is the currency of Barbados?",
+"a": "Barbadian dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q244 P38"
+},
+{
+"id": "geo-cur-Q252",
+"t": "Currencies",
+"q": "What is the currency of Indonesia?",
+"a": "rupiah",
+"alt": [
+"Indonesian rupiah"
+],
+"d": 2,
+"src": "wikidata:Q252 P38"
+},
+{
+"id": "geo-cur-Q258",
+"t": "Currencies",
+"q": "What is the currency of South Africa?",
+"a": "rand",
+"alt": [
+"South African rand"
+],
+"d": 2,
+"src": "wikidata:Q258 P38"
+},
+{
+"id": "geo-cur-Q262",
+"t": "Currencies",
+"q": "What is the currency of Algeria?",
+"a": "Algerian dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q262 P38"
+},
+{
+"id": "geo-cur-Q265",
+"t": "Currencies",
+"q": "What is the currency of Uzbekistan?",
+"a": "Uzbek som",
+"alt": [
+"Uzbek sum",
+"soʻm",
+"som"
+],
+"d": 2,
+"src": "wikidata:Q265 P38"
+},
+{
+"id": "geo-cur-Q27",
+"t": "Currencies",
+"q": "What is the currency of Ireland?",
+"a": "euro or Irish euro coin",
+"alt": [
+"euro",
+"Irish euro coin",
+"coin"
+],
+"d": 1,
+"src": "wikidata:Q27 P38"
+},
+{
+"id": "geo-cur-Q28",
+"t": "Currencies",
+"q": "What is the currency of Hungary?",
+"a": "forint",
+"alt": [
+"Hungarian forint"
+],
+"d": 2,
+"src": "wikidata:Q28 P38"
+},
+{
+"id": "geo-cur-Q29",
+"t": "Currencies",
+"q": "What is the currency of Spain?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q29 P38"
+},
+{
+"id": "geo-cur-Q298",
+"t": "Currencies",
+"q": "What is the currency of Chile?",
+"a": "Chilean peso or Unidad de Fomento",
+"alt": [
+"Chilean peso",
+"peso",
+"Unidad de Fomento",
+"Fomento"
+],
+"d": 2,
+"src": "wikidata:Q298 P38"
+},
+{
+"id": "geo-cur-Q29999",
+"t": "Currencies",
+"q": "What is the currency of the Netherlands?",
+"a": "Aruban florin, euro, United States dollar or Caribbean guilder",
+"alt": [
+"Aruban florin",
+"Afl.",
+"florin",
+"euro",
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar",
+"Caribbean guilder",
+"guilder"
+],
+"d": 1,
+"src": "wikidata:Q29999 P38"
+},
+{
+"id": "geo-cur-Q30",
+"t": "Currencies",
+"q": "What is the currency of the United States?",
+"a": "United States dollar",
+"alt": [
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q30 P38"
+},
+{
+"id": "geo-cur-Q31",
+"t": "Currencies",
+"q": "What is the currency of Belgium?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q31 P38"
+},
+{
+"id": "geo-cur-Q32",
+"t": "Currencies",
+"q": "What is the currency of Luxembourg?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q32 P38"
+},
+{
+"id": "geo-cur-Q33",
+"t": "Currencies",
+"q": "What is the currency of Finland?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q33 P38"
+},
+{
+"id": "geo-cur-Q334",
+"t": "Currencies",
+"q": "What is the currency of Singapore?",
+"a": "Singapore dollar",
+"alt": [
+"dollar",
+"dollars",
+"Ringgit Singapore"
+],
+"d": 2,
+"src": "wikidata:Q334 P38"
+},
+{
+"id": "geo-cur-Q34",
+"t": "Currencies",
+"q": "What is the currency of Sweden?",
+"a": "Swedish krona",
+"alt": [
+"krona"
+],
+"d": 2,
+"src": "wikidata:Q34 P38"
+},
+{
+"id": "geo-cur-Q347",
+"t": "Currencies",
+"q": "What is the currency of Liechtenstein?",
+"a": "Swiss franc",
+"alt": [
+"Swiss Franken",
+"Franc suisse",
+"Confœderatio Helvetica Franc",
+"Swiss francs",
+"Swiss franco",
+"Franc",
+"Swiss Frank",
+"CHF (Swiss Franc)",
+"Franco svizzero",
+"Schweizer Franken",
+"Chf",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q347 P38"
+},
+{
+"id": "geo-cur-Q36",
+"t": "Currencies",
+"q": "What is the currency of Poland?",
+"a": "złoty",
+"alt": [
+"Polish zloty",
+"zloty",
+"Polish złoty"
+],
+"d": 2,
+"src": "wikidata:Q36 P38"
+},
+{
+"id": "geo-cur-Q37",
+"t": "Currencies",
+"q": "What is the currency of Lithuania?",
+"a": "Lithuanian talonas or euro",
+"alt": [
+"Lithuanian talonas",
+"talonas",
+"euro"
+],
+"d": 1,
+"src": "wikidata:Q37 P38"
+},
+{
+"id": "geo-cur-Q38",
+"t": "Currencies",
+"q": "What is the currency of Italy?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q38 P38"
+},
+{
+"id": "geo-cur-Q39",
+"t": "Currencies",
+"q": "What is the currency of Switzerland?",
+"a": "Swiss franc",
+"alt": [
+"Swiss Franken",
+"Franc suisse",
+"Confœderatio Helvetica Franc",
+"Swiss francs",
+"Swiss franco",
+"Franc",
+"Swiss Frank",
+"CHF (Swiss Franc)",
+"Franco svizzero",
+"Schweizer Franken",
+"Chf",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q39 P38"
+},
+{
+"id": "geo-cur-Q398",
+"t": "Currencies",
+"q": "What is the currency of Bahrain?",
+"a": "Bahraini dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q398 P38"
+},
+{
+"id": "geo-cur-Q399",
+"t": "Currencies",
+"q": "What is the currency of Armenia?",
+"a": "Armenian dram",
+"alt": [
+"dram"
+],
+"d": 2,
+"src": "wikidata:Q399 P38"
+},
+{
+"id": "geo-cur-Q40",
+"t": "Currencies",
+"q": "What is the currency of Austria?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q40 P38"
+},
+{
+"id": "geo-cur-Q403",
+"t": "Currencies",
+"q": "What is the currency of Serbia?",
+"a": "Serbian dinar",
+"alt": [
+"dinar",
+"Serbia dinar"
+],
+"d": 2,
+"src": "wikidata:Q403 P38"
+},
+{
+"id": "geo-cur-Q408",
+"t": "Currencies",
+"q": "What is the currency of Australia?",
+"a": "Australian dollar",
+"alt": [
+"dollar",
+"dollars",
+"AU$",
+"the Australian dollar",
+"Aussie dollar"
+],
+"d": 2,
+"src": "wikidata:Q408 P38"
+},
+{
+"id": "geo-cur-Q41",
+"t": "Currencies",
+"q": "What is the currency of Greece?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q41 P38"
+},
+{
+"id": "geo-cur-Q414",
+"t": "Currencies",
+"q": "What is the currency of Argentina?",
+"a": "Argentine convertible peso",
+"alt": [
+"peso convertible Argentina",
+"peso"
+],
+"d": 2,
+"src": "wikidata:Q414 P38"
+},
+{
+"id": "geo-cur-Q419",
+"t": "Currencies",
+"q": "What is the currency of Peru?",
+"a": "Nuevo sol",
+"alt": [
+"sol"
+],
+"d": 2,
+"src": "wikidata:Q419 P38"
+},
+{
+"id": "geo-cur-Q423",
+"t": "Currencies",
+"q": "What is the currency of North Korea?",
+"a": "North Korean won",
+"alt": [
+"won"
+],
+"d": 2,
+"src": "wikidata:Q423 P38"
+},
+{
+"id": "geo-cur-Q424",
+"t": "Currencies",
+"q": "What is the currency of Cambodia?",
+"a": "riel",
+"alt": [
+"Cambodian riel"
+],
+"d": 2,
+"src": "wikidata:Q424 P38"
+},
+{
+"id": "geo-cur-Q43",
+"t": "Currencies",
+"q": "What is the currency of Turkey?",
+"a": "Turkish lira",
+"alt": [
+"lira"
+],
+"d": 2,
+"src": "wikidata:Q43 P38"
+},
+{
+"id": "geo-cur-Q45",
+"t": "Currencies",
+"q": "What is the currency of Portugal?",
+"a": "euro",
+"d": 1,
+"src": "wikidata:Q45 P38"
+},
+{
+"id": "geo-cur-Q574",
+"t": "Currencies",
+"q": "What is the currency of Timor-Leste?",
+"a": "United States dollar or East Timor centavo coins",
+"alt": [
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar",
+"East Timor centavo coins",
+"coins"
+],
+"d": 1,
+"src": "wikidata:Q574 P38"
+},
+{
+"id": "geo-cur-Q657",
+"t": "Currencies",
+"q": "What is the currency of Chad?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q657 P38"
+},
+{
+"id": "geo-cur-Q664",
+"t": "Currencies",
+"q": "What is the currency of New Zealand?",
+"a": "New Zealand dollar",
+"alt": [
+"NZ$",
+"dollar",
+"dollars"
+],
+"d": 2,
+"src": "wikidata:Q664 P38"
+},
+{
+"id": "geo-cur-Q668",
+"t": "Currencies",
+"q": "What is the currency of India?",
+"a": "Indian rupee",
+"alt": [
+"Rupaya",
+"Rupee",
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q668 P38"
+},
+{
+"id": "geo-cur-Q672",
+"t": "Currencies",
+"q": "What is the currency of Tuvalu?",
+"a": "Australian dollar or Tuvaluan dollar",
+"alt": [
+"Australian dollar",
+"dollar",
+"dollars",
+"AU$",
+"the Australian dollar",
+"Aussie dollar",
+"Tuvaluan dollar",
+"TV$",
+"Tuvalu dollar"
+],
+"d": 2,
+"src": "wikidata:Q672 P38"
+},
+{
+"id": "geo-cur-Q678",
+"t": "Currencies",
+"q": "What is the currency of Tonga?",
+"a": "Tongan paʻanga",
+"alt": [
+"Tonga pa`anga",
+"Tongan pa`anga",
+"Pa anga",
+"Pa'anga",
+"Tonga paʻanga",
+"paʻanga"
+],
+"d": 2,
+"src": "wikidata:Q678 P38"
+},
+{
+"id": "geo-cur-Q683",
+"t": "Currencies",
+"q": "What is the currency of Samoa?",
+"a": "Samoan tālā",
+"alt": [
+"WS$",
+"Tālā",
+"Tala",
+"tālā"
+],
+"d": 2,
+"src": "wikidata:Q683 P38"
+},
+{
+"id": "geo-cur-Q685",
+"t": "Currencies",
+"q": "What is the currency of the Solomon Islands?",
+"a": "Solomon Islands dollar",
+"alt": [
+"Solomon Dollar",
+"dollar"
+],
+"d": 3,
+"src": "wikidata:Q685 P38"
+},
+{
+"id": "geo-cur-Q686",
+"t": "Currencies",
+"q": "What is the currency of Vanuatu?",
+"a": "Vanuatu vatus",
+"alt": [
+"Vatu",
+"vatus"
+],
+"d": 2,
+"src": "wikidata:Q686 P38"
+},
+{
+"id": "geo-cur-Q691",
+"t": "Currencies",
+"q": "What is the currency of Papua New Guinea?",
+"a": "kina",
+"alt": [
+"Papua New Guinean kina"
+],
+"d": 2,
+"src": "wikidata:Q691 P38"
+},
+{
+"id": "geo-cur-Q695",
+"t": "Currencies",
+"q": "What is the currency of Palau?",
+"a": "United States dollar",
+"alt": [
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q695 P38"
+},
+{
+"id": "geo-cur-Q697",
+"t": "Currencies",
+"q": "What is the currency of Nauru?",
+"a": "Australian dollar",
+"alt": [
+"dollar",
+"dollars",
+"AU$",
+"the Australian dollar",
+"Aussie dollar"
+],
+"d": 2,
+"src": "wikidata:Q697 P38"
+},
+{
+"id": "geo-cur-Q702",
+"t": "Currencies",
+"q": "What is the currency of Micronesia?",
+"a": "United States dollar",
+"alt": [
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q702 P38"
+},
+{
+"id": "geo-cur-Q709",
+"t": "Currencies",
+"q": "What is the currency of the Marshall Islands?",
+"a": "United States dollar or SOV",
+"alt": [
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar",
+"SOV"
+],
+"d": 1,
+"src": "wikidata:Q709 P38"
+},
+{
+"id": "geo-cur-Q710",
+"t": "Currencies",
+"q": "What is the currency of Kiribati?",
+"a": "Kiribati dollar or Australian dollar",
+"alt": [
+"Kiribati dollar",
+"dollar",
+"Australian dollar",
+"dollars",
+"AU$",
+"the Australian dollar",
+"Aussie dollar"
+],
+"d": 2,
+"src": "wikidata:Q710 P38"
+},
+{
+"id": "geo-cur-Q711",
+"t": "Currencies",
+"q": "What is the currency of Mongolia?",
+"a": "Mongolian tögrög",
+"alt": [
+"Mongolian tughrik",
+"Mongolian tugrik",
+"tögrög"
+],
+"d": 2,
+"src": "wikidata:Q711 P38"
+},
+{
+"id": "geo-cur-Q712",
+"t": "Currencies",
+"q": "What is the currency of Fiji?",
+"a": "Fijian dollar",
+"alt": [
+"Fijan dollar",
+"Fiji Dollar",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q712 P38"
+},
+{
+"id": "geo-cur-Q717",
+"t": "Currencies",
+"q": "What is the currency of Venezuela?",
+"a": "digital bolívar or sovereign bolivar",
+"alt": [
+"digital bolívar",
+"bolívar",
+"sovereign bolivar",
+"bolivar",
+"Bs.S"
+],
+"d": 2,
+"src": "wikidata:Q717 P38"
+},
+{
+"id": "geo-cur-Q730",
+"t": "Currencies",
+"q": "What is the currency of Suriname?",
+"a": "Surinamese dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q730 P38"
+},
+{
+"id": "geo-cur-Q733",
+"t": "Currencies",
+"q": "What is the currency of Paraguay?",
+"a": "Paraguayan guaraní",
+"alt": [
+"guaraní"
+],
+"d": 2,
+"src": "wikidata:Q733 P38"
+},
+{
+"id": "geo-cur-Q734",
+"t": "Currencies",
+"q": "What is the currency of Guyana?",
+"a": "Guyanese dollar",
+"alt": [
+"Money of Guyana",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q734 P38"
+},
+{
+"id": "geo-cur-Q736",
+"t": "Currencies",
+"q": "What is the currency of Ecuador?",
+"a": "United States dollar",
+"alt": [
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q736 P38"
+},
+{
+"id": "geo-cur-Q739",
+"t": "Currencies",
+"q": "What is the currency of Colombia?",
+"a": "Colombian peso",
+"alt": [
+"COL$",
+"CO $",
+"peso",
+"CO$",
+"Colomb peso"
+],
+"d": 2,
+"src": "wikidata:Q739 P38"
+},
+{
+"id": "geo-cur-Q750",
+"t": "Currencies",
+"q": "What is the currency of Bolivia?",
+"a": "boliviano",
+"alt": [
+"second boliviano",
+"Bolivian boliviano"
+],
+"d": 2,
+"src": "wikidata:Q750 P38"
+},
+{
+"id": "geo-cur-Q754",
+"t": "Currencies",
+"q": "What is the currency of Trinidad and Tobago?",
+"a": "Trinidad and Tobago dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q754 P38"
+},
+{
+"id": "geo-cur-Q756617",
+"t": "Currencies",
+"q": "What is the currency of Denmark?",
+"a": "Danish krone or Faroese króna",
+"alt": [
+"Danish krone",
+"krone",
+"Faroese króna",
+"króna"
+],
+"d": 3,
+"src": "wikidata:Q756617 P38"
+},
+{
+"id": "geo-cur-Q757",
+"t": "Currencies",
+"q": "What is the currency of Saint Vincent and the Grenadines?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 3,
+"src": "wikidata:Q757 P38"
+},
+{
+"id": "geo-cur-Q760",
+"t": "Currencies",
+"q": "What is the currency of Saint Lucia?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 3,
+"src": "wikidata:Q760 P38"
+},
+{
+"id": "geo-cur-Q763",
+"t": "Currencies",
+"q": "What is the currency of Saint Kitts and Nevis?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 3,
+"src": "wikidata:Q763 P38"
+},
+{
+"id": "geo-cur-Q766",
+"t": "Currencies",
+"q": "What is the currency of Jamaica?",
+"a": "Jamaican dollar",
+"alt": [
+"Jay",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q766 P38"
+},
+{
+"id": "geo-cur-Q769",
+"t": "Currencies",
+"q": "What is the currency of Grenada?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q769 P38"
+},
+{
+"id": "geo-cur-Q77",
+"t": "Currencies",
+"q": "What is the currency of Uruguay?",
+"a": "Uruguayan peso",
+"alt": [
+"peso"
+],
+"d": 2,
+"src": "wikidata:Q77 P38"
+},
+{
+"id": "geo-cur-Q774",
+"t": "Currencies",
+"q": "What is the currency of Guatemala?",
+"a": "quetzal",
+"alt": [
+"Guatemala quetzal"
+],
+"d": 2,
+"src": "wikidata:Q774 P38"
+},
+{
+"id": "geo-cur-Q778",
+"t": "Currencies",
+"q": "What is the currency of the Bahamas?",
+"a": "Bahamian dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q778 P38"
+},
+{
+"id": "geo-cur-Q781",
+"t": "Currencies",
+"q": "What is the currency of Antigua and Barbuda?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q781 P38"
+},
+{
+"id": "geo-cur-Q783",
+"t": "Currencies",
+"q": "What is the currency of Honduras?",
+"a": "Honduran lempira",
+"alt": [
+"lempira"
+],
+"d": 2,
+"src": "wikidata:Q783 P38"
+},
+{
+"id": "geo-cur-Q784",
+"t": "Currencies",
+"q": "What is the currency of Dominica?",
+"a": "Eastern Caribbean dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q784 P38"
+},
+{
+"id": "geo-cur-Q786",
+"t": "Currencies",
+"q": "What is the currency of the Dominican Republic?",
+"a": "Dominican peso",
+"alt": [
+"Dominican peso oro",
+"peso oro",
+"peso"
+],
+"d": 2,
+"src": "wikidata:Q786 P38"
+},
+{
+"id": "geo-cur-Q79",
+"t": "Currencies",
+"q": "What is the currency of Egypt?",
+"a": "Egyptian pound",
+"alt": [
+"pound"
+],
+"d": 2,
+"src": "wikidata:Q79 P38"
+},
+{
+"id": "geo-cur-Q790",
+"t": "Currencies",
+"q": "What is the currency of Haiti?",
+"a": "gourde or United States dollar",
+"alt": [
+"gourde",
+"Haitian Gourde",
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q790 P38"
+},
+{
+"id": "geo-cur-Q792",
+"t": "Currencies",
+"q": "What is the currency of El Salvador?",
+"a": "Bitcoin or United States dollar",
+"alt": [
+"Bitcoin",
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar"
+],
+"d": 1,
+"src": "wikidata:Q792 P38"
+},
+{
+"id": "geo-cur-Q794",
+"t": "Currencies",
+"q": "What is the currency of Iran?",
+"a": "Iranian rial",
+"alt": [
+"rial"
+],
+"d": 2,
+"src": "wikidata:Q794 P38"
+},
+{
+"id": "geo-cur-Q796",
+"t": "Currencies",
+"q": "What is the currency of Iraq?",
+"a": "Iraqi dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q796 P38"
+},
+{
+"id": "geo-cur-Q800",
+"t": "Currencies",
+"q": "What is the currency of Costa Rica?",
+"a": "Costa Rican colón",
+"alt": [
+"colón"
+],
+"d": 2,
+"src": "wikidata:Q800 P38"
+},
+{
+"id": "geo-cur-Q801",
+"t": "Currencies",
+"q": "What is the currency of Israel?",
+"a": "new shekel",
+"alt": [
+"Israeli new shekel",
+"new Israeli sheqel",
+"new Israeli shekel",
+"shekel",
+"new sheqel",
+"Israeli new sheqel"
+],
+"d": 2,
+"src": "wikidata:Q801 P38"
+},
+{
+"id": "geo-cur-Q804",
+"t": "Currencies",
+"q": "What is the currency of Panama?",
+"a": "United States dollar or Panamanian balboa",
+"alt": [
+"United States dollar",
+"dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"dollars",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar",
+"Panamanian balboa",
+"balboa"
+],
+"d": 1,
+"src": "wikidata:Q804 P38"
+},
+{
+"id": "geo-cur-Q805",
+"t": "Currencies",
+"q": "What is the currency of Yemen?",
+"a": "Yemeni rial",
+"alt": [
+"rial"
+],
+"d": 2,
+"src": "wikidata:Q805 P38"
+},
+{
+"id": "geo-cur-Q810",
+"t": "Currencies",
+"q": "What is the currency of Jordan?",
+"a": "Jordanian dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q810 P38"
+},
+{
+"id": "geo-cur-Q811",
+"t": "Currencies",
+"q": "What is the currency of Nicaragua?",
+"a": "Nicaraguan córdoba",
+"alt": [
+"Mariana Montserrat",
+"Cordoba Oro",
+"córdoba"
+],
+"d": 2,
+"src": "wikidata:Q811 P38"
+},
+{
+"id": "geo-cur-Q813",
+"t": "Currencies",
+"q": "What is the currency of Kyrgyzstan?",
+"a": "Kyrgyz som",
+"alt": [
+"som"
+],
+"d": 2,
+"src": "wikidata:Q813 P38"
+},
+{
+"id": "geo-cur-Q817",
+"t": "Currencies",
+"q": "What is the currency of Kuwait?",
+"a": "Kuwaiti dinar",
+"alt": [
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q817 P38"
+},
+{
+"id": "geo-cur-Q819",
+"t": "Currencies",
+"q": "What is the currency of Laos?",
+"a": "Lao kip",
+"alt": [
+"kip"
+],
+"d": 2,
+"src": "wikidata:Q819 P38"
+},
+{
+"id": "geo-cur-Q822",
+"t": "Currencies",
+"q": "What is the currency of Lebanon?",
+"a": "Lebanese pound",
+"alt": [
+"pound"
+],
+"d": 2,
+"src": "wikidata:Q822 P38"
+},
+{
+"id": "geo-cur-Q826",
+"t": "Currencies",
+"q": "What is the currency of the Maldives?",
+"a": "Maldivian rufiyaa",
+"alt": [
+"rufiyaa"
+],
+"d": 2,
+"src": "wikidata:Q826 P38"
+},
+{
+"id": "geo-cur-Q833",
+"t": "Currencies",
+"q": "What is the currency of Malaysia?",
+"a": "Malaysian ringgit",
+"alt": [
+"Ringgit Malaysia",
+"ringgit"
+],
+"d": 2,
+"src": "wikidata:Q833 P38"
+},
+{
+"id": "geo-cur-Q836",
+"t": "Currencies",
+"q": "What is the currency of Myanmar?",
+"a": "kyat",
+"alt": [
+"Myanmar kyat",
+"Burmese kyat"
+],
+"d": 2,
+"src": "wikidata:Q836 P38"
+},
+{
+"id": "geo-cur-Q837",
+"t": "Currencies",
+"q": "What is the currency of Nepal?",
+"a": "Nepalese rupee",
+"alt": [
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q837 P38"
+},
+{
+"id": "geo-cur-Q842",
+"t": "Currencies",
+"q": "What is the currency of Oman?",
+"a": "Omani rial",
+"alt": [
+"rial"
+],
+"d": 2,
+"src": "wikidata:Q842 P38"
+},
+{
+"id": "geo-cur-Q843",
+"t": "Currencies",
+"q": "What is the currency of Pakistan?",
+"a": "Pakistani rupee",
+"alt": [
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q843 P38"
+},
+{
+"id": "geo-cur-Q846",
+"t": "Currencies",
+"q": "What is the currency of Qatar?",
+"a": "Qatari riyal",
+"alt": [
+"Qatar riyal",
+"riyal"
+],
+"d": 2,
+"src": "wikidata:Q846 P38"
+},
+{
+"id": "geo-cur-Q851",
+"t": "Currencies",
+"q": "What is the currency of Saudi Arabia?",
+"a": "Saudi riyal",
+"alt": [
+"riyal"
+],
+"d": 2,
+"src": "wikidata:Q851 P38"
+},
+{
+"id": "geo-cur-Q854",
+"t": "Currencies",
+"q": "What is the currency of Sri Lanka?",
+"a": "Sri Lankan rupee",
+"alt": [
+"Sri Lankan rupees",
+"SLRs",
+"Sri Lanka Rupee",
+"Tamil rupee",
+"rupee"
+],
+"d": 2,
+"src": "wikidata:Q854 P38"
+},
+{
+"id": "geo-cur-Q858",
+"t": "Currencies",
+"q": "What is the currency of Syria?",
+"a": "Syrian pound",
+"alt": [
+"Syrian lira",
+"pound"
+],
+"d": 2,
+"src": "wikidata:Q858 P38"
+},
+{
+"id": "geo-cur-Q863",
+"t": "Currencies",
+"q": "What is the currency of Tajikistan?",
+"a": "Tajikistani somoni",
+"alt": [
+"Somoni",
+"Tajik Somoni",
+"currency of Tajikistan",
+"somoni"
+],
+"d": 2,
+"src": "wikidata:Q863 P38"
+},
+{
+"id": "geo-cur-Q865",
+"t": "Currencies",
+"q": "What is the currency of Taiwan?",
+"a": "New Taiwan dollar",
+"alt": [
+"NT$",
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q865 P38"
+},
+{
+"id": "geo-cur-Q869",
+"t": "Currencies",
+"q": "What is the currency of Thailand?",
+"a": "baht",
+"alt": [
+"Siamese tical",
+"Thai baht",
+"tical"
+],
+"d": 2,
+"src": "wikidata:Q869 P38"
+},
+{
+"id": "geo-cur-Q874",
+"t": "Currencies",
+"q": "What is the currency of Turkmenistan?",
+"a": "Turkmenistan new manat",
+"alt": [
+"Turkmenistani new manat",
+"manat"
+],
+"d": 2,
+"src": "wikidata:Q874 P38"
+},
+{
+"id": "geo-cur-Q878",
+"t": "Currencies",
+"q": "What is the currency of the United Arab Emirates?",
+"a": "United Arab Emirates dirham",
+"alt": [
+"U.A.E. dirham",
+"Emirati dirham",
+"UAE dirham",
+"dirham"
+],
+"d": 2,
+"src": "wikidata:Q878 P38"
+},
+{
+"id": "geo-cur-Q881",
+"t": "Currencies",
+"q": "What is the currency of Vietnam?",
+"a": "Vietnamese đồng",
+"alt": [
+"đồng"
+],
+"d": 2,
+"src": "wikidata:Q881 P38"
+},
+{
+"id": "geo-cur-Q884",
+"t": "Currencies",
+"q": "What is the currency of South Korea?",
+"a": "won",
+"alt": [
+"south korea won",
+"the won"
+],
+"d": 2,
+"src": "wikidata:Q884 P38"
+},
+{
+"id": "geo-cur-Q889",
+"t": "Currencies",
+"q": "What is the currency of Afghanistan?",
+"a": "afghani",
+"alt": [
+"Afghan afghani"
+],
+"d": 2,
+"src": "wikidata:Q889 P38"
+},
+{
+"id": "geo-cur-Q902",
+"t": "Currencies",
+"q": "What is the currency of Bangladesh?",
+"a": "Bangladeshi taka",
+"alt": [
+"taka"
+],
+"d": 2,
+"src": "wikidata:Q902 P38"
+},
+{
+"id": "geo-cur-Q912",
+"t": "Currencies",
+"q": "What is the currency of Mali?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q912 P38"
+},
+{
+"id": "geo-cur-Q916",
+"t": "Currencies",
+"q": "What is the currency of Angola?",
+"a": "kwanza",
+"alt": [
+"Angolan kwanza"
+],
+"d": 2,
+"src": "wikidata:Q916 P38"
+},
+{
+"id": "geo-cur-Q917",
+"t": "Currencies",
+"q": "What is the currency of Bhutan?",
+"a": "ngultrum",
+"alt": [
+"Bhutanese ngultrum",
+"Bhutan currency"
+],
+"d": 2,
+"src": "wikidata:Q917 P38"
+},
+{
+"id": "geo-cur-Q921",
+"t": "Currencies",
+"q": "What is the currency of Brunei?",
+"a": "Brunei dollar",
+"alt": [
+"dollar"
+],
+"d": 2,
+"src": "wikidata:Q921 P38"
+},
+{
+"id": "geo-cur-Q924",
+"t": "Currencies",
+"q": "What is the currency of Tanzania?",
+"a": "Tanzanian shilling",
+"alt": [
+"Tanzanian schilling",
+"Shilingi",
+"TSh",
+"Tanzanian shilingi",
+"shilling"
+],
+"d": 2,
+"src": "wikidata:Q924 P38"
+},
+{
+"id": "geo-cur-Q928",
+"t": "Currencies",
+"q": "What is the currency of the Philippines?",
+"a": "Philippine peso",
+"alt": [
+"Philippine piso",
+"peso",
+"the Philippine peso",
+"piso"
+],
+"d": 2,
+"src": "wikidata:Q928 P38"
+},
+{
+"id": "geo-cur-Q929",
+"t": "Currencies",
+"q": "What is the currency of the Central African Republic?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q929 P38"
+},
+{
+"id": "geo-cur-Q945",
+"t": "Currencies",
+"q": "What is the currency of Togo?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q945 P38"
+},
+{
+"id": "geo-cur-Q948",
+"t": "Currencies",
+"q": "What is the currency of Tunisia?",
+"a": "Tunisian dinar",
+"alt": [
+"Tunis dinar",
+"dinar"
+],
+"d": 2,
+"src": "wikidata:Q948 P38"
+},
+{
+"id": "geo-cur-Q953",
+"t": "Currencies",
+"q": "What is the currency of Zambia?",
+"a": "Zambian Kwacha",
+"alt": [
+"Kwacha"
+],
+"d": 2,
+"src": "wikidata:Q953 P38"
+},
+{
+"id": "geo-cur-Q954",
+"t": "Currencies",
+"q": "What is the currency of Zimbabwe?",
+"a": "Indian rupee, yen, Australian dollar, Zimbabwean dollar, euro, United States dollar, renminbi, rand, Zimbabwe ZiG or pound sterling",
+"alt": [
+"Indian rupee",
+"Rupaya",
+"Rupee",
+"rupee",
+"yen",
+"Japanese yen",
+"Australian dollar",
+"dollar",
+"dollars",
+"AU$",
+"the Australian dollar",
+"Aussie dollar",
+"Zimbabwean dollar",
+"Zimdollar",
+"euro",
+"United States dollar",
+"United States dollars",
+"U. S. Dollar",
+"US $",
+"US dollars",
+"American dollar",
+"U.S. Dollar",
+"American money",
+"USD$",
+"US-$",
+"USA dollar",
+"US$",
+"buck",
+"American dollars",
+"$USD",
+"USA dollars",
+"greenback",
+"US dollar",
+"renminbi",
+"yuan renminbi",
+"yuan RMB",
+"Chinese Yuan",
+"yuan",
+"rand",
+"South African rand",
+"Zimbabwe ZiG",
+"Zimbabwean gold",
+"ZiG",
+"pound sterling",
+"British pound",
+"livre sterling",
+"sterling",
+"penny",
+"pounds",
+"pound",
+"Great British pound",
+"pence",
+"quid"
+],
+"d": 1,
+"src": "wikidata:Q954 P38"
+},
+{
+"id": "geo-cur-Q958",
+"t": "Currencies",
+"q": "What is the currency of South Sudan?",
+"a": "South Sudanese pound",
+"alt": [
+"pound"
+],
+"d": 2,
+"src": "wikidata:Q958 P38"
+},
+{
+"id": "geo-cur-Q96",
+"t": "Currencies",
+"q": "What is the currency of Mexico?",
+"a": "peso",
+"alt": [
+"Mexican centavo",
+"MX$",
+"Mexican peso",
+"Mexican new peso",
+"Mexican nuevo peso",
+"currency of Mexico"
+],
+"d": 2,
+"src": "wikidata:Q96 P38"
+},
+{
+"id": "geo-cur-Q962",
+"t": "Currencies",
+"q": "What is the currency of Benin?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q962 P38"
+},
+{
+"id": "geo-cur-Q963",
+"t": "Currencies",
+"q": "What is the currency of Botswana?",
+"a": "Botswana pula",
+"alt": [
+"pula"
+],
+"d": 2,
+"src": "wikidata:Q963 P38"
+},
+{
+"id": "geo-cur-Q965",
+"t": "Currencies",
+"q": "What is the currency of Burkina Faso?",
+"a": "West African CFA franc",
+"alt": [
+"BCEAO franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q965 P38"
+},
+{
+"id": "geo-cur-Q967",
+"t": "Currencies",
+"q": "What is the currency of Burundi?",
+"a": "Burundian franc",
+"alt": [
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q967 P38"
+},
+{
+"id": "geo-cur-Q970",
+"t": "Currencies",
+"q": "What is the currency of the Comoros?",
+"a": "Comorian franc",
+"alt": [
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q970 P38"
+},
+{
+"id": "geo-cur-Q971",
+"t": "Currencies",
+"q": "What is the currency of the Republic of the Congo?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q971 P38"
+},
+{
+"id": "geo-cur-Q974",
+"t": "Currencies",
+"q": "What is the currency of the Democratic Republic of the Congo?",
+"a": "Congolese franc",
+"alt": [
+"Franc Congolais",
+"Belgian Congolese franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q974 P38"
+},
+{
+"id": "geo-cur-Q977",
+"t": "Currencies",
+"q": "What is the currency of Djibouti?",
+"a": "Djiboutian franc",
+"alt": [
+"Djibouti Franc",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q977 P38"
+},
+{
+"id": "geo-cur-Q983",
+"t": "Currencies",
+"q": "What is the currency of Equatorial Guinea?",
+"a": "Central African CFA franc",
+"alt": [
+"franc CFA",
+"franc"
+],
+"d": 2,
+"src": "wikidata:Q983 P38"
+},
+{
+"id": "geo-cur-Q986",
+"t": "Currencies",
+"q": "What is the currency of Eritrea?",
+"a": "nakfa",
+"alt": [
+"Nkf",
+"Eritrean nakfa"
+],
+"d": 2,
+"src": "wikidata:Q986 P38"
+}
+]

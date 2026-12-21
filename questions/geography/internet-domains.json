@@ -1,0 +1,2725 @@
+[
+{
+"id": "geo-tld-Q1000",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ga?",
+"a": "Gabon",
+"alt": [
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise"
+],
+"say": "Which country's internet domain is dot G. A?",
+"d": 2,
+"src": "wikidata:Q1000 P78"
+},
+{
+"id": "geo-tld-Q1005",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gm?",
+"a": "Gambia",
+"alt": [
+"Republic of the Gambia",
+"Islamic Republic of the Gambia"
+],
+"say": "Which country's internet domain is dot G. M?",
+"d": 3,
+"src": "wikidata:Q1005 P78"
+},
+{
+"id": "geo-tld-Q1006",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gn?",
+"a": "Guinea",
+"alt": [
+"Republic of Guinea",
+"Guinea-Conakry"
+],
+"say": "Which country's internet domain is dot G. N?",
+"d": 3,
+"src": "wikidata:Q1006 P78"
+},
+{
+"id": "geo-tld-Q1007",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gw?",
+"a": "Guinea-Bissau",
+"alt": [
+"Republic of Guinea-Bissau"
+],
+"say": "Which country's internet domain is dot G. W?",
+"d": 3,
+"src": "wikidata:Q1007 P78"
+},
+{
+"id": "geo-tld-Q1008",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ci?",
+"a": "Ivory Coast",
+"alt": [
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire"
+],
+"say": "Which country's internet domain is dot C. I?",
+"d": 3,
+"src": "wikidata:Q1008 P78"
+},
+{
+"id": "geo-tld-Q1009",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cm?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"say": "Which country's internet domain is dot C. M?",
+"d": 3,
+"src": "wikidata:Q1009 P78"
+},
+{
+"id": "geo-tld-Q1011",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cv?",
+"a": "Cape Verde",
+"alt": [
+"Republic of Cape Verde",
+"Republic of Cabo Verde",
+"Cape Verde Islands",
+"Cabo Verde"
+],
+"say": "Which country's internet domain is dot C. V?",
+"d": 3,
+"src": "wikidata:Q1011 P78"
+},
+{
+"id": "geo-tld-Q1013",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ls?",
+"a": "Lesotho",
+"alt": [
+"Kingdom of Lesotho",
+"The Mountain Kingdom"
+],
+"say": "Which country's internet domain is dot L. S?",
+"d": 3,
+"src": "wikidata:Q1013 P78"
+},
+{
+"id": "geo-tld-Q1014",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lr?",
+"a": "Liberia",
+"alt": [
+"Liber",
+"Republic of Liberia"
+],
+"say": "Which country's internet domain is dot L. R?",
+"d": 3,
+"src": "wikidata:Q1014 P78"
+},
+{
+"id": "geo-tld-Q1016",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ly?",
+"a": "Libya",
+"alt": [
+"State of Libya"
+],
+"say": "Which country's internet domain is dot L. Y?",
+"d": 3,
+"src": "wikidata:Q1016 P78"
+},
+{
+"id": "geo-tld-Q1019",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mg?",
+"a": "Madagascar",
+"alt": [
+"Republic of Madagascar",
+"Malagascar",
+"Malagaskar"
+],
+"say": "Which country's internet domain is dot M. G?",
+"d": 3,
+"src": "wikidata:Q1019 P78"
+},
+{
+"id": "geo-tld-Q1020",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mw?",
+"a": "Malawi",
+"alt": [
+"Republic of Malawi"
+],
+"say": "Which country's internet domain is dot M. W?",
+"d": 3,
+"src": "wikidata:Q1020 P78"
+},
+{
+"id": "geo-tld-Q1025",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mr?",
+"a": "Mauritania",
+"alt": [
+"Islamic Republic of Mauritania",
+"Gannaar",
+"Moritani",
+"Agawej",
+"Gànnaar",
+"Murutaane",
+"Muritanya",
+"Mauretania"
+],
+"say": "Which country's internet domain is dot M. R?",
+"d": 3,
+"src": "wikidata:Q1025 P78"
+},
+{
+"id": "geo-tld-Q1027",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mu?",
+"a": "Mauritius",
+"alt": [
+"Republic of Mauritius",
+"Moris",
+"Maurice"
+],
+"say": "Which country's internet domain is dot M. U?",
+"d": 3,
+"src": "wikidata:Q1027 P78"
+},
+{
+"id": "geo-tld-Q1028",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ma?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"say": "Which country's internet domain is dot M. A?",
+"d": 3,
+"src": "wikidata:Q1028 P78"
+},
+{
+"id": "geo-tld-Q1029",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mz?",
+"a": "Mozambique",
+"alt": [
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique"
+],
+"say": "Which country's internet domain is dot M. Z?",
+"d": 3,
+"src": "wikidata:Q1029 P78"
+},
+{
+"id": "geo-tld-Q1030",
+"t": "Internet domains",
+"q": "Which country's internet domain is .na?",
+"a": "Namibia",
+"alt": [
+"Republic of Namibia"
+],
+"say": "Which country's internet domain is dot N. A?",
+"d": 2,
+"src": "wikidata:Q1030 P78"
+},
+{
+"id": "geo-tld-Q1032",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ne?",
+"a": "Niger",
+"alt": [
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger"
+],
+"say": "Which country's internet domain is dot N. E?",
+"d": 3,
+"src": "wikidata:Q1032 P78"
+},
+{
+"id": "geo-tld-Q1033",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ng?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"say": "Which country's internet domain is dot N. G?",
+"d": 3,
+"src": "wikidata:Q1033 P78"
+},
+{
+"id": "geo-tld-Q1036",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ug?",
+"a": "Uganda",
+"alt": [
+"Pearl of Africa",
+"Ouganda",
+"The Republic of Uganda",
+"Ugandah",
+"Republic of Uganda"
+],
+"say": "Which country's internet domain is dot U. G?",
+"d": 2,
+"src": "wikidata:Q1036 P78"
+},
+{
+"id": "geo-tld-Q1037",
+"t": "Internet domains",
+"q": "Which country's internet domain is .rw?",
+"a": "Rwanda",
+"alt": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"say": "Which country's internet domain is dot R. W?",
+"d": 2,
+"src": "wikidata:Q1037 P78"
+},
+{
+"id": "geo-tld-Q1039",
+"t": "Internet domains",
+"q": "Which country's internet domain is .st?",
+"a": "São Tomé and Príncipe",
+"alt": [
+"Democratic Republic of São Tomé and Príncipe",
+"Sao Tome & Principe",
+"São Tomé og Príncipe"
+],
+"say": "Which country's internet domain is dot S. T?",
+"d": 3,
+"src": "wikidata:Q1039 P78"
+},
+{
+"id": "geo-tld-Q1041",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sn?",
+"a": "Senegal",
+"alt": [
+"Republic of Senegal"
+],
+"say": "Which country's internet domain is dot S. N?",
+"d": 3,
+"src": "wikidata:Q1041 P78"
+},
+{
+"id": "geo-tld-Q1042",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sc?",
+"a": "Seychelles",
+"alt": [
+"Republic of Seychelles"
+],
+"say": "Which country's internet domain is dot S. C?",
+"d": 3,
+"src": "wikidata:Q1042 P78"
+},
+{
+"id": "geo-tld-Q1044",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sl?",
+"a": "Sierra Leone",
+"alt": [
+"Republic of Sierra Leone"
+],
+"say": "Which country's internet domain is dot S. L?",
+"d": 3,
+"src": "wikidata:Q1044 P78"
+},
+{
+"id": "geo-tld-Q1045",
+"t": "Internet domains",
+"q": "Which country's internet domain is .so?",
+"a": "Somalia",
+"alt": [
+"Federal Republic of Somalia"
+],
+"say": "Which country's internet domain is dot S. O?",
+"d": 2,
+"src": "wikidata:Q1045 P78"
+},
+{
+"id": "geo-tld-Q1049",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sd?",
+"a": "Sudan",
+"alt": [
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan"
+],
+"say": "Which country's internet domain is dot S. D?",
+"d": 3,
+"src": "wikidata:Q1049 P78"
+},
+{
+"id": "geo-tld-Q1050",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sz?",
+"a": "Eswatini",
+"alt": [
+"Umbuso weSwatini",
+"Kingdom of Swaziland",
+"Swaziland"
+],
+"say": "Which country's internet domain is dot S. Z?",
+"d": 3,
+"src": "wikidata:Q1050 P78"
+},
+{
+"id": "geo-tld-Q114",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ke?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"say": "Which country's internet domain is dot K. E?",
+"d": 2,
+"src": "wikidata:Q114 P78"
+},
+{
+"id": "geo-tld-Q115",
+"t": "Internet domains",
+"q": "Which country's internet domain is .et?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"say": "Which country's internet domain is dot E. T?",
+"d": 2,
+"src": "wikidata:Q115 P78"
+},
+{
+"id": "geo-tld-Q117",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gh?",
+"a": "Ghana",
+"say": "Which country's internet domain is dot G. H?",
+"d": 2,
+"src": "wikidata:Q117 P78"
+},
+{
+"id": "geo-tld-Q1246",
+"t": "Internet domains",
+"q": "Which country's internet domain is .xk?",
+"a": "Kosovo",
+"alt": [
+"Republic of Kosovo"
+],
+"say": "Which country's internet domain is dot X. K?",
+"d": 3,
+"src": "wikidata:Q1246 P78"
+},
+{
+"id": "geo-tld-Q148",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cn?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"say": "Which country's internet domain is dot C. N?",
+"d": 3,
+"src": "wikidata:Q148 P78"
+},
+{
+"id": "geo-tld-Q155",
+"t": "Internet domains",
+"q": "Which country's internet domain is .br?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"say": "Which country's internet domain is dot B. R?",
+"d": 2,
+"src": "wikidata:Q155 P78"
+},
+{
+"id": "geo-tld-Q16",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ca?",
+"a": "Canada",
+"say": "Which country's internet domain is dot C. A?",
+"d": 2,
+"src": "wikidata:Q16 P78"
+},
+{
+"id": "geo-tld-Q17",
+"t": "Internet domains",
+"q": "Which country's internet domain is .jp?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"say": "Which country's internet domain is dot J. P?",
+"d": 3,
+"src": "wikidata:Q17 P78"
+},
+{
+"id": "geo-tld-Q183",
+"t": "Internet domains",
+"q": "Which country's internet domain is .de?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"say": "Which country's internet domain is dot D. E?",
+"d": 3,
+"src": "wikidata:Q183 P78"
+},
+{
+"id": "geo-tld-Q184",
+"t": "Internet domains",
+"q": "Which country's internet domain is .by?",
+"a": "Belarus",
+"alt": [
+"Bielorussia",
+"Republic of Belarus",
+"Byelorussia",
+"Belorussia",
+"White Ruthenia",
+"White Russia",
+"Bielaruś",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"Byeloruss"
+],
+"say": "Which country's internet domain is dot B. Y?",
+"d": 3,
+"src": "wikidata:Q184 P78"
+},
+{
+"id": "geo-tld-Q189",
+"t": "Internet domains",
+"q": "Which country's internet domain is .is?",
+"a": "Iceland",
+"alt": [
+"Ysland",
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland"
+],
+"say": "Which country's internet domain is dot I. S?",
+"d": 3,
+"src": "wikidata:Q189 P78"
+},
+{
+"id": "geo-tld-Q191",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ee?",
+"a": "Estonia",
+"alt": [
+"Estland",
+"Republic of Estonia",
+"Eesti Vabariik"
+],
+"say": "Which country's internet domain is dot E. E?",
+"d": 3,
+"src": "wikidata:Q191 P78"
+},
+{
+"id": "geo-tld-Q20",
+"t": "Internet domains",
+"q": "Which country's internet domain is .no?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"say": "Which country's internet domain is dot N. O?",
+"d": 2,
+"src": "wikidata:Q20 P78"
+},
+{
+"id": "geo-tld-Q211",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lv?",
+"a": "Latvia",
+"alt": [
+"Latveja",
+"Latvejas Republika",
+"Latvija",
+"Latvian Republic",
+"Republic of Latvia",
+"Latvijas Republika"
+],
+"say": "Which country's internet domain is dot L. V?",
+"d": 3,
+"src": "wikidata:Q211 P78"
+},
+{
+"id": "geo-tld-Q212",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ua?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"say": "Which country's internet domain is dot U. A?",
+"d": 3,
+"src": "wikidata:Q212 P78"
+},
+{
+"id": "geo-tld-Q213",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cz?",
+"a": "Czech Republic",
+"alt": [
+"Czechia",
+"the Czech Republic"
+],
+"say": "Which country's internet domain is dot C. Z?",
+"d": 2,
+"src": "wikidata:Q213 P78"
+},
+{
+"id": "geo-tld-Q214",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sk?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"say": "Which country's internet domain is dot S. K?",
+"d": 3,
+"src": "wikidata:Q214 P78"
+},
+{
+"id": "geo-tld-Q215",
+"t": "Internet domains",
+"q": "Which country's internet domain is .si?",
+"a": "Slovenia",
+"alt": [
+"slo",
+"Republic of Slovenia",
+"Slovenija",
+"svn"
+],
+"say": "Which country's internet domain is dot S. I?",
+"d": 3,
+"src": "wikidata:Q215 P78"
+},
+{
+"id": "geo-tld-Q217",
+"t": "Internet domains",
+"q": "Which country's internet domain is .md?",
+"a": "Moldova",
+"alt": [
+"Republic of Moldova"
+],
+"say": "Which country's internet domain is dot M. D?",
+"d": 3,
+"src": "wikidata:Q217 P78"
+},
+{
+"id": "geo-tld-Q218",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ro?",
+"a": "Romania",
+"alt": [
+"Rumania",
+"Roumania"
+],
+"say": "Which country's internet domain is dot R. O?",
+"d": 2,
+"src": "wikidata:Q218 P78"
+},
+{
+"id": "geo-tld-Q219",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bg?",
+"a": "Bulgaria",
+"alt": [
+"Republic of Bulgaria",
+"Bulgarian Republic"
+],
+"say": "Which country's internet domain is dot B. G?",
+"d": 3,
+"src": "wikidata:Q219 P78"
+},
+{
+"id": "geo-tld-Q221",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mk?",
+"a": "North Macedonia",
+"alt": [
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia"
+],
+"say": "Which country's internet domain is dot M. K?",
+"d": 3,
+"src": "wikidata:Q221 P78"
+},
+{
+"id": "geo-tld-Q222",
+"t": "Internet domains",
+"q": "Which country's internet domain is .al?",
+"a": "Albania",
+"alt": [
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania"
+],
+"say": "Which country's internet domain is dot A. L?",
+"d": 2,
+"src": "wikidata:Q222 P78"
+},
+{
+"id": "geo-tld-Q224",
+"t": "Internet domains",
+"q": "Which country's internet domain is .hr?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"say": "Which country's internet domain is dot H. R?",
+"d": 3,
+"src": "wikidata:Q224 P78"
+},
+{
+"id": "geo-tld-Q225",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ba?",
+"a": "Bosnia and Herzegovina",
+"alt": [
+"Bosnia & Herzegovina",
+"Bosnia-Herzegovina",
+"B&H",
+"Bosnia and Hercegovina"
+],
+"say": "Which country's internet domain is dot B. A?",
+"d": 3,
+"src": "wikidata:Q225 P78"
+},
+{
+"id": "geo-tld-Q227",
+"t": "Internet domains",
+"q": "Which country's internet domain is .az?",
+"a": "Azerbaijan",
+"alt": [
+"Republic of Azerbaijan"
+],
+"say": "Which country's internet domain is dot A. Z?",
+"d": 2,
+"src": "wikidata:Q227 P78"
+},
+{
+"id": "geo-tld-Q228",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ad?",
+"a": "Andorra",
+"alt": [
+"Principality of the Valleys of Andorra",
+"Principality of Andorra"
+],
+"say": "Which country's internet domain is dot A. D?",
+"d": 3,
+"src": "wikidata:Q228 P78"
+},
+{
+"id": "geo-tld-Q229",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cy?",
+"a": "Cyprus",
+"alt": [
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
+],
+"say": "Which country's internet domain is dot C. Y?",
+"d": 2,
+"src": "wikidata:Q229 P78"
+},
+{
+"id": "geo-tld-Q230",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ge?",
+"a": "Georgia",
+"alt": [
+"Georgia (Sakartvelo)",
+"Sakartvelo",
+"Republic of Georgia",
+"Georgia (country)"
+],
+"say": "Which country's internet domain is dot G. E?",
+"d": 2,
+"src": "wikidata:Q230 P78"
+},
+{
+"id": "geo-tld-Q232",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kz?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"say": "Which country's internet domain is dot K. Z?",
+"d": 3,
+"src": "wikidata:Q232 P78"
+},
+{
+"id": "geo-tld-Q233",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mt?",
+"a": "Malta",
+"alt": [
+"Republic of Malta"
+],
+"say": "Which country's internet domain is dot M. T?",
+"d": 3,
+"src": "wikidata:Q233 P78"
+},
+{
+"id": "geo-tld-Q235",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mc?",
+"a": "Monaco",
+"alt": [
+"Prinçipatu de Mùnegu",
+"Principality and Diocese of Monaco",
+"Fort-Hercule",
+"Principality of Monaco",
+"Principato di Monaco",
+"Principauté de Monaco",
+"Principatu de Mu̍negu",
+"Mùnegu"
+],
+"say": "Which country's internet domain is dot M. C?",
+"d": 3,
+"src": "wikidata:Q235 P78"
+},
+{
+"id": "geo-tld-Q236",
+"t": "Internet domains",
+"q": "Which country's internet domain is .me?",
+"a": "Montenegro",
+"alt": [
+"Republic of Montenegro",
+"Cernogoria"
+],
+"say": "Which country's internet domain is dot M. E?",
+"d": 3,
+"src": "wikidata:Q236 P78"
+},
+{
+"id": "geo-tld-Q237",
+"t": "Internet domains",
+"q": "Which country's internet domain is .va?",
+"a": "Vatican City",
+"alt": [
+"Vatican City State",
+"The Vatican",
+"Città del Vaticano",
+"State of Vatican City",
+"Vatican",
+"Holy See",
+"Stato della Città del Vaticano",
+"Papal State",
+"Status Civitatis Vaticanae"
+],
+"say": "Which country's internet domain is dot V. A?",
+"d": 2,
+"src": "wikidata:Q237 P78"
+},
+{
+"id": "geo-tld-Q238",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sm?",
+"a": "San Marino",
+"alt": [
+"Most Serene Republic of San Marino"
+],
+"say": "Which country's internet domain is dot S. M?",
+"d": 3,
+"src": "wikidata:Q238 P78"
+},
+{
+"id": "geo-tld-Q241",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cu?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"say": "Which country's internet domain is dot C. U?",
+"d": 2,
+"src": "wikidata:Q241 P78"
+},
+{
+"id": "geo-tld-Q242",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bz?",
+"a": "Belize",
+"say": "Which country's internet domain is dot B. Z?",
+"d": 3,
+"src": "wikidata:Q242 P78"
+},
+{
+"id": "geo-tld-Q244",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bb?",
+"a": "Barbados",
+"alt": [
+"Barbadoes"
+],
+"say": "Which country's internet domain is dot B. B?",
+"d": 3,
+"src": "wikidata:Q244 P78"
+},
+{
+"id": "geo-tld-Q252",
+"t": "Internet domains",
+"q": "Which country's internet domain is .id?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"say": "Which country's internet domain is dot I. D?",
+"d": 3,
+"src": "wikidata:Q252 P78"
+},
+{
+"id": "geo-tld-Q258",
+"t": "Internet domains",
+"q": "Which country's internet domain is .za?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"say": "Which country's internet domain is dot Z. A?",
+"d": 3,
+"src": "wikidata:Q258 P78"
+},
+{
+"id": "geo-tld-Q262",
+"t": "Internet domains",
+"q": "Which country's internet domain is .dz?",
+"a": "Algeria",
+"alt": [
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer"
+],
+"say": "Which country's internet domain is dot D. Z?",
+"d": 3,
+"src": "wikidata:Q262 P78"
+},
+{
+"id": "geo-tld-Q265",
+"t": "Internet domains",
+"q": "Which country's internet domain is .uz?",
+"a": "Uzbekistan",
+"alt": [
+"Republic of Uzbekistan"
+],
+"say": "Which country's internet domain is dot U. Z?",
+"d": 2,
+"src": "wikidata:Q265 P78"
+},
+{
+"id": "geo-tld-Q27",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ie?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"say": "Which country's internet domain is dot I. E?",
+"d": 3,
+"src": "wikidata:Q27 P78"
+},
+{
+"id": "geo-tld-Q28",
+"t": "Internet domains",
+"q": "Which country's internet domain is .hu?",
+"a": "Hungary",
+"say": "Which country's internet domain is dot H. U?",
+"d": 2,
+"src": "wikidata:Q28 P78"
+},
+{
+"id": "geo-tld-Q29",
+"t": "Internet domains",
+"q": "Which country's internet domain is .es?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"say": "Which country's internet domain is dot E. S?",
+"d": 3,
+"src": "wikidata:Q29 P78"
+},
+{
+"id": "geo-tld-Q298",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cl?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"say": "Which country's internet domain is dot C. L?",
+"d": 3,
+"src": "wikidata:Q298 P78"
+},
+{
+"id": "geo-tld-Q29999",
+"t": "Internet domains",
+"q": "Which country's internet domain is .nl?",
+"a": "Netherlands",
+"alt": [
+"the Netherlands",
+"Nederlanden",
+"Kingdom of Netherlands",
+"Holland"
+],
+"say": "Which country's internet domain is dot N. L?",
+"d": 3,
+"src": "wikidata:Q29999 P78"
+},
+{
+"id": "geo-tld-Q30",
+"t": "Internet domains",
+"q": "Which country's internet domain is .us?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"say": "Which country's internet domain is dot U. S?",
+"d": 3,
+"src": "wikidata:Q30 P78"
+},
+{
+"id": "geo-tld-Q31",
+"t": "Internet domains",
+"q": "Which country's internet domain is .be?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"say": "Which country's internet domain is dot B. E?",
+"d": 2,
+"src": "wikidata:Q31 P78"
+},
+{
+"id": "geo-tld-Q32",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lu?",
+"a": "Luxembourg",
+"alt": [
+"Grand Duchy of Luxembourg"
+],
+"say": "Which country's internet domain is dot L. U?",
+"d": 2,
+"src": "wikidata:Q32 P78"
+},
+{
+"id": "geo-tld-Q33",
+"t": "Internet domains",
+"q": "Which country's internet domain is .fi?",
+"a": "Finland",
+"alt": [
+"Finnia",
+"Suomen tasavalta",
+"Republic of Finland",
+"Land of Thousand Lakes",
+"Republiken Finland"
+],
+"say": "Which country's internet domain is dot F. I?",
+"d": 2,
+"src": "wikidata:Q33 P78"
+},
+{
+"id": "geo-tld-Q334",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sg?",
+"a": "Singapore",
+"alt": [
+"Singapore City",
+"S'pore",
+"Lion City",
+"Republic of Singapore",
+"Garden City"
+],
+"say": "Which country's internet domain is dot S. G?",
+"d": 3,
+"src": "wikidata:Q334 P78"
+},
+{
+"id": "geo-tld-Q34",
+"t": "Internet domains",
+"q": "Which country's internet domain is .se?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"say": "Which country's internet domain is dot S. E?",
+"d": 3,
+"src": "wikidata:Q34 P78"
+},
+{
+"id": "geo-tld-Q347",
+"t": "Internet domains",
+"q": "Which country's internet domain is .li?",
+"a": "Liechtenstein",
+"alt": [
+"Principality of Liechtenstein"
+],
+"say": "Which country's internet domain is dot L. I?",
+"d": 2,
+"src": "wikidata:Q347 P78"
+},
+{
+"id": "geo-tld-Q36",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pl?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"say": "Which country's internet domain is dot P. L?",
+"d": 3,
+"src": "wikidata:Q36 P78"
+},
+{
+"id": "geo-tld-Q37",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lt?",
+"a": "Lithuania",
+"alt": [
+"Republic of Lithuania"
+],
+"say": "Which country's internet domain is dot L. T?",
+"d": 3,
+"src": "wikidata:Q37 P78"
+},
+{
+"id": "geo-tld-Q38",
+"t": "Internet domains",
+"q": "Which country's internet domain is .it?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"say": "Which country's internet domain is dot I. T?",
+"d": 2,
+"src": "wikidata:Q38 P78"
+},
+{
+"id": "geo-tld-Q39",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ch?",
+"a": "Switzerland",
+"alt": [
+"Swiss Confederation",
+"Confoederatio Helvetica",
+"Swiss"
+],
+"say": "Which country's internet domain is dot C. H?",
+"d": 3,
+"src": "wikidata:Q39 P78"
+},
+{
+"id": "geo-tld-Q398",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bh?",
+"a": "Bahrain",
+"alt": [
+"Dawlat al-Bahrain",
+"Bahrein Islands",
+"Kingdom of Bahrain"
+],
+"say": "Which country's internet domain is dot B. H?",
+"d": 3,
+"src": "wikidata:Q398 P78"
+},
+{
+"id": "geo-tld-Q399",
+"t": "Internet domains",
+"q": "Which country's internet domain is .am?",
+"a": "Armenia",
+"alt": [
+"Republic of Armenia"
+],
+"say": "Which country's internet domain is dot A. M?",
+"d": 3,
+"src": "wikidata:Q399 P78"
+},
+{
+"id": "geo-tld-Q40",
+"t": "Internet domains",
+"q": "Which country's internet domain is .at?",
+"a": "Austria",
+"alt": [
+"Republic of Austria"
+],
+"say": "Which country's internet domain is dot A. T?",
+"d": 3,
+"src": "wikidata:Q40 P78"
+},
+{
+"id": "geo-tld-Q403",
+"t": "Internet domains",
+"q": "Which country's internet domain is .rs?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"say": "Which country's internet domain is dot R. S?",
+"d": 3,
+"src": "wikidata:Q403 P78"
+},
+{
+"id": "geo-tld-Q408",
+"t": "Internet domains",
+"q": "Which country's internet domain is .au?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"say": "Which country's internet domain is dot A. U?",
+"d": 2,
+"src": "wikidata:Q408 P78"
+},
+{
+"id": "geo-tld-Q414",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ar?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"say": "Which country's internet domain is dot A. R?",
+"d": 2,
+"src": "wikidata:Q414 P78"
+},
+{
+"id": "geo-tld-Q419",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pe?",
+"a": "Peru",
+"alt": [
+"Republic of Peru",
+"per",
+"Republica del Peru"
+],
+"say": "Which country's internet domain is dot P. E?",
+"d": 2,
+"src": "wikidata:Q419 P78"
+},
+{
+"id": "geo-tld-Q423",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kp?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"say": "Which country's internet domain is dot K. P?",
+"d": 3,
+"src": "wikidata:Q423 P78"
+},
+{
+"id": "geo-tld-Q424",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kh?",
+"a": "Cambodia",
+"alt": [
+"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
+"Kamboja",
+"Kambodzha",
+"Campuchia"
+],
+"say": "Which country's internet domain is dot K. H?",
+"d": 3,
+"src": "wikidata:Q424 P78"
+},
+{
+"id": "geo-tld-Q43",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tr?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"say": "Which country's internet domain is dot T. R?",
+"d": 3,
+"src": "wikidata:Q43 P78"
+},
+{
+"id": "geo-tld-Q45",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pt?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"say": "Which country's internet domain is dot P. T?",
+"d": 3,
+"src": "wikidata:Q45 P78"
+},
+{
+"id": "geo-tld-Q574",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tl?",
+"a": "Timor-Leste",
+"alt": [
+"East Timor",
+"Democratic Republic of Timor-Leste"
+],
+"say": "Which country's internet domain is dot T. L?",
+"d": 3,
+"src": "wikidata:Q574 P78"
+},
+{
+"id": "geo-tld-Q657",
+"t": "Internet domains",
+"q": "Which country's internet domain is .td?",
+"a": "Chad",
+"alt": [
+"Republic of Chad"
+],
+"say": "Which country's internet domain is dot T. D?",
+"d": 3,
+"src": "wikidata:Q657 P78"
+},
+{
+"id": "geo-tld-Q664",
+"t": "Internet domains",
+"q": "Which country's internet domain is .nz?",
+"a": "New Zealand",
+"alt": [
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
+],
+"say": "Which country's internet domain is dot N. Z?",
+"d": 3,
+"src": "wikidata:Q664 P78"
+},
+{
+"id": "geo-tld-Q668",
+"t": "Internet domains",
+"q": "Which country's internet domain is .in?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"say": "Which country's internet domain is dot I. N?",
+"d": 2,
+"src": "wikidata:Q668 P78"
+},
+{
+"id": "geo-tld-Q672",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tv?",
+"a": "Tuvalu",
+"alt": [
+"Ellice Islands"
+],
+"say": "Which country's internet domain is dot T. V?",
+"d": 3,
+"src": "wikidata:Q672 P78"
+},
+{
+"id": "geo-tld-Q678",
+"t": "Internet domains",
+"q": "Which country's internet domain is .to?",
+"a": "Tonga",
+"alt": [
+"Friendly Islands",
+"Tonga Islands",
+"Kingdom of Tonga"
+],
+"say": "Which country's internet domain is dot T. O?",
+"d": 2,
+"src": "wikidata:Q678 P78"
+},
+{
+"id": "geo-tld-Q683",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ws?",
+"a": "Samoa",
+"alt": [
+"Western Samoa",
+"Independent State of Samoa"
+],
+"say": "Which country's internet domain is dot W. S?",
+"d": 3,
+"src": "wikidata:Q683 P78"
+},
+{
+"id": "geo-tld-Q685",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sb?",
+"a": "Solomon Islands",
+"alt": [
+"the Solomon Islands"
+],
+"say": "Which country's internet domain is dot S. B?",
+"d": 3,
+"src": "wikidata:Q685 P78"
+},
+{
+"id": "geo-tld-Q686",
+"t": "Internet domains",
+"q": "Which country's internet domain is .vu?",
+"a": "Vanuatu",
+"alt": [
+"vut",
+"van",
+"Republic of Vanuatu"
+],
+"say": "Which country's internet domain is dot V. U?",
+"d": 3,
+"src": "wikidata:Q686 P78"
+},
+{
+"id": "geo-tld-Q691",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pg?",
+"a": "Papua New Guinea",
+"alt": [
+"Independent State of Papua New Guinea"
+],
+"say": "Which country's internet domain is dot P. G?",
+"d": 3,
+"src": "wikidata:Q691 P78"
+},
+{
+"id": "geo-tld-Q695",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pw?",
+"a": "Palau",
+"alt": [
+"Belau",
+"Peeloo",
+"Pellew",
+"Pelew islands",
+"Pelew",
+"Republic of Belau",
+"Republic of Palau"
+],
+"say": "Which country's internet domain is dot P. W?",
+"d": 3,
+"src": "wikidata:Q695 P78"
+},
+{
+"id": "geo-tld-Q697",
+"t": "Internet domains",
+"q": "Which country's internet domain is .nr?",
+"a": "Nauru",
+"alt": [
+"Naoero",
+"Republic of Nauru",
+"Republic of Naoero",
+"Pleasant Island"
+],
+"say": "Which country's internet domain is dot N. R?",
+"d": 3,
+"src": "wikidata:Q697 P78"
+},
+{
+"id": "geo-tld-Q702",
+"t": "Internet domains",
+"q": "Which country's internet domain is .fm?",
+"a": "Micronesia",
+"alt": [
+"Federated States of Micronesia, FSM",
+"Fed. Sts. Micronesia",
+"Fed. Sts. of Micronesia"
+],
+"say": "Which country's internet domain is dot F. M?",
+"d": 3,
+"src": "wikidata:Q702 P78"
+},
+{
+"id": "geo-tld-Q709",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mh?",
+"a": "Marshall Islands",
+"alt": [
+"Republic of the Marshall Islands"
+],
+"say": "Which country's internet domain is dot M. H?",
+"d": 3,
+"src": "wikidata:Q709 P78"
+},
+{
+"id": "geo-tld-Q710",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ki?",
+"a": "Kiribati",
+"alt": [
+"Republic of Kiribati"
+],
+"say": "Which country's internet domain is dot K. I?",
+"d": 2,
+"src": "wikidata:Q710 P78"
+},
+{
+"id": "geo-tld-Q711",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mn?",
+"a": "Mongolia",
+"alt": [
+"State of Mongolia",
+"Mongol State"
+],
+"say": "Which country's internet domain is dot M. N?",
+"d": 3,
+"src": "wikidata:Q711 P78"
+},
+{
+"id": "geo-tld-Q712",
+"t": "Internet domains",
+"q": "Which country's internet domain is .fj?",
+"a": "Fiji",
+"alt": [
+"Republic of Fiji",
+"Matanitu Tugalala o Viti",
+"Republic of the Fiji Islands",
+"Viti"
+],
+"say": "Which country's internet domain is dot F. J?",
+"d": 3,
+"src": "wikidata:Q712 P78"
+},
+{
+"id": "geo-tld-Q717",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ve?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"say": "Which country's internet domain is dot V. E?",
+"d": 2,
+"src": "wikidata:Q717 P78"
+},
+{
+"id": "geo-tld-Q730",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sr?",
+"a": "Suriname",
+"alt": [
+"Republic of Suriname",
+"Dutch Guiana",
+"Republic of Surinam",
+"Surinam",
+"Surrinam"
+],
+"say": "Which country's internet domain is dot S. R?",
+"d": 3,
+"src": "wikidata:Q730 P78"
+},
+{
+"id": "geo-tld-Q733",
+"t": "Internet domains",
+"q": "Which country's internet domain is .py?",
+"a": "Paraguay",
+"alt": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"say": "Which country's internet domain is dot P. Y?",
+"d": 3,
+"src": "wikidata:Q733 P78"
+},
+{
+"id": "geo-tld-Q734",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gy?",
+"a": "Guyana",
+"alt": [
+"Republic of Guyana",
+"Co-operative Republic of Guyana"
+],
+"say": "Which country's internet domain is dot G. Y?",
+"d": 3,
+"src": "wikidata:Q734 P78"
+},
+{
+"id": "geo-tld-Q736",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ec?",
+"a": "Ecuador",
+"alt": [
+"Republic of Equator",
+"The Ecuadorian State",
+"Republic of the Equator",
+"Republic of Ecuador"
+],
+"say": "Which country's internet domain is dot E. C?",
+"d": 2,
+"src": "wikidata:Q736 P78"
+},
+{
+"id": "geo-tld-Q739",
+"t": "Internet domains",
+"q": "Which country's internet domain is .co?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"say": "Which country's internet domain is dot C. O?",
+"d": 2,
+"src": "wikidata:Q739 P78"
+},
+{
+"id": "geo-tld-Q750",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bo?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"say": "Which country's internet domain is dot B. O?",
+"d": 2,
+"src": "wikidata:Q750 P78"
+},
+{
+"id": "geo-tld-Q754",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tt?",
+"a": "Trinidad and Tobago",
+"alt": [
+"Republic of Trinidad and Tobago",
+"Trinidad & Tobago"
+],
+"say": "Which country's internet domain is dot T. T?",
+"d": 3,
+"src": "wikidata:Q754 P78"
+},
+{
+"id": "geo-tld-Q756617",
+"t": "Internet domains",
+"q": "Which country's internet domain is .dk?",
+"a": "Denmark",
+"alt": [
+"Danmarkip Naalagaaffik",
+"Danish Realm",
+"Danmarkar Ríki",
+"Kongsríki Danmarkar",
+"Realm of Denmark",
+"Kongeriget Danmark",
+"Danish Commonwealth",
+"Kunngeqarfik Danmarki",
+"Danmarks Rige"
+],
+"say": "Which country's internet domain is dot D. K?",
+"d": 3,
+"src": "wikidata:Q756617 P78"
+},
+{
+"id": "geo-tld-Q757",
+"t": "Internet domains",
+"q": "Which country's internet domain is .vc?",
+"a": "Saint Vincent and the Grenadines",
+"alt": [
+"vct",
+"St Vincent",
+"St. Vincent and the Grenadines",
+"St Vincent and the Grenadines",
+"Saint Vincent",
+"St. Vincent"
+],
+"say": "Which country's internet domain is dot V. C?",
+"d": 3,
+"src": "wikidata:Q757 P78"
+},
+{
+"id": "geo-tld-Q760",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lc?",
+"a": "Saint Lucia",
+"alt": [
+"lca",
+"St Lucia",
+"Iyonola",
+"St. Lucia",
+"Hewanorra"
+],
+"say": "Which country's internet domain is dot L. C?",
+"d": 3,
+"src": "wikidata:Q760 P78"
+},
+{
+"id": "geo-tld-Q763",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kn?",
+"a": "Saint Kitts and Nevis",
+"alt": [
+"Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St. Kitts and Nevis",
+"Kitts and Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"Federation of Saint Kitts and Nevis",
+"St Kitts & Nevis",
+"Saint Christopher and Nevis"
+],
+"say": "Which country's internet domain is dot K. N?",
+"d": 3,
+"src": "wikidata:Q763 P78"
+},
+{
+"id": "geo-tld-Q766",
+"t": "Internet domains",
+"q": "Which country's internet domain is .jm?",
+"a": "Jamaica",
+"alt": [
+"Commonwealth of Jamaica"
+],
+"say": "Which country's internet domain is dot J. M?",
+"d": 3,
+"src": "wikidata:Q766 P78"
+},
+{
+"id": "geo-tld-Q769",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gd?",
+"a": "Grenada",
+"say": "Which country's internet domain is dot G. D?",
+"d": 3,
+"src": "wikidata:Q769 P78"
+},
+{
+"id": "geo-tld-Q77",
+"t": "Internet domains",
+"q": "Which country's internet domain is .uy?",
+"a": "Uruguay",
+"alt": [
+"Oriental Republic of Uruguay",
+"Eastern Republic of Uruguay"
+],
+"say": "Which country's internet domain is dot U. Y?",
+"d": 3,
+"src": "wikidata:Q77 P78"
+},
+{
+"id": "geo-tld-Q774",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gt?",
+"a": "Guatemala",
+"alt": [
+"Republic of Guatemala"
+],
+"say": "Which country's internet domain is dot G. T?",
+"d": 3,
+"src": "wikidata:Q774 P78"
+},
+{
+"id": "geo-tld-Q778",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bs?",
+"a": "Bahamas",
+"alt": [
+"Commonwealth of the Bahamas",
+"Commonwealth of The Bahamas",
+"Bahamas, The",
+"Bahama Islands"
+],
+"say": "Which country's internet domain is dot B. S?",
+"d": 3,
+"src": "wikidata:Q778 P78"
+},
+{
+"id": "geo-tld-Q781",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ag?",
+"a": "Antigua and Barbuda",
+"alt": [
+"Antigua & Barbuda",
+"Antigua-Barbuda"
+],
+"say": "Which country's internet domain is dot A. G?",
+"d": 3,
+"src": "wikidata:Q781 P78"
+},
+{
+"id": "geo-tld-Q783",
+"t": "Internet domains",
+"q": "Which country's internet domain is .hn?",
+"a": "Honduras",
+"alt": [
+"Republic of Honduras",
+"Honduran Republic"
+],
+"say": "Which country's internet domain is dot H. N?",
+"d": 3,
+"src": "wikidata:Q783 P78"
+},
+{
+"id": "geo-tld-Q784",
+"t": "Internet domains",
+"q": "Which country's internet domain is .dm?",
+"a": "Dominica",
+"alt": [
+"Island of Dominica",
+"Commonwealth of Dominica",
+"The Commonwealth of Dominica",
+"Wai'tu kubuli"
+],
+"say": "Which country's internet domain is dot D. M?",
+"d": 3,
+"src": "wikidata:Q784 P78"
+},
+{
+"id": "geo-tld-Q786",
+"t": "Internet domains",
+"q": "Which country's internet domain is .do?",
+"a": "Dominican Republic",
+"alt": [
+"Republica Dominicana",
+"DomRep",
+"República Dominicana",
+"Dominicana"
+],
+"say": "Which country's internet domain is dot D. O?",
+"d": 2,
+"src": "wikidata:Q786 P78"
+},
+{
+"id": "geo-tld-Q79",
+"t": "Internet domains",
+"q": "Which country's internet domain is .eg?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"say": "Which country's internet domain is dot E. G?",
+"d": 2,
+"src": "wikidata:Q79 P78"
+},
+{
+"id": "geo-tld-Q790",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ht?",
+"a": "Haiti",
+"alt": [
+"Republic of Haiti",
+"Haitian Republic",
+"Ayiti",
+"Hayti"
+],
+"say": "Which country's internet domain is dot H. T?",
+"d": 3,
+"src": "wikidata:Q790 P78"
+},
+{
+"id": "geo-tld-Q792",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sv?",
+"a": "El Salvador",
+"alt": [
+"Republic of El Salvador",
+"Salvador"
+],
+"say": "Which country's internet domain is dot S. V?",
+"d": 3,
+"src": "wikidata:Q792 P78"
+},
+{
+"id": "geo-tld-Q794",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ir?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"say": "Which country's internet domain is dot I. R?",
+"d": 2,
+"src": "wikidata:Q794 P78"
+},
+{
+"id": "geo-tld-Q796",
+"t": "Internet domains",
+"q": "Which country's internet domain is .iq?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"say": "Which country's internet domain is dot I. Q?",
+"d": 3,
+"src": "wikidata:Q796 P78"
+},
+{
+"id": "geo-tld-Q800",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cr?",
+"a": "Costa Rica",
+"alt": [
+"Republic of Costa Rica"
+],
+"say": "Which country's internet domain is dot C. R?",
+"d": 3,
+"src": "wikidata:Q800 P78"
+},
+{
+"id": "geo-tld-Q801",
+"t": "Internet domains",
+"q": "Which country's internet domain is .il?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"say": "Which country's internet domain is dot I. L?",
+"d": 3,
+"src": "wikidata:Q801 P78"
+},
+{
+"id": "geo-tld-Q804",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pa?",
+"a": "Panama",
+"alt": [
+"Republic of Panama"
+],
+"say": "Which country's internet domain is dot P. A?",
+"d": 2,
+"src": "wikidata:Q804 P78"
+},
+{
+"id": "geo-tld-Q805",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ye?",
+"a": "Yemen",
+"alt": [
+"Republic of Yemen",
+"Rep. Yemen"
+],
+"say": "Which country's internet domain is dot Y. E?",
+"d": 2,
+"src": "wikidata:Q805 P78"
+},
+{
+"id": "geo-tld-Q810",
+"t": "Internet domains",
+"q": "Which country's internet domain is .jo?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Hashemite Kingdom of Jordan"
+],
+"say": "Which country's internet domain is dot J. O?",
+"d": 2,
+"src": "wikidata:Q810 P78"
+},
+{
+"id": "geo-tld-Q811",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ni?",
+"a": "Nicaragua",
+"alt": [
+"Republic of Nicaragua"
+],
+"say": "Which country's internet domain is dot N. I?",
+"d": 2,
+"src": "wikidata:Q811 P78"
+},
+{
+"id": "geo-tld-Q813",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kg?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"say": "Which country's internet domain is dot K. G?",
+"d": 3,
+"src": "wikidata:Q813 P78"
+},
+{
+"id": "geo-tld-Q817",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kw?",
+"a": "Kuwait",
+"alt": [
+"State of Kuwait"
+],
+"say": "Which country's internet domain is dot K. W?",
+"d": 3,
+"src": "wikidata:Q817 P78"
+},
+{
+"id": "geo-tld-Q819",
+"t": "Internet domains",
+"q": "Which country's internet domain is .la?",
+"a": "Laos",
+"alt": [
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"say": "Which country's internet domain is dot L. A?",
+"d": 2,
+"src": "wikidata:Q819 P78"
+},
+{
+"id": "geo-tld-Q822",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lb?",
+"a": "Lebanon",
+"alt": [
+"Lebanese Republic",
+"State of Lebanon",
+"Lubnan",
+"Republic of Lebanon"
+],
+"say": "Which country's internet domain is dot L. B?",
+"d": 3,
+"src": "wikidata:Q822 P78"
+},
+{
+"id": "geo-tld-Q826",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mv?",
+"a": "Maldives",
+"alt": [
+"Republic of Maldives"
+],
+"say": "Which country's internet domain is dot M. V?",
+"d": 3,
+"src": "wikidata:Q826 P78"
+},
+{
+"id": "geo-tld-Q833",
+"t": "Internet domains",
+"q": "Which country's internet domain is .my?",
+"a": "Malaysia",
+"alt": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"say": "Which country's internet domain is dot M. Y?",
+"d": 3,
+"src": "wikidata:Q833 P78"
+},
+{
+"id": "geo-tld-Q836",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mm?",
+"a": "Myanmar",
+"alt": [
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"say": "Which country's internet domain is dot M. M?",
+"d": 3,
+"src": "wikidata:Q836 P78"
+},
+{
+"id": "geo-tld-Q837",
+"t": "Internet domains",
+"q": "Which country's internet domain is .np?",
+"a": "Nepal",
+"alt": [
+"Nei-pal",
+"Nehpal",
+"Bal-po'i yul",
+"Nercerri",
+"Ni-po-louo",
+"Paï-pou",
+"Naipál",
+"Nekpal",
+"Pai-pou",
+"Palpou",
+"Ni-po-lo",
+"Bal-bo",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Necbal",
+"Ne-pel",
+"Niepal",
+"Pa-eul-pou",
+"Naipala",
+"Nipal",
+"Nepaul",
+"Palpa",
+"Balpo",
+"Balpo-yul",
+"Nepall",
+"Federal Democratic Republic of Nepal",
+"Balbo",
+"Bal-yul",
+"Népaal",
+"Naipála",
+"Nekbal"
+],
+"say": "Which country's internet domain is dot N. P?",
+"d": 3,
+"src": "wikidata:Q837 P78"
+},
+{
+"id": "geo-tld-Q842",
+"t": "Internet domains",
+"q": "Which country's internet domain is .om?",
+"a": "Oman",
+"alt": [
+"omn",
+"Uman",
+"Sultanate of Oman"
+],
+"say": "Which country's internet domain is dot O. M?",
+"d": 2,
+"src": "wikidata:Q842 P78"
+},
+{
+"id": "geo-tld-Q843",
+"t": "Internet domains",
+"q": "Which country's internet domain is .pk?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"say": "Which country's internet domain is dot P. K?",
+"d": 3,
+"src": "wikidata:Q843 P78"
+},
+{
+"id": "geo-tld-Q846",
+"t": "Internet domains",
+"q": "Which country's internet domain is .qa?",
+"a": "Qatar",
+"alt": [
+"State of Qatar",
+"qat"
+],
+"say": "Which country's internet domain is dot Q. A?",
+"d": 2,
+"src": "wikidata:Q846 P78"
+},
+{
+"id": "geo-tld-Q851",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sa?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"say": "Which country's internet domain is dot S. A?",
+"d": 2,
+"src": "wikidata:Q851 P78"
+},
+{
+"id": "geo-tld-Q854",
+"t": "Internet domains",
+"q": "Which country's internet domain is .lk?",
+"a": "Sri Lanka",
+"alt": [
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka",
+"Ceylan",
+"sri",
+"Serendib",
+"Lanka, Sri",
+"Taprobane",
+"lke"
+],
+"say": "Which country's internet domain is dot L. K?",
+"d": 3,
+"src": "wikidata:Q854 P78"
+},
+{
+"id": "geo-tld-Q858",
+"t": "Internet domains",
+"q": "Which country's internet domain is .sy?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"say": "Which country's internet domain is dot S. Y?",
+"d": 2,
+"src": "wikidata:Q858 P78"
+},
+{
+"id": "geo-tld-Q863",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tj?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"say": "Which country's internet domain is dot T. J?",
+"d": 3,
+"src": "wikidata:Q863 P78"
+},
+{
+"id": "geo-tld-Q865",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tw?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"say": "Which country's internet domain is dot T. W?",
+"d": 3,
+"src": "wikidata:Q865 P78"
+},
+{
+"id": "geo-tld-Q869",
+"t": "Internet domains",
+"q": "Which country's internet domain is .th?",
+"a": "Thailand",
+"alt": [
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Thai",
+"Ratcha-anachak Thai",
+"Prathet Thai",
+"The Kingdom of Siam"
+],
+"say": "Which country's internet domain is dot T. H?",
+"d": 2,
+"src": "wikidata:Q869 P78"
+},
+{
+"id": "geo-tld-Q874",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tm?",
+"a": "Turkmenistan",
+"alt": [
+"Turkmenia"
+],
+"say": "Which country's internet domain is dot T. M?",
+"d": 3,
+"src": "wikidata:Q874 P78"
+},
+{
+"id": "geo-tld-Q878",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ae?",
+"a": "United Arab Emirates",
+"alt": [
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"say": "Which country's internet domain is dot A. E?",
+"d": 3,
+"src": "wikidata:Q878 P78"
+},
+{
+"id": "geo-tld-Q881",
+"t": "Internet domains",
+"q": "Which country's internet domain is .vn?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"say": "Which country's internet domain is dot V. N?",
+"d": 3,
+"src": "wikidata:Q881 P78"
+},
+{
+"id": "geo-tld-Q884",
+"t": "Internet domains",
+"q": "Which country's internet domain is .kr?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"say": "Which country's internet domain is dot K. R?",
+"d": 3,
+"src": "wikidata:Q884 P78"
+},
+{
+"id": "geo-tld-Q889",
+"t": "Internet domains",
+"q": "Which country's internet domain is .af?",
+"a": "Afghanistan",
+"alt": [
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"say": "Which country's internet domain is dot A. F?",
+"d": 2,
+"src": "wikidata:Q889 P78"
+},
+{
+"id": "geo-tld-Q902",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bd?",
+"a": "Bangladesh",
+"alt": [
+"Bangla Desh",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"Country of Bengal"
+],
+"say": "Which country's internet domain is dot B. D?",
+"d": 3,
+"src": "wikidata:Q902 P78"
+},
+{
+"id": "geo-tld-Q912",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ml?",
+"a": "Mali",
+"alt": [
+"Republic of Mali"
+],
+"say": "Which country's internet domain is dot M. L?",
+"d": 3,
+"src": "wikidata:Q912 P78"
+},
+{
+"id": "geo-tld-Q916",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ao?",
+"a": "Angola",
+"alt": [
+"Republic of Angola",
+"Ngola"
+],
+"say": "Which country's internet domain is dot A. O?",
+"d": 3,
+"src": "wikidata:Q916 P78"
+},
+{
+"id": "geo-tld-Q917",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bt?",
+"a": "Bhutan",
+"alt": [
+"Kingdom of Bhutan"
+],
+"say": "Which country's internet domain is dot B. T?",
+"d": 3,
+"src": "wikidata:Q917 P78"
+},
+{
+"id": "geo-tld-Q921",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bn?",
+"a": "Brunei",
+"alt": [
+"Negara Brunei Darussalam",
+"Nation of Brunei, the Abode of Peace"
+],
+"say": "Which country's internet domain is dot B. N?",
+"d": 3,
+"src": "wikidata:Q921 P78"
+},
+{
+"id": "geo-tld-Q924",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tz?",
+"a": "Tanzania",
+"alt": [
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza"
+],
+"say": "Which country's internet domain is dot T. Z?",
+"d": 3,
+"src": "wikidata:Q924 P78"
+},
+{
+"id": "geo-tld-Q928",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ph?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"say": "Which country's internet domain is dot P. H?",
+"d": 2,
+"src": "wikidata:Q928 P78"
+},
+{
+"id": "geo-tld-Q929",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cf?",
+"a": "Central African Republic",
+"alt": [
+"Central Africa"
+],
+"say": "Which country's internet domain is dot C. F?",
+"d": 3,
+"src": "wikidata:Q929 P78"
+},
+{
+"id": "geo-tld-Q945",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tg?",
+"a": "Togo",
+"alt": [
+"Togolese Republic"
+],
+"say": "Which country's internet domain is dot T. G?",
+"d": 3,
+"src": "wikidata:Q945 P78"
+},
+{
+"id": "geo-tld-Q948",
+"t": "Internet domains",
+"q": "Which country's internet domain is .tn?",
+"a": "Tunisia",
+"alt": [
+"Tunisian Republic",
+"Republic of Tunisia"
+],
+"say": "Which country's internet domain is dot T. N?",
+"d": 3,
+"src": "wikidata:Q948 P78"
+},
+{
+"id": "geo-tld-Q953",
+"t": "Internet domains",
+"q": "Which country's internet domain is .zm?",
+"a": "Zambia",
+"alt": [
+"Zed",
+"Republic of Zambia"
+],
+"say": "Which country's internet domain is dot Z. M?",
+"d": 3,
+"src": "wikidata:Q953 P78"
+},
+{
+"id": "geo-tld-Q954",
+"t": "Internet domains",
+"q": "Which country's internet domain is .zw?",
+"a": "Zimbabwe",
+"alt": [
+"Zimbabwe Rhodesia",
+"Rhodesia",
+"Republic of Zimbabwe",
+"Southern Rhodesia"
+],
+"say": "Which country's internet domain is dot Z. W?",
+"d": 3,
+"src": "wikidata:Q954 P78"
+},
+{
+"id": "geo-tld-Q958",
+"t": "Internet domains",
+"q": "Which country's internet domain is .ss?",
+"a": "South Sudan",
+"alt": [
+"Southern Sudan",
+"Republic of South Sudan"
+],
+"say": "Which country's internet domain is dot S. S?",
+"d": 3,
+"src": "wikidata:Q958 P78"
+},
+{
+"id": "geo-tld-Q96",
+"t": "Internet domains",
+"q": "Which country's internet domain is .mx?",
+"a": "Mexico",
+"alt": [
+"United States of Mexico",
+"US of M",
+"Mexican United States",
+"Mexican Republic",
+"United Mexican States"
+],
+"say": "Which country's internet domain is dot M. X?",
+"d": 3,
+"src": "wikidata:Q96 P78"
+},
+{
+"id": "geo-tld-Q962",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bj?",
+"a": "Benin",
+"alt": [
+"Republic of Benin"
+],
+"say": "Which country's internet domain is dot B. J?",
+"d": 3,
+"src": "wikidata:Q962 P78"
+},
+{
+"id": "geo-tld-Q963",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bw?",
+"a": "Botswana",
+"alt": [
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"say": "Which country's internet domain is dot B. W?",
+"d": 3,
+"src": "wikidata:Q963 P78"
+},
+{
+"id": "geo-tld-Q965",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bf?",
+"a": "Burkina Faso",
+"alt": [
+"Republic of Burkina Faso"
+],
+"say": "Which country's internet domain is dot B. F?",
+"d": 3,
+"src": "wikidata:Q965 P78"
+},
+{
+"id": "geo-tld-Q967",
+"t": "Internet domains",
+"q": "Which country's internet domain is .bi?",
+"a": "Burundi",
+"alt": [
+"Gouvernement du Burundi",
+"Republika y'Uburundi",
+"Republic of Burundi"
+],
+"say": "Which country's internet domain is dot B. I?",
+"d": 3,
+"src": "wikidata:Q967 P78"
+},
+{
+"id": "geo-tld-Q970",
+"t": "Internet domains",
+"q": "Which country's internet domain is .km?",
+"a": "Comoros",
+"alt": [
+"Massiwa ya komori",
+"Juzur al-Qamar",
+"Union of the Comoros",
+"Udzima wa Komori",
+"Union des Comores",
+"ouvoimoja wakomori",
+"the Comoros",
+"Juzur al-Qumur"
+],
+"say": "Which country's internet domain is dot K. M?",
+"d": 3,
+"src": "wikidata:Q970 P78"
+},
+{
+"id": "geo-tld-Q971",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cg?",
+"a": "Republic of the Congo",
+"alt": [
+"Republic of Congo",
+"Congo Republic",
+"Rep. Congo",
+"Congo (Brazzaville)",
+"Republique du Congo",
+"République du Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"say": "Which country's internet domain is dot C. G?",
+"d": 3,
+"src": "wikidata:Q971 P78"
+},
+{
+"id": "geo-tld-Q974",
+"t": "Internet domains",
+"q": "Which country's internet domain is .cd?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"say": "Which country's internet domain is dot C. D?",
+"d": 3,
+"src": "wikidata:Q974 P78"
+},
+{
+"id": "geo-tld-Q977",
+"t": "Internet domains",
+"q": "Which country's internet domain is .dj?",
+"a": "Djibouti",
+"alt": [
+"Republic of Djibouti",
+"Gabuuti",
+"Jabuuti",
+"Jībūtī"
+],
+"say": "Which country's internet domain is dot D. J?",
+"d": 2,
+"src": "wikidata:Q977 P78"
+},
+{
+"id": "geo-tld-Q983",
+"t": "Internet domains",
+"q": "Which country's internet domain is .gq?",
+"a": "Equatorial Guinea",
+"alt": [
+"Republic of Equatorial Guinea"
+],
+"say": "Which country's internet domain is dot G. Q?",
+"d": 3,
+"src": "wikidata:Q983 P78"
+},
+{
+"id": "geo-tld-Q986",
+"t": "Internet domains",
+"q": "Which country's internet domain is .er?",
+"a": "Eritrea",
+"alt": [
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"say": "Which country's internet domain is dot E. R?",
+"d": 2,
+"src": "wikidata:Q986 P78"
+}
+]

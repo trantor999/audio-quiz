@@ -1,0 +1,2185 @@
+[
+{
+"id": "geo-lang-Q1000",
+"t": "Languages",
+"q": "What is the official language of Gabon?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q1000 P37"
+},
+{
+"id": "geo-lang-Q1006",
+"t": "Languages",
+"q": "What is the official language of Guinea?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q1006 P37"
+},
+{
+"id": "geo-lang-Q1007",
+"t": "Languages",
+"q": "What is the official language of Guinea-Bissau?",
+"a": "Portuguese",
+"alt": [
+"Portuguese language"
+],
+"d": 3,
+"src": "wikidata:Q1007 P37"
+},
+{
+"id": "geo-lang-Q1008",
+"t": "Languages",
+"q": "What is the official language of Ivory Coast?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q1008 P37"
+},
+{
+"id": "geo-lang-Q1011",
+"t": "Languages",
+"q": "Name an official language of Cape Verde.",
+"a": "Portuguese or Cape Verdean Creole",
+"alt": [
+"Portuguese",
+"Cape Verdean Creole",
+"Portuguese language",
+"Cape Verde Portuguese",
+"kea",
+"Kabuverdianu",
+"Kriolu",
+"Cape Verdean Portuguese"
+],
+"d": 1,
+"src": "wikidata:Q1011 P37"
+},
+{
+"id": "geo-lang-Q1016",
+"t": "Languages",
+"q": "Name an official language of Libya.",
+"a": "Arabic or Modern Standard Arabic",
+"alt": [
+"Arabic",
+"Modern Standard Arabic",
+"Arabian",
+"Arabian language",
+"Arabic language",
+"Modern Written Arabic",
+"Modern Literary Arabic",
+"Standard Arabic",
+"Modern Arabic"
+],
+"d": 2,
+"src": "wikidata:Q1016 P37"
+},
+{
+"id": "geo-lang-Q1019",
+"t": "Languages",
+"q": "Name an official language of Madagascar.",
+"a": "French or Malagasy",
+"alt": [
+"French",
+"Malagasy",
+"French language",
+"Malagasy language"
+],
+"d": 2,
+"src": "wikidata:Q1019 P37"
+},
+{
+"id": "geo-lang-Q1025",
+"t": "Languages",
+"q": "Name an official language of Mauritania.",
+"a": "French or Arabic",
+"alt": [
+"French",
+"Arabic",
+"French language",
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 2,
+"src": "wikidata:Q1025 P37"
+},
+{
+"id": "geo-lang-Q1028",
+"t": "Languages",
+"q": "Name an official language of Morocco.",
+"a": "Arabic or Standard Moroccan Tamazight",
+"alt": [
+"Arabic",
+"Standard Moroccan Tamazight",
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 2,
+"src": "wikidata:Q1028 P37"
+},
+{
+"id": "geo-lang-Q1029",
+"t": "Languages",
+"q": "What is the official language of Mozambique?",
+"a": "Portuguese",
+"alt": [
+"Portuguese language"
+],
+"d": 3,
+"src": "wikidata:Q1029 P37"
+},
+{
+"id": "geo-lang-Q1032",
+"t": "Languages",
+"q": "What is the official language of Niger?",
+"a": "Hausa",
+"alt": [
+"Hausa language"
+],
+"d": 3,
+"src": "wikidata:Q1032 P37"
+},
+{
+"id": "geo-lang-Q1039",
+"t": "Languages",
+"q": "What is the official language of São Tomé and Príncipe?",
+"a": "Portuguese",
+"alt": [
+"Portuguese language"
+],
+"d": 3,
+"src": "wikidata:Q1039 P37"
+},
+{
+"id": "geo-lang-Q1041",
+"t": "Languages",
+"q": "Name an official language of Senegal.",
+"a": "French, Wolof or Balanta",
+"alt": [
+"French",
+"Wolof",
+"Balanta",
+"Badyara",
+"French language",
+"Wolof language",
+"Balanta language",
+"Badyara language"
+],
+"d": 2,
+"src": "wikidata:Q1041 P37"
+},
+{
+"id": "geo-lang-Q1045",
+"t": "Languages",
+"q": "Name an official language of Somalia.",
+"a": "Arabic or Somali",
+"alt": [
+"Arabic",
+"Somali",
+"Arabian",
+"Arabian language",
+"Arabic language",
+"Somali language",
+"Af Soomaali, Somali"
+],
+"d": 1,
+"src": "wikidata:Q1045 P37"
+},
+{
+"id": "geo-lang-Q115",
+"t": "Languages",
+"q": "What is the official language of Ethiopia?",
+"a": "Amharic",
+"d": 3,
+"src": "wikidata:Q115 P37"
+},
+{
+"id": "geo-lang-Q1246",
+"t": "Languages",
+"q": "Name an official language of Kosovo.",
+"a": "Albanian or Serbian",
+"alt": [
+"Albanian",
+"Serbian",
+"Albanian language",
+"Shqip",
+"Serbian language",
+"Srpski"
+],
+"d": 2,
+"src": "wikidata:Q1246 P37"
+},
+{
+"id": "geo-lang-Q142",
+"t": "Languages",
+"q": "What is the official language of France?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q142 P37"
+},
+{
+"id": "geo-lang-Q148",
+"t": "Languages",
+"q": "Name an official language of China.",
+"a": "Chinese, Standard Chinese or Putonghua",
+"alt": [
+"Chinese",
+"Standard Chinese",
+"Putonghua",
+"Chinese language",
+"Chinese languages",
+"Mandarin",
+"Modern Standard Mandarin",
+"Guoyu",
+"Kwanhoa",
+"Huayu",
+"Guanhua",
+"Standard Mandarin",
+"Modern Standard Chinese language",
+"Mandarin Chinese",
+"Standard Beijing Mandarin",
+"Standard Northern Mandarin",
+"Kuo-yü",
+"Standard Mandarin Chinese",
+"Chinese (China)"
+],
+"d": 1,
+"src": "wikidata:Q148 P37"
+},
+{
+"id": "geo-lang-Q155",
+"t": "Languages",
+"q": "Name an official language of Brazil.",
+"a": "Portuguese or Brazilian Sign Language",
+"alt": [
+"Portuguese",
+"Brazilian Sign Language",
+"Portuguese language",
+"Brazilian Cities Sign Language",
+"LSCB",
+"Libras"
+],
+"d": 1,
+"src": "wikidata:Q155 P37"
+},
+{
+"id": "geo-lang-Q17",
+"t": "Languages",
+"q": "What is the official language of Japan?",
+"a": "Japanese",
+"alt": [
+"Japanese language",
+"Japanesic"
+],
+"d": 1,
+"src": "wikidata:Q17 P37"
+},
+{
+"id": "geo-lang-Q183",
+"t": "Languages",
+"q": "What is the official language of Germany?",
+"a": "German",
+"alt": [
+"German language"
+],
+"d": 1,
+"src": "wikidata:Q183 P37"
+},
+{
+"id": "geo-lang-Q184",
+"t": "Languages",
+"q": "Name an official language of Belarus.",
+"a": "Russian or Belarusian",
+"alt": [
+"Russian",
+"Belarusian",
+"Russkiy",
+"Russkiy yazyk",
+"Russian language",
+"Belarusan",
+"Belarussian language",
+"Byelorussian language",
+"Belarussian",
+"Bielarusian",
+"White Russian language",
+"Belorussian language",
+"Belarusan language",
+"Belarusian language",
+"Bielarusian language",
+"Belorusian",
+"Bielorussian language",
+"Bielaruskaja",
+"Belorussian",
+"Bielorussian",
+"Bielorusian",
+"Belarus language",
+"Belorusian language",
+"Byelorussian",
+"White Russian",
+"Bielorusian language"
+],
+"d": 1,
+"src": "wikidata:Q184 P37"
+},
+{
+"id": "geo-lang-Q189",
+"t": "Languages",
+"q": "What is the official language of Iceland?",
+"a": "Icelandic",
+"alt": [
+"Icelandic language",
+"Íslenska",
+"Iſlandic tongue"
+],
+"d": 1,
+"src": "wikidata:Q189 P37"
+},
+{
+"id": "geo-lang-Q191",
+"t": "Languages",
+"q": "What is the official language of Estonia?",
+"a": "Estonian",
+"alt": [
+"North Estonian",
+"Northern Estonian language",
+"North Estonian language",
+"Estonian language",
+"Northern Estonian"
+],
+"d": 1,
+"src": "wikidata:Q191 P37"
+},
+{
+"id": "geo-lang-Q20",
+"t": "Languages",
+"q": "Name an official language of Norway.",
+"a": "Norwegian, Sámi or Nynorsk",
+"alt": [
+"Norwegian",
+"Sámi",
+"Nynorsk",
+"Bokmål",
+"Norwegian language",
+"Samic",
+"Saami",
+"Lappic",
+"Saami languages",
+"Lappish",
+"Sami languages",
+"Sámi languages",
+"Norwegian Nynorsk",
+"New Norwegian",
+"Neo Norwegian",
+"Norwegian Nynorsk language",
+"bokmaal",
+"Norwegian Bokmål"
+],
+"d": 1,
+"src": "wikidata:Q20 P37"
+},
+{
+"id": "geo-lang-Q211",
+"t": "Languages",
+"q": "What is the official language of Latvia?",
+"a": "Latvian",
+"alt": [
+"Latviešu",
+"Lettish",
+"Lettish language",
+"Latvian language"
+],
+"d": 1,
+"src": "wikidata:Q211 P37"
+},
+{
+"id": "geo-lang-Q212",
+"t": "Languages",
+"q": "What is the official language of Ukraine?",
+"a": "Ukrainian",
+"alt": [
+"Ukrainian language",
+"Ukrainska"
+],
+"d": 1,
+"src": "wikidata:Q212 P37"
+},
+{
+"id": "geo-lang-Q213",
+"t": "Languages",
+"q": "What is the official language of the Czech Republic?",
+"a": "Czech",
+"alt": [
+"Čeština",
+"Bohemian",
+"Český",
+"Czech language",
+"Bohemian language"
+],
+"d": 1,
+"src": "wikidata:Q213 P37"
+},
+{
+"id": "geo-lang-Q214",
+"t": "Languages",
+"q": "What is the official language of Slovakia?",
+"a": "Slovak",
+"alt": [
+"Slovakian language",
+"Slovakian",
+"Slovak language"
+],
+"d": 1,
+"src": "wikidata:Q214 P37"
+},
+{
+"id": "geo-lang-Q215",
+"t": "Languages",
+"q": "Name an official language of Slovenia.",
+"a": "Italian, Hungarian or Slovene",
+"alt": [
+"Italian",
+"Hungarian",
+"Slovene",
+"Italian language",
+"Italiana",
+"Magyar language",
+"Magyar",
+"Hungarian language",
+"Modern Hungarian",
+"Modern Hungarian language",
+"Slovene language",
+"Slovenski",
+"Slovenian",
+"Slovenian language",
+"Slovenščina"
+],
+"d": 1,
+"src": "wikidata:Q215 P37"
+},
+{
+"id": "geo-lang-Q217",
+"t": "Languages",
+"q": "What is the official language of Moldova?",
+"a": "Romanian",
+"alt": [
+"Daco-Romanian language",
+"Romanian language",
+"Roumanian",
+"Rumanian",
+"Rumanian language",
+"Moldovan",
+"Moldovan language",
+"Română",
+"Românește",
+"Roumanian language",
+"Daco-Romanian"
+],
+"d": 3,
+"src": "wikidata:Q217 P37"
+},
+{
+"id": "geo-lang-Q218",
+"t": "Languages",
+"q": "What is the official language of Romania?",
+"a": "Romanian",
+"alt": [
+"Daco-Romanian language",
+"Romanian language",
+"Roumanian",
+"Rumanian",
+"Rumanian language",
+"Moldovan",
+"Moldovan language",
+"Română",
+"Românește",
+"Roumanian language",
+"Daco-Romanian"
+],
+"d": 1,
+"src": "wikidata:Q218 P37"
+},
+{
+"id": "geo-lang-Q219",
+"t": "Languages",
+"q": "What is the official language of Bulgaria?",
+"a": "Bulgarian",
+"alt": [
+"Bulgarian language",
+"Bŭlgarski"
+],
+"d": 1,
+"src": "wikidata:Q219 P37"
+},
+{
+"id": "geo-lang-Q221",
+"t": "Languages",
+"q": "Name an official language of North Macedonia.",
+"a": "Albanian or Macedonian",
+"alt": [
+"Albanian",
+"Macedonian",
+"Albanian language",
+"Shqip",
+"Slavomacedonian",
+"Makedonski",
+"Macedonian language",
+"Slavic Macedonian"
+],
+"d": 2,
+"src": "wikidata:Q221 P37"
+},
+{
+"id": "geo-lang-Q222",
+"t": "Languages",
+"q": "What is the official language of Albania?",
+"a": "Albanian",
+"alt": [
+"Albanian language",
+"Shqip"
+],
+"d": 1,
+"src": "wikidata:Q222 P37"
+},
+{
+"id": "geo-lang-Q224",
+"t": "Languages",
+"q": "What is the official language of Croatia?",
+"a": "Croatian",
+"alt": [
+"Hrvatski",
+"Croatian language"
+],
+"d": 1,
+"src": "wikidata:Q224 P37"
+},
+{
+"id": "geo-lang-Q225",
+"t": "Languages",
+"q": "Name an official language of Bosnia and Herzegovina.",
+"a": "Croatian, Serbian or Bosnian",
+"alt": [
+"Croatian",
+"Serbian",
+"Bosnian",
+"Hrvatski",
+"Croatian language",
+"Serbian language",
+"Srpski",
+"Bosanski",
+"Bosniak language",
+"Bosnian language",
+"Bosniak"
+],
+"d": 1,
+"src": "wikidata:Q225 P37"
+},
+{
+"id": "geo-lang-Q227",
+"t": "Languages",
+"q": "Name an official language of Azerbaijan.",
+"a": "Azerbaijani or Azerbaijani Sign Language",
+"alt": [
+"Azerbaijani",
+"Azerbaijani Sign Language",
+"Azeri Turkish",
+"Azeri",
+"Azerbaijani Turkic",
+"Azerbaijani language",
+"Azerbaijani Turkic language",
+"Azerbaijani Turkish",
+"AzSL",
+"AİD"
+],
+"d": 1,
+"src": "wikidata:Q227 P37"
+},
+{
+"id": "geo-lang-Q228",
+"t": "Languages",
+"q": "What is the official language of Andorra?",
+"a": "Catalan",
+"alt": [
+"Catalan language",
+"Valencià",
+"Alguerés",
+"Alguerès",
+"Valencian",
+"Catalan-Valencian-Balearic",
+"Català",
+"East Iberian",
+"Algherese"
+],
+"d": 3,
+"src": "wikidata:Q228 P37"
+},
+{
+"id": "geo-lang-Q229",
+"t": "Languages",
+"q": "Name an official language of Cyprus.",
+"a": "Turkish or Modern Greek",
+"alt": [
+"Turkish",
+"Modern Greek",
+"Türkçe",
+"Istanbul Turkish",
+"Turkish of Turkey",
+"Turkish language",
+"Anatolian Turkish",
+"Modern Greek language"
+],
+"d": 2,
+"src": "wikidata:Q229 P37"
+},
+{
+"id": "geo-lang-Q230",
+"t": "Languages",
+"q": "What is the official language of Georgia?",
+"a": "Georgian",
+"alt": [
+"Kartuli",
+"Georgian language",
+"Gruzinski",
+"Kharthuli + Imeruli",
+"Georgic",
+"Kartuli ena"
+],
+"d": 1,
+"src": "wikidata:Q230 P37"
+},
+{
+"id": "geo-lang-Q232",
+"t": "Languages",
+"q": "Name an official language of Kazakhstan.",
+"a": "Russian or Kazakh",
+"alt": [
+"Russian",
+"Kazakh",
+"Russkiy",
+"Russkiy yazyk",
+"Russian language",
+"Kazakh language",
+"Qazaqşa",
+"Qazaq language",
+"Qazaq"
+],
+"d": 1,
+"src": "wikidata:Q232 P37"
+},
+{
+"id": "geo-lang-Q235",
+"t": "Languages",
+"q": "What is the official language of Monaco?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q235 P37"
+},
+{
+"id": "geo-lang-Q236",
+"t": "Languages",
+"q": "Name an official language of Montenegro.",
+"a": "Croatian, Albanian or Serbian",
+"alt": [
+"Croatian",
+"Albanian",
+"Serbian",
+"Bosnian",
+"Montenegrin",
+"Hrvatski",
+"Croatian language",
+"Albanian language",
+"Shqip",
+"Serbian language",
+"Srpski",
+"Bosanski",
+"Bosniak language",
+"Bosnian language",
+"Bosniak",
+"Montenegrin language",
+"Crnogorski"
+],
+"d": 1,
+"src": "wikidata:Q236 P37"
+},
+{
+"id": "geo-lang-Q237",
+"t": "Languages",
+"q": "Name an official language of Vatican City.",
+"a": "Latin or Italian",
+"alt": [
+"Latin",
+"Italian",
+"Latina",
+"Latinum",
+"Latin language",
+"Italian language",
+"Italiana"
+],
+"d": 2,
+"src": "wikidata:Q237 P37"
+},
+{
+"id": "geo-lang-Q238",
+"t": "Languages",
+"q": "What is the official language of San Marino?",
+"a": "Italian",
+"alt": [
+"Italian language",
+"Italiana"
+],
+"d": 3,
+"src": "wikidata:Q238 P37"
+},
+{
+"id": "geo-lang-Q241",
+"t": "Languages",
+"q": "What is the official language of Cuba?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q241 P37"
+},
+{
+"id": "geo-lang-Q252",
+"t": "Languages",
+"q": "What is the official language of Indonesia?",
+"a": "Indonesian",
+"alt": [
+"Bahasa",
+"Indonesian language",
+"bahasa Indonesia"
+],
+"d": 1,
+"src": "wikidata:Q252 P37"
+},
+{
+"id": "geo-lang-Q262",
+"t": "Languages",
+"q": "Name an official language of Algeria.",
+"a": "Arabic or Standard Algerian Berber",
+"alt": [
+"Arabic",
+"Standard Algerian Berber",
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 2,
+"src": "wikidata:Q262 P37"
+},
+{
+"id": "geo-lang-Q265",
+"t": "Languages",
+"q": "Name an official language of Uzbekistan.",
+"a": "Uzbek or Karakalpak",
+"alt": [
+"Uzbek",
+"Karakalpak",
+"Uzbek language",
+"Qaraqalpaq",
+"Karakalpak language"
+],
+"d": 1,
+"src": "wikidata:Q265 P37"
+},
+{
+"id": "geo-lang-Q28",
+"t": "Languages",
+"q": "What is the official language of Hungary?",
+"a": "Hungarian",
+"alt": [
+"Magyar language",
+"Magyar",
+"Hungarian language",
+"Modern Hungarian",
+"Modern Hungarian language"
+],
+"d": 1,
+"src": "wikidata:Q28 P37"
+},
+{
+"id": "geo-lang-Q29",
+"t": "Languages",
+"q": "Name an official language of Spain.",
+"a": "Spanish, Catalan or Basque",
+"alt": [
+"Spanish",
+"Catalan",
+"Basque",
+"Occitan",
+"Galician",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Catalan language",
+"Valencià",
+"Alguerés",
+"Alguerès",
+"Valencian",
+"Catalan-Valencian-Balearic",
+"Català",
+"East Iberian",
+"Algherese",
+"Basque language",
+"Euskara",
+"lenga d'òc",
+"Occitanic languages",
+"Occitanic",
+"Langues d'oc",
+"Provençal language",
+"Occitan language",
+"Langue d'oc",
+"Provençal",
+"Galician language"
+],
+"d": 2,
+"src": "wikidata:Q29 P37"
+},
+{
+"id": "geo-lang-Q298",
+"t": "Languages",
+"q": "What is the official language of Chile?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q298 P37"
+},
+{
+"id": "geo-lang-Q29999",
+"t": "Languages",
+"q": "What is the official language of the Netherlands?",
+"a": "Dutch",
+"alt": [
+"Netherlandic language",
+"Dutch language",
+"Netherlandic",
+"Netherlandish language",
+"Netherlandish"
+],
+"d": 3,
+"src": "wikidata:Q29999 P37"
+},
+{
+"id": "geo-lang-Q30",
+"t": "Languages",
+"q": "Name an official language of the United States.",
+"a": "Spanish, Hawaiian or Samoan",
+"alt": [
+"Spanish",
+"Hawaiian",
+"Samoan",
+"Chamorro",
+"Carolinian",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Hawaiʻian language",
+"Hawaiian language",
+"ʻŌlelo Hawaiʻi",
+"Samoan language",
+"Chamorro language",
+"cal",
+"Southern Carolinian",
+"Carolinian language",
+"Saipan Carolinian",
+"Saipan",
+"Saipan Carolinian language",
+"Saipan lauguage"
+],
+"d": 2,
+"src": "wikidata:Q30 P37"
+},
+{
+"id": "geo-lang-Q31",
+"t": "Languages",
+"q": "Name an official language of Belgium.",
+"a": "German, French or Dutch",
+"alt": [
+"German",
+"French",
+"Dutch",
+"German language",
+"French language",
+"Netherlandic language",
+"Dutch language",
+"Netherlandic",
+"Netherlandish language",
+"Netherlandish"
+],
+"d": 2,
+"src": "wikidata:Q31 P37"
+},
+{
+"id": "geo-lang-Q32",
+"t": "Languages",
+"q": "Name an official language of Luxembourg.",
+"a": "German, French or Luxembourgish",
+"alt": [
+"German",
+"French",
+"Luxembourgish",
+"German language",
+"French language",
+"Luxembourg language",
+"Luxemburgish language",
+"Luxembourgeois",
+"Lëtzebuergesch",
+"Luxemburgish",
+"Luxembourgish language"
+],
+"d": 1,
+"src": "wikidata:Q32 P37"
+},
+{
+"id": "geo-lang-Q33",
+"t": "Languages",
+"q": "Name an official language of Finland.",
+"a": "Swedish or Finnish",
+"alt": [
+"Swedish",
+"Finnish",
+"Swedish language",
+"Svenska",
+"Nuclear Finnish",
+"Finnish language",
+"Nuclear Finnish languages",
+"Suomi"
+],
+"d": 2,
+"src": "wikidata:Q33 P37"
+},
+{
+"id": "geo-lang-Q34",
+"t": "Languages",
+"q": "Name an official language of Sweden.",
+"a": "Swedish, Finnish or Yiddish",
+"alt": [
+"Swedish",
+"Finnish",
+"Yiddish",
+"Romani",
+"Sámi",
+"Meänkieli",
+"Swedish language",
+"Svenska",
+"Nuclear Finnish",
+"Finnish language",
+"Nuclear Finnish languages",
+"Suomi",
+"Yidish Taytsh",
+"Ashkenazish",
+"Loshn-ashknaz",
+"Jewish German",
+"Judeo-German",
+"Mame-loshn",
+"Yidish",
+"Ashkenazish language",
+"Yiddish language",
+"Yidish-Taitsh",
+"Idish",
+"Taytsh",
+"Judaeo-German",
+"Roma language",
+"Roma",
+"Romany language",
+"Gypsy",
+"Gipsy",
+"Romani language",
+"romanes",
+"Rromani",
+"rmy",
+"Rroma",
+"Romany",
+"Samic",
+"Saami",
+"Lappic",
+"Saami languages",
+"Lappish",
+"Sami languages",
+"Sámi languages",
+"Tornedalen Finnish",
+"fit"
+],
+"d": 1,
+"src": "wikidata:Q34 P37"
+},
+{
+"id": "geo-lang-Q347",
+"t": "Languages",
+"q": "What is the official language of Liechtenstein?",
+"a": "German",
+"alt": [
+"German language"
+],
+"d": 3,
+"src": "wikidata:Q347 P37"
+},
+{
+"id": "geo-lang-Q36",
+"t": "Languages",
+"q": "Name an official language of Poland.",
+"a": "Polish, Belarusian or Silesian",
+"alt": [
+"Polish",
+"Belarusian",
+"Silesian",
+"Kashubian",
+"Polish language",
+"Belarusan",
+"Belarussian language",
+"Byelorussian language",
+"Belarussian",
+"Bielarusian",
+"White Russian language",
+"Belorussian language",
+"Belarusan language",
+"Belarusian language",
+"Bielarusian language",
+"Belorusian",
+"Bielorussian language",
+"Bielaruskaja",
+"Belorussian",
+"Bielorussian",
+"Bielorusian",
+"Belarus language",
+"Belorusian language",
+"Byelorussian",
+"White Russian",
+"Bielorusian language",
+"Silesian dialect",
+"Upper Silesian",
+"Silesian language",
+"Kaszëbsczi",
+"Kashubian language",
+"Cassubian language",
+"Cassubian"
+],
+"d": 2,
+"src": "wikidata:Q36 P37"
+},
+{
+"id": "geo-lang-Q37",
+"t": "Languages",
+"q": "What is the official language of Lithuania?",
+"a": "Lithuanian",
+"alt": [
+"Lietuvių",
+"Lithuanian language"
+],
+"d": 1,
+"src": "wikidata:Q37 P37"
+},
+{
+"id": "geo-lang-Q38",
+"t": "Languages",
+"q": "What is the official language of Italy?",
+"a": "Italian",
+"alt": [
+"Italian language",
+"Italiana"
+],
+"d": 1,
+"src": "wikidata:Q38 P37"
+},
+{
+"id": "geo-lang-Q39",
+"t": "Languages",
+"q": "Name an official language of Switzerland.",
+"a": "German, French or Italian",
+"alt": [
+"German",
+"French",
+"Italian",
+"Romansh",
+"German language",
+"French language",
+"Italian language",
+"Italiana",
+"Romontsch",
+"Romansh language",
+"Romanche language",
+"Rumantsh language",
+"Romansch language",
+"Rumantsh",
+"Rumantsch language",
+"Rumantsch",
+"Rumauntsch",
+"Romanche",
+"Romansch",
+"Rumàntsch"
+],
+"d": 2,
+"src": "wikidata:Q39 P37"
+},
+{
+"id": "geo-lang-Q398",
+"t": "Languages",
+"q": "What is the official language of Bahrain?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q398 P37"
+},
+{
+"id": "geo-lang-Q399",
+"t": "Languages",
+"q": "What is the official language of Armenia?",
+"a": "Armenian",
+"alt": [
+"Armenian language",
+"Hayeren"
+],
+"d": 1,
+"src": "wikidata:Q399 P37"
+},
+{
+"id": "geo-lang-Q40",
+"t": "Languages",
+"q": "Name an official language of Austria.",
+"a": "German or Austrian Sign Language",
+"alt": [
+"German",
+"Austrian Sign Language",
+"German language",
+"ÖGS"
+],
+"d": 1,
+"src": "wikidata:Q40 P37"
+},
+{
+"id": "geo-lang-Q403",
+"t": "Languages",
+"q": "What is the official language of Serbia?",
+"a": "Serbian",
+"alt": [
+"Serbian language",
+"Srpski"
+],
+"d": 1,
+"src": "wikidata:Q403 P37"
+},
+{
+"id": "geo-lang-Q41",
+"t": "Languages",
+"q": "What is the official language of Greece?",
+"a": "Greek",
+"alt": [
+"Greek language"
+],
+"d": 1,
+"src": "wikidata:Q41 P37"
+},
+{
+"id": "geo-lang-Q414",
+"t": "Languages",
+"q": "What is the official language of Argentina?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q414 P37"
+},
+{
+"id": "geo-lang-Q419",
+"t": "Languages",
+"q": "Name an official language of Peru.",
+"a": "Spanish, Quechua or Aymara",
+"alt": [
+"Spanish",
+"Quechua",
+"Aymara",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Quechuan languages",
+"runa simi",
+"Quichua",
+"Aymara language",
+"Aymará language",
+"Caranga language",
+"Aymara languages",
+"Aimara language"
+],
+"d": 2,
+"src": "wikidata:Q419 P37"
+},
+{
+"id": "geo-lang-Q423",
+"t": "Languages",
+"q": "Name an official language of North Korea.",
+"a": "Korean or North Korean standard",
+"alt": [
+"Korean",
+"North Korean standard language",
+"North Korean standard",
+"Korean language",
+"ko-KP",
+"North Korean dialect",
+"ko_KP",
+"ko-kp",
+"Munhwaŏ"
+],
+"d": 1,
+"src": "wikidata:Q423 P37"
+},
+{
+"id": "geo-lang-Q424",
+"t": "Languages",
+"q": "What is the official language of Cambodia?",
+"a": "Khmer",
+"alt": [
+"Khmer language",
+"Cambodian language",
+"Central Khmer"
+],
+"d": 3,
+"src": "wikidata:Q424 P37"
+},
+{
+"id": "geo-lang-Q43",
+"t": "Languages",
+"q": "What is the official language of Turkey?",
+"a": "Turkish",
+"alt": [
+"Türkçe",
+"Istanbul Turkish",
+"Turkish of Turkey",
+"Turkish language",
+"Anatolian Turkish"
+],
+"d": 1,
+"src": "wikidata:Q43 P37"
+},
+{
+"id": "geo-lang-Q45",
+"t": "Languages",
+"q": "What is the official language of Portugal?",
+"a": "Portuguese",
+"alt": [
+"Portuguese language"
+],
+"d": 1,
+"src": "wikidata:Q45 P37"
+},
+{
+"id": "geo-lang-Q574",
+"t": "Languages",
+"q": "Name an official language of Timor-Leste.",
+"a": "Portuguese or Tetum",
+"alt": [
+"Portuguese",
+"Tetum",
+"Portuguese language",
+"Tetun Belu",
+"Tettum",
+"Tetun",
+"tet",
+"Belu",
+"Fehan",
+"Teto",
+"Tetung",
+"Tetum language",
+"Belo"
+],
+"d": 2,
+"src": "wikidata:Q574 P37"
+},
+{
+"id": "geo-lang-Q657",
+"t": "Languages",
+"q": "Name an official language of Chad.",
+"a": "French or Arabic",
+"alt": [
+"French",
+"Arabic",
+"French language",
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 2,
+"src": "wikidata:Q657 P37"
+},
+{
+"id": "geo-lang-Q711",
+"t": "Languages",
+"q": "What is the official language of Mongolia?",
+"a": "Mongolian",
+"alt": [
+"Mongol",
+"Mongolian language",
+"Khalka"
+],
+"d": 1,
+"src": "wikidata:Q711 P37"
+},
+{
+"id": "geo-lang-Q717",
+"t": "Languages",
+"q": "Name an official language of Venezuela.",
+"a": "Spanish or Venezuelan Sign Language",
+"alt": [
+"Spanish",
+"Venezuelan Sign Language",
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 1,
+"src": "wikidata:Q717 P37"
+},
+{
+"id": "geo-lang-Q730",
+"t": "Languages",
+"q": "What is the official language of Suriname?",
+"a": "Dutch",
+"alt": [
+"Netherlandic language",
+"Dutch language",
+"Netherlandic",
+"Netherlandish language",
+"Netherlandish"
+],
+"d": 3,
+"src": "wikidata:Q730 P37"
+},
+{
+"id": "geo-lang-Q733",
+"t": "Languages",
+"q": "Name an official language of Paraguay.",
+"a": "Spanish or Guarani",
+"alt": [
+"Spanish",
+"Guarani",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Guarani dialects",
+"Guarani language"
+],
+"d": 2,
+"src": "wikidata:Q733 P37"
+},
+{
+"id": "geo-lang-Q736",
+"t": "Languages",
+"q": "Name an official language of Ecuador.",
+"a": "Spanish, Northern Quichua or Shuar",
+"alt": [
+"Spanish",
+"Northern Quichua",
+"Shuar",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"quechua",
+"Quichua",
+"Kichwa",
+"Colombia-Ecuador Quechua IIB",
+"Shuar language"
+],
+"d": 2,
+"src": "wikidata:Q736 P37"
+},
+{
+"id": "geo-lang-Q739",
+"t": "Languages",
+"q": "What is the official language of Colombia?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q739 P37"
+},
+{
+"id": "geo-lang-Q750",
+"t": "Languages",
+"q": "Name an official language of Bolivia.",
+"a": "Spanish, Quechua or Guarani",
+"alt": [
+"Spanish",
+"Quechua",
+"Guarani",
+"Aymara",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Quechuan languages",
+"runa simi",
+"Quichua",
+"Guarani dialects",
+"Guarani language",
+"Aymara language",
+"Aymará language",
+"Caranga language",
+"Aymara languages",
+"Aimara language"
+],
+"d": 2,
+"src": "wikidata:Q750 P37"
+},
+{
+"id": "geo-lang-Q756617",
+"t": "Languages",
+"q": "Name an official language of Denmark.",
+"a": "Danish, Faroese or Greenlandic",
+"alt": [
+"Danish",
+"Faroese",
+"Greenlandic",
+"Danish language",
+"South Scandinavian",
+"Færoese language",
+"Føroyskt mál",
+"Modern Faroese",
+"Faroese language",
+"Faeroese language",
+"Faeroese",
+"Føroyskt",
+"Greenlandic language",
+"Kalaallisut",
+"Kalaallisut language",
+"Greenlandic Inuktitut language",
+"Greenlandic Inuktitut",
+"Greenlandic Eskimo language",
+"Greenlandic Eskimo",
+"Greenlandic Inuit language"
+],
+"d": 2,
+"src": "wikidata:Q756617 P37"
+},
+{
+"id": "geo-lang-Q774",
+"t": "Languages",
+"q": "What is the official language of Guatemala?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q774 P37"
+},
+{
+"id": "geo-lang-Q783",
+"t": "Languages",
+"q": "What is the official language of Honduras?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q783 P37"
+},
+{
+"id": "geo-lang-Q786",
+"t": "Languages",
+"q": "What is the official language of the Dominican Republic?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q786 P37"
+},
+{
+"id": "geo-lang-Q79",
+"t": "Languages",
+"q": "What is the official language of Egypt?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q79 P37"
+},
+{
+"id": "geo-lang-Q790",
+"t": "Languages",
+"q": "Name an official language of Haiti.",
+"a": "French or Haitian Creole",
+"alt": [
+"French",
+"Haitian Creole",
+"French language",
+"Haitian language",
+"Haitian Creole language"
+],
+"d": 1,
+"src": "wikidata:Q790 P37"
+},
+{
+"id": "geo-lang-Q792",
+"t": "Languages",
+"q": "What is the official language of El Salvador?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q792 P37"
+},
+{
+"id": "geo-lang-Q794",
+"t": "Languages",
+"q": "What is the official language of Iran?",
+"a": "Persian",
+"alt": [
+"Farsic-Caucasian Tat",
+"Farsi",
+"Farsi language",
+"Persian language"
+],
+"d": 3,
+"src": "wikidata:Q794 P37"
+},
+{
+"id": "geo-lang-Q796",
+"t": "Languages",
+"q": "Name an official language of Iraq.",
+"a": "Arabic or Kurdish",
+"alt": [
+"Arabic",
+"Kurdish language",
+"Kurdish",
+"Arabian",
+"Arabian language",
+"Arabic language",
+"Kurdi",
+"Kurdish dialects",
+"Kurdish languages"
+],
+"d": 2,
+"src": "wikidata:Q796 P37"
+},
+{
+"id": "geo-lang-Q800",
+"t": "Languages",
+"q": "What is the official language of Costa Rica?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q800 P37"
+},
+{
+"id": "geo-lang-Q801",
+"t": "Languages",
+"q": "What is the official language of Israel?",
+"a": "Hebrew",
+"alt": [
+"Iwrit",
+"Ivrit",
+"Hebrew language"
+],
+"d": 3,
+"src": "wikidata:Q801 P37"
+},
+{
+"id": "geo-lang-Q804",
+"t": "Languages",
+"q": "What is the official language of Panama?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q804 P37"
+},
+{
+"id": "geo-lang-Q805",
+"t": "Languages",
+"q": "What is the official language of Yemen?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q805 P37"
+},
+{
+"id": "geo-lang-Q810",
+"t": "Languages",
+"q": "What is the official language of Jordan?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q810 P37"
+},
+{
+"id": "geo-lang-Q811",
+"t": "Languages",
+"q": "What is the official language of Nicaragua?",
+"a": "Spanish",
+"alt": [
+"Spanish language",
+"Castilian",
+"Castilian language"
+],
+"d": 3,
+"src": "wikidata:Q811 P37"
+},
+{
+"id": "geo-lang-Q813",
+"t": "Languages",
+"q": "Name an official language of Kyrgyzstan.",
+"a": "Russian or Kyrgyz",
+"alt": [
+"Russian",
+"Kyrgyz",
+"Russkiy",
+"Russkiy yazyk",
+"Russian language",
+"Kirgiz language",
+"Kirgiz",
+"Kyrgyz language",
+"Kirghiz language",
+"Kirghiz"
+],
+"d": 1,
+"src": "wikidata:Q813 P37"
+},
+{
+"id": "geo-lang-Q817",
+"t": "Languages",
+"q": "What is the official language of Kuwait?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q817 P37"
+},
+{
+"id": "geo-lang-Q819",
+"t": "Languages",
+"q": "What is the official language of Laos?",
+"a": "Lao",
+"alt": [
+"Lao language",
+"Laotian language",
+"Laotian"
+],
+"d": 3,
+"src": "wikidata:Q819 P37"
+},
+{
+"id": "geo-lang-Q822",
+"t": "Languages",
+"q": "What is the official language of Lebanon?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q822 P37"
+},
+{
+"id": "geo-lang-Q826",
+"t": "Languages",
+"q": "What is the official language of the Maldives?",
+"a": "Maldivian",
+"alt": [
+"Dhivehi",
+"Divehi",
+"Dhivehi language",
+"Maldivian language"
+],
+"d": 1,
+"src": "wikidata:Q826 P37"
+},
+{
+"id": "geo-lang-Q833",
+"t": "Languages",
+"q": "What is the official language of Malaysia?",
+"a": "Malay",
+"alt": [
+"Malay language",
+"Malay-Indonesian",
+"Malay macrolanguage"
+],
+"d": 1,
+"src": "wikidata:Q833 P37"
+},
+{
+"id": "geo-lang-Q836",
+"t": "Languages",
+"q": "What is the official language of Myanmar?",
+"a": "Burmese",
+"alt": [
+"Myanmar language",
+"Burmese language"
+],
+"d": 3,
+"src": "wikidata:Q836 P37"
+},
+{
+"id": "geo-lang-Q837",
+"t": "Languages",
+"q": "What is the official language of Nepal?",
+"a": "Nepali",
+"alt": [
+"Nepalese",
+"Gorkhali",
+"Nepal",
+"Nepali language"
+],
+"d": 1,
+"src": "wikidata:Q837 P37"
+},
+{
+"id": "geo-lang-Q842",
+"t": "Languages",
+"q": "What is the official language of Oman?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q842 P37"
+},
+{
+"id": "geo-lang-Q846",
+"t": "Languages",
+"q": "What is the official language of Qatar?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q846 P37"
+},
+{
+"id": "geo-lang-Q851",
+"t": "Languages",
+"q": "What is the official language of Saudi Arabia?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q851 P37"
+},
+{
+"id": "geo-lang-Q854",
+"t": "Languages",
+"q": "Name an official language of Sri Lanka.",
+"a": "Tamil or Sinhala",
+"alt": [
+"Tamil",
+"Sinhala",
+"Tamil language",
+"Sinhalese language",
+"Sinhala language",
+"Singhalese language",
+"Helabasa",
+"Sinhalese"
+],
+"d": 2,
+"src": "wikidata:Q854 P37"
+},
+{
+"id": "geo-lang-Q858",
+"t": "Languages",
+"q": "What is the official language of Syria?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q858 P37"
+},
+{
+"id": "geo-lang-Q863",
+"t": "Languages",
+"q": "Name an official language of Tajikistan.",
+"a": "Russian or Tajik",
+"alt": [
+"Russian",
+"Tajik",
+"Russkiy",
+"Russkiy yazyk",
+"Russian language",
+"Tadzhik",
+"Tajik Persian",
+"Tajiki language",
+"Tadjik language",
+"Tajik language",
+"Tadzhik language",
+"Tadjik",
+"Tajiki",
+"Tajiki Persian"
+],
+"d": 1,
+"src": "wikidata:Q863 P37"
+},
+{
+"id": "geo-lang-Q869",
+"t": "Languages",
+"q": "What is the official language of Thailand?",
+"a": "Thai",
+"alt": [
+"Siamese language",
+"Central Thai",
+"Siamese",
+"Thai language"
+],
+"d": 1,
+"src": "wikidata:Q869 P37"
+},
+{
+"id": "geo-lang-Q874",
+"t": "Languages",
+"q": "What is the official language of Turkmenistan?",
+"a": "Turkmen",
+"alt": [
+"Turkmen language"
+],
+"d": 1,
+"src": "wikidata:Q874 P37"
+},
+{
+"id": "geo-lang-Q878",
+"t": "Languages",
+"q": "What is the official language of the United Arab Emirates?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q878 P37"
+},
+{
+"id": "geo-lang-Q881",
+"t": "Languages",
+"q": "What is the official language of Vietnam?",
+"a": "Vietnamese",
+"alt": [
+"Vietnamese language",
+"vie"
+],
+"d": 1,
+"src": "wikidata:Q881 P37"
+},
+{
+"id": "geo-lang-Q884",
+"t": "Languages",
+"q": "Name an official language of South Korea.",
+"a": "Korean or Korean Sign Language",
+"alt": [
+"Korean",
+"Korean Sign Language",
+"Korean language"
+],
+"d": 2,
+"src": "wikidata:Q884 P37"
+},
+{
+"id": "geo-lang-Q902",
+"t": "Languages",
+"q": "What is the official language of Bangladesh?",
+"a": "Bangla",
+"alt": [
+"Bengali language",
+"Bangla language",
+"Bengali"
+],
+"d": 1,
+"src": "wikidata:Q902 P37"
+},
+{
+"id": "geo-lang-Q916",
+"t": "Languages",
+"q": "What is the official language of Angola?",
+"a": "Portuguese",
+"alt": [
+"Portuguese language"
+],
+"d": 3,
+"src": "wikidata:Q916 P37"
+},
+{
+"id": "geo-lang-Q917",
+"t": "Languages",
+"q": "What is the official language of Bhutan?",
+"a": "Dzongkha",
+"alt": [
+"Ngalopkha language",
+"Dzongkha language"
+],
+"d": 3,
+"src": "wikidata:Q917 P37"
+},
+{
+"id": "geo-lang-Q921",
+"t": "Languages",
+"q": "Name an official language of Brunei.",
+"a": "Malay or British English",
+"alt": [
+"Malay",
+"British English",
+"Malay language",
+"Malay-Indonesian",
+"Malay macrolanguage",
+"English (United Kingdom)",
+"Commonwealth English",
+"Oxford English",
+"UK English",
+"BrE",
+"United Kingdom English"
+],
+"d": 2,
+"src": "wikidata:Q921 P37"
+},
+{
+"id": "geo-lang-Q929",
+"t": "Languages",
+"q": "Name an official language of the Central African Republic.",
+"a": "French or Sango",
+"alt": [
+"French",
+"Sango",
+"French language",
+"sag",
+"Sangho",
+"Sango language"
+],
+"d": 2,
+"src": "wikidata:Q929 P37"
+},
+{
+"id": "geo-lang-Q945",
+"t": "Languages",
+"q": "What is the official language of Togo?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q945 P37"
+},
+{
+"id": "geo-lang-Q948",
+"t": "Languages",
+"q": "What is the official language of Tunisia?",
+"a": "Arabic",
+"alt": [
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 3,
+"src": "wikidata:Q948 P37"
+},
+{
+"id": "geo-lang-Q96",
+"t": "Languages",
+"q": "Name an official language of Mexico.",
+"a": "Spanish, Nahuatl or Yucatec Maya",
+"alt": [
+"Spanish",
+"Nahuatl",
+"Yucatec Maya",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Aztec language",
+"Nahuatl languages",
+"Aztec",
+"Mexicano language",
+"Mexican language",
+"Nahuatl language",
+"Mexicano",
+"Mexican",
+"Nāhuatl language",
+"Maya language",
+"Yucatec",
+"Yucatec Maya language",
+"Yucatec Mayan",
+"Yukatek Maya",
+"Yucateco",
+"Maaya"
+],
+"d": 2,
+"src": "wikidata:Q96 P37"
+},
+{
+"id": "geo-lang-Q962",
+"t": "Languages",
+"q": "What is the official language of Benin?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q962 P37"
+},
+{
+"id": "geo-lang-Q965",
+"t": "Languages",
+"q": "Name an official language of Burkina Faso.",
+"a": "Mooré, Dioula or Bissa",
+"alt": [
+"Mooré",
+"Dioula",
+"Bissa",
+"Moré",
+"Moshi",
+"mos",
+"Mossi language",
+"More",
+"Moore language",
+"Mossi",
+"dyu",
+"Jula language",
+"Dyula",
+"Dioula language",
+"Dyula language",
+"Dioula, Dyula",
+"Bissa language",
+"Bissagiella",
+"Bisa"
+],
+"d": 2,
+"src": "wikidata:Q965 P37"
+},
+{
+"id": "geo-lang-Q970",
+"t": "Languages",
+"q": "Name an official language of the Comoros.",
+"a": "French, Arabic or Comorian",
+"alt": [
+"French",
+"Arabic",
+"Comorian",
+"French language",
+"Arabian",
+"Arabian language",
+"Arabic language",
+"Comorian language"
+],
+"d": 1,
+"src": "wikidata:Q970 P37"
+},
+{
+"id": "geo-lang-Q971",
+"t": "Languages",
+"q": "What is the official language of the Republic of the Congo?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q971 P37"
+},
+{
+"id": "geo-lang-Q974",
+"t": "Languages",
+"q": "What is the official language of the Democratic Republic of the Congo?",
+"a": "French",
+"alt": [
+"French language"
+],
+"d": 3,
+"src": "wikidata:Q974 P37"
+},
+{
+"id": "geo-lang-Q977",
+"t": "Languages",
+"q": "Name an official language of Djibouti.",
+"a": "French or Arabic",
+"alt": [
+"French",
+"Arabic",
+"French language",
+"Arabian",
+"Arabian language",
+"Arabic language"
+],
+"d": 2,
+"src": "wikidata:Q977 P37"
+},
+{
+"id": "geo-lang-Q983",
+"t": "Languages",
+"q": "Name an official language of Equatorial Guinea.",
+"a": "French, Spanish or Portuguese",
+"alt": [
+"French",
+"Spanish",
+"Portuguese",
+"French language",
+"Spanish language",
+"Castilian",
+"Castilian language",
+"Portuguese language"
+],
+"d": 2,
+"src": "wikidata:Q983 P37"
+}
+]

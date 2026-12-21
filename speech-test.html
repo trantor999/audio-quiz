@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Speech test – Audio Quiz</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .log { font: 13px/1.4 ui-monospace, Menlo, monospace; white-space: pre-wrap; background: #0b1220; border-radius: 10px; padding: 10px; max-height: 45vh; overflow: auto; }
+  .ok { color: #6ee7a8 } .bad { color: #ff8a8a } .meh { color: #ffd479 }
+  .grid { display: grid; gap: 10px; }
+  td { padding: 3px 8px 3px 0; vertical-align: top }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Speech test</h1>
+  <p class="muted">Run this on your iPhone with AirPods connected. Do it once in Safari, and again after adding the app to your home screen. Tap the buttons in order.</p>
+
+  <table id="caps"></table>
+
+  <div class="grid">
+    <button class="btn" id="t1">1. Test speaking</button>
+    <button class="btn" id="t2">2. Test listening (say a capital city)</button>
+    <button class="btn primary" id="t3">3. Hands-free loop (3 questions, no taps)</button>
+    <button class="btn" id="copy">Copy report</button>
+    <a class="btn ghost" href="./">Back to the quiz</a>
+  </div>
+  <h2>Log</h2>
+  <div class="log" id="log"></div>
+</main>
+<script type="module">
+import * as sp from "./js/speech.js";
+import { checkAnswer } from "./js/matcher.js";
+
+const logEl = document.getElementById("log");
+const lines = [];
+const log = (msg, cls = "") => {
+  const t = new Date().toISOString().slice(11, 19);
+  lines.push(`${t} ${msg}`);
+  const div = document.createElement("div");
+  div.className = cls; div.textContent = `${t} ${msg}`;
+  logEl.prepend(div);
+};
+
+const standalone = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+const caps = [
+  ["Browser", navigator.userAgent],
+  ["Opened from home screen", standalone ? "yes" : "no (in Safari)"],
+  ["Language", navigator.language],
+  ["Speaking (speechSynthesis)", sp.support.tts ? "available" : "MISSING"],
+  ["Listening (SpeechRecognition)", sp.support.stt ? "available" : "MISSING"],
+  ["Keep screen awake (Wake Lock)", sp.support.wakeLock ? "available" : "not available"],
+  ["English voices", "loading…"],
+];
+const table = document.getElementById("caps");
+function drawCaps() {
+  table.innerHTML = "";
+  for (const [k, v] of caps) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td class="muted"></td><td></td>`;
+    tr.children[0].textContent = k; tr.children[1].textContent = v;
+    tr.children[1].className = /MISSING/.test(v) ? "bad" : "";
+    table.append(tr);
+  }
+}
+drawCaps();
+setTimeout(() => { caps[6][1] = String(sp.getVoices("en").length); drawCaps(); }, 800);
+for (const [k, v] of caps) lines.push(`${k}: ${v}`);
+
+const lang = navigator.language.startsWith("en") ? navigator.language : "en-GB";
+
+document.getElementById("t1").onclick = async () => {
+  sp.unlock();
+  const t0 = Date.now();
+  log("Speaking…");
+  await sp.speak("Hello. If you can hear this in your AirPods, speaking works.", { lang });
+  log(`Finished speaking after ${Date.now() - t0} ms`, "ok");
+};
+
+document.getElementById("t2").onclick = async () => {
+  sp.unlock();
+  log("Listening… say a capital city, e.g. 'Ouagadougou'");
+  sp.beep("listen");
+  const r = await sp.listen({ lang, onInterim: (t) => log(`  heard so far: ${t}`, "muted") });
+  if (r.error) log(`Listening error: ${r.error}`, "bad");
+  else log(`Heard: ${JSON.stringify(r.alternatives)} (${r.ms} ms)`, "ok");
+};
+
+const QS = [
+  { q: "What is the capital of Burkina Faso?", a: "Ouagadougou" },
+  { q: "What is the capital of Mongolia?", a: "Ulaanbaatar", alt: ["Ulan Bator"] },
+  { q: "What is the capital of Iceland?", a: "Reykjavík" },
+];
+
+document.getElementById("t3").onclick = async () => {
+  sp.unlock();
+  await sp.keepAwake(true);
+  log("Hands-free loop started. Don't touch the phone; answer out loud.");
+  let worked = 0;
+  for (const q of QS) {
+    await sp.speak(q.q, { lang });
+    await new Promise((r) => setTimeout(r, 250));
+    sp.beep("listen");
+    const r = await sp.listen({ lang });
+    if (r.error) { log(`  ${q.a}: listening failed (${r.error})`, "bad"); await sp.speak("I didn't catch that.", { lang }); continue; }
+    worked++;
+    const res = checkAnswer(r.alternatives, q);
+    log(`  ${q.a}: heard ${JSON.stringify(r.alternatives)} → ${res.correct ? "correct" : "wrong"}`, res.correct ? "ok" : "meh");
+    sp.beep(res.correct ? "right" : "wrong");
+    await sp.speak(res.correct ? "Correct." : `No, it's ${q.a}.`, { lang });
+  }
+  await sp.keepAwake(false);
+  log(worked === QS.length ? "Hands-free loop WORKS: listening restarted without taps." : `Listening worked for ${worked} of ${QS.length} questions.`, worked === QS.length ? "ok" : "bad");
+};
+
+document.getElementById("copy").onclick = async () => {
+  const text = lines.join("\n");
+  try { await navigator.clipboard.writeText(text); log("Report copied. Paste it to Claude.", "ok"); }
+  catch { log("Couldn't copy automatically; select the log text instead.", "meh"); }
+};
+</script>
+</body>
+</html>

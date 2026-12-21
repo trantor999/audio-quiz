@@ -1,0 +1,2508 @@
+[
+{
+"id": "geo-capr-Q3825",
+"t": "World capitals",
+"q": "Libreville is the capital of which country?",
+"a": "Gabon",
+"alt": [
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise"
+],
+"d": 2,
+"src": "wikidata:Q3825 P1376"
+},
+{
+"id": "geo-capr-Q3726",
+"t": "World capitals",
+"q": "Banjul is the capital of which country?",
+"a": "Gambia",
+"alt": [
+"Republic of the Gambia",
+"Islamic Republic of the Gambia"
+],
+"d": 2,
+"src": "wikidata:Q3726 P1376"
+},
+{
+"id": "geo-capr-Q3733",
+"t": "World capitals",
+"q": "Conakry is the capital of which country?",
+"a": "Guinea",
+"alt": [
+"Republic of Guinea",
+"Guinea-Conakry"
+],
+"d": 2,
+"src": "wikidata:Q3733 P1376"
+},
+{
+"id": "geo-capr-Q3768",
+"t": "World capitals",
+"q": "Yamoussoukro is the capital of which country?",
+"a": "Ivory Coast",
+"alt": [
+"Cote d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote-d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Ivory Coast",
+"The Ivory Coast",
+"Côte d'Ivoire"
+],
+"d": 2,
+"src": "wikidata:Q3768 P1376"
+},
+{
+"id": "geo-capr-Q3808",
+"t": "World capitals",
+"q": "Yaoundé is the capital of which country?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"d": 2,
+"src": "wikidata:Q3808 P1376"
+},
+{
+"id": "geo-capr-Q3751",
+"t": "World capitals",
+"q": "Praia is the capital of which country?",
+"a": "Cape Verde",
+"alt": [
+"Republic of Cape Verde",
+"Republic of Cabo Verde",
+"Cape Verde Islands",
+"Cabo Verde"
+],
+"d": 2,
+"src": "wikidata:Q3751 P1376"
+},
+{
+"id": "geo-capr-Q3909",
+"t": "World capitals",
+"q": "Maseru is the capital of which country?",
+"a": "Lesotho",
+"alt": [
+"Kingdom of Lesotho",
+"The Mountain Kingdom"
+],
+"d": 2,
+"src": "wikidata:Q3909 P1376"
+},
+{
+"id": "geo-capr-Q3748",
+"t": "World capitals",
+"q": "Monrovia is the capital of which country?",
+"a": "Liberia",
+"alt": [
+"Liber",
+"Republic of Liberia"
+],
+"d": 2,
+"src": "wikidata:Q3748 P1376"
+},
+{
+"id": "geo-capr-Q3579",
+"t": "World capitals",
+"q": "Tripoli is the capital of which country?",
+"a": "Libya",
+"alt": [
+"State of Libya"
+],
+"d": 2,
+"src": "wikidata:Q3579 P1376"
+},
+{
+"id": "geo-capr-Q3915",
+"t": "World capitals",
+"q": "Antananarivo is the capital of which country?",
+"a": "Madagascar",
+"alt": [
+"Republic of Madagascar",
+"Malagascar",
+"Malagaskar"
+],
+"d": 2,
+"src": "wikidata:Q3915 P1376"
+},
+{
+"id": "geo-capr-Q3876",
+"t": "World capitals",
+"q": "Lilongwe is the capital of which country?",
+"a": "Malawi",
+"alt": [
+"Republic of Malawi"
+],
+"d": 2,
+"src": "wikidata:Q3876 P1376"
+},
+{
+"id": "geo-capr-Q3688",
+"t": "World capitals",
+"q": "Nouakchott is the capital of which country?",
+"a": "Mauritania",
+"alt": [
+"Islamic Republic of Mauritania",
+"Gannaar",
+"Moritani",
+"Agawej",
+"Gànnaar",
+"Murutaane",
+"Muritanya",
+"Mauretania"
+],
+"d": 2,
+"src": "wikidata:Q3688 P1376"
+},
+{
+"id": "geo-capr-Q3929",
+"t": "World capitals",
+"q": "Port Louis is the capital of which country?",
+"a": "Mauritius",
+"alt": [
+"Republic of Mauritius",
+"Moris",
+"Maurice"
+],
+"d": 2,
+"src": "wikidata:Q3929 P1376"
+},
+{
+"id": "geo-capr-Q3551",
+"t": "World capitals",
+"q": "Rabat is the capital of which country?",
+"a": "Morocco",
+"alt": [
+"Marocco",
+"Maroc",
+"Lmaġrib",
+"al-Maġrib",
+"Kingdom of Morocco"
+],
+"d": 2,
+"src": "wikidata:Q3551 P1376"
+},
+{
+"id": "geo-capr-Q3889",
+"t": "World capitals",
+"q": "Maputo is the capital of which country?",
+"a": "Mozambique",
+"alt": [
+"República de Moçambique",
+"Moçambique",
+"Republic of Mozambique"
+],
+"d": 2,
+"src": "wikidata:Q3889 P1376"
+},
+{
+"id": "geo-capr-Q3935",
+"t": "World capitals",
+"q": "Windhoek is the capital of which country?",
+"a": "Namibia",
+"alt": [
+"Republic of Namibia"
+],
+"d": 2,
+"src": "wikidata:Q3935 P1376"
+},
+{
+"id": "geo-capr-Q3674",
+"t": "World capitals",
+"q": "Niamey is the capital of which country?",
+"a": "Niger",
+"alt": [
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger"
+],
+"d": 2,
+"src": "wikidata:Q3674 P1376"
+},
+{
+"id": "geo-capr-Q3787",
+"t": "World capitals",
+"q": "Abuja is the capital of which country?",
+"a": "Nigeria",
+"alt": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"d": 2,
+"src": "wikidata:Q3787 P1376"
+},
+{
+"id": "geo-capr-Q3894",
+"t": "World capitals",
+"q": "Kampala is the capital of which country?",
+"a": "Uganda",
+"alt": [
+"Pearl of Africa",
+"Ouganda",
+"The Republic of Uganda",
+"Ugandah",
+"Republic of Uganda"
+],
+"d": 2,
+"src": "wikidata:Q3894 P1376"
+},
+{
+"id": "geo-capr-Q3859",
+"t": "World capitals",
+"q": "Kigali is the capital of which country?",
+"a": "Rwanda",
+"alt": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"d": 2,
+"src": "wikidata:Q3859 P1376"
+},
+{
+"id": "geo-capr-Q3718",
+"t": "World capitals",
+"q": "Dakar is the capital of which country?",
+"a": "Senegal",
+"alt": [
+"Republic of Senegal"
+],
+"d": 2,
+"src": "wikidata:Q3718 P1376"
+},
+{
+"id": "geo-capr-Q3940",
+"t": "World capitals",
+"q": "Victoria is the capital of which country?",
+"a": "Seychelles",
+"alt": [
+"Republic of Seychelles"
+],
+"d": 2,
+"src": "wikidata:Q3940 P1376"
+},
+{
+"id": "geo-capr-Q3780",
+"t": "World capitals",
+"q": "Freetown is the capital of which country?",
+"a": "Sierra Leone",
+"alt": [
+"Republic of Sierra Leone"
+],
+"d": 2,
+"src": "wikidata:Q3780 P1376"
+},
+{
+"id": "geo-capr-Q2449",
+"t": "World capitals",
+"q": "Mogadishu is the capital of which country?",
+"a": "Somalia",
+"alt": [
+"Federal Republic of Somalia"
+],
+"d": 2,
+"src": "wikidata:Q2449 P1376"
+},
+{
+"id": "geo-capr-Q1963",
+"t": "World capitals",
+"q": "Khartoum is the capital of which country?",
+"a": "Sudan",
+"alt": [
+"Republic of the Sudan",
+"North Sudan",
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"Republic of Sudan"
+],
+"d": 2,
+"src": "wikidata:Q1963 P1376"
+},
+{
+"id": "geo-capr-Q3904",
+"t": "World capitals",
+"q": "Mbabane is the capital of which country?",
+"a": "Eswatini",
+"alt": [
+"Umbuso weSwatini",
+"Kingdom of Swaziland",
+"Swaziland"
+],
+"d": 2,
+"src": "wikidata:Q3904 P1376"
+},
+{
+"id": "geo-capr-Q101418",
+"t": "World capitals",
+"q": "Lobamba is the capital of which country?",
+"a": "Eswatini",
+"alt": [
+"Umbuso weSwatini",
+"Kingdom of Swaziland",
+"Swaziland"
+],
+"d": 3,
+"src": "wikidata:Q101418 P1376"
+},
+{
+"id": "geo-capr-Q3870",
+"t": "World capitals",
+"q": "Nairobi is the capital of which country?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"d": 1,
+"src": "wikidata:Q3870 P1376"
+},
+{
+"id": "geo-capr-Q3624",
+"t": "World capitals",
+"q": "Addis Ababa is the capital of which country?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"d": 2,
+"src": "wikidata:Q3624 P1376"
+},
+{
+"id": "geo-capr-Q3761",
+"t": "World capitals",
+"q": "Accra is the capital of which country?",
+"a": "Ghana",
+"d": 2,
+"src": "wikidata:Q3761 P1376"
+},
+{
+"id": "geo-capr-Q25270",
+"t": "World capitals",
+"q": "Pristina is the capital of which country?",
+"a": "Kosovo",
+"alt": [
+"Republic of Kosovo"
+],
+"d": 2,
+"src": "wikidata:Q25270 P1376"
+},
+{
+"id": "geo-capr-Q90",
+"t": "World capitals",
+"q": "Paris is the capital of which country?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 1,
+"src": "wikidata:Q90 P1376"
+},
+{
+"id": "geo-capr-Q84",
+"t": "World capitals",
+"q": "London is the capital of which country?",
+"a": "United Kingdom",
+"alt": [
+"the United Kingdom",
+"G B",
+"the UK",
+"Great Britain",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 1,
+"src": "wikidata:Q84 P1376"
+},
+{
+"id": "geo-capr-Q956",
+"t": "World capitals",
+"q": "Beijing is the capital of which country?",
+"a": "China",
+"alt": [
+"the People's Republic of China",
+"Red China",
+"P.R.C.",
+"The PRC",
+"Communist China",
+"PR China",
+"China PR"
+],
+"d": 1,
+"src": "wikidata:Q956 P1376"
+},
+{
+"id": "geo-capr-Q2844",
+"t": "World capitals",
+"q": "Brasília is the capital of which country?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 1,
+"src": "wikidata:Q2844 P1376"
+},
+{
+"id": "geo-capr-Q649",
+"t": "World capitals",
+"q": "Moscow is the capital of which country?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 1,
+"src": "wikidata:Q649 P1376"
+},
+{
+"id": "geo-capr-Q1930",
+"t": "World capitals",
+"q": "Ottawa is the capital of which country?",
+"a": "Canada",
+"d": 1,
+"src": "wikidata:Q1930 P1376"
+},
+{
+"id": "geo-capr-Q1490",
+"t": "World capitals",
+"q": "Tokyo is the capital of which country?",
+"a": "Japan",
+"alt": [
+"Nippon-koku",
+"Land of the Rising Sun",
+"Iapan",
+"State of Japan",
+"Land of Rising Sun",
+"Iapon",
+"Nihon-koku"
+],
+"d": 1,
+"src": "wikidata:Q1490 P1376"
+},
+{
+"id": "geo-capr-Q64",
+"t": "World capitals",
+"q": "Berlin is the capital of which country?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 1,
+"src": "wikidata:Q64 P1376"
+},
+{
+"id": "geo-capr-Q2280",
+"t": "World capitals",
+"q": "Minsk is the capital of which country?",
+"a": "Belarus",
+"alt": [
+"Bielorussia",
+"Republic of Belarus",
+"Byelorussia",
+"Belorussia",
+"White Ruthenia",
+"White Russia",
+"Bielaruś",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"Byeloruss"
+],
+"d": 1,
+"src": "wikidata:Q2280 P1376"
+},
+{
+"id": "geo-capr-Q1764",
+"t": "World capitals",
+"q": "Reykjavík is the capital of which country?",
+"a": "Iceland",
+"alt": [
+"Ysland",
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland"
+],
+"d": 2,
+"src": "wikidata:Q1764 P1376"
+},
+{
+"id": "geo-capr-Q1770",
+"t": "World capitals",
+"q": "Tallinn is the capital of which country?",
+"a": "Estonia",
+"alt": [
+"Estland",
+"Republic of Estonia",
+"Eesti Vabariik"
+],
+"d": 1,
+"src": "wikidata:Q1770 P1376"
+},
+{
+"id": "geo-capr-Q585",
+"t": "World capitals",
+"q": "Oslo is the capital of which country?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 1,
+"src": "wikidata:Q585 P1376"
+},
+{
+"id": "geo-capr-Q1773",
+"t": "World capitals",
+"q": "Riga is the capital of which country?",
+"a": "Latvia",
+"alt": [
+"Latveja",
+"Latvejas Republika",
+"Latvija",
+"Latvian Republic",
+"Republic of Latvia",
+"Latvijas Republika"
+],
+"d": 1,
+"src": "wikidata:Q1773 P1376"
+},
+{
+"id": "geo-capr-Q1899",
+"t": "World capitals",
+"q": "Kyiv is the capital of which country?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 1,
+"src": "wikidata:Q1899 P1376"
+},
+{
+"id": "geo-capr-Q1085",
+"t": "World capitals",
+"q": "Prague is the capital of which country?",
+"a": "Czech Republic",
+"alt": [
+"Czechia",
+"the Czech Republic"
+],
+"d": 1,
+"src": "wikidata:Q1085 P1376"
+},
+{
+"id": "geo-capr-Q1780",
+"t": "World capitals",
+"q": "Bratislava is the capital of which country?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"d": 1,
+"src": "wikidata:Q1780 P1376"
+},
+{
+"id": "geo-capr-Q437",
+"t": "World capitals",
+"q": "Ljubljana is the capital of which country?",
+"a": "Slovenia",
+"alt": [
+"slo",
+"Republic of Slovenia",
+"Slovenija",
+"svn"
+],
+"d": 2,
+"src": "wikidata:Q437 P1376"
+},
+{
+"id": "geo-capr-Q21197",
+"t": "World capitals",
+"q": "Chișinău is the capital of which country?",
+"a": "Moldova",
+"alt": [
+"Republic of Moldova"
+],
+"d": 2,
+"src": "wikidata:Q21197 P1376"
+},
+{
+"id": "geo-capr-Q19660",
+"t": "World capitals",
+"q": "Bucharest is the capital of which country?",
+"a": "Romania",
+"alt": [
+"Rumania",
+"Roumania"
+],
+"d": 1,
+"src": "wikidata:Q19660 P1376"
+},
+{
+"id": "geo-capr-Q472",
+"t": "World capitals",
+"q": "Sofia is the capital of which country?",
+"a": "Bulgaria",
+"alt": [
+"Republic of Bulgaria",
+"Bulgarian Republic"
+],
+"d": 1,
+"src": "wikidata:Q472 P1376"
+},
+{
+"id": "geo-capr-Q384",
+"t": "World capitals",
+"q": "Skopje is the capital of which country?",
+"a": "North Macedonia",
+"alt": [
+"FYR Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia"
+],
+"d": 2,
+"src": "wikidata:Q384 P1376"
+},
+{
+"id": "geo-capr-Q19689",
+"t": "World capitals",
+"q": "Tirana is the capital of which country?",
+"a": "Albania",
+"alt": [
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania"
+],
+"d": 1,
+"src": "wikidata:Q19689 P1376"
+},
+{
+"id": "geo-capr-Q1435",
+"t": "World capitals",
+"q": "Zagreb is the capital of which country?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"d": 2,
+"src": "wikidata:Q1435 P1376"
+},
+{
+"id": "geo-capr-Q11194",
+"t": "World capitals",
+"q": "Sarajevo is the capital of which country?",
+"a": "Bosnia and Herzegovina",
+"alt": [
+"Bosnia & Herzegovina",
+"Bosnia-Herzegovina",
+"B&H",
+"Bosnia and Hercegovina"
+],
+"d": 2,
+"src": "wikidata:Q11194 P1376"
+},
+{
+"id": "geo-capr-Q9248",
+"t": "World capitals",
+"q": "Baku is the capital of which country?",
+"a": "Azerbaijan",
+"alt": [
+"Republic of Azerbaijan"
+],
+"d": 1,
+"src": "wikidata:Q9248 P1376"
+},
+{
+"id": "geo-capr-Q3856",
+"t": "World capitals",
+"q": "Nicosia is the capital of which country?",
+"a": "Cyprus",
+"alt": [
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
+],
+"d": 2,
+"src": "wikidata:Q3856 P1376"
+},
+{
+"id": "geo-capr-Q994",
+"t": "World capitals",
+"q": "Tbilisi is the capital of which country?",
+"a": "Georgia",
+"alt": [
+"Georgia (Sakartvelo)",
+"Sakartvelo",
+"Republic of Georgia",
+"Georgia (country)"
+],
+"d": 1,
+"src": "wikidata:Q994 P1376"
+},
+{
+"id": "geo-capr-Q1520",
+"t": "World capitals",
+"q": "Astana is the capital of which country?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"d": 1,
+"src": "wikidata:Q1520 P1376"
+},
+{
+"id": "geo-capr-Q23800",
+"t": "World capitals",
+"q": "Valletta is the capital of which country?",
+"a": "Malta",
+"alt": [
+"Republic of Malta"
+],
+"d": 2,
+"src": "wikidata:Q23800 P1376"
+},
+{
+"id": "geo-capr-Q23564",
+"t": "World capitals",
+"q": "Podgorica is the capital of which country?",
+"a": "Montenegro",
+"alt": [
+"Republic of Montenegro",
+"Cernogoria"
+],
+"d": 2,
+"src": "wikidata:Q23564 P1376"
+},
+{
+"id": "geo-capr-Q1563",
+"t": "World capitals",
+"q": "Havana is the capital of which country?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"d": 2,
+"src": "wikidata:Q1563 P1376"
+},
+{
+"id": "geo-capr-Q3043",
+"t": "World capitals",
+"q": "Belmopan is the capital of which country?",
+"a": "Belize",
+"d": 2,
+"src": "wikidata:Q3043 P1376"
+},
+{
+"id": "geo-capr-Q36168",
+"t": "World capitals",
+"q": "Bridgetown is the capital of which country?",
+"a": "Barbados",
+"alt": [
+"Barbadoes"
+],
+"d": 2,
+"src": "wikidata:Q36168 P1376"
+},
+{
+"id": "geo-capr-Q3630",
+"t": "World capitals",
+"q": "Jakarta is the capital of which country?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 1,
+"src": "wikidata:Q3630 P1376"
+},
+{
+"id": "geo-capr-Q5465",
+"t": "World capitals",
+"q": "Cape Town is the capital of which country?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 1,
+"src": "wikidata:Q5465 P1376"
+},
+{
+"id": "geo-capr-Q3926",
+"t": "World capitals",
+"q": "Pretoria is the capital of which country?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 2,
+"src": "wikidata:Q3926 P1376"
+},
+{
+"id": "geo-capr-Q37701",
+"t": "World capitals",
+"q": "Bloemfontein is the capital of which country?",
+"a": "South Africa",
+"alt": [
+"Republic of South Africa",
+"R.S.A.",
+"zaf"
+],
+"d": 2,
+"src": "wikidata:Q37701 P1376"
+},
+{
+"id": "geo-capr-Q3561",
+"t": "World capitals",
+"q": "Algiers is the capital of which country?",
+"a": "Algeria",
+"alt": [
+"Djazaïr",
+"People's Democratic Republic of Algeria",
+"Dzayer"
+],
+"d": 2,
+"src": "wikidata:Q3561 P1376"
+},
+{
+"id": "geo-capr-Q269",
+"t": "World capitals",
+"q": "Tashkent is the capital of which country?",
+"a": "Uzbekistan",
+"alt": [
+"Republic of Uzbekistan"
+],
+"d": 2,
+"src": "wikidata:Q269 P1376"
+},
+{
+"id": "geo-capr-Q1761",
+"t": "World capitals",
+"q": "Dublin is the capital of which country?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"d": 1,
+"src": "wikidata:Q1761 P1376"
+},
+{
+"id": "geo-capr-Q1781",
+"t": "World capitals",
+"q": "Budapest is the capital of which country?",
+"a": "Hungary",
+"d": 1,
+"src": "wikidata:Q1781 P1376"
+},
+{
+"id": "geo-capr-Q2807",
+"t": "World capitals",
+"q": "Madrid is the capital of which country?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 1,
+"src": "wikidata:Q2807 P1376"
+},
+{
+"id": "geo-capr-Q2887",
+"t": "World capitals",
+"q": "Santiago is the capital of which country?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"d": 1,
+"src": "wikidata:Q2887 P1376"
+},
+{
+"id": "geo-capr-Q727",
+"t": "World capitals",
+"q": "Amsterdam is the capital of which country?",
+"a": "Netherlands",
+"alt": [
+"the Netherlands",
+"Nederlanden",
+"Kingdom of Netherlands",
+"Holland"
+],
+"d": 1,
+"src": "wikidata:Q727 P1376"
+},
+{
+"id": "geo-capr-Q61",
+"t": "World capitals",
+"q": "Washington, D.C. is the capital of which country?",
+"a": "United States",
+"alt": [
+"the States",
+"the United States of America",
+"the US of A",
+"US of America",
+"the US",
+"U.S. of America",
+"the U.S.A.",
+"United States of America",
+"the US of America",
+"'Murica",
+"the U.S. of America",
+"U. S.",
+"US of A",
+"the USA",
+"the U.S.",
+"the U.S. of A",
+"U. S. A.",
+"Merica",
+"the United States",
+"Murica",
+"America"
+],
+"d": 1,
+"src": "wikidata:Q61 P1376"
+},
+{
+"id": "geo-capr-Q239",
+"t": "World capitals",
+"q": "Brussels is the capital of which country?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 1,
+"src": "wikidata:Q239 P1376"
+},
+{
+"id": "geo-capr-Q1757",
+"t": "World capitals",
+"q": "Helsinki is the capital of which country?",
+"a": "Finland",
+"alt": [
+"Finnia",
+"Suomen tasavalta",
+"Republic of Finland",
+"Land of Thousand Lakes",
+"Republiken Finland"
+],
+"d": 1,
+"src": "wikidata:Q1757 P1376"
+},
+{
+"id": "geo-capr-Q1754",
+"t": "World capitals",
+"q": "Stockholm is the capital of which country?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 1,
+"src": "wikidata:Q1754 P1376"
+},
+{
+"id": "geo-capr-Q1844",
+"t": "World capitals",
+"q": "Vaduz is the capital of which country?",
+"a": "Liechtenstein",
+"alt": [
+"Principality of Liechtenstein"
+],
+"d": 2,
+"src": "wikidata:Q1844 P1376"
+},
+{
+"id": "geo-capr-Q270",
+"t": "World capitals",
+"q": "Warsaw is the capital of which country?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"d": 1,
+"src": "wikidata:Q270 P1376"
+},
+{
+"id": "geo-capr-Q216",
+"t": "World capitals",
+"q": "Vilnius is the capital of which country?",
+"a": "Lithuania",
+"alt": [
+"Republic of Lithuania"
+],
+"d": 1,
+"src": "wikidata:Q216 P1376"
+},
+{
+"id": "geo-capr-Q220",
+"t": "World capitals",
+"q": "Rome is the capital of which country?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 1,
+"src": "wikidata:Q220 P1376"
+},
+{
+"id": "geo-capr-Q70",
+"t": "World capitals",
+"q": "Bern is the capital of which country?",
+"a": "Switzerland",
+"alt": [
+"Swiss Confederation",
+"Confoederatio Helvetica",
+"Swiss"
+],
+"d": 2,
+"src": "wikidata:Q70 P1376"
+},
+{
+"id": "geo-capr-Q3882",
+"t": "World capitals",
+"q": "Manama is the capital of which country?",
+"a": "Bahrain",
+"alt": [
+"Dawlat al-Bahrain",
+"Bahrein Islands",
+"Kingdom of Bahrain"
+],
+"d": 2,
+"src": "wikidata:Q3882 P1376"
+},
+{
+"id": "geo-capr-Q1953",
+"t": "World capitals",
+"q": "Yerevan is the capital of which country?",
+"a": "Armenia",
+"alt": [
+"Republic of Armenia"
+],
+"d": 2,
+"src": "wikidata:Q1953 P1376"
+},
+{
+"id": "geo-capr-Q1741",
+"t": "World capitals",
+"q": "Vienna is the capital of which country?",
+"a": "Austria",
+"alt": [
+"Republic of Austria"
+],
+"d": 1,
+"src": "wikidata:Q1741 P1376"
+},
+{
+"id": "geo-capr-Q3711",
+"t": "World capitals",
+"q": "Belgrade is the capital of which country?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"d": 1,
+"src": "wikidata:Q3711 P1376"
+},
+{
+"id": "geo-capr-Q3114",
+"t": "World capitals",
+"q": "Canberra is the capital of which country?",
+"a": "Australia",
+"alt": [
+"Stria",
+"Stralia",
+"Commonwealth of Australia",
+"'Straya",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"Aussieland",
+"New Hollandia",
+"New Holland",
+"Down Under"
+],
+"d": 2,
+"src": "wikidata:Q3114 P1376"
+},
+{
+"id": "geo-capr-Q1524",
+"t": "World capitals",
+"q": "Athens is the capital of which country?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Hellenic Republic",
+"Greek Republic"
+],
+"d": 1,
+"src": "wikidata:Q1524 P1376"
+},
+{
+"id": "geo-capr-Q1486",
+"t": "World capitals",
+"q": "Buenos Aires is the capital of which country?",
+"a": "Argentina",
+"alt": [
+"Republic of Argentina",
+"Republica Argentina",
+"Argentine Republic"
+],
+"d": 1,
+"src": "wikidata:Q1486 P1376"
+},
+{
+"id": "geo-capr-Q2868",
+"t": "World capitals",
+"q": "Lima is the capital of which country?",
+"a": "Peru",
+"alt": [
+"Republic of Peru",
+"per",
+"Republica del Peru"
+],
+"d": 1,
+"src": "wikidata:Q2868 P1376"
+},
+{
+"id": "geo-capr-Q18808",
+"t": "World capitals",
+"q": "Pyongyang is the capital of which country?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"d": 2,
+"src": "wikidata:Q18808 P1376"
+},
+{
+"id": "geo-capr-Q1850",
+"t": "World capitals",
+"q": "Phnom Penh is the capital of which country?",
+"a": "Cambodia",
+"alt": [
+"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
+"Kamboja",
+"Kambodzha",
+"Campuchia"
+],
+"d": 2,
+"src": "wikidata:Q1850 P1376"
+},
+{
+"id": "geo-capr-Q3640",
+"t": "World capitals",
+"q": "Ankara is the capital of which country?",
+"a": "Turkey",
+"alt": [
+"Republic of Turkey",
+"Republic of Türkiye",
+"Türkiye"
+],
+"d": 1,
+"src": "wikidata:Q3640 P1376"
+},
+{
+"id": "geo-capr-Q597",
+"t": "World capitals",
+"q": "Lisbon is the capital of which country?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 1,
+"src": "wikidata:Q597 P1376"
+},
+{
+"id": "geo-capr-Q9310",
+"t": "World capitals",
+"q": "Dili is the capital of which country?",
+"a": "Timor-Leste",
+"alt": [
+"East Timor",
+"Democratic Republic of Timor-Leste"
+],
+"d": 2,
+"src": "wikidata:Q9310 P1376"
+},
+{
+"id": "geo-capr-Q3659",
+"t": "World capitals",
+"q": "N'Djamena is the capital of which country?",
+"a": "Chad",
+"alt": [
+"Republic of Chad"
+],
+"d": 2,
+"src": "wikidata:Q3659 P1376"
+},
+{
+"id": "geo-capr-Q23661",
+"t": "World capitals",
+"q": "Wellington is the capital of which country?",
+"a": "New Zealand",
+"alt": [
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
+],
+"d": 2,
+"src": "wikidata:Q23661 P1376"
+},
+{
+"id": "geo-capr-Q987",
+"t": "World capitals",
+"q": "New Delhi is the capital of which country?",
+"a": "India",
+"alt": [
+"Hindoostan",
+"Republic of India",
+"Bharatvarsh",
+"Tianzhu",
+"Al Hind",
+"Bharat Ganarajya",
+"Hindustan",
+"Indostan",
+"Tenjiku",
+"Bharata"
+],
+"d": 1,
+"src": "wikidata:Q987 P1376"
+},
+{
+"id": "geo-capr-Q34126",
+"t": "World capitals",
+"q": "Funafuti is the capital of which country?",
+"a": "Tuvalu",
+"alt": [
+"Ellice Islands"
+],
+"d": 3,
+"src": "wikidata:Q34126 P1376"
+},
+{
+"id": "geo-capr-Q38834",
+"t": "World capitals",
+"q": "Nukuʻalofa is the capital of which country?",
+"a": "Tonga",
+"alt": [
+"Friendly Islands",
+"Tonga Islands",
+"Kingdom of Tonga"
+],
+"d": 3,
+"src": "wikidata:Q38834 P1376"
+},
+{
+"id": "geo-capr-Q36260",
+"t": "World capitals",
+"q": "Apia is the capital of which country?",
+"a": "Samoa",
+"alt": [
+"Western Samoa",
+"Independent State of Samoa"
+],
+"d": 2,
+"src": "wikidata:Q36260 P1376"
+},
+{
+"id": "geo-capr-Q40921",
+"t": "World capitals",
+"q": "Honiara is the capital of which country?",
+"a": "Solomon Islands",
+"alt": [
+"the Solomon Islands"
+],
+"d": 2,
+"src": "wikidata:Q40921 P1376"
+},
+{
+"id": "geo-capr-Q37806",
+"t": "World capitals",
+"q": "Port Vila is the capital of which country?",
+"a": "Vanuatu",
+"alt": [
+"vut",
+"van",
+"Republic of Vanuatu"
+],
+"d": 2,
+"src": "wikidata:Q37806 P1376"
+},
+{
+"id": "geo-capr-Q36526",
+"t": "World capitals",
+"q": "Port Moresby is the capital of which country?",
+"a": "Papua New Guinea",
+"alt": [
+"Independent State of Papua New Guinea"
+],
+"d": 2,
+"src": "wikidata:Q36526 P1376"
+},
+{
+"id": "geo-capr-Q515229",
+"t": "World capitals",
+"q": "Ngerulmud is the capital of which country?",
+"a": "Palau",
+"alt": [
+"Belau",
+"Peeloo",
+"Pellew",
+"Pelew islands",
+"Pelew",
+"Republic of Belau",
+"Republic of Palau"
+],
+"d": 3,
+"src": "wikidata:Q515229 P1376"
+},
+{
+"id": "geo-capr-Q31026",
+"t": "World capitals",
+"q": "Yaren District is the capital of which country?",
+"a": "Nauru",
+"alt": [
+"Naoero",
+"Republic of Nauru",
+"Republic of Naoero",
+"Pleasant Island"
+],
+"d": 3,
+"src": "wikidata:Q31026 P1376"
+},
+{
+"id": "geo-capr-Q42751",
+"t": "World capitals",
+"q": "Palikir is the capital of which country?",
+"a": "Micronesia",
+"alt": [
+"Federated States of Micronesia, FSM",
+"Fed. Sts. Micronesia",
+"Fed. Sts. of Micronesia"
+],
+"d": 3,
+"src": "wikidata:Q42751 P1376"
+},
+{
+"id": "geo-capr-Q12919",
+"t": "World capitals",
+"q": "Majuro is the capital of which country?",
+"a": "Marshall Islands",
+"alt": [
+"Republic of the Marshall Islands"
+],
+"d": 3,
+"src": "wikidata:Q12919 P1376"
+},
+{
+"id": "geo-capr-Q131233",
+"t": "World capitals",
+"q": "South Tarawa is the capital of which country?",
+"a": "Kiribati",
+"alt": [
+"Republic of Kiribati"
+],
+"d": 3,
+"src": "wikidata:Q131233 P1376"
+},
+{
+"id": "geo-capr-Q23430",
+"t": "World capitals",
+"q": "Ulaanbaatar is the capital of which country?",
+"a": "Mongolia",
+"alt": [
+"State of Mongolia",
+"Mongol State"
+],
+"d": 2,
+"src": "wikidata:Q23430 P1376"
+},
+{
+"id": "geo-capr-Q38807",
+"t": "World capitals",
+"q": "Suva is the capital of which country?",
+"a": "Fiji",
+"alt": [
+"Republic of Fiji",
+"Matanitu Tugalala o Viti",
+"Republic of the Fiji Islands",
+"Viti"
+],
+"d": 2,
+"src": "wikidata:Q38807 P1376"
+},
+{
+"id": "geo-capr-Q1533",
+"t": "World capitals",
+"q": "Caracas is the capital of which country?",
+"a": "Venezuela",
+"alt": [
+"Republic of Venezuela",
+"BR Venezuela",
+"Bolivarian Republic of Venezuela"
+],
+"d": 2,
+"src": "wikidata:Q1533 P1376"
+},
+{
+"id": "geo-capr-Q3001",
+"t": "World capitals",
+"q": "Paramaribo is the capital of which country?",
+"a": "Suriname",
+"alt": [
+"Republic of Suriname",
+"Dutch Guiana",
+"Republic of Surinam",
+"Surinam",
+"Surrinam"
+],
+"d": 2,
+"src": "wikidata:Q3001 P1376"
+},
+{
+"id": "geo-capr-Q2933",
+"t": "World capitals",
+"q": "Asunción is the capital of which country?",
+"a": "Paraguay",
+"alt": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"d": 2,
+"src": "wikidata:Q2933 P1376"
+},
+{
+"id": "geo-capr-Q10717",
+"t": "World capitals",
+"q": "Georgetown is the capital of which country?",
+"a": "Guyana",
+"alt": [
+"Republic of Guyana",
+"Co-operative Republic of Guyana"
+],
+"d": 2,
+"src": "wikidata:Q10717 P1376"
+},
+{
+"id": "geo-capr-Q2900",
+"t": "World capitals",
+"q": "Quito is the capital of which country?",
+"a": "Ecuador",
+"alt": [
+"Republic of Equator",
+"The Ecuadorian State",
+"Republic of the Equator",
+"Republic of Ecuador"
+],
+"d": 2,
+"src": "wikidata:Q2900 P1376"
+},
+{
+"id": "geo-capr-Q2841",
+"t": "World capitals",
+"q": "Bogotá is the capital of which country?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 1,
+"src": "wikidata:Q2841 P1376"
+},
+{
+"id": "geo-capr-Q1491",
+"t": "World capitals",
+"q": "La Paz is the capital of which country?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 2,
+"src": "wikidata:Q1491 P1376"
+},
+{
+"id": "geo-capr-Q2907",
+"t": "World capitals",
+"q": "Sucre is the capital of which country?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 2,
+"src": "wikidata:Q2907 P1376"
+},
+{
+"id": "geo-capr-Q39178",
+"t": "World capitals",
+"q": "Port of Spain is the capital of which country?",
+"a": "Trinidad and Tobago",
+"alt": [
+"Republic of Trinidad and Tobago",
+"Trinidad & Tobago"
+],
+"d": 2,
+"src": "wikidata:Q39178 P1376"
+},
+{
+"id": "geo-capr-Q1748",
+"t": "World capitals",
+"q": "Copenhagen is the capital of which country?",
+"a": "Denmark",
+"alt": [
+"Danmarkip Naalagaaffik",
+"Danish Realm",
+"Danmarkar Ríki",
+"Kongsríki Danmarkar",
+"Realm of Denmark",
+"Kongeriget Danmark",
+"Danish Commonwealth",
+"Kunngeqarfik Danmarki",
+"Danmarks Rige"
+],
+"d": 1,
+"src": "wikidata:Q1748 P1376"
+},
+{
+"id": "geo-capr-Q41474",
+"t": "World capitals",
+"q": "Kingstown is the capital of which country?",
+"a": "Saint Vincent and the Grenadines",
+"alt": [
+"vct",
+"St Vincent",
+"St. Vincent and the Grenadines",
+"St Vincent and the Grenadines",
+"Saint Vincent",
+"St. Vincent"
+],
+"d": 3,
+"src": "wikidata:Q41474 P1376"
+},
+{
+"id": "geo-capr-Q41699",
+"t": "World capitals",
+"q": "Castries is the capital of which country?",
+"a": "Saint Lucia",
+"alt": [
+"lca",
+"St Lucia",
+"Iyonola",
+"St. Lucia",
+"Hewanorra"
+],
+"d": 2,
+"src": "wikidata:Q41699 P1376"
+},
+{
+"id": "geo-capr-Q41295",
+"t": "World capitals",
+"q": "Basseterre is the capital of which country?",
+"a": "Saint Kitts and Nevis",
+"alt": [
+"Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St. Kitts and Nevis",
+"Kitts and Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"Federation of Saint Kitts and Nevis",
+"St Kitts & Nevis",
+"Saint Christopher and Nevis"
+],
+"d": 3,
+"src": "wikidata:Q41295 P1376"
+},
+{
+"id": "geo-capr-Q34692",
+"t": "World capitals",
+"q": "Kingston is the capital of which country?",
+"a": "Jamaica",
+"alt": [
+"Commonwealth of Jamaica"
+],
+"d": 2,
+"src": "wikidata:Q34692 P1376"
+},
+{
+"id": "geo-capr-Q41547",
+"t": "World capitals",
+"q": "St. George's is the capital of which country?",
+"a": "Grenada",
+"d": 2,
+"src": "wikidata:Q41547 P1376"
+},
+{
+"id": "geo-capr-Q1335",
+"t": "World capitals",
+"q": "Montevideo is the capital of which country?",
+"a": "Uruguay",
+"alt": [
+"Oriental Republic of Uruguay",
+"Eastern Republic of Uruguay"
+],
+"d": 2,
+"src": "wikidata:Q1335 P1376"
+},
+{
+"id": "geo-capr-Q2467",
+"t": "World capitals",
+"q": "Nassau is the capital of which country?",
+"a": "Bahamas",
+"alt": [
+"Commonwealth of the Bahamas",
+"Commonwealth of The Bahamas",
+"Bahamas, The",
+"Bahama Islands"
+],
+"d": 2,
+"src": "wikidata:Q2467 P1376"
+},
+{
+"id": "geo-capr-Q36262",
+"t": "World capitals",
+"q": "St. John's is the capital of which country?",
+"a": "Antigua and Barbuda",
+"alt": [
+"Antigua & Barbuda",
+"Antigua-Barbuda"
+],
+"d": 2,
+"src": "wikidata:Q36262 P1376"
+},
+{
+"id": "geo-capr-Q3238",
+"t": "World capitals",
+"q": "Tegucigalpa is the capital of which country?",
+"a": "Honduras",
+"alt": [
+"Republic of Honduras",
+"Honduran Republic"
+],
+"d": 2,
+"src": "wikidata:Q3238 P1376"
+},
+{
+"id": "geo-capr-Q36281",
+"t": "World capitals",
+"q": "Roseau is the capital of which country?",
+"a": "Dominica",
+"alt": [
+"Island of Dominica",
+"Commonwealth of Dominica",
+"The Commonwealth of Dominica",
+"Wai'tu kubuli"
+],
+"d": 3,
+"src": "wikidata:Q36281 P1376"
+},
+{
+"id": "geo-capr-Q34820",
+"t": "World capitals",
+"q": "Santo Domingo is the capital of which country?",
+"a": "Dominican Republic",
+"alt": [
+"Republica Dominicana",
+"DomRep",
+"República Dominicana",
+"Dominicana"
+],
+"d": 2,
+"src": "wikidata:Q34820 P1376"
+},
+{
+"id": "geo-capr-Q85",
+"t": "World capitals",
+"q": "Cairo is the capital of which country?",
+"a": "Egypt",
+"alt": [
+"Arab Rep. Egypt",
+"Republic of Egypt",
+"Rep. Egypt",
+"Misr",
+"Arab Republic of Egypt"
+],
+"d": 1,
+"src": "wikidata:Q85 P1376"
+},
+{
+"id": "geo-capr-Q34261",
+"t": "World capitals",
+"q": "Port-au-Prince is the capital of which country?",
+"a": "Haiti",
+"alt": [
+"Republic of Haiti",
+"Haitian Republic",
+"Ayiti",
+"Hayti"
+],
+"d": 2,
+"src": "wikidata:Q34261 P1376"
+},
+{
+"id": "geo-capr-Q3110",
+"t": "World capitals",
+"q": "San Salvador is the capital of which country?",
+"a": "El Salvador",
+"alt": [
+"Republic of El Salvador",
+"Salvador"
+],
+"d": 2,
+"src": "wikidata:Q3110 P1376"
+},
+{
+"id": "geo-capr-Q3616",
+"t": "World capitals",
+"q": "Tehran is the capital of which country?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 1,
+"src": "wikidata:Q3616 P1376"
+},
+{
+"id": "geo-capr-Q1530",
+"t": "World capitals",
+"q": "Baghdad is the capital of which country?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"d": 1,
+"src": "wikidata:Q1530 P1376"
+},
+{
+"id": "geo-capr-Q3070",
+"t": "World capitals",
+"q": "San José is the capital of which country?",
+"a": "Costa Rica",
+"alt": [
+"Republic of Costa Rica"
+],
+"d": 2,
+"src": "wikidata:Q3070 P1376"
+},
+{
+"id": "geo-capr-Q1218",
+"t": "World capitals",
+"q": "Jerusalem is the capital of which country?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 1,
+"src": "wikidata:Q1218 P1376"
+},
+{
+"id": "geo-capr-Q2471",
+"t": "World capitals",
+"q": "Sanaa is the capital of which country?",
+"a": "Yemen",
+"alt": [
+"Republic of Yemen",
+"Rep. Yemen"
+],
+"d": 2,
+"src": "wikidata:Q2471 P1376"
+},
+{
+"id": "geo-capr-Q131694",
+"t": "World capitals",
+"q": "Aden is the capital of which country?",
+"a": "Yemen",
+"alt": [
+"Republic of Yemen",
+"Rep. Yemen"
+],
+"d": 3,
+"src": "wikidata:Q131694 P1376"
+},
+{
+"id": "geo-capr-Q3805",
+"t": "World capitals",
+"q": "Amman is the capital of which country?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Hashemite Kingdom of Jordan"
+],
+"d": 2,
+"src": "wikidata:Q3805 P1376"
+},
+{
+"id": "geo-capr-Q131546626",
+"t": "World capitals",
+"q": "Managua is the capital of which country?",
+"a": "Nicaragua",
+"alt": [
+"Republic of Nicaragua"
+],
+"d": 3,
+"src": "wikidata:Q131546626 P1376"
+},
+{
+"id": "geo-capr-Q9361",
+"t": "World capitals",
+"q": "Bishkek is the capital of which country?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"d": 2,
+"src": "wikidata:Q9361 P1376"
+},
+{
+"id": "geo-capr-Q9326",
+"t": "World capitals",
+"q": "Vientiane is the capital of which country?",
+"a": "Laos",
+"alt": [
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"d": 2,
+"src": "wikidata:Q9326 P1376"
+},
+{
+"id": "geo-capr-Q3820",
+"t": "World capitals",
+"q": "Beirut is the capital of which country?",
+"a": "Lebanon",
+"alt": [
+"Lebanese Republic",
+"State of Lebanon",
+"Lubnan",
+"Republic of Lebanon"
+],
+"d": 2,
+"src": "wikidata:Q3820 P1376"
+},
+{
+"id": "geo-capr-Q9347",
+"t": "World capitals",
+"q": "Malé is the capital of which country?",
+"a": "Maldives",
+"alt": [
+"Republic of Maldives"
+],
+"d": 2,
+"src": "wikidata:Q9347 P1376"
+},
+{
+"id": "geo-capr-Q1865",
+"t": "World capitals",
+"q": "Kuala Lumpur is the capital of which country?",
+"a": "Malaysia",
+"alt": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"d": 2,
+"src": "wikidata:Q1865 P1376"
+},
+{
+"id": "geo-capr-Q182378",
+"t": "World capitals",
+"q": "Putrajaya is the capital of which country?",
+"a": "Malaysia",
+"alt": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"d": 3,
+"src": "wikidata:Q182378 P1376"
+},
+{
+"id": "geo-capr-Q37400",
+"t": "World capitals",
+"q": "Naypyidaw is the capital of which country?",
+"a": "Myanmar",
+"alt": [
+"Union of Burma",
+"Birmania",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 2,
+"src": "wikidata:Q37400 P1376"
+},
+{
+"id": "geo-capr-Q3037",
+"t": "World capitals",
+"q": "Kathmandu is the capital of which country?",
+"a": "Nepal",
+"alt": [
+"Nei-pal",
+"Nehpal",
+"Bal-po'i yul",
+"Nercerri",
+"Ni-po-louo",
+"Paï-pou",
+"Naipál",
+"Nekpal",
+"Pai-pou",
+"Palpou",
+"Ni-po-lo",
+"Bal-bo",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Necbal",
+"Ne-pel",
+"Niepal",
+"Pa-eul-pou",
+"Naipala",
+"Nipal",
+"Nepaul",
+"Palpa",
+"Balpo",
+"Balpo-yul",
+"Nepall",
+"Federal Democratic Republic of Nepal",
+"Balbo",
+"Bal-yul",
+"Népaal",
+"Naipála",
+"Nekbal"
+],
+"d": 2,
+"src": "wikidata:Q3037 P1376"
+},
+{
+"id": "geo-capr-Q3826",
+"t": "World capitals",
+"q": "Muscat is the capital of which country?",
+"a": "Oman",
+"alt": [
+"omn",
+"Uman",
+"Sultanate of Oman"
+],
+"d": 2,
+"src": "wikidata:Q3826 P1376"
+},
+{
+"id": "geo-capr-Q1362",
+"t": "World capitals",
+"q": "Islamabad is the capital of which country?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 2,
+"src": "wikidata:Q1362 P1376"
+},
+{
+"id": "geo-capr-Q3861",
+"t": "World capitals",
+"q": "Doha is the capital of which country?",
+"a": "Qatar",
+"alt": [
+"State of Qatar",
+"qat"
+],
+"d": 2,
+"src": "wikidata:Q3861 P1376"
+},
+{
+"id": "geo-capr-Q3692",
+"t": "World capitals",
+"q": "Riyadh is the capital of which country?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 2,
+"src": "wikidata:Q3692 P1376"
+},
+{
+"id": "geo-capr-Q35381",
+"t": "World capitals",
+"q": "Colombo is the capital of which country?",
+"a": "Sri Lanka",
+"alt": [
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka",
+"Ceylan",
+"sri",
+"Serendib",
+"Lanka, Sri",
+"Taprobane",
+"lke"
+],
+"d": 2,
+"src": "wikidata:Q35381 P1376"
+},
+{
+"id": "geo-capr-Q41963",
+"t": "World capitals",
+"q": "Sri Jayawardenepura Kotte is the capital of which country?",
+"a": "Sri Lanka",
+"alt": [
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka",
+"Ceylan",
+"sri",
+"Serendib",
+"Lanka, Sri",
+"Taprobane",
+"lke"
+],
+"d": 3,
+"src": "wikidata:Q41963 P1376"
+},
+{
+"id": "geo-capr-Q3766",
+"t": "World capitals",
+"q": "Damascus is the capital of which country?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 1,
+"src": "wikidata:Q3766 P1376"
+},
+{
+"id": "geo-capr-Q9365",
+"t": "World capitals",
+"q": "Dushanbe is the capital of which country?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"d": 2,
+"src": "wikidata:Q9365 P1376"
+},
+{
+"id": "geo-capr-Q1867",
+"t": "World capitals",
+"q": "Taipei is the capital of which country?",
+"a": "Taiwan",
+"alt": [
+"Republic of China (Taiwan)",
+"Chinese Taipei",
+"Taiwan ROC",
+"The ROC",
+"China, Republic of",
+"Free China",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"Republic of China",
+"Nationalist China",
+"Chunghwa Minkuo"
+],
+"d": 2,
+"src": "wikidata:Q1867 P1376"
+},
+{
+"id": "geo-capr-Q1861",
+"t": "World capitals",
+"q": "Bangkok is the capital of which country?",
+"a": "Thailand",
+"alt": [
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"Thai",
+"Ratcha-anachak Thai",
+"Prathet Thai",
+"The Kingdom of Siam"
+],
+"d": 1,
+"src": "wikidata:Q1861 P1376"
+},
+{
+"id": "geo-capr-Q23438",
+"t": "World capitals",
+"q": "Ashgabat is the capital of which country?",
+"a": "Turkmenistan",
+"alt": [
+"Turkmenia"
+],
+"d": 2,
+"src": "wikidata:Q23438 P1376"
+},
+{
+"id": "geo-capr-Q1519",
+"t": "World capitals",
+"q": "Abu Dhabi is the capital of which country?",
+"a": "United Arab Emirates",
+"alt": [
+"the United Arab Emirates",
+"the Emirates",
+"U.A.E.",
+"the U.A.E.",
+"Emirates",
+"the UAE"
+],
+"d": 2,
+"src": "wikidata:Q1519 P1376"
+},
+{
+"id": "geo-capr-Q1858",
+"t": "World capitals",
+"q": "Hanoi is the capital of which country?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 2,
+"src": "wikidata:Q1858 P1376"
+},
+{
+"id": "geo-capr-Q8684",
+"t": "World capitals",
+"q": "Seoul is the capital of which country?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Hanguk",
+"Korea Republic",
+"S. Korea",
+"Republic of Korea",
+"Daehan Minguk",
+"Korea (South)",
+"Choson",
+"Silla",
+"Daehanminguk"
+],
+"d": 1,
+"src": "wikidata:Q8684 P1376"
+},
+{
+"id": "geo-capr-Q5838",
+"t": "World capitals",
+"q": "Kabul is the capital of which country?",
+"a": "Afghanistan",
+"alt": [
+"Afghanisthan",
+"Affghanisthan",
+"Afghania",
+"Affghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Afghaunistan"
+],
+"d": 1,
+"src": "wikidata:Q5838 P1376"
+},
+{
+"id": "geo-capr-Q1354",
+"t": "World capitals",
+"q": "Dhaka is the capital of which country?",
+"a": "Bangladesh",
+"alt": [
+"Bangla Desh",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"Country of Bengal"
+],
+"d": 1,
+"src": "wikidata:Q1354 P1376"
+},
+{
+"id": "geo-capr-Q3703",
+"t": "World capitals",
+"q": "Bamako is the capital of which country?",
+"a": "Mali",
+"alt": [
+"Republic of Mali"
+],
+"d": 2,
+"src": "wikidata:Q3703 P1376"
+},
+{
+"id": "geo-capr-Q3897",
+"t": "World capitals",
+"q": "Luanda is the capital of which country?",
+"a": "Angola",
+"alt": [
+"Republic of Angola",
+"Ngola"
+],
+"d": 2,
+"src": "wikidata:Q3897 P1376"
+},
+{
+"id": "geo-capr-Q9270",
+"t": "World capitals",
+"q": "Thimphu is the capital of which country?",
+"a": "Bhutan",
+"alt": [
+"Kingdom of Bhutan"
+],
+"d": 2,
+"src": "wikidata:Q9270 P1376"
+},
+{
+"id": "geo-capr-Q9279",
+"t": "World capitals",
+"q": "Bandar Seri Begawan is the capital of which country?",
+"a": "Brunei",
+"alt": [
+"Negara Brunei Darussalam",
+"Nation of Brunei, the Abode of Peace"
+],
+"d": 2,
+"src": "wikidata:Q9279 P1376"
+},
+{
+"id": "geo-capr-Q3866",
+"t": "World capitals",
+"q": "Dodoma is the capital of which country?",
+"a": "Tanzania",
+"alt": [
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"United Republic of Tanzania",
+"tza"
+],
+"d": 2,
+"src": "wikidata:Q3866 P1376"
+},
+{
+"id": "geo-capr-Q1461",
+"t": "World capitals",
+"q": "Manila is the capital of which country?",
+"a": "Philippines",
+"alt": [
+"The Philippines",
+"Republic of the Philippines",
+"Philippine Islands"
+],
+"d": 2,
+"src": "wikidata:Q1461 P1376"
+},
+{
+"id": "geo-capr-Q3832",
+"t": "World capitals",
+"q": "Bangui is the capital of which country?",
+"a": "Central African Republic",
+"alt": [
+"Central Africa"
+],
+"d": 2,
+"src": "wikidata:Q3832 P1376"
+},
+{
+"id": "geo-capr-Q3792",
+"t": "World capitals",
+"q": "Lomé is the capital of which country?",
+"a": "Togo",
+"alt": [
+"Togolese Republic"
+],
+"d": 2,
+"src": "wikidata:Q3792 P1376"
+},
+{
+"id": "geo-capr-Q3881",
+"t": "World capitals",
+"q": "Lusaka is the capital of which country?",
+"a": "Zambia",
+"alt": [
+"Zed",
+"Republic of Zambia"
+],
+"d": 2,
+"src": "wikidata:Q3881 P1376"
+},
+{
+"id": "geo-capr-Q3921",
+"t": "World capitals",
+"q": "Harare is the capital of which country?",
+"a": "Zimbabwe",
+"alt": [
+"Zimbabwe Rhodesia",
+"Rhodesia",
+"Republic of Zimbabwe",
+"Southern Rhodesia"
+],
+"d": 2,
+"src": "wikidata:Q3921 P1376"
+},
+{
+"id": "geo-capr-Q1947",
+"t": "World capitals",
+"q": "Juba is the capital of which country?",
+"a": "South Sudan",
+"alt": [
+"Southern Sudan",
+"Republic of South Sudan"
+],
+"d": 2,
+"src": "wikidata:Q1947 P1376"
+},
+{
+"id": "geo-capr-Q3799",
+"t": "World capitals",
+"q": "Porto-Novo is the capital of which country?",
+"a": "Benin",
+"alt": [
+"Republic of Benin"
+],
+"d": 2,
+"src": "wikidata:Q3799 P1376"
+},
+{
+"id": "geo-capr-Q43595",
+"t": "World capitals",
+"q": "Cotonou is the capital of which country?",
+"a": "Benin",
+"alt": [
+"Republic of Benin"
+],
+"d": 3,
+"src": "wikidata:Q43595 P1376"
+},
+{
+"id": "geo-capr-Q3919",
+"t": "World capitals",
+"q": "Gaborone is the capital of which country?",
+"a": "Botswana",
+"alt": [
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"d": 2,
+"src": "wikidata:Q3919 P1376"
+},
+{
+"id": "geo-capr-Q3777",
+"t": "World capitals",
+"q": "Ouagadougou is the capital of which country?",
+"a": "Burkina Faso",
+"alt": [
+"Republic of Burkina Faso"
+],
+"d": 2,
+"src": "wikidata:Q3777 P1376"
+},
+{
+"id": "geo-capr-Q167551",
+"t": "World capitals",
+"q": "Gitega is the capital of which country?",
+"a": "Burundi",
+"alt": [
+"Gouvernement du Burundi",
+"Republika y'Uburundi",
+"Republic of Burundi"
+],
+"d": 3,
+"src": "wikidata:Q167551 P1376"
+},
+{
+"id": "geo-capr-Q3901",
+"t": "World capitals",
+"q": "Moroni is the capital of which country?",
+"a": "Comoros",
+"alt": [
+"Massiwa ya komori",
+"Juzur al-Qamar",
+"Union of the Comoros",
+"Udzima wa Komori",
+"Union des Comores",
+"ouvoimoja wakomori",
+"the Comoros",
+"Juzur al-Qumur"
+],
+"d": 2,
+"src": "wikidata:Q3901 P1376"
+},
+{
+"id": "geo-capr-Q3844",
+"t": "World capitals",
+"q": "Brazzaville is the capital of which country?",
+"a": "Republic of the Congo",
+"alt": [
+"Republic of Congo",
+"Congo Republic",
+"Rep. Congo",
+"Congo (Brazzaville)",
+"Republique du Congo",
+"République du Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"d": 2,
+"src": "wikidata:Q3844 P1376"
+},
+{
+"id": "geo-capr-Q3838",
+"t": "World capitals",
+"q": "Kinshasa is the capital of which country?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Congo (Kinshasa)",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"DR Congo",
+"Democratic Republic of Congo",
+"D.R.C.",
+"Dem. Rep. Congo",
+"Congo Kinshasa"
+],
+"d": 2,
+"src": "wikidata:Q3838 P1376"
+},
+{
+"id": "geo-capr-Q1140136",
+"t": "World capitals",
+"q": "Ciudad de la Paz is the capital of which country?",
+"a": "Equatorial Guinea",
+"alt": [
+"Republic of Equatorial Guinea"
+],
+"d": 3,
+"src": "wikidata:Q1140136 P1376"
+},
+{
+"id": "geo-capr-Q3642",
+"t": "World capitals",
+"q": "Asmara is the capital of which country?",
+"a": "Eritrea",
+"alt": [
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"d": 2,
+"src": "wikidata:Q3642 P1376"
+}
+]

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Audio Quiz">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+<title>Audio Quiz</title>
+</head>
+<body>
+<header class="bar">
+  <strong>Audio Quiz</strong>
+  <nav>
+    <button data-view="quiz" class="tab on">Quiz</button>
+    <button data-view="stats" class="tab">Scores</button>
+    <button data-view="settings" class="tab">Settings</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <!-- QUIZ -->
+  <section id="view-quiz" class="view">
+    <div class="chips">
+      <span class="chip" title="This session">✓ <b id="s-c">0</b> · ✗ <b id="s-w">0</b></span>
+      <span class="chip" title="Answers in a row">🔥 <b id="s-streak">0</b></span>
+      <span class="chip" title="All time">Total <b id="s-total">0/0</b></span>
+      <span class="chip" id="sync-chip" title="Online sync">☁︎ off</span>
+    </div>
+
+    <div class="card stage">
+      <div class="status" id="status">Ready</div>
+      <div class="topic" id="topic"></div>
+      <div class="question" id="question">Tap Start, put your phone in your pocket, and answer out loud.</div>
+      <div class="heard" id="heard"></div>
+      <div class="feedback" id="feedback"></div>
+    </div>
+
+    <div class="controls" id="controls-idle">
+      <button class="btn primary big" id="btn-start">Start</button>
+      <button class="btn" id="btn-redeem-now" hidden>Redemption round (<span id="wrong-count">0</span>)</button>
+    </div>
+    <div class="controls" id="controls-run" hidden>
+      <button class="btn" id="btn-pause">Pause</button>
+      <button class="btn" id="btn-repeat">Repeat</button>
+      <button class="btn" id="btn-skip">Skip</button>
+      <button class="btn danger" id="btn-end">End session</button>
+    </div>
+
+    <details class="card help">
+      <summary>Voice commands</summary>
+      <ul>
+        <li><b>Answer</b> – just say it ("I think it's Ouagadougou" is fine).</li>
+        <li><b>"Repeat"</b> – hear the question again.</li>
+        <li><b>"Skip"</b> / <b>"Pass"</b> / <b>"Don't know"</b> – reveal the answer (counts as wrong).</li>
+        <li><b>"Pause"</b> – pause until you tap Resume.</li>
+        <li><b>"Stop"</b> / <b>"End session"</b> – finish and hear your score.</li>
+        <li>After a session: <b>"Yes"</b> / <b>"Redemption"</b> starts the redemption round; <b>"No"</b> finishes; <b>"New session"</b> starts again.</li>
+      </ul>
+      <p class="muted">The screen must stay on while you play: on iPhone, web apps stop when the screen locks. The app asks the phone to keep the screen awake.</p>
+    </details>
+  </section>
+
+  <!-- STATS -->
+  <section id="view-stats" class="view" hidden>
+    <div class="card">
+      <h2>Overall</h2>
+      <div class="kpis">
+        <div><span class="k" id="k-total">0</span><span class="l">answered</span></div>
+        <div><span class="k" id="k-pct">–</span><span class="l">correct</span></div>
+        <div><span class="k" id="k-streak">0</span><span class="l">current streak</span></div>
+        <div><span class="k" id="k-best">0</span><span class="l">best streak</span></div>
+        <div><span class="k" id="k-wrong">0</span><span class="l">on wrong list</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>By topic</h2>
+      <table class="tbl" id="topic-table"><thead><tr><th>Topic</th><th>Right</th><th>Wrong</th><th>%</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="card">
+      <h2>Recent sessions</h2>
+      <table class="tbl" id="session-table"><thead><tr><th>When</th><th>Score</th><th>Redemption</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="card">
+      <h2>Wrong list</h2>
+      <p class="muted">Questions you've missed. They come back more often until you get them right.</p>
+      <ul class="wronglist" id="wrong-list"></ul>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="view-settings" class="view" hidden>
+    <div class="card">
+      <h2>Questions</h2>
+      <div id="subject-list"></div>
+      <div id="topic-list" class="topics"></div>
+      <label class="row">Session length
+        <select id="set-length">
+          <option value="0">Endless (until you say "stop")</option>
+          <option value="10">10 questions</option>
+          <option value="20">20 questions</option>
+          <option value="30">30 questions</option>
+          <option value="50">50 questions</option>
+        </select>
+      </label>
+      <label class="row">Difficulty
+        <select id="set-diff">
+          <option value="1">Everything</option>
+          <option value="2">Skip the easiest</option>
+          <option value="3">Hard only</option>
+        </select>
+      </label>
+    </div>
+    <div class="card">
+      <h2>Voice</h2>
+      <label class="row">Voice <select id="set-voice"><option value="">Phone default</option></select></label>
+      <label class="row">Speed <input type="range" id="set-rate" min="0.7" max="1.4" step="0.05"> <span id="rate-val"></span></label>
+      <label class="row">Accent / language
+        <select id="set-lang">
+          <option value="en-GB">English (UK)</option>
+          <option value="en-IE">English (Ireland)</option>
+          <option value="en-US">English (US)</option>
+          <option value="en-AU">English (Australia)</option>
+          <option value="en-CA">English (Canada)</option>
+          <option value="en-NZ">English (New Zealand)</option>
+          <option value="en-IN">English (India)</option>
+        </select>
+      </label>
+      <label class="row">Say the topic before each question <input type="checkbox" id="set-topic"></label>
+      <p><a class="btn ghost" href="speech-test.html">Open the speech test page</a></p>
+    </div>
+    <div class="card">
+      <h2>Online backup &amp; sync</h2>
+      <p class="muted">Saves your scores and wrong list to a private GitHub Gist so they survive clearing Safari's data and match on your phone and laptop. Paste the same token on each device.</p>
+      <label class="row">GitHub token <input type="password" id="set-token" autocomplete="off" placeholder="github_pat_…"></label>
+      <div class="controls">
+        <button class="btn primary" id="btn-sync">Save token &amp; sync now</button>
+        <button class="btn" id="btn-unsync">Disconnect</button>
+      </div>
+      <p id="sync-status" class="muted"></p>
+    </div>
+    <div class="card">
+      <h2>Reset</h2>
+      <button class="btn danger" id="btn-reset">Reset all progress on this device</button>
+      <p class="muted">If sync is on, the online copy is kept; disconnect first if you want a clean start everywhere.</p>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
