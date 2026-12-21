@@ -175,17 +175,19 @@ function scorePair(spoken, answer) {
     const len = Math.min(x.length, y.length);
     const lenGap = Math.abs(x.length - y.length) / Math.max(x.length, y.length);
     const keyGap = Math.abs(kx.length - ky.length) / Math.max(kx.length, ky.length, 1);
-    if (lenGap > 0.25 && keyGap > 0.2) continue; // too different in length to match either way
+    if (lenGap > 0.3 && keyGap > 0.25) continue; // too different in length to match either way
     if (lenGap <= 0.25) {
       const r = ratio(x, y);
       if (r >= threshold(len)) best = Math.max(best, r);
     }
     // Sound-alike: only trusted when the key is reasonably long.
-    if (ky.length >= 3 && keyGap <= 0.2) {
+    if (ky.length >= 3 && keyGap <= 0.25) {
       if (kx === ky) best = Math.max(best, 0.9);
       else if (len >= 6) {
+        // Longer names get a little more slack: recognisers mangle foreign names.
         const kr = ratio(kx, ky);
-        if (kr >= 0.84) best = Math.max(best, 0.8 + (kr - 0.84) * 0.5);
+        const need = ky.length >= 7 ? 0.77 : 0.84;
+        if (kr >= need) best = Math.max(best, 0.79 + (kr - need) * 0.5);
       }
     }
   }

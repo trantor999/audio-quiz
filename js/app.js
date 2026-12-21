@@ -79,7 +79,7 @@ const pool = () => bank.questions.filter((q) => !settings.offTopics.includes(q.t
 // ---------------------------------------------------------------- listening helpers
 function takeButton() { const c = buttonCommand; buttonCommand = null; return c; }
 
-async function hear(id, { maxWait = 8000 } = {}) {
+async function hear(id, { maxWait = 10000 } = {}) {
   let b = takeButton();
   if (b) return [b];
   await sleep(250); // let the end of the speech clear before the mic opens

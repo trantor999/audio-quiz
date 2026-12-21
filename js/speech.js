@@ -103,14 +103,18 @@ export function stopListening() {
 /**
  * Listen for one answer.
  * Resolves {alternatives: string[]} or {error: string} ("no-speech", "not-allowed", ...).
+ *
+ * iPhone Safari marks a result "final" at the slightest pause, often mid-word ("Wreck" for
+ * Reykjavík). So we run in continuous mode, ignore "final", and stop only after `silenceMs`
+ * of quiet following the last thing heard.
  */
-export function listen({ lang = "en-GB", maxWait = 8000, silenceMs = 1300, onInterim } = {}) {
+export function listen({ lang = "en-GB", maxWait = 10000, silenceMs = 1700, maxTotal = 15000, onInterim, onEvent } = {}) {
   return new Promise((resolve) => {
     if (!Recognition) return resolve({ error: "unsupported" });
     const rec = new Recognition();
     rec.lang = lang;
     rec.interimResults = true;
-    rec.continuous = false;
+    rec.continuous = true;
     rec.maxAlternatives = 5;
 
     let alternatives = [];
@@ -122,40 +126,52 @@ export function listen({ lang = "en-GB", maxWait = 8000, silenceMs = 1300, onInt
       if (settled) return;
       settled = true;
       clearTimeout(silenceTimer);
-      clearTimeout(maxTimer);
+      clearTimeout(waitTimer);
+      clearTimeout(totalTimer);
       active = null;
       try { rec.abort(); } catch {}
       resolve(value);
     };
     const finishWithResult = () => finish(alternatives.length ? { alternatives, ms: Date.now() - started } : { error: "no-speech" });
 
-    const maxTimer = setTimeout(finishWithResult, maxWait);
+    // Nothing heard at all within maxWait: give up. Once speech starts, allow up to maxTotal.
+    const waitTimer = setTimeout(() => { if (!alternatives.length) finishWithResult(); }, maxWait);
+    const totalTimer = setTimeout(finishWithResult, maxTotal);
 
     rec.onresult = (e) => {
-      // Gather the alternatives of the latest result; join multi-part results.
       const parts = [];
-      let isFinal = false;
       for (let i = 0; i < e.results.length; i++) {
         const r = e.results[i];
-        if (r.isFinal) isFinal = true;
-        parts.push(Array.from(r).map((x) => x.transcript.trim()).filter(Boolean));
+        parts.push({ final: r.isFinal, alts: Array.from(r).map((x) => x.transcript.trim()).filter(Boolean) });
       }
-      const first = parts.map((p) => p[0] || "").join(" ").trim();
-      const extras = parts.length === 1 ? parts[0].slice(1) : [];
-      alternatives = [first, ...extras].filter(Boolean);
-      onInterim?.(first);
+      const joined = parts.map((p) => p.alts[0] || "").join(" ").replace(/\s+/g, " ").trim();
+      const last = parts.length ? parts[parts.length - 1] : { alts: [] };
+      // Offer several readings: everything joined, the latest segment on its own (Safari sometimes
+      // repeats the whole phrase in each segment), and the recogniser's other guesses.
+      alternatives = [...new Set([joined, ...last.alts].filter(Boolean))];
+      onInterim?.(joined);
+      onEvent?.(`result ${parts.map((p) => (p.final ? "F:" : "i:") + JSON.stringify(p.alts[0] || "")).join(" ")}`);
       clearTimeout(silenceTimer);
-      if (isFinal) return finishWithResult();
       silenceTimer = setTimeout(finishWithResult, silenceMs);
     };
     rec.onerror = (e) => {
+      onEvent?.(`error ${e.error}`);
       if (e.error === "no-speech" || e.error === "aborted") return finishWithResult();
       finish({ error: e.error || "error" });
     };
     rec.onend = () => {
-      // Some browsers end before the silence timer; use whatever we have.
-      if (!settled) setTimeout(finishWithResult, alternatives.length ? 0 : 50);
+      onEvent?.("end");
+      // Safari can end the session itself after a pause. Keep what we have; if we have nothing
+      // yet and there's still time, start listening again.
+      if (settled) return;
+      if (alternatives.length) return finishWithResult();
+      if (Date.now() - started < maxWait - 1000) {
+        try { rec.start(); onEvent?.("restarted"); return; } catch {}
+      }
+      finishWithResult();
     };
+    rec.onstart = () => onEvent?.(`mic on after ${Date.now() - started} ms`);
+    rec.onspeechstart = () => onEvent?.("speech start");
 
     active = { abort: () => finish({ error: "aborted" }) };
     try {

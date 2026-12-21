@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Speech test – Audio Quiz</title>
+<!-- v2: continuous listening -->
 <link rel="stylesheet" href="css/style.css">
 <style>
   .log { font: 13px/1.4 ui-monospace, Menlo, monospace; white-space: pre-wrap; background: #0b1220; border-radius: 10px; padding: 10px; max-height: 45vh; overflow: auto; }
@@ -15,7 +16,7 @@
 </head>
 <body>
 <main class="wrap">
-  <h1>Speech test</h1>
+  <h1>Speech test <span class="muted">v2</span></h1>
   <p class="muted">Run this on your iPhone with AirPods connected. Do it once in Safari, and again after adding the app to your home screen. Tap the buttons in order.</p>
 
   <table id="caps"></table>
@@ -66,8 +67,12 @@ function drawCaps() {
   }
 }
 drawCaps();
-setTimeout(() => { caps[6][1] = String(sp.getVoices("en").length); drawCaps(); }, 800);
 for (const [k, v] of caps) lines.push(`${k}: ${v}`);
+setTimeout(() => {
+  const n = sp.getVoices("en").length;
+  caps[6][1] = String(n); drawCaps();
+  lines.push(`English voices: ${n}`);
+}, 2500);
 
 const lang = navigator.language.startsWith("en") ? navigator.language : "en-GB";
 
@@ -83,7 +88,7 @@ document.getElementById("t2").onclick = async () => {
   sp.unlock();
   log("Listening… say a capital city, e.g. 'Ouagadougou'");
   sp.beep("listen");
-  const r = await sp.listen({ lang, onInterim: (t) => log(`  heard so far: ${t}`, "muted") });
+  const r = await sp.listen({ lang, onEvent: (m) => log(`  · ${m}`, "muted") });
   if (r.error) log(`Listening error: ${r.error}`, "bad");
   else log(`Heard: ${JSON.stringify(r.alternatives)} (${r.ms} ms)`, "ok");
 };
@@ -103,7 +108,7 @@ document.getElementById("t3").onclick = async () => {
     await sp.speak(q.q, { lang });
     await new Promise((r) => setTimeout(r, 250));
     sp.beep("listen");
-    const r = await sp.listen({ lang });
+    const r = await sp.listen({ lang, onEvent: (m) => log(`    · ${m}`, "muted") });
     if (r.error) { log(`  ${q.a}: listening failed (${r.error})`, "bad"); await sp.speak("I didn't catch that.", { lang }); continue; }
     worked++;
     const res = checkAnswer(r.alternatives, q);

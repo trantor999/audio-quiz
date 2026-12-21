@@ -31,6 +31,7 @@ test("fillers and sentences", () => {
 test("near misses and recogniser spellings", () => {
   yes("Wagadugu", { a: "Ouagadougou" });
   yes("Ulan Batur", { a: "Ulaanbaatar" });
+  yes("Olan Baar", { a: "Ulaanbaatar", alt: ["Ulan Bator"] }); // heard on a real iPhone
   yes("Kwala Lumpur", { a: "Kuala Lumpur" });
   yes("Reikiavik", { a: "Reykjavík" });
   yes("Tegucigalpa", { a: "Tegucigalpa" });
