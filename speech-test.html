@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Speech test – Audio Quiz</title>
-<!-- v3: best voice -->
+<!-- v4: George recordings -->
 <link rel="stylesheet" href="css/style.css">
 <style>
   .log { font: 13px/1.4 ui-monospace, Menlo, monospace; white-space: pre-wrap; background: #0b1220; border-radius: 10px; padding: 10px; max-height: 45vh; overflow: auto; }
@@ -16,7 +16,7 @@
 </head>
 <body>
 <main class="wrap">
-  <h1>Speech test <span class="muted">v3</span></h1>
+  <h1>Speech test <span class="muted">v4</span></h1>
   <p class="muted">Run this on your iPhone with AirPods connected. Do it once in Safari, and again after adding the app to your home screen. Tap the buttons in order.</p>
 
   <table id="caps"></table>
@@ -33,6 +33,8 @@
 </main>
 <script type="module">
 import * as sp from "./js/speech.js";
+import * as voice from "./js/voice.js";
+import { P } from "./js/phrases.js";
 import { checkAnswer } from "./js/matcher.js";
 
 const logEl = document.getElementById("log");
@@ -54,6 +56,7 @@ const caps = [
   ["Listening (SpeechRecognition)", sp.support.stt ? "available" : "MISSING"],
   ["Keep screen awake (Wake Lock)", sp.support.wakeLock ? "available" : "not available"],
   ["English voices", "loading…"],
+  ["George recordings", "loading…"],
 ];
 const table = document.getElementById("caps");
 function drawCaps() {
@@ -77,17 +80,23 @@ setTimeout(() => {
 }, 2500);
 
 const lang = navigator.language.startsWith("en") ? navigator.language : "en-GB";
+const usedVoice = () => (voice.hasClip(P.testSpeak) ? "George recording" : "phone voice");
+voice.useVoice("george", { lang }).then((n) => {
+  caps[7][1] = n ? `${n} clips available` : "none found (phone voice will be used)";
+  drawCaps();
+  lines.push(`George recordings: ${caps[7][1]}`);
+});
 
 document.getElementById("t1").onclick = async () => {
-  sp.unlock();
+  voice.unlock();
   const t0 = Date.now();
-  log("Speaking…");
-  await sp.speak("Hello. If you can hear this in your AirPods, speaking works.", { lang });
-  log(`Finished speaking after ${Date.now() - t0} ms`, "ok");
+  log(`Speaking with ${usedVoice()}…`);
+  await voice.say(P.testSpeak);
+  log(`Finished speaking after ${Date.now() - t0} ms${voice.state.lastError ? ` (recording problem: ${voice.state.lastError})` : ""}`, voice.state.lastError ? "meh" : "ok");
 };
 
 document.getElementById("t2").onclick = async () => {
-  sp.unlock();
+  voice.unlock();
   log("Listening… say a capital city, e.g. 'Ouagadougou'");
   sp.beep("listen");
   const r = await sp.listen({ lang, onEvent: (m) => log(`  · ${m}`, "muted") });
@@ -95,28 +104,32 @@ document.getElementById("t2").onclick = async () => {
   else log(`Heard: ${JSON.stringify(r.alternatives)} (${r.ms} ms)`, "ok");
 };
 
-const QS = [
-  { q: "What is the capital of Burkina Faso?", a: "Ouagadougou" },
-  { q: "What is the capital of Mongolia?", a: "Ulaanbaatar", alt: ["Ulan Bator"] },
-  { q: "What is the capital of Iceland?", a: "Reykjavík" },
-];
+// The real questions from the bank, so their recordings are used.
+const WANT = ["What is the capital of Burkina Faso?", "What is the capital of Mongolia?", "What is the capital of Iceland?"];
+let QS = WANT.map((q) => ({ q, a: "" }));
+fetch("questions/geography/world-capitals.json").then((r) => r.json()).then((all) => {
+  QS = WANT.map((w) => all.find((q) => q.q === w)).filter(Boolean);
+});
 
 document.getElementById("t3").onclick = async () => {
-  sp.unlock();
+  voice.unlock();
   await sp.keepAwake(true);
-  log("Hands-free loop started. Don't touch the phone; answer out loud.");
-  let worked = 0;
+  log(`Hands-free loop started (${usedVoice()}). Don't touch the phone; answer out loud.`);
+  let worked = 0, n = 0;
   for (const q of QS) {
-    await sp.speak(q.q, { lang });
+    voice.state.lastError = "";
+    await voice.say(P.questionNo(++n), P.question(q));
+    if (voice.state.lastError) log(`    recording problem: ${voice.state.lastError}`, "meh");
     await new Promise((r) => setTimeout(r, 250));
     sp.beep("listen");
     const r = await sp.listen({ lang, onEvent: (m) => log(`    · ${m}`, "muted") });
-    if (r.error) { log(`  ${q.a}: listening failed (${r.error})`, "bad"); await sp.speak("I didn't catch that.", { lang }); continue; }
+    if (r.error) { log(`  ${q.a}: listening failed (${r.error})`, "bad"); await voice.say(P.notCaught); continue; }
     worked++;
     const res = checkAnswer(r.alternatives, q);
     log(`  ${q.a}: heard ${JSON.stringify(r.alternatives)} → ${res.correct ? "correct" : "wrong"}`, res.correct ? "ok" : "meh");
     sp.beep(res.correct ? "right" : "wrong");
-    await sp.speak(res.correct ? "Correct." : `No, it's ${q.a}.`, { lang });
+    await voice.say(res.correct ? [P.correct] : [P.no, P.answer(q)]);
+    if (voice.state.lastError) log(`    recording problem after listening: ${voice.state.lastError}`, "bad");
   }
   await sp.keepAwake(false);
   log(worked === QS.length ? "Hands-free loop WORKS: listening restarted without taps." : `Listening worked for ${worked} of ${QS.length} questions.`, worked === QS.length ? "ok" : "bad");

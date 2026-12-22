@@ -1,4 +1,6 @@
 import * as sp from "./speech.js";
+import * as voice from "./voice.js";
+import { P, questionPhrases } from "./phrases.js";
 import { checkAnswer, parseCommand } from "./matcher.js";
 import { loadIndex, loadSubjects, pickNext, topicsOf } from "./bank.js";
 import * as store from "./store.js";
@@ -7,7 +9,7 @@ import * as store from "./store.js";
 const SETTINGS_KEY = "aq.settings.v1";
 const defaults = {
   subjects: ["geography"], offTopics: [], length: 0, minDiff: 1,
-  voice: "", rate: 1, lang: navigator.language?.startsWith("en-") ? navigator.language : "en-GB", sayTopic: false,
+  voice: "rec:george", rate: 1, lang: navigator.language?.startsWith("en-") ? navigator.language : "en-GB", sayTopic: false,
 };
 let settings = { ...defaults, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) || "{}") };
 const saveSettings = () => localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
@@ -61,8 +63,15 @@ function renderChips() {
   $("btn-redeem-now").hidden = !wrongInPool;
 }
 
-const voiceOpts = () => ({ lang: settings.lang, rate: settings.rate, voiceURI: settings.voice });
-const say = (text) => sp.speak(text, voiceOpts());
+// settings.voice is "rec:<id>" for a recorded voice, otherwise a phone voice (or "" for automatic).
+const phoneVoice = () => (settings.voice.startsWith("rec:") ? "" : settings.voice);
+const voiceOpts = () => ({ lang: settings.lang, rate: settings.rate, voiceURI: phoneVoice() });
+const say = (...parts) => voice.say(...parts);
+async function applyVoice() {
+  voice.setTtsOptions(voiceOpts());
+  const rec = settings.voice.startsWith("rec:") ? settings.voice.slice(4) : "";
+  return voice.useVoice(rec, voiceOpts());
+}
 
 // ---------------------------------------------------------------- bank
 let bankById = new Map();
@@ -114,28 +123,28 @@ async function ask(id, q, n, { redemption = false } = {}) {
   currentQ = q;
   const label = redemption ? `Redemption ${n} of ${session.list.length}` : `Question ${n}`;
   setStage({ topic: `${label} · ${q.t}`, question: q.q, heard: "", feedback: "" });
-  const intro = `${label}. ${settings.sayTopic ? q.t + ". " : ""}`;
+  voice.prefetch([P.answer(q)]);
   setStatus("Speaking…");
-  await say(intro + (q.say || q.q));
+  await say(redemption ? P.redemptionNo(n) : P.questionNo(n), settings.sayTopic ? P.topic(q.t) : "", P.question(q));
   guard(id);
 
   let misses = 0;
   for (;;) {
     await waitIfPaused(id);
     const heard = await hear(id);
-    if (paused) { await waitIfPaused(id); await say(q.say || q.q); continue; }
+    if (paused) { await waitIfPaused(id); await say(P.question(q)); continue; }
 
     if (!heard.length) {
       misses++;
-      if (misses === 1) { await say("Sorry, I didn't catch that. " + (q.say || q.q)); guard(id); continue; }
-      return finishAnswer(id, q, false, "", redemption, "Time's up.");
+      if (misses === 1) { await say(P.notCaught, P.question(q)); guard(id); continue; }
+      return finishAnswer(id, q, false, "", redemption, P.timeUp);
     }
     setStage({ heard: `“${heard[0]}”` });
     const res = checkAnswer(heard, q, bank.names);
     if (res.correct) return finishAnswer(id, q, true, heard[0], redemption);
 
     const cmd = parseCommand(heard, ["repeat", "skip", "stop", "pause"]);
-    if (cmd === "repeat") { await say(q.say || q.q); guard(id); continue; }
+    if (cmd === "repeat") { await say(P.question(q)); guard(id); continue; }
     if (cmd === "pause") { pause(); continue; }
     if (cmd === "stop") return "stop";
     return finishAnswer(id, q, false, heard[0], redemption, cmd === "skip" ? "" : null);
@@ -154,14 +163,12 @@ async function finishAnswer(id, q, correct, heardText, redemption, prefix = null
   }
   renderChips();
   sp.beep(correct ? "right" : "wrong");
-  const answer = q.sayA || q.a;
   let line;
   if (correct) {
-    line = "Correct!";
-    if (streak > 0 && streak % 5 === 0) line += ` That's ${streak} in a row.`;
+    line = [P.correct, streak > 0 && streak % 5 === 0 ? P.streak(streak) : ""];
     setStage({ feedback: `✓ ${q.a}`, fbClass: "right" });
   } else {
-    line = `${prefix ? prefix + " " : prefix === "" ? "" : "No. "}The answer is ${answer}.`;
+    line = [prefix ? prefix : prefix === "" ? "" : P.no, P.answer(q)];
     setStage({ feedback: `✗ ${q.a}`, fbClass: "wrong" });
   }
   setStatus("Speaking…");
@@ -204,14 +211,15 @@ async function runNormal(id) {
   newSession("normal");
   const available = pool();
   if (!available.length) throw Object.assign(new Error("No questions selected. Check Settings › Questions."), { fatal: true });
-  await say(settings.length ? `Here we go. ${settings.length} questions.` : "Here we go. Say stop when you want to finish.");
+  await say(settings.length ? P.hereWeGoN(settings.length) : P.hereWeGo);
   let n = 0;
   for (;;) {
     guard(id);
     await waitIfPaused(id);
     const q = pickNext(available, progress, session.asked, settings.minDiff);
-    if (!q) { await say("That's every question in your selection."); break; }
+    if (!q) { await say(P.allDone); break; }
     session.asked.add(q.id);
+    voice.prefetch(questionPhrases(q).slice(0, 1));
     const r = await ask(id, q, ++n);
     if (r === "stop") break;
     if (settings.length && n >= settings.length) break;
@@ -229,30 +237,31 @@ async function endNormal(id) {
   scheduleSync(0);
   const pct = total ? Math.round((100 * s.c) / total) : 0;
   setStage({ topic: "Session over", question: `You scored ${s.c} out of ${total}${total ? ` (${pct}%)` : ""}.`, heard: "", feedback: "" });
-  let line = total ? `Session over. You got ${s.c} out of ${total}.` : "Session over.";
+  const line = total ? [P.sessionOver, P.youGot(s.c), P.outOf(total)] : [P.sessionOver];
   if (!lastSessionMissed.length) {
-    await say(line + (total ? " No wrong answers, so no redemption round needed." : ""));
+    await say(line, total ? P.noWrong : "");
     return endUi();
   }
   const m = lastSessionMissed.length;
   setStage({ feedback: `Redemption round: ${m} question${m > 1 ? "s" : ""}. Say “yes” to start.` });
-  await say(`${line} You missed ${m}. Say yes to start the redemption round, or no to finish.`);
+  voice.prefetch([P.question(lastSessionMissed[0])]);
+  await say(line, P.youMissed(m), P.offer);
   for (let tries = 0; tries < 2; tries++) {
     guard(id);
     const heard = await hear(id, { maxWait: 7000 });
     const cmd = parseCommand(heard, ["yes", "no", "newSession", "stop"]);
     if (cmd === "yes") return runRedemption(id, lastSessionMissed);
     if (cmd === "newSession") return runNormal(id);
-    if (cmd === "no" || cmd === "stop") { await say("Okay. See you next time."); return endUi(); }
-    if (tries === 0) await say("Say yes for the redemption round, or no to finish.");
+    if (cmd === "no" || cmd === "stop") { await say(P.bye); return endUi(); }
+    if (tries === 0) await say(P.offerAgain);
   }
-  await say("I'll leave it there. Tap the redemption button whenever you like.");
+  await say(P.leaveIt);
   endUi();
 }
 
 async function runRedemption(id, list) {
   newSession("redemption", list.slice());
-  await say(`Redemption round. ${list.length} question${list.length > 1 ? "s" : ""}. Get them right to clear them from your wrong list.`);
+  await say(P.redemptionRound, P.nQuestions(list.length), P.clearThem);
   let n = 0;
   for (const q of session.list) {
     guard(id);
@@ -273,32 +282,32 @@ async function runRedemption(id, list) {
   const remaining = store.wrongIds(progress).length;
   setStage({ topic: "Redemption round over", question: `Redemption score: ${s.c} out of ${done}.`, heard: "",
     feedback: `${remaining} question${remaining === 1 ? "" : "s"} on your wrong list overall.` });
-  await say(`Redemption score: ${s.c} out of ${done}. ${s.w ? `${s.w} stay${s.w === 1 ? "s" : ""} on your wrong list.` : "All cleared!"} Say new session to go again, or stop to finish.`);
+  await say(P.redemptionScore(s.c), P.outOf(done), s.w ? P.stay(s.w) : P.allCleared, P.again);
   const heard = await hear(id, { maxWait: 7000 });
   const cmd = parseCommand(heard, ["newSession", "yes", "stop", "no"]);
   if (cmd === "newSession" || cmd === "yes") return runNormal(id);
-  await say("Okay. See you next time.");
+  await say(P.bye);
   endUi();
 }
 
 // ---------------------------------------------------------------- controls
 function pause() {
   paused = true;
-  sp.cancelSpeech();
+  voice.cancel();
   sp.stopListening();
   $("btn-pause").textContent = "Resume";
   setStatus("Paused – tap Resume");
 }
 function resume() {
-  sp.unlock();
+  voice.unlock();
   paused = false;
   $("btn-pause").textContent = "Pause";
   resumeFn?.(); resumeFn = null;
 }
 
-$("btn-start").onclick = () => { sp.unlock(); run("normal"); };
+$("btn-start").onclick = () => { voice.unlock(); run("normal"); };
 $("btn-redeem-now").onclick = () => {
-  sp.unlock();
+  voice.unlock();
   const list = store.wrongIds(progress).filter((w) => bankById.has(w.id))
     .sort((a, b) => b.n - a.n).slice(0, 20).map((w) => bankById.get(w.id));
   run("redemption", list);
@@ -307,9 +316,9 @@ $("btn-pause").onclick = () => (paused ? resume() : pause());
 // Buttons that act during a question are passed in as if they had been spoken.
 let buttonCommand = null;
 const press = (cmd, { cancelSpeech = false } = {}) => {
-  sp.unlock();
+  voice.unlock();
   buttonCommand = cmd;
-  if (cancelSpeech) sp.cancelSpeech();
+  if (cancelSpeech) voice.cancel();
   sp.stopListening();
 };
 $("btn-repeat").onclick = () => press("repeat", { cancelSpeech: true });
@@ -451,9 +460,10 @@ function renderSettings() {
   if (!$("set-lang").value) { $("set-lang").value = "en-GB"; }
   $("set-topic").checked = settings.sayTopic;
   const vs = $("set-voice");
-  vs.length = 1;
+  vs.length = 0;
+  for (const r of voice.RECORDED_VOICES) vs.append(new Option(r.name, `rec:${r.id}`));
   const best = sp.bestVoice(settings.lang);
-  vs.options[0].textContent = best ? `Automatic – best installed (${best.name})` : "Automatic – best installed";
+  vs.append(new Option(best ? `Phone voice – best installed (${best.name})` : "Phone voice – best installed", ""));
   for (const v of sp.getVoices(settings.lang)) {
     const o = document.createElement("option");
     o.value = v.voiceURI; o.textContent = `${v.name} · ${v.lang} · ${sp.qualityLabel(sp.voiceQuality(v))}`;
@@ -466,11 +476,15 @@ function renderSettings() {
 $("set-length").onchange = (e) => { settings.length = Number(e.target.value); saveSettings(); };
 $("set-diff").onchange = (e) => { settings.minDiff = Number(e.target.value); saveSettings(); };
 $("set-rate").oninput = (e) => { settings.rate = Number(e.target.value); $("rate-val").textContent = settings.rate + "×"; saveSettings(); };
-$("set-rate").onchange = () => { sp.unlock(); say("This is how fast I'll read the questions."); };
+$("set-rate").onchange = () => { voice.unlock(); voice.setTtsOptions(voiceOpts()); say(P.rateSample); };
 $("set-lang").onchange = (e) => { settings.lang = e.target.value; settings.voice = ""; saveSettings(); renderSettings(); };
 // Voices can arrive a moment after the page loads (iPhone), so refresh the list when they do.
 if (sp.support.tts) speechSynthesis.addEventListener?.("voiceschanged", () => { if (!$("view-settings").hidden) renderSettings(); });
-$("set-voice").onchange = (e) => { settings.voice = e.target.value; saveSettings(); sp.unlock(); say("Hello, I'll be your quizmaster."); };
+$("set-voice").onchange = async (e) => {
+  settings.voice = e.target.value; saveSettings(); voice.unlock();
+  await applyVoice();
+  say(P.voiceSample);
+};
 $("set-topic").onchange = (e) => { settings.sayTopic = e.target.checked; saveSettings(); };
 $("btn-sync").onclick = async () => {
   const token = $("set-token").value.trim();
@@ -495,5 +509,6 @@ $("btn-reset").onclick = () => {
 // ---------------------------------------------------------------- start up
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 renderSyncChip();
+applyVoice();
 loadBank().catch((e) => setStatus("Couldn't load questions: " + e.message));
 syncNow().catch(() => {});

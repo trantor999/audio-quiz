@@ -2,7 +2,7 @@
 
 A hands-free quiz for iPhone and AirPods. It reads each question aloud, listens for your spoken answer, tells you whether you were right, and goes straight on to the next one. It starts with world capitals and wider geography, and you can add other subjects.
 
-- **Voice in and out:** it uses the phone's built-in speech and speech recognition, and makes no AI calls while you play.
+- **Voice in and out:** the questions are pre-recorded in a natural British voice ("George"), and your answers go through the phone's built-in speech recognition. Nothing calls an AI while you play.
 - **Forgiving answers:** it accepts other names (Burma, Myanmar), recogniser spellings ("Wagadugu"), missing words ("Atlantic" for Atlantic Ocean) and filler ("I think it's…"). It still rejects look-alikes such as Niger/Nigeria, Slovenia/Slovakia and Iran/Iraq.
 - **Scores:** right and wrong per session, an all-time total, a streak and a best streak, and the percentage right for each topic.
 - **Wrong list:** questions you miss come back more often. At the end of a session you get a **redemption round** of that session's misses. Say "yes" to start it. The ones you get right drop off your wrong list.
@@ -114,6 +114,17 @@ The questions are JSON files in `questions/<subject>/`, listed in `questions/ind
 - `t` is the topic, used for the per-topic scores.
 - `d` is the difficulty: 1 (easy) to 3 (hard).
 
+## The quizmaster's voice
+
+Safari won't let web apps use the iPhone's best voices (Siri, or downloaded "Premium" voices such as Jamie), so the phone's own voice sounds robotic. Instead, every phrase the quiz says is **pre-recorded** with [Kokoro](https://github.com/thewh1teagle/kokoro-onnx), a free, natural-sounding voice that runs on an ordinary computer:
+
+- `js/phrases.js` holds every sentence the app can say, as short pieces ("You got 7," + "out of 10.").
+- `tools/build_audio.py` records each piece into `audio/george/` and lists them in `audio/george/index.json`. It skips anything already recorded, so after adding questions you just run it again: `python3 tools/build_audio.py`.
+- The app plays a recording when there is one, and uses the phone's voice for anything that isn't recorded yet.
+- A place name pronounced wrongly? Add it to `tools/pronunciations.json`, e.g. `{"Ouagadougou": "Wagadoogoo"}`, then run `python3 tools/build_audio.py --redo Ouagadougou`.
+
+Each clip is about 12 KB. The app fetches one as it's needed and the next in advance, and keeps them for offline use.
+
 ### Adding a subject (history, science, …)
 
 1. Make a folder, e.g. `questions/history/`, and add one or more JSON files of questions in the format above. Use ids that start with the subject, e.g. `hist-0001`.
@@ -122,7 +133,8 @@ The questions are JSON files in `questions/<subject>/`, listed in `questions/ind
    ```json
    { "id": "history", "name": "History", "files": ["kings-and-queens.json", "wars.json"] }
    ```
-3. Push to GitHub. The subject appears in **Settings › Questions** with its own on/off switch. Each topic gets its own score line.
+3. Run `python3 tools/build_audio.py` to record the new questions in George's voice.
+4. Push to GitHub. The subject appears in **Settings › Questions** with its own on/off switch. Each topic gets its own score line.
 
 Put every name you'd accept in `alt`. The checker already handles accents, small misspellings and filler words.
 
@@ -140,9 +152,11 @@ Speech recognition needs Safari or Chrome, and the page must be served over `htt
 | Path | What it is |
 |---|---|
 | `index.html`, `css/`, `js/app.js` | the app and the quiz flow |
-| `js/speech.js` | speaking and listening, with iPhone workarounds |
+| `js/speech.js` | the phone's voice and speech recognition, with iPhone workarounds |
+| `js/voice.js`, `js/phrases.js` | plays George's recordings; every phrase the app says |
 | `js/matcher.js` | the forgiving answer checker and voice commands |
 | `js/store.js` | progress on the device, plus Gist sync and merging |
 | `js/bank.js` | loads questions and picks the next one (misses come back more often) |
 | `speech-test.html` | the iPhone speech test page |
 | `tools/build_geography.py` | builds the geography bank from Wikidata |
+| `tools/build_audio.py`, `tools/list_phrases.mjs` | records every phrase with the Kokoro voice |
