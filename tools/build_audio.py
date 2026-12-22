@@ -4,6 +4,7 @@
     python3 tools/build_audio.py                     # record everything not yet recorded
     python3 tools/build_audio.py --groups stock world-capitals.json --limit 50
     python3 tools/build_audio.py --redo "Ouagadougou" # re-record phrases containing a word
+    python3 tools/build_audio.py --prune             # delete recordings no longer used
 
 Clips go to audio/<voice>/<key>.mp3, and audio/<voice>/index.json lists the keys the app may
 use. Already-recorded phrases are skipped, so the script can be stopped and run again.
@@ -73,7 +74,17 @@ def main():
     ap.add_argument("--groups", nargs="*", help="only these groups: 'stock' or question file names")
     ap.add_argument("--limit", type=int, default=0, help="record at most this many")
     ap.add_argument("--redo", nargs="*", default=[], help="re-record phrases containing any of these words")
+    ap.add_argument("--prune", action="store_true", help="delete recordings the quiz no longer uses, then stop")
     args = ap.parse_args()
+
+    if args.prune:
+        out_dir = ROOT / "audio" / args.voice
+        wanted = {p["key"] for p in phrases()}
+        gone = [f for f in out_dir.glob("*.mp3") if f.stem not in wanted]
+        for f in gone:
+            f.unlink()
+        print(f"Removed {len(gone)} unused recordings; {write_index(out_dir)} left.")
+        return
 
     from kokoro_onnx import Kokoro
     onnx, bins = model_files()
@@ -88,6 +99,8 @@ def main():
             continue
         dest = out_dir / f"{p['key']}.mp3"
         redo = any(w.lower() in p["text"].lower() for w in args.redo)
+        if args.redo and not redo:
+            continue  # --redo: only the matching phrases
         if dest.exists() and not redo:
             continue
         todo.append((p, dest))

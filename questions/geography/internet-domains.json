@@ -5,9 +5,9 @@
 "q": "Which country's internet domain is .ga?",
 "a": "Gabon",
 "alt": [
+"République Gabonaise",
 "Gabonese Republic",
-"Republique Gabonaise",
-"République Gabonaise"
+"Republique Gabonaise"
 ],
 "say": "Which country's internet domain is dot G. A?",
 "d": 2,
@@ -57,16 +57,16 @@
 "q": "Which country's internet domain is .ci?",
 "a": "Ivory Coast",
 "alt": [
-"Cote d'Ivoire",
-"Republic of the Ivory Coast",
-"Cote-d'Ivoire",
-"Republic of Côte d'Ivoire",
-"Cote d'lvoire",
-"Cote Ivoire",
-"Côte-d'Ivoire",
-"Republic of Cote d'Ivoire",
 "Republic of Ivory Coast",
 "The Ivory Coast",
+"Republic of Cote d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote Ivoire",
+"Cote d'Ivoire",
+"Cote-d'Ivoire",
+"Côte-d'Ivoire",
+"Cote d'lvoire",
+"Republic of the Ivory Coast",
 "Côte d'Ivoire"
 ],
 "say": "Which country's internet domain is dot C. I?",
@@ -91,9 +91,9 @@
 "q": "Which country's internet domain is .cv?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cape Verde",
 "Republic of Cabo Verde",
 "Cape Verde Islands",
+"Republic of Cape Verde",
 "Cabo Verde"
 ],
 "say": "Which country's internet domain is dot C. V?",
@@ -106,8 +106,8 @@
 "q": "Which country's internet domain is .ls?",
 "a": "Lesotho",
 "alt": [
-"Kingdom of Lesotho",
-"The Mountain Kingdom"
+"The Mountain Kingdom",
+"Kingdom of Lesotho"
 ],
 "say": "Which country's internet domain is dot L. S?",
 "d": 3,
@@ -119,8 +119,8 @@
 "q": "Which country's internet domain is .lr?",
 "a": "Liberia",
 "alt": [
-"Liber",
-"Republic of Liberia"
+"Republic of Liberia",
+"Liber"
 ],
 "say": "Which country's internet domain is dot L. R?",
 "d": 3,
@@ -144,9 +144,9 @@
 "q": "Which country's internet domain is .mg?",
 "a": "Madagascar",
 "alt": [
-"Republic of Madagascar",
+"Malagaskar",
 "Malagascar",
-"Malagaskar"
+"Republic of Madagascar"
 ],
 "say": "Which country's internet domain is dot M. G?",
 "d": 3,
@@ -170,13 +170,13 @@
 "q": "Which country's internet domain is .mr?",
 "a": "Mauritania",
 "alt": [
-"Islamic Republic of Mauritania",
-"Gannaar",
-"Moritani",
-"Agawej",
-"Gànnaar",
-"Murutaane",
 "Muritanya",
+"Agawej",
+"Islamic Republic of Mauritania",
+"Murutaane",
+"Moritani",
+"Gànnaar",
+"Gannaar",
 "Mauretania"
 ],
 "say": "Which country's internet domain is dot M. R?",
@@ -189,9 +189,9 @@
 "q": "Which country's internet domain is .mu?",
 "a": "Mauritius",
 "alt": [
-"Republic of Mauritius",
 "Moris",
-"Maurice"
+"Maurice",
+"Republic of Mauritius"
 ],
 "say": "Which country's internet domain is dot M. U?",
 "d": 3,
@@ -203,11 +203,11 @@
 "q": "Which country's internet domain is .ma?",
 "a": "Morocco",
 "alt": [
-"Marocco",
-"Maroc",
-"Lmaġrib",
 "al-Maġrib",
-"Kingdom of Morocco"
+"Maroc",
+"Kingdom of Morocco",
+"Lmaġrib",
+"Marocco"
 ],
 "say": "Which country's internet domain is dot M. A?",
 "d": 3,
@@ -220,8 +220,8 @@
 "a": "Mozambique",
 "alt": [
 "República de Moçambique",
-"Moçambique",
-"Republic of Mozambique"
+"Republic of Mozambique",
+"Moçambique"
 ],
 "say": "Which country's internet domain is dot M. Z?",
 "d": 3,
@@ -260,8 +260,8 @@
 "q": "Which country's internet domain is .ng?",
 "a": "Nigeria",
 "alt": [
-"Federal Republic of Nigeria",
-"Naija"
+"Naija",
+"Federal Republic of Nigeria"
 ],
 "say": "Which country's internet domain is dot N. G?",
 "d": 3,
@@ -273,11 +273,11 @@
 "q": "Which country's internet domain is .ug?",
 "a": "Uganda",
 "alt": [
+"The Republic of Uganda",
+"Republic of Uganda",
 "Pearl of Africa",
 "Ouganda",
-"The Republic of Uganda",
-"Ugandah",
-"Republic of Uganda"
+"Ugandah"
 ],
 "say": "Which country's internet domain is dot U. G?",
 "d": 2,
@@ -289,8 +289,8 @@
 "q": "Which country's internet domain is .rw?",
 "a": "Rwanda",
 "alt": [
-"Republic of Rwanda",
-"The Land of a Thousand Hills"
+"The Land of a Thousand Hills",
+"Republic of Rwanda"
 ],
 "say": "Which country's internet domain is dot R. W?",
 "d": 2,
@@ -303,8 +303,8 @@
 "a": "São Tomé and Príncipe",
 "alt": [
 "Democratic Republic of São Tomé and Príncipe",
-"Sao Tome & Principe",
-"São Tomé og Príncipe"
+"São Tomé og Príncipe",
+"Sao Tome & Principe"
 ],
 "say": "Which country's internet domain is dot S. T?",
 "d": 3,
@@ -364,14 +364,14 @@
 "q": "Which country's internet domain is .sd?",
 "a": "Sudan",
 "alt": [
+"Republic of Sudan",
+"the Sudan",
 "Republic of the Sudan",
-"North Sudan",
+"as-Sudan",
 "as-Sūdān",
 "Soudan",
-"the Sudan",
-"as-Sudan",
 "al-Sudan",
-"Republic of Sudan"
+"North Sudan"
 ],
 "say": "Which country's internet domain is dot S. D?",
 "d": 3,
@@ -442,13 +442,13 @@
 "q": "Which country's internet domain is .cn?",
 "a": "China",
 "alt": [
-"the People's Republic of China",
-"Red China",
-"P.R.C.",
 "The PRC",
 "Communist China",
+"P.R.C.",
+"Red China",
 "PR China",
-"China PR"
+"China PR",
+"the People's Republic of China"
 ],
 "say": "Which country's internet domain is dot C. N?",
 "d": 3,
@@ -481,13 +481,13 @@
 "q": "Which country's internet domain is .jp?",
 "a": "Japan",
 "alt": [
-"Nippon-koku",
-"Land of the Rising Sun",
-"Iapan",
-"State of Japan",
 "Land of Rising Sun",
+"Iapan",
+"Land of the Rising Sun",
+"Nihon-koku",
 "Iapon",
-"Nihon-koku"
+"State of Japan",
+"Nippon-koku"
 ],
 "say": "Which country's internet domain is dot J. P?",
 "d": 3,
@@ -511,16 +511,16 @@
 "q": "Which country's internet domain is .by?",
 "a": "Belarus",
 "alt": [
+"White Russia",
+"Byeloruss",
+"Respublika Belarus'",
+"Belorussia",
+"Bielaruś",
 "Bielorussia",
 "Republic of Belarus",
-"Byelorussia",
-"Belorussia",
-"White Ruthenia",
-"White Russia",
-"Bielaruś",
-"Respublika Belarus'",
 "Respublika Bielaruś",
-"Byeloruss"
+"Byelorussia",
+"White Ruthenia"
 ],
 "say": "Which country's internet domain is dot B. Y?",
 "d": 3,
@@ -532,10 +532,10 @@
 "q": "Which country's internet domain is .is?",
 "a": "Iceland",
 "alt": [
-"Ysland",
-"Icelandic republic",
+"Republic of Iceland",
 "Isl.",
-"Republic of Iceland"
+"Icelandic republic",
+"Ysland"
 ],
 "say": "Which country's internet domain is dot I. S?",
 "d": 3,
@@ -547,9 +547,9 @@
 "q": "Which country's internet domain is .ee?",
 "a": "Estonia",
 "alt": [
-"Estland",
 "Republic of Estonia",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Estland"
 ],
 "say": "Which country's internet domain is dot E. E?",
 "d": 3,
@@ -573,12 +573,12 @@
 "q": "Which country's internet domain is .lv?",
 "a": "Latvia",
 "alt": [
-"Latveja",
-"Latvejas Republika",
 "Latvija",
-"Latvian Republic",
+"Latvijas Republika",
+"Latveja",
 "Republic of Latvia",
-"Latvijas Republika"
+"Latvian Republic",
+"Latvejas Republika"
 ],
 "say": "Which country's internet domain is dot L. V?",
 "d": 3,
@@ -591,8 +591,8 @@
 "a": "Ukraine",
 "alt": [
 "Ukr.",
-"Ukrainia",
-"Ukraïna"
+"Ukraïna",
+"Ukrainia"
 ],
 "say": "Which country's internet domain is dot U. A?",
 "d": 3,
@@ -604,8 +604,8 @@
 "q": "Which country's internet domain is .cz?",
 "a": "Czech Republic",
 "alt": [
-"Czechia",
-"the Czech Republic"
+"the Czech Republic",
+"Czechia"
 ],
 "say": "Which country's internet domain is dot C. Z?",
 "d": 2,
@@ -629,10 +629,10 @@
 "q": "Which country's internet domain is .si?",
 "a": "Slovenia",
 "alt": [
-"slo",
+"svn",
 "Republic of Slovenia",
-"Slovenija",
-"svn"
+"slo",
+"Slovenija"
 ],
 "say": "Which country's internet domain is dot S. I?",
 "d": 3,
@@ -656,8 +656,8 @@
 "q": "Which country's internet domain is .ro?",
 "a": "Romania",
 "alt": [
-"Rumania",
-"Roumania"
+"Roumania",
+"Rumania"
 ],
 "say": "Which country's internet domain is dot R. O?",
 "d": 2,
@@ -669,8 +669,8 @@
 "q": "Which country's internet domain is .bg?",
 "a": "Bulgaria",
 "alt": [
-"Republic of Bulgaria",
-"Bulgarian Republic"
+"Bulgarian Republic",
+"Republic of Bulgaria"
 ],
 "say": "Which country's internet domain is dot B. G?",
 "d": 3,
@@ -682,12 +682,12 @@
 "q": "Which country's internet domain is .mk?",
 "a": "North Macedonia",
 "alt": [
-"FYR Macedonia",
-"Former Yugoslav Republic of Macedonia",
+"Makedonia",
+"Republic of Macedonia",
 "Macedonia",
 "Republic of North Macedonia",
-"Makedonia",
-"Republic of Macedonia"
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia"
 ],
 "say": "Which country's internet domain is dot M. K?",
 "d": 3,
@@ -700,11 +700,11 @@
 "a": "Albania",
 "alt": [
 "Shqipërisë",
-"People's Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise",
-"People's Socialist Republic of Albania",
+"Republic of Albania",
 "Republika Popullore e Shqiperise",
-"Republic of Albania"
+"People's Republic of Albania",
+"People's Socialist Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise"
 ],
 "say": "Which country's internet domain is dot A. L?",
 "d": 2,
@@ -728,9 +728,9 @@
 "q": "Which country's internet domain is .ba?",
 "a": "Bosnia and Herzegovina",
 "alt": [
+"B&H",
 "Bosnia & Herzegovina",
 "Bosnia-Herzegovina",
-"B&H",
 "Bosnia and Hercegovina"
 ],
 "say": "Which country's internet domain is dot B. A?",
@@ -768,8 +768,8 @@
 "q": "Which country's internet domain is .cy?",
 "a": "Cyprus",
 "alt": [
-"Greek Cypriot State",
 "Republic of Cyprus",
+"Greek Cypriot State",
 "Greek Administration of Southern Cyprus"
 ],
 "say": "Which country's internet domain is dot C. Y?",
@@ -782,10 +782,10 @@
 "q": "Which country's internet domain is .ge?",
 "a": "Georgia",
 "alt": [
-"Georgia (Sakartvelo)",
 "Sakartvelo",
+"Georgia (country)",
 "Republic of Georgia",
-"Georgia (country)"
+"Georgia (Sakartvelo)"
 ],
 "say": "Which country's internet domain is dot G. E?",
 "d": 2,
@@ -822,14 +822,14 @@
 "q": "Which country's internet domain is .mc?",
 "a": "Monaco",
 "alt": [
-"Prinçipatu de Mùnegu",
-"Principality and Diocese of Monaco",
-"Fort-Hercule",
 "Principality of Monaco",
-"Principato di Monaco",
+"Principality and Diocese of Monaco",
+"Mùnegu",
 "Principauté de Monaco",
 "Principatu de Mu̍negu",
-"Mùnegu"
+"Prinçipatu de Mùnegu",
+"Fort-Hercule",
+"Principato di Monaco"
 ],
 "say": "Which country's internet domain is dot M. C?",
 "d": 3,
@@ -854,15 +854,15 @@
 "q": "Which country's internet domain is .va?",
 "a": "Vatican City",
 "alt": [
-"Vatican City State",
+"Stato della Città del Vaticano",
 "The Vatican",
+"Vatican City State",
+"Status Civitatis Vaticanae",
 "Città del Vaticano",
+"Holy See",
 "State of Vatican City",
 "Vatican",
-"Holy See",
-"Stato della Città del Vaticano",
-"Papal State",
-"Status Civitatis Vaticanae"
+"Papal State"
 ],
 "say": "Which country's internet domain is dot V. A?",
 "d": 2,
@@ -945,9 +945,9 @@
 "q": "Which country's internet domain is .dz?",
 "a": "Algeria",
 "alt": [
-"Djazaïr",
 "People's Democratic Republic of Algeria",
-"Dzayer"
+"Dzayer",
+"Djazaïr"
 ],
 "say": "Which country's internet domain is dot D. Z?",
 "d": 3,
@@ -971,8 +971,8 @@
 "q": "Which country's internet domain is .ie?",
 "a": "Ireland",
 "alt": [
-"Southern Ireland",
 "Irish Republic",
+"Southern Ireland",
 "Éire"
 ],
 "say": "Which country's internet domain is dot I. E?",
@@ -1018,8 +1018,8 @@
 "q": "Which country's internet domain is .nl?",
 "a": "Netherlands",
 "alt": [
-"the Netherlands",
 "Nederlanden",
+"the Netherlands",
 "Kingdom of Netherlands",
 "Holland"
 ],
@@ -1033,26 +1033,26 @@
 "q": "Which country's internet domain is .us?",
 "a": "United States",
 "alt": [
-"the States",
-"the United States of America",
+"U. S. A.",
+"the U.S.",
+"the United States",
+"U. S.",
 "the US of A",
-"US of America",
-"the US",
-"U.S. of America",
 "the U.S.A.",
+"Murica",
+"the US",
+"US of A",
+"the United States of America",
+"the U.S. of America",
+"'Murica",
+"the U.S. of A",
+"Merica",
 "United States of America",
 "the US of America",
-"'Murica",
-"the U.S. of America",
-"U. S.",
-"US of A",
 "the USA",
-"the U.S.",
-"the U.S. of A",
-"U. S. A.",
-"Merica",
-"the United States",
-"Murica",
+"the States",
+"U.S. of America",
+"US of America",
 "America"
 ],
 "say": "Which country's internet domain is dot U. S?",
@@ -1089,10 +1089,10 @@
 "q": "Which country's internet domain is .fi?",
 "a": "Finland",
 "alt": [
-"Finnia",
-"Suomen tasavalta",
 "Republic of Finland",
+"Finnia",
 "Land of Thousand Lakes",
+"Suomen tasavalta",
 "Republiken Finland"
 ],
 "say": "Which country's internet domain is dot F. I?",
@@ -1105,11 +1105,11 @@
 "q": "Which country's internet domain is .sg?",
 "a": "Singapore",
 "alt": [
-"Singapore City",
-"S'pore",
-"Lion City",
 "Republic of Singapore",
-"Garden City"
+"Singapore City",
+"Lion City",
+"Garden City",
+"S'pore"
 ],
 "say": "Which country's internet domain is dot S. G?",
 "d": 3,
@@ -1121,8 +1121,8 @@
 "q": "Which country's internet domain is .se?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "say": "Which country's internet domain is dot S. E?",
 "d": 3,
@@ -1170,8 +1170,8 @@
 "q": "Which country's internet domain is .it?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "say": "Which country's internet domain is dot I. T?",
 "d": 2,
@@ -1183,9 +1183,9 @@
 "q": "Which country's internet domain is .ch?",
 "a": "Switzerland",
 "alt": [
-"Swiss Confederation",
 "Confoederatio Helvetica",
-"Swiss"
+"Swiss",
+"Swiss Confederation"
 ],
 "say": "Which country's internet domain is dot C. H?",
 "d": 3,
@@ -1198,8 +1198,8 @@
 "a": "Bahrain",
 "alt": [
 "Dawlat al-Bahrain",
-"Bahrein Islands",
-"Kingdom of Bahrain"
+"Kingdom of Bahrain",
+"Bahrein Islands"
 ],
 "say": "Which country's internet domain is dot B. H?",
 "d": 3,
@@ -1247,17 +1247,17 @@
 "q": "Which country's internet domain is .au?",
 "a": "Australia",
 "alt": [
-"Stria",
-"Stralia",
-"Commonwealth of Australia",
-"'Straya",
-"Straya",
 "Nova Hollandia",
-"The Commonwealth of Australia",
-"Aussieland",
 "New Hollandia",
+"Commonwealth of Australia",
 "New Holland",
-"Down Under"
+"'Straya",
+"Stria",
+"Aussieland",
+"The Commonwealth of Australia",
+"Down Under",
+"Stralia",
+"Straya"
 ],
 "say": "Which country's internet domain is dot A. U?",
 "d": 2,
@@ -1270,8 +1270,8 @@
 "a": "Argentina",
 "alt": [
 "Republic of Argentina",
-"Republica Argentina",
-"Argentine Republic"
+"Argentine Republic",
+"Republica Argentina"
 ],
 "say": "Which country's internet domain is dot A. R?",
 "d": 2,
@@ -1283,9 +1283,9 @@
 "q": "Which country's internet domain is .pe?",
 "a": "Peru",
 "alt": [
+"Republica del Peru",
 "Republic of Peru",
-"per",
-"Republica del Peru"
+"per"
 ],
 "say": "Which country's internet domain is dot P. E?",
 "d": 2,
@@ -1298,9 +1298,9 @@
 "a": "North Korea",
 "alt": [
 "DPRK",
-"N. Korea",
 "Democratic People's Republic of Korea",
-"DPR Korea"
+"DPR Korea",
+"N. Korea"
 ],
 "say": "Which country's internet domain is dot K. P?",
 "d": 3,
@@ -1312,12 +1312,12 @@
 "q": "Which country's internet domain is .kh?",
 "a": "Cambodia",
 "alt": [
-"Kampuchea",
-"Kingdom of Cambodia",
+"Campuchia",
 "Camboya",
+"Kampuchea",
 "Kamboja",
 "Kambodzha",
-"Campuchia"
+"Kingdom of Cambodia"
 ],
 "say": "Which country's internet domain is dot K. H?",
 "d": 3,
@@ -1355,8 +1355,8 @@
 "q": "Which country's internet domain is .tl?",
 "a": "Timor-Leste",
 "alt": [
-"East Timor",
-"Democratic Republic of Timor-Leste"
+"Democratic Republic of Timor-Leste",
+"East Timor"
 ],
 "say": "Which country's internet domain is dot T. L?",
 "d": 3,
@@ -1380,8 +1380,8 @@
 "q": "Which country's internet domain is .nz?",
 "a": "New Zealand",
 "alt": [
-"Dominion of New Zealand",
-"Aotearoa New Zealand"
+"Aotearoa New Zealand",
+"Dominion of New Zealand"
 ],
 "say": "Which country's internet domain is dot N. Z?",
 "d": 3,
@@ -1393,16 +1393,16 @@
 "q": "Which country's internet domain is .in?",
 "a": "India",
 "alt": [
-"Hindoostan",
-"Republic of India",
-"Bharatvarsh",
-"Tianzhu",
-"Al Hind",
-"Bharat Ganarajya",
 "Hindustan",
-"Indostan",
+"Bharata",
+"Al Hind",
 "Tenjiku",
-"Bharata"
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Indostan",
+"Bharat Ganarajya",
+"Bharatvarsh"
 ],
 "say": "Which country's internet domain is dot I. N?",
 "d": 2,
@@ -1465,8 +1465,8 @@
 "q": "Which country's internet domain is .vu?",
 "a": "Vanuatu",
 "alt": [
-"vut",
 "van",
+"vut",
 "Republic of Vanuatu"
 ],
 "say": "Which country's internet domain is dot V. U?",
@@ -1491,13 +1491,13 @@
 "q": "Which country's internet domain is .pw?",
 "a": "Palau",
 "alt": [
-"Belau",
-"Peeloo",
-"Pellew",
-"Pelew islands",
-"Pelew",
 "Republic of Belau",
-"Republic of Palau"
+"Pelew islands",
+"Pellew",
+"Belau",
+"Republic of Palau",
+"Peeloo",
+"Pelew"
 ],
 "say": "Which country's internet domain is dot P. W?",
 "d": 3,
@@ -1509,10 +1509,10 @@
 "q": "Which country's internet domain is .nr?",
 "a": "Nauru",
 "alt": [
-"Naoero",
 "Republic of Nauru",
-"Republic of Naoero",
-"Pleasant Island"
+"Pleasant Island",
+"Naoero",
+"Republic of Naoero"
 ],
 "say": "Which country's internet domain is dot N. R?",
 "d": 3,
@@ -1524,9 +1524,9 @@
 "q": "Which country's internet domain is .fm?",
 "a": "Micronesia",
 "alt": [
-"Federated States of Micronesia, FSM",
+"Fed. Sts. of Micronesia",
 "Fed. Sts. Micronesia",
-"Fed. Sts. of Micronesia"
+"Federated States of Micronesia, FSM"
 ],
 "say": "Which country's internet domain is dot F. M?",
 "d": 3,
@@ -1562,8 +1562,8 @@
 "q": "Which country's internet domain is .mn?",
 "a": "Mongolia",
 "alt": [
-"State of Mongolia",
-"Mongol State"
+"Mongol State",
+"State of Mongolia"
 ],
 "say": "Which country's internet domain is dot M. N?",
 "d": 3,
@@ -1575,10 +1575,10 @@
 "q": "Which country's internet domain is .fj?",
 "a": "Fiji",
 "alt": [
-"Republic of Fiji",
+"Viti",
 "Matanitu Tugalala o Viti",
 "Republic of the Fiji Islands",
-"Viti"
+"Republic of Fiji"
 ],
 "say": "Which country's internet domain is dot F. J?",
 "d": 3,
@@ -1590,8 +1590,8 @@
 "q": "Which country's internet domain is .ve?",
 "a": "Venezuela",
 "alt": [
-"Republic of Venezuela",
 "BR Venezuela",
+"Republic of Venezuela",
 "Bolivarian Republic of Venezuela"
 ],
 "say": "Which country's internet domain is dot V. E?",
@@ -1604,10 +1604,10 @@
 "q": "Which country's internet domain is .sr?",
 "a": "Suriname",
 "alt": [
-"Republic of Suriname",
-"Dutch Guiana",
-"Republic of Surinam",
 "Surinam",
+"Republic of Suriname",
+"Republic of Surinam",
+"Dutch Guiana",
 "Surrinam"
 ],
 "say": "Which country's internet domain is dot S. R?",
@@ -1633,8 +1633,8 @@
 "q": "Which country's internet domain is .gy?",
 "a": "Guyana",
 "alt": [
-"Republic of Guyana",
-"Co-operative Republic of Guyana"
+"Co-operative Republic of Guyana",
+"Republic of Guyana"
 ],
 "say": "Which country's internet domain is dot G. Y?",
 "d": 3,
@@ -1646,10 +1646,10 @@
 "q": "Which country's internet domain is .ec?",
 "a": "Ecuador",
 "alt": [
-"Republic of Equator",
 "The Ecuadorian State",
 "Republic of the Equator",
-"Republic of Ecuador"
+"Republic of Ecuador",
+"Republic of Equator"
 ],
 "say": "Which country's internet domain is dot E. C?",
 "d": 2,
@@ -1661,8 +1661,8 @@
 "q": "Which country's internet domain is .co?",
 "a": "Colombia",
 "alt": [
-"The Republic of Colombia",
 "Republic of Colombia",
+"The Republic of Colombia",
 "Columbia"
 ],
 "say": "Which country's internet domain is dot C. O?",
@@ -1675,9 +1675,9 @@
 "q": "Which country's internet domain is .bo?",
 "a": "Bolivia",
 "alt": [
-"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia"
+"Plurinational State of Bolivia",
+"Republic of Bolivia"
 ],
 "say": "Which country's internet domain is dot B. O?",
 "d": 2,
@@ -1702,15 +1702,15 @@
 "q": "Which country's internet domain is .dk?",
 "a": "Denmark",
 "alt": [
-"Danmarkip Naalagaaffik",
 "Danish Realm",
-"Danmarkar Ríki",
-"Kongsríki Danmarkar",
-"Realm of Denmark",
 "Kongeriget Danmark",
+"Danmarks Rige",
 "Danish Commonwealth",
+"Danmarkar Ríki",
+"Danmarkip Naalagaaffik",
+"Kongsríki Danmarkar",
 "Kunngeqarfik Danmarki",
-"Danmarks Rige"
+"Realm of Denmark"
 ],
 "say": "Which country's internet domain is dot D. K?",
 "d": 3,
@@ -1722,11 +1722,11 @@
 "q": "Which country's internet domain is .vc?",
 "a": "Saint Vincent and the Grenadines",
 "alt": [
-"vct",
-"St Vincent",
-"St. Vincent and the Grenadines",
 "St Vincent and the Grenadines",
+"St Vincent",
 "Saint Vincent",
+"vct",
+"St. Vincent and the Grenadines",
 "St. Vincent"
 ],
 "say": "Which country's internet domain is dot V. C?",
@@ -1739,9 +1739,9 @@
 "q": "Which country's internet domain is .lc?",
 "a": "Saint Lucia",
 "alt": [
-"lca",
-"St Lucia",
 "Iyonola",
+"St Lucia",
+"lca",
 "St. Lucia",
 "Hewanorra"
 ],
@@ -1755,15 +1755,15 @@
 "q": "Which country's internet domain is .kn?",
 "a": "Saint Kitts and Nevis",
 "alt": [
-"Kitts & Nevis",
-"Federation of Saint Christopher and Nevis",
-"St. Kitts and Nevis",
 "Kitts and Nevis",
 "St Kitts and Nevis",
-"St. Kitts & Nevis",
+"St. Kitts and Nevis",
 "Federation of Saint Kitts and Nevis",
 "St Kitts & Nevis",
-"Saint Christopher and Nevis"
+"St. Kitts & Nevis",
+"Saint Christopher and Nevis",
+"Federation of Saint Christopher and Nevis",
+"Kitts & Nevis"
 ],
 "say": "Which country's internet domain is dot K. N?",
 "d": 3,
@@ -1821,10 +1821,10 @@
 "q": "Which country's internet domain is .bs?",
 "a": "Bahamas",
 "alt": [
-"Commonwealth of the Bahamas",
+"Bahama Islands",
 "Commonwealth of The Bahamas",
-"Bahamas, The",
-"Bahama Islands"
+"Commonwealth of the Bahamas",
+"Bahamas, The"
 ],
 "say": "Which country's internet domain is dot B. S?",
 "d": 3,
@@ -1849,8 +1849,8 @@
 "q": "Which country's internet domain is .hn?",
 "a": "Honduras",
 "alt": [
-"Republic of Honduras",
-"Honduran Republic"
+"Honduran Republic",
+"Republic of Honduras"
 ],
 "say": "Which country's internet domain is dot H. N?",
 "d": 3,
@@ -1862,10 +1862,10 @@
 "q": "Which country's internet domain is .dm?",
 "a": "Dominica",
 "alt": [
-"Island of Dominica",
-"Commonwealth of Dominica",
 "The Commonwealth of Dominica",
-"Wai'tu kubuli"
+"Commonwealth of Dominica",
+"Wai'tu kubuli",
+"Island of Dominica"
 ],
 "say": "Which country's internet domain is dot D. M?",
 "d": 3,
@@ -1877,10 +1877,10 @@
 "q": "Which country's internet domain is .do?",
 "a": "Dominican Republic",
 "alt": [
-"Republica Dominicana",
 "DomRep",
+"Dominicana",
 "República Dominicana",
-"Dominicana"
+"Republica Dominicana"
 ],
 "say": "Which country's internet domain is dot D. O?",
 "d": 2,
@@ -1892,11 +1892,11 @@
 "q": "Which country's internet domain is .eg?",
 "a": "Egypt",
 "alt": [
-"Arab Rep. Egypt",
 "Republic of Egypt",
 "Rep. Egypt",
 "Misr",
-"Arab Republic of Egypt"
+"Arab Republic of Egypt",
+"Arab Rep. Egypt"
 ],
 "say": "Which country's internet domain is dot E. G?",
 "d": 2,
@@ -1908,9 +1908,9 @@
 "q": "Which country's internet domain is .ht?",
 "a": "Haiti",
 "alt": [
-"Republic of Haiti",
-"Haitian Republic",
 "Ayiti",
+"Haitian Republic",
+"Republic of Haiti",
 "Hayti"
 ],
 "say": "Which country's internet domain is dot H. T?",
@@ -1923,8 +1923,8 @@
 "q": "Which country's internet domain is .sv?",
 "a": "El Salvador",
 "alt": [
-"Republic of El Salvador",
-"Salvador"
+"Salvador",
+"Republic of El Salvador"
 ],
 "say": "Which country's internet domain is dot S. V?",
 "d": 3,
@@ -2011,11 +2011,11 @@
 "q": "Which country's internet domain is .jo?",
 "a": "Jordan",
 "alt": [
-"Yarden",
 "Kingdom of Jordan",
+"Hashemite Kingdom of Jordan",
 "State of Jordan",
-"Giordania",
-"Hashemite Kingdom of Jordan"
+"Yarden",
+"Giordania"
 ],
 "say": "Which country's internet domain is dot J. O?",
 "d": 2,
@@ -2076,10 +2076,10 @@
 "q": "Which country's internet domain is .lb?",
 "a": "Lebanon",
 "alt": [
-"Lebanese Republic",
-"State of Lebanon",
 "Lubnan",
-"Republic of Lebanon"
+"State of Lebanon",
+"Republic of Lebanon",
+"Lebanese Republic"
 ],
 "say": "Which country's internet domain is dot L. B?",
 "d": 3,
@@ -2116,9 +2116,9 @@
 "q": "Which country's internet domain is .mm?",
 "a": "Myanmar",
 "alt": [
-"Union of Burma",
 "Birmania",
 "Republic of the Union of Myanmar",
+"Union of Burma",
 "Burma"
 ],
 "say": "Which country's internet domain is dot M. M?",
@@ -2131,37 +2131,37 @@
 "q": "Which country's internet domain is .np?",
 "a": "Nepal",
 "alt": [
-"Nei-pal",
-"Nehpal",
-"Bal-po'i yul",
-"Nercerri",
-"Ni-po-louo",
-"Paï-pou",
-"Naipál",
-"Nekpal",
-"Pai-pou",
-"Palpou",
-"Ni-po-lo",
-"Bal-bo",
-"Pa-le-pou",
-"Pa-lo-pou",
-"Necbal",
 "Ne-pel",
-"Niepal",
-"Pa-eul-pou",
-"Naipala",
-"Nipal",
+"Necbal",
+"Bal-yul",
 "Nepaul",
-"Palpa",
-"Balpo",
+"Bal-po'i yul",
+"Paï-pou",
+"Nipal",
+"Palpou",
+"Naipala",
+"Pa-eul-pou",
+"Pai-pou",
 "Balpo-yul",
 "Nepall",
-"Federal Democratic Republic of Nepal",
-"Balbo",
-"Bal-yul",
+"Naipál",
+"Pa-lo-pou",
+"Nercerri",
+"Nei-pal",
+"Ni-po-lo",
+"Nehpal",
+"Balpo",
+"Nekbal",
+"Bal-bo",
+"Pa-le-pou",
+"Nekpal",
+"Ni-po-louo",
+"Palpa",
+"Niepal",
 "Népaal",
-"Naipála",
-"Nekbal"
+"Balbo",
+"Federal Democratic Republic of Nepal",
+"Naipála"
 ],
 "say": "Which country's internet domain is dot N. P?",
 "d": 3,
@@ -2173,8 +2173,8 @@
 "q": "Which country's internet domain is .om?",
 "a": "Oman",
 "alt": [
-"omn",
 "Uman",
+"omn",
 "Sultanate of Oman"
 ],
 "say": "Which country's internet domain is dot O. M?",
@@ -2200,8 +2200,8 @@
 "q": "Which country's internet domain is .qa?",
 "a": "Qatar",
 "alt": [
-"State of Qatar",
-"qat"
+"qat",
+"State of Qatar"
 ],
 "say": "Which country's internet domain is dot Q. A?",
 "d": 2,
@@ -2226,14 +2226,14 @@
 "q": "Which country's internet domain is .lk?",
 "a": "Sri Lanka",
 "alt": [
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka",
 "Ceylan",
 "sri",
-"Serendib",
 "Lanka, Sri",
 "Taprobane",
-"lke"
+"Serendib",
+"lke",
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka"
 ],
 "say": "Which country's internet domain is dot L. K?",
 "d": 3,
@@ -2245,8 +2245,8 @@
 "q": "Which country's internet domain is .sy?",
 "a": "Syria",
 "alt": [
-"Sūriyā",
-"Syrian Arab Republic"
+"Syrian Arab Republic",
+"Sūriyā"
 ],
 "say": "Which country's internet domain is dot S. Y?",
 "d": 2,
@@ -2270,17 +2270,17 @@
 "q": "Which country's internet domain is .tw?",
 "a": "Taiwan",
 "alt": [
-"Republic of China (Taiwan)",
-"Chinese Taipei",
-"Taiwan ROC",
-"The ROC",
-"China, Republic of",
-"Free China",
-"Chunghwa Minkwo",
-"Chinese Republic",
 "Republic of China",
 "Nationalist China",
-"Chunghwa Minkuo"
+"Free China",
+"The ROC",
+"Chunghwa Minkwo",
+"China, Republic of",
+"Chinese Taipei",
+"Republic of China (Taiwan)",
+"Chunghwa Minkuo",
+"Chinese Republic",
+"Taiwan ROC"
 ],
 "say": "Which country's internet domain is dot T. W?",
 "d": 3,
@@ -2293,12 +2293,12 @@
 "a": "Thailand",
 "alt": [
 "The Kingdom of Thailand",
+"The Kingdom of Siam",
 "Kingdom of Siam",
-"Kingdom of Thailand",
 "Thai",
-"Ratcha-anachak Thai",
 "Prathet Thai",
-"The Kingdom of Siam"
+"Ratcha-anachak Thai",
+"Kingdom of Thailand"
 ],
 "say": "Which country's internet domain is dot T. H?",
 "d": 2,
@@ -2322,12 +2322,12 @@
 "q": "Which country's internet domain is .ae?",
 "a": "United Arab Emirates",
 "alt": [
-"the United Arab Emirates",
-"the Emirates",
 "U.A.E.",
-"the U.A.E.",
+"the UAE",
+"the Emirates",
 "Emirates",
-"the UAE"
+"the U.A.E.",
+"the United Arab Emirates"
 ],
 "say": "Which country's internet domain is dot A. E?",
 "d": 3,
@@ -2353,15 +2353,15 @@
 "a": "South Korea",
 "alt": [
 "Rep. Korea",
-"Hanguk",
-"Korea Republic",
-"S. Korea",
 "Republic of Korea",
 "Daehan Minguk",
-"Korea (South)",
 "Choson",
-"Silla",
-"Daehanminguk"
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea Republic",
+"Korea (South)",
+"Silla"
 ],
 "say": "Which country's internet domain is dot K. R?",
 "d": 3,
@@ -2373,13 +2373,13 @@
 "q": "Which country's internet domain is .af?",
 "a": "Afghanistan",
 "alt": [
-"Afghanisthan",
-"Affghanisthan",
-"Afghania",
-"Affghanistan",
 "Affghaunistan",
+"Afghania",
+"Affghanisthan",
+"Afghaunistan",
+"Affghanistan",
 "Afghaunistaun",
-"Afghaunistan"
+"Afghanisthan"
 ],
 "say": "Which country's internet domain is dot A. F?",
 "d": 2,
@@ -2391,10 +2391,10 @@
 "q": "Which country's internet domain is .bd?",
 "a": "Bangladesh",
 "alt": [
+"Country of Bengal",
 "Bangla Desh",
-"Land of Bengal",
 "People's Republic of Bangladesh",
-"Country of Bengal"
+"Land of Bengal"
 ],
 "say": "Which country's internet domain is dot B. D?",
 "d": 3,
@@ -2456,10 +2456,10 @@
 "q": "Which country's internet domain is .tz?",
 "a": "Tanzania",
 "alt": [
-"Tanzania, United Republic of",
 "United Republic of Tanganyika and Zanzibar",
+"tza",
 "United Republic of Tanzania",
-"tza"
+"Tanzania, United Republic of"
 ],
 "say": "Which country's internet domain is dot T. Z?",
 "d": 3,
@@ -2471,9 +2471,9 @@
 "q": "Which country's internet domain is .ph?",
 "a": "Philippines",
 "alt": [
-"The Philippines",
+"Philippine Islands",
 "Republic of the Philippines",
-"Philippine Islands"
+"The Philippines"
 ],
 "say": "Which country's internet domain is dot P. H?",
 "d": 2,
@@ -2522,8 +2522,8 @@
 "q": "Which country's internet domain is .zm?",
 "a": "Zambia",
 "alt": [
-"Zed",
-"Republic of Zambia"
+"Republic of Zambia",
+"Zed"
 ],
 "say": "Which country's internet domain is dot Z. M?",
 "d": 3,
@@ -2536,8 +2536,8 @@
 "a": "Zimbabwe",
 "alt": [
 "Zimbabwe Rhodesia",
-"Rhodesia",
 "Republic of Zimbabwe",
+"Rhodesia",
 "Southern Rhodesia"
 ],
 "say": "Which country's internet domain is dot Z. W?",
@@ -2550,8 +2550,8 @@
 "q": "Which country's internet domain is .ss?",
 "a": "South Sudan",
 "alt": [
-"Southern Sudan",
-"Republic of South Sudan"
+"Republic of South Sudan",
+"Southern Sudan"
 ],
 "say": "Which country's internet domain is dot S. S?",
 "d": 3,
@@ -2563,11 +2563,11 @@
 "q": "Which country's internet domain is .mx?",
 "a": "Mexico",
 "alt": [
-"United States of Mexico",
+"United Mexican States",
 "US of M",
-"Mexican United States",
+"United States of Mexico",
 "Mexican Republic",
-"United Mexican States"
+"Mexican United States"
 ],
 "say": "Which country's internet domain is dot M. X?",
 "d": 3,
@@ -2591,8 +2591,8 @@
 "q": "Which country's internet domain is .bw?",
 "a": "Botswana",
 "alt": [
-"Republic of Botswana",
-"Lefatshe la Botswana"
+"Lefatshe la Botswana",
+"Republic of Botswana"
 ],
 "say": "Which country's internet domain is dot B. W?",
 "d": 3,
@@ -2616,9 +2616,9 @@
 "q": "Which country's internet domain is .bi?",
 "a": "Burundi",
 "alt": [
+"Republic of Burundi",
 "Gouvernement du Burundi",
-"Republika y'Uburundi",
-"Republic of Burundi"
+"Republika y'Uburundi"
 ],
 "say": "Which country's internet domain is dot B. I?",
 "d": 3,
@@ -2630,14 +2630,14 @@
 "q": "Which country's internet domain is .km?",
 "a": "Comoros",
 "alt": [
-"Massiwa ya komori",
-"Juzur al-Qamar",
-"Union of the Comoros",
-"Udzima wa Komori",
-"Union des Comores",
 "ouvoimoja wakomori",
+"Union des Comores",
+"Juzur al-Qumur",
 "the Comoros",
-"Juzur al-Qumur"
+"Union of the Comoros",
+"Massiwa ya komori",
+"Udzima wa Komori",
+"Juzur al-Qamar"
 ],
 "say": "Which country's internet domain is dot K. M?",
 "d": 3,
@@ -2649,12 +2649,12 @@
 "q": "Which country's internet domain is .cg?",
 "a": "Republic of the Congo",
 "alt": [
-"Republic of Congo",
-"Congo Republic",
-"Rep. Congo",
 "Congo (Brazzaville)",
+"Congo Republic",
 "Republique du Congo",
 "République du Congo",
+"Rep. Congo",
+"Republic of Congo",
 "Congo",
 "Congo Brazzaville"
 ],
@@ -2668,13 +2668,13 @@
 "q": "Which country's internet domain is .cd?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Dem. Rep. Congo",
 "Congo (Kinshasa)",
 "Dem. Republic of the Congo",
-"Dem. Republic of Congo",
 "DR Congo",
-"Democratic Republic of Congo",
 "D.R.C.",
-"Dem. Rep. Congo",
+"Democratic Republic of Congo",
+"Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
 "say": "Which country's internet domain is dot C. D?",
@@ -2687,10 +2687,10 @@
 "q": "Which country's internet domain is .dj?",
 "a": "Djibouti",
 "alt": [
-"Republic of Djibouti",
-"Gabuuti",
 "Jabuuti",
-"Jībūtī"
+"Gabuuti",
+"Jībūtī",
+"Republic of Djibouti"
 ],
 "say": "Which country's internet domain is dot D. J?",
 "d": 2,
@@ -2714,8 +2714,8 @@
 "q": "Which country's internet domain is .er?",
 "a": "Eritrea",
 "alt": [
-"Ertrā",
 "Iritriyā",
+"Ertrā",
 "State of Eritrea"
 ],
 "say": "Which country's internet domain is dot E. R?",

@@ -1,56 +1,45 @@
 # Geography bank build report
 
-Built 2026-12-21 from Wikidata. Total: **4872** questions.
+Built 2026-12-22 from Wikidata. Total: **2911** questions.
 
 | Batch | Questions |
 |---|---|
 | world-capitals | 196 |
 | world-capitals-reverse | 190 |
-| regional-capitals | 496 |
-| regional-capitals-reverse | 495 |
+| regional-capitals | 294 |
+| regional-capitals-reverse | 293 |
 | currencies | 196 |
 | languages | 133 |
 | neighbours | 88 |
 | dialling-codes | 378 |
 | internet-domains | 192 |
-| highest-points | 188 |
-| big-cities | 251 |
-| rivers-through-cities | 480 |
-| river-mouths | 345 |
-| mountains | 201 |
-| lakes | 144 |
-| islands | 239 |
-| heritage-sites | 660 |
+| highest-points | 118 |
+| big-cities | 221 |
+| rivers-through-cities | 135 |
+| river-mouths | 46 |
+| mountains | 66 |
+| lakes | 51 |
+| islands | 97 |
+| heritage-sites | 217 |
 
 ## capital: only P17 backs it (1)
 
 - Singapore (Q334) for Singapore
 
-## regional capital dropped (no matching 'capital of') (16)
+## regional capital dropped (no matching 'capital of') (7)
 
-- Banjarmasin for Central Kalimantan
 - Ceuta for Ceuta
 - Ciudad Victoria for Tamaulipas
-- Gdańsk for Pomeranian Voivodeship
-- Junagadh for Junagadh and Manavadar
-- Kramatorsk for Donetsk Oblast
-- Krasnogorsk for Moscow Oblast
 - Lille for Hauts-de-France
 - Metz for Lorraine
 - None for Alaska
-- None for Anzoátegui
-- None for Norte de Santander Department
-- Puerto Carreño for Vichada Department
-- Talca for Maule Region
 - Toluca for State of Mexico
 - Zaragoza for Aragon
 
-## merged (4)
+## merged (2)
 
 - Chandigarh is the capital of which Indian state or union territory? -> Haryana / Punjab
-- In which country is Mount Olympus? -> Greece / Cyprus
 - In which country is the city of Hyderabad? -> India / Pakistan
-- Which river flows through Charleston? -> Kanawha River or Elk River / Cooper River or Ashley River
 
 ## neighbour dropped (one-way or overseas) (50)
 
@@ -139,7 +128,3 @@ Built 2026-12-21 from Wikidata. Total: **4872** questions.
 - United Kingdom / Norway
 - United States / Dominican Republic
 - United States / Haiti
-
-## dropped (ambiguous name) (1)
-
-- Into which body of water does the Colorado River flow? -> Gulf of California / Atlantic Ocean

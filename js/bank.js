@@ -41,7 +41,8 @@ export function topicsOf(questions) {
  * Choose the next question.
  *  - About 1 in 3 questions (more if the wrong list is long) comes from your wrong list,
  *    weighted by how many times you've missed each one.
- *  - Otherwise: questions you've never seen first, then the ones seen longest ago.
+ *  - Otherwise a topic is chosen (bigger topics a little more often), then within it a
+ *    question you've never seen, or else the one seen longest ago.
  *  - Nothing repeats within a session.
  */
 export function pickNext(pool, progress, askedThisSession, minDifficulty = 1) {
@@ -61,10 +62,19 @@ export function pickNext(pool, progress, askedThisSession, minDifficulty = 1) {
     }
   }
 
-  const unseen = fresh.filter((q) => !progress.seen[q.id]);
+  // Pick a topic first, so big topics don't crowd out small ones (weight = square root of
+  // its size), then a question from it: one you haven't seen, else the longest ago.
+  const byTopic = new Map();
+  for (const q of fresh) (byTopic.get(q.t) || byTopic.set(q.t, []).get(q.t)).push(q);
+  const topics = [...byTopic.entries()];
+  let r = Math.random() * topics.reduce((sum, [, qs]) => sum + Math.sqrt(qs.length), 0);
+  let inTopic = topics[topics.length - 1][1];
+  for (const [, qs] of topics) { r -= Math.sqrt(qs.length); if (r <= 0) { inTopic = qs; break; } }
+
+  const unseen = inTopic.filter((q) => !progress.seen[q.id]);
   if (unseen.length) return unseen[Math.floor(Math.random() * unseen.length)];
-  // Everything seen: pick randomly among the oldest 10%.
-  const sorted = fresh.slice().sort((a, b) => progress.seen[a.id] - progress.seen[b.id]);
+  // Everything in the topic seen: pick randomly among the oldest 10%.
+  const sorted = inTopic.slice().sort((a, b) => progress.seen[a.id] - progress.seen[b.id]);
   const oldest = sorted.slice(0, Math.max(1, Math.ceil(sorted.length / 10)));
   return oldest[Math.floor(Math.random() * oldest.length)];
 }

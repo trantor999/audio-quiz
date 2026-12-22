@@ -290,17 +290,23 @@ def batch_world_capitals(cs):
     write("world-capitals-reverse", rev)
 
 
+# How well known something must be to get a question: the number of Wikipedia language
+# editions with an article about it ("sitelinks"). Raised after play-testing showed the
+# bank was too niche (minor rivers through minor cities, tributaries of tributaries).
+FAME = {
+    "river_city": 120, "river": 60,          # Which river flows through X?
+    "river_mouth": 90, "mouth": 50,          # Into which body of water does X flow?
+    "mountain": 60, "lake": 55, "island": 70, "heritage": 55,
+    "big_city": 60, "highest_point": 30,
+}
+
 REGIONS = {  # country: (kind for "which ___?" questions)
     "Q30": "US state", "Q16": "Canadian province or territory", "Q408": "Australian state or territory",
     "Q668": "Indian state or union territory", "Q155": "Brazilian state", "Q96": "Mexican state",
-    "Q183": "German state", "Q148": "Chinese province or region", "Q159": "Russian region",
-    "Q17": "Japanese prefecture", "Q1033": "Nigerian state", "Q414": "Argentine province",
+    "Q183": "German state", "Q148": "Chinese province or region", "Q17": "Japanese prefecture",
     "Q29": "Spanish autonomous community", "Q38": "Italian region", "Q142": "French region",
-    "Q258": "South African province", "Q843": "Pakistani province", "Q39": "Swiss canton",
-    "Q40": "Austrian state", "Q55": "Dutch province", "Q36": "Polish province", "Q833": "Malaysian state",
-    "Q717": "Venezuelan state", "Q739": "Colombian department", "Q298": "Chilean region",
-    "Q252": "Indonesian province", "Q115": "Ethiopian region", "Q212": "Ukrainian oblast",
-}
+    "Q258": "South African province", "Q39": "Swiss canton", "Q40": "Austrian state", "Q55": "Dutch province",
+}  # trimmed after play-testing: Russia, Nigeria, Indonesia, Colombia, etc. were too niche
 
 
 def tidy_region(name):
@@ -481,7 +487,7 @@ def batch_highest_points(cs):
     items = []
     for c in cs:
         vals = [x for x in hp.get(c, []) if L(x) and not is_qid(L(x))]
-        if len(vals) != 1 or SL(vals[0]) < 3:
+        if len(vals) != 1 or SL(vals[0]) < FAME["highest_point"]:
             continue
         x = vals[0]
         name = L(x)
@@ -491,7 +497,7 @@ def batch_highest_points(cs):
     write("highest-points", items)
 
 
-def where_is(batch, topic, cls_values, min_sl, question, cs, idp, easy, medium, match=None):
+def where_is(batch, topic, cls_values, min_sl, question, cs, idp, easy, medium, match=None, fame=0):
     """'In which country is X?' for notable items of the given classes (or a custom match)."""
     match = match or f"VALUES ?cls {{ {' '.join('wd:' + q for q in cls_values)} }} ?x wdt:P31 ?cls."
     # hint:runLast makes Wikidata filter by sitelinks *after* finding the items of the class;
@@ -510,7 +516,7 @@ SELECT DISTINCT ?x WHERE {{
     for x in sorted(xs):
         name = L(x)
         ctry = [c for c in where.get(x, []) if c in cs]
-        if not name or is_qid(name) or not ctry or len(ctry) > 4:
+        if not name or is_qid(name) or not ctry or len(ctry) > 4 or SL(x) < fame:
             continue
         cnames = [bare(country_name(c)) for c in ctry]
         if gives_away(name, cnames + [L(c) or "" for c in ctry]):
@@ -538,11 +544,14 @@ SELECT DISTINCT ?city ?river WHERE {
     items = []
     for city, rivers in sorted(pairs.items()):
         rv = [r for r in rivers if L(r) and not is_qid(L(r))]
-        if not L(city) or not rv or len(rv) > 3:
+        famous = [r for r in rv if SL(r) >= FAME["river"]]
+        if not L(city) or SL(city) < FAME["river_city"] or not famous or len(rv) > 3:
             continue
+        # Read out only the well-known river(s); still accept any river that flows through.
         names = [L(r) for r in rv]
         accepted = names + [re.sub(r"^(River|Rio|Río)\s+|\s+(River|river)$", "", n) for n in names] + \
             [a for r in rv for a in alts_for(r)]
+        names = [L(r) for r in sorted(famous, key=lambda r: -SL(r))]
         items.append(Q(f"geo-rivc-{city}", "Rivers", f"Which river flows through {L(city)}?", join_or(names),
                        accepted, diff(SL(city), 9999, 180), f"wikidata:{city} P206"))
     write("rivers-through-cities", items)
@@ -560,10 +569,10 @@ SELECT DISTINCT ?r ?m ?sl WHERE {
     labels(set(mouth) | {m for s in mouth.values() for m in s}, "river-mouths")
     items = []
     for r, ms in sorted(mouth.items()):
-        if len(ms) != 1 or not L(r):
+        if len(ms) != 1 or not L(r) or SL(r) < FAME["river_mouth"]:
             continue
         m = next(iter(ms))
-        if not L(m) or is_qid(L(m)):
+        if not L(m) or is_qid(L(m)) or SL(m) < FAME["mouth"]:
             continue
         rn = L(r)
         name = f"the {rn}" if re.search(r"\b(river|River)\b", rn) else rn if re.search(r"\b(Rio|Río)\b", rn) else f"the {rn} river"
@@ -594,7 +603,7 @@ SELECT DISTINCT ?c WHERE { ?country wdt:P31 wd:Q3624078; wdt:P36 ?c }""")}
             continue
         if ctry:
             per_country[ctry[0]] += 1
-        if not name or is_qid(name) or len(ctry) != 1 or SL(x) < 25:
+        if not name or is_qid(name) or len(ctry) != 1 or SL(x) < FAME["big_city"]:
             continue
         c = ctry[0]
         if gives_away(name, [bare(country_name(c)), L(c) or ""]):
@@ -617,11 +626,11 @@ def main():
     batch_big_cities(cs)
     batch_rivers_through_cities(cs)
     batch_river_mouths()
-    where_is("mountains", "Mountains", ["Q8502", "Q8072"], 40, "In which country is {name}?", cs, "mtn", 120, 70)
-    where_is("lakes", "Lakes", ["Q23397"], 35, "In which country is {name}?", cs, "lake", 9999, 80)
-    where_is("islands", "Islands", ["Q23442"], 50, "Which country does the island of {name} belong to?", cs, "isl", 9999, 100)
+    where_is("mountains", "Mountains", ["Q8502", "Q8072"], 40, "In which country is {name}?", cs, "mtn", 120, 70, fame=FAME["mountain"])
+    where_is("lakes", "Lakes", ["Q23397"], 35, "In which country is {name}?", cs, "lake", 9999, 80, fame=FAME["lake"])
+    where_is("islands", "Islands", ["Q23442"], 50, "Which country does the island of {name} belong to?", cs, "isl", 9999, 100, fame=FAME["island"])
     where_is("heritage-sites", "Landmarks", [], 30, "In which country would you find {name}?", cs, "whs", 110, 60,
-             match="?x wdt:P1435 wd:Q9259.")  # UNESCO World Heritage Sites
+             match="?x wdt:P1435 wd:Q9259.", fame=FAME["heritage"])  # UNESCO World Heritage Sites
     write_index_and_report()
 
 

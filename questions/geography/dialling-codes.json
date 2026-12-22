@@ -5,9 +5,9 @@
 "q": "Which country has the international dialling code +241?",
 "a": "Gabon",
 "alt": [
+"République Gabonaise",
 "Gabonese Republic",
-"Republique Gabonaise",
-"République Gabonaise"
+"Republique Gabonaise"
 ],
 "say": "Which country has the international dialling code plus 2 4 1?",
 "d": 3,
@@ -105,16 +105,16 @@
 "q": "Which country has the international dialling code +225?",
 "a": "Ivory Coast",
 "alt": [
-"Cote d'Ivoire",
-"Republic of the Ivory Coast",
-"Cote-d'Ivoire",
-"Republic of Côte d'Ivoire",
-"Cote d'lvoire",
-"Cote Ivoire",
-"Côte-d'Ivoire",
-"Republic of Cote d'Ivoire",
 "Republic of Ivory Coast",
 "The Ivory Coast",
+"Republic of Cote d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Cote Ivoire",
+"Cote d'Ivoire",
+"Cote-d'Ivoire",
+"Côte-d'Ivoire",
+"Cote d'lvoire",
+"Republic of the Ivory Coast",
 "Côte d'Ivoire"
 ],
 "say": "Which country has the international dialling code plus 2 2 5?",
@@ -163,9 +163,9 @@
 "q": "Which country has the international dialling code +238?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cape Verde",
 "Republic of Cabo Verde",
 "Cape Verde Islands",
+"Republic of Cape Verde",
 "Cabo Verde"
 ],
 "say": "Which country has the international dialling code plus 2 3 8?",
@@ -190,8 +190,8 @@
 "q": "Which country has the international dialling code +266?",
 "a": "Lesotho",
 "alt": [
-"Kingdom of Lesotho",
-"The Mountain Kingdom"
+"The Mountain Kingdom",
+"Kingdom of Lesotho"
 ],
 "say": "Which country has the international dialling code plus 2 6 6?",
 "d": 3,
@@ -215,8 +215,8 @@
 "q": "Which country has the international dialling code +231?",
 "a": "Liberia",
 "alt": [
-"Liber",
-"Republic of Liberia"
+"Republic of Liberia",
+"Liber"
 ],
 "say": "Which country has the international dialling code plus 2 3 1?",
 "d": 3,
@@ -264,9 +264,9 @@
 "q": "Which country has the international dialling code +261?",
 "a": "Madagascar",
 "alt": [
-"Republic of Madagascar",
+"Malagaskar",
 "Malagascar",
-"Malagaskar"
+"Republic of Madagascar"
 ],
 "say": "Which country has the international dialling code plus 2 6 1?",
 "d": 3,
@@ -314,13 +314,13 @@
 "q": "Which country has the international dialling code +222?",
 "a": "Mauritania",
 "alt": [
-"Islamic Republic of Mauritania",
-"Gannaar",
-"Moritani",
-"Agawej",
-"Gànnaar",
-"Murutaane",
 "Muritanya",
+"Agawej",
+"Islamic Republic of Mauritania",
+"Murutaane",
+"Moritani",
+"Gànnaar",
+"Gannaar",
 "Mauretania"
 ],
 "say": "Which country has the international dialling code plus 2 2 2?",
@@ -345,9 +345,9 @@
 "q": "Which country has the international dialling code +230?",
 "a": "Mauritius",
 "alt": [
-"Republic of Mauritius",
 "Moris",
-"Maurice"
+"Maurice",
+"Republic of Mauritius"
 ],
 "say": "Which country has the international dialling code plus 2 3 0?",
 "d": 3,
@@ -371,11 +371,11 @@
 "q": "Which country has the international dialling code +212?",
 "a": "Morocco",
 "alt": [
-"Marocco",
-"Maroc",
-"Lmaġrib",
 "al-Maġrib",
-"Kingdom of Morocco"
+"Maroc",
+"Kingdom of Morocco",
+"Lmaġrib",
+"Marocco"
 ],
 "say": "Which country has the international dialling code plus 2 1 2?",
 "d": 3,
@@ -400,8 +400,8 @@
 "a": "Mozambique",
 "alt": [
 "República de Moçambique",
-"Moçambique",
-"Republic of Mozambique"
+"Republic of Mozambique",
+"Moçambique"
 ],
 "say": "Which country has the international dialling code plus 2 5 8?",
 "d": 3,
@@ -476,8 +476,8 @@
 "q": "Which country has the international dialling code +234?",
 "a": "Nigeria",
 "alt": [
-"Federal Republic of Nigeria",
-"Naija"
+"Naija",
+"Federal Republic of Nigeria"
 ],
 "say": "Which country has the international dialling code plus 2 3 4?",
 "d": 3,
@@ -501,11 +501,11 @@
 "q": "Which country has the international dialling code +256?",
 "a": "Uganda",
 "alt": [
+"The Republic of Uganda",
+"Republic of Uganda",
 "Pearl of Africa",
 "Ouganda",
-"The Republic of Uganda",
-"Ugandah",
-"Republic of Uganda"
+"Ugandah"
 ],
 "say": "Which country has the international dialling code plus 2 5 6?",
 "d": 3,
@@ -529,8 +529,8 @@
 "q": "Which country has the international dialling code +250?",
 "a": "Rwanda",
 "alt": [
-"Republic of Rwanda",
-"The Land of a Thousand Hills"
+"The Land of a Thousand Hills",
+"Republic of Rwanda"
 ],
 "say": "Which country has the international dialling code plus 2 5 0?",
 "d": 3,
@@ -555,8 +555,8 @@
 "a": "São Tomé and Príncipe",
 "alt": [
 "Democratic Republic of São Tomé and Príncipe",
-"Sao Tome & Principe",
-"São Tomé og Príncipe"
+"São Tomé og Príncipe",
+"Sao Tome & Principe"
 ],
 "say": "Which country has the international dialling code plus 2 3 9?",
 "d": 3,
@@ -676,14 +676,14 @@
 "q": "Which country has the international dialling code +249?",
 "a": "Sudan",
 "alt": [
+"Republic of Sudan",
+"the Sudan",
 "Republic of the Sudan",
-"North Sudan",
+"as-Sudan",
 "as-Sūdān",
 "Soudan",
-"the Sudan",
-"as-Sudan",
 "al-Sudan",
-"Republic of Sudan"
+"North Sudan"
 ],
 "say": "Which country has the international dialling code plus 2 4 9?",
 "d": 3,
@@ -850,13 +850,13 @@
 "q": "Which country has the international dialling code +44?",
 "a": "United Kingdom",
 "alt": [
-"the United Kingdom",
-"G B",
-"the UK",
+"Great Britain and Northern Ireland",
 "Great Britain",
+"the UK",
+"the United Kingdom",
 "U K",
 "United Kingdom of Great Britain and Northern Ireland",
-"Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
 "Britain"
 ],
@@ -882,13 +882,13 @@
 "q": "Which country has the international dialling code +86?",
 "a": "China",
 "alt": [
-"the People's Republic of China",
-"Red China",
-"P.R.C.",
 "The PRC",
 "Communist China",
+"P.R.C.",
+"Red China",
 "PR China",
-"China PR"
+"China PR",
+"the People's Republic of China"
 ],
 "say": "Which country has the international dialling code plus 8 6?",
 "d": 3,
@@ -936,13 +936,13 @@
 "q": "Which country has the international dialling code +81?",
 "a": "Japan",
 "alt": [
-"Nippon-koku",
-"Land of the Rising Sun",
-"Iapan",
-"State of Japan",
 "Land of Rising Sun",
+"Iapan",
+"Land of the Rising Sun",
+"Nihon-koku",
 "Iapon",
-"Nihon-koku"
+"State of Japan",
+"Nippon-koku"
 ],
 "say": "Which country has the international dialling code plus 8 1?",
 "d": 3,
@@ -990,16 +990,16 @@
 "q": "Which country has the international dialling code +375?",
 "a": "Belarus",
 "alt": [
+"White Russia",
+"Byeloruss",
+"Respublika Belarus'",
+"Belorussia",
+"Bielaruś",
 "Bielorussia",
 "Republic of Belarus",
-"Byelorussia",
-"Belorussia",
-"White Ruthenia",
-"White Russia",
-"Bielaruś",
-"Respublika Belarus'",
 "Respublika Bielaruś",
-"Byeloruss"
+"Byelorussia",
+"White Ruthenia"
 ],
 "say": "Which country has the international dialling code plus 3 7 5?",
 "d": 3,
@@ -1023,10 +1023,10 @@
 "q": "Which country has the international dialling code +354?",
 "a": "Iceland",
 "alt": [
-"Ysland",
-"Icelandic republic",
+"Republic of Iceland",
 "Isl.",
-"Republic of Iceland"
+"Icelandic republic",
+"Ysland"
 ],
 "say": "Which country has the international dialling code plus 3 5 4?",
 "d": 3,
@@ -1050,9 +1050,9 @@
 "q": "Which country has the international dialling code +372?",
 "a": "Estonia",
 "alt": [
-"Estland",
 "Republic of Estonia",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Estland"
 ],
 "say": "Which country has the international dialling code plus 3 7 2?",
 "d": 3,
@@ -1100,12 +1100,12 @@
 "q": "Which country has the international dialling code +371?",
 "a": "Latvia",
 "alt": [
-"Latveja",
-"Latvejas Republika",
 "Latvija",
-"Latvian Republic",
+"Latvijas Republika",
+"Latveja",
 "Republic of Latvia",
-"Latvijas Republika"
+"Latvian Republic",
+"Latvejas Republika"
 ],
 "say": "Which country has the international dialling code plus 3 7 1?",
 "d": 3,
@@ -1130,8 +1130,8 @@
 "a": "Ukraine",
 "alt": [
 "Ukr.",
-"Ukrainia",
-"Ukraïna"
+"Ukraïna",
+"Ukrainia"
 ],
 "say": "Which country has the international dialling code plus 3 8 0?",
 "d": 3,
@@ -1155,8 +1155,8 @@
 "q": "Which country has the international dialling code +420?",
 "a": "Czech Republic",
 "alt": [
-"Czechia",
-"the Czech Republic"
+"the Czech Republic",
+"Czechia"
 ],
 "say": "Which country has the international dialling code plus 4 2 0?",
 "d": 3,
@@ -1204,10 +1204,10 @@
 "q": "Which country has the international dialling code +386?",
 "a": "Slovenia",
 "alt": [
-"slo",
+"svn",
 "Republic of Slovenia",
-"Slovenija",
-"svn"
+"slo",
+"Slovenija"
 ],
 "say": "Which country has the international dialling code plus 3 8 6?",
 "d": 3,
@@ -1255,8 +1255,8 @@
 "q": "Which country has the international dialling code +40?",
 "a": "Romania",
 "alt": [
-"Rumania",
-"Roumania"
+"Roumania",
+"Rumania"
 ],
 "say": "Which country has the international dialling code plus 4 0?",
 "d": 3,
@@ -1280,8 +1280,8 @@
 "q": "Which country has the international dialling code +359?",
 "a": "Bulgaria",
 "alt": [
-"Republic of Bulgaria",
-"Bulgarian Republic"
+"Bulgarian Republic",
+"Republic of Bulgaria"
 ],
 "say": "Which country has the international dialling code plus 3 5 9?",
 "d": 3,
@@ -1305,12 +1305,12 @@
 "q": "Which country has the international dialling code +389?",
 "a": "North Macedonia",
 "alt": [
-"FYR Macedonia",
-"Former Yugoslav Republic of Macedonia",
+"Makedonia",
+"Republic of Macedonia",
 "Macedonia",
 "Republic of North Macedonia",
-"Makedonia",
-"Republic of Macedonia"
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia"
 ],
 "say": "Which country has the international dialling code plus 3 8 9?",
 "d": 3,
@@ -1335,11 +1335,11 @@
 "a": "Albania",
 "alt": [
 "Shqipërisë",
-"People's Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise",
-"People's Socialist Republic of Albania",
+"Republic of Albania",
 "Republika Popullore e Shqiperise",
-"Republic of Albania"
+"People's Republic of Albania",
+"People's Socialist Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise"
 ],
 "say": "Which country has the international dialling code plus 3 5 5?",
 "d": 3,
@@ -1387,9 +1387,9 @@
 "q": "Which country has the international dialling code +387?",
 "a": "Bosnia and Herzegovina",
 "alt": [
+"B&H",
 "Bosnia & Herzegovina",
 "Bosnia-Herzegovina",
-"B&H",
 "Bosnia and Hercegovina"
 ],
 "say": "Which country has the international dialling code plus 3 8 7?",
@@ -1463,8 +1463,8 @@
 "q": "Which country has the international dialling code +357?",
 "a": "Cyprus",
 "alt": [
-"Greek Cypriot State",
 "Republic of Cyprus",
+"Greek Cypriot State",
 "Greek Administration of Southern Cyprus"
 ],
 "say": "Which country has the international dialling code plus 3 5 7?",
@@ -1489,10 +1489,10 @@
 "q": "Which country has the international dialling code +995?",
 "a": "Georgia",
 "alt": [
-"Georgia (Sakartvelo)",
 "Sakartvelo",
+"Georgia (country)",
 "Republic of Georgia",
-"Georgia (country)"
+"Georgia (Sakartvelo)"
 ],
 "say": "Which country has the international dialling code plus 9 9 5?",
 "d": 3,
@@ -1540,14 +1540,14 @@
 "q": "Which country has the international dialling code +377?",
 "a": "Monaco",
 "alt": [
-"Prinçipatu de Mùnegu",
-"Principality and Diocese of Monaco",
-"Fort-Hercule",
 "Principality of Monaco",
-"Principato di Monaco",
+"Principality and Diocese of Monaco",
+"Mùnegu",
 "Principauté de Monaco",
 "Principatu de Mu̍negu",
-"Mùnegu"
+"Prinçipatu de Mùnegu",
+"Fort-Hercule",
+"Principato di Monaco"
 ],
 "say": "Which country has the international dialling code plus 3 7 7?",
 "d": 3,
@@ -1596,15 +1596,15 @@
 "q": "Which country has the international dialling code +379?",
 "a": "Vatican City",
 "alt": [
-"Vatican City State",
+"Stato della Città del Vaticano",
 "The Vatican",
+"Vatican City State",
+"Status Civitatis Vaticanae",
 "Città del Vaticano",
+"Holy See",
 "State of Vatican City",
 "Vatican",
-"Holy See",
-"Stato della Città del Vaticano",
-"Papal State",
-"Status Civitatis Vaticanae"
+"Papal State"
 ],
 "say": "Which country has the international dialling code plus 3 7 9?",
 "d": 3,
@@ -1747,9 +1747,9 @@
 "q": "Which country has the international dialling code +213?",
 "a": "Algeria",
 "alt": [
-"Djazaïr",
 "People's Democratic Republic of Algeria",
-"Dzayer"
+"Dzayer",
+"Djazaïr"
 ],
 "say": "Which country has the international dialling code plus 2 1 3?",
 "d": 3,
@@ -1797,8 +1797,8 @@
 "q": "Which country has the international dialling code +353?",
 "a": "Ireland",
 "alt": [
-"Southern Ireland",
 "Irish Republic",
+"Southern Ireland",
 "Éire"
 ],
 "say": "Which country has the international dialling code plus 3 5 3?",
@@ -1892,8 +1892,8 @@
 "q": "Which country has the international dialling code +31?",
 "a": "Netherlands",
 "alt": [
-"the Netherlands",
 "Nederlanden",
+"the Netherlands",
 "Kingdom of Netherlands",
 "Holland"
 ],
@@ -1967,10 +1967,10 @@
 "q": "Which country has the international dialling code +358?",
 "a": "Finland",
 "alt": [
-"Finnia",
-"Suomen tasavalta",
 "Republic of Finland",
+"Finnia",
 "Land of Thousand Lakes",
+"Suomen tasavalta",
 "Republiken Finland"
 ],
 "say": "Which country has the international dialling code plus 3 5 8?",
@@ -1995,11 +1995,11 @@
 "q": "Which country has the international dialling code +65?",
 "a": "Singapore",
 "alt": [
-"Singapore City",
-"S'pore",
-"Lion City",
 "Republic of Singapore",
-"Garden City"
+"Singapore City",
+"Lion City",
+"Garden City",
+"S'pore"
 ],
 "say": "Which country has the international dialling code plus 6 5?",
 "d": 3,
@@ -2023,8 +2023,8 @@
 "q": "Which country has the international dialling code +46?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "say": "Which country has the international dialling code plus 4 6?",
 "d": 3,
@@ -2120,8 +2120,8 @@
 "q": "Which country has the international dialling code +39?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "say": "Which country has the international dialling code plus 3 9?",
 "d": 3,
@@ -2145,9 +2145,9 @@
 "q": "Which country has the international dialling code +41?",
 "a": "Switzerland",
 "alt": [
-"Swiss Confederation",
 "Confoederatio Helvetica",
-"Swiss"
+"Swiss",
+"Swiss Confederation"
 ],
 "say": "Which country has the international dialling code plus 4 1?",
 "d": 3,
@@ -2172,8 +2172,8 @@
 "a": "Bahrain",
 "alt": [
 "Dawlat al-Bahrain",
-"Bahrein Islands",
-"Kingdom of Bahrain"
+"Kingdom of Bahrain",
+"Bahrein Islands"
 ],
 "say": "Which country has the international dialling code plus 9 7 3?",
 "d": 3,
@@ -2269,17 +2269,17 @@
 "q": "Which country has the international dialling code +61?",
 "a": "Australia",
 "alt": [
-"Stria",
-"Stralia",
-"Commonwealth of Australia",
-"'Straya",
-"Straya",
 "Nova Hollandia",
-"The Commonwealth of Australia",
-"Aussieland",
 "New Hollandia",
+"Commonwealth of Australia",
 "New Holland",
-"Down Under"
+"'Straya",
+"Stria",
+"Aussieland",
+"The Commonwealth of Australia",
+"Down Under",
+"Stralia",
+"Straya"
 ],
 "say": "Which country has the international dialling code plus 6 1?",
 "d": 3,
@@ -2303,9 +2303,9 @@
 "q": "Which country has the international dialling code +30?",
 "a": "Greece",
 "alt": [
-"Hellas, Greece",
 "Hellenic Republic",
-"Greek Republic"
+"Greek Republic",
+"Hellas, Greece"
 ],
 "say": "Which country has the international dialling code plus 3 0?",
 "d": 3,
@@ -2330,8 +2330,8 @@
 "a": "Argentina",
 "alt": [
 "Republic of Argentina",
-"Republica Argentina",
-"Argentine Republic"
+"Argentine Republic",
+"Republica Argentina"
 ],
 "say": "Which country has the international dialling code plus 5 4?",
 "d": 3,
@@ -2355,9 +2355,9 @@
 "q": "Which country has the international dialling code +51?",
 "a": "Peru",
 "alt": [
+"Republica del Peru",
 "Republic of Peru",
-"per",
-"Republica del Peru"
+"per"
 ],
 "say": "Which country has the international dialling code plus 5 1?",
 "d": 3,
@@ -2382,9 +2382,9 @@
 "a": "North Korea",
 "alt": [
 "DPRK",
-"N. Korea",
 "Democratic People's Republic of Korea",
-"DPR Korea"
+"DPR Korea",
+"N. Korea"
 ],
 "say": "Which country has the international dialling code plus 8 5 0?",
 "d": 3,
@@ -2408,12 +2408,12 @@
 "q": "Which country has the international dialling code +855?",
 "a": "Cambodia",
 "alt": [
-"Kampuchea",
-"Kingdom of Cambodia",
+"Campuchia",
 "Camboya",
+"Kampuchea",
 "Kamboja",
 "Kambodzha",
-"Campuchia"
+"Kingdom of Cambodia"
 ],
 "say": "Which country has the international dialling code plus 8 5 5?",
 "d": 3,
@@ -2487,8 +2487,8 @@
 "q": "Which country has the international dialling code +670?",
 "a": "Timor-Leste",
 "alt": [
-"East Timor",
-"Democratic Republic of Timor-Leste"
+"Democratic Republic of Timor-Leste",
+"East Timor"
 ],
 "say": "Which country has the international dialling code plus 6 7 0?",
 "d": 3,
@@ -2536,8 +2536,8 @@
 "q": "Which country has the international dialling code +64?",
 "a": "New Zealand",
 "alt": [
-"Dominion of New Zealand",
-"Aotearoa New Zealand"
+"Aotearoa New Zealand",
+"Dominion of New Zealand"
 ],
 "say": "Which country has the international dialling code plus 6 4?",
 "d": 3,
@@ -2561,16 +2561,16 @@
 "q": "Which country has the international dialling code +91?",
 "a": "India",
 "alt": [
-"Hindoostan",
-"Republic of India",
-"Bharatvarsh",
-"Tianzhu",
-"Al Hind",
-"Bharat Ganarajya",
 "Hindustan",
-"Indostan",
+"Bharata",
+"Al Hind",
 "Tenjiku",
-"Bharata"
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Indostan",
+"Bharat Ganarajya",
+"Bharatvarsh"
 ],
 "say": "Which country has the international dialling code plus 9 1?",
 "d": 3,
@@ -2693,8 +2693,8 @@
 "q": "Which country has the international dialling code +678?",
 "a": "Vanuatu",
 "alt": [
-"vut",
 "van",
+"vut",
 "Republic of Vanuatu"
 ],
 "say": "Which country has the international dialling code plus 6 7 8?",
@@ -2743,13 +2743,13 @@
 "q": "Which country has the international dialling code +680?",
 "a": "Palau",
 "alt": [
-"Belau",
-"Peeloo",
-"Pellew",
-"Pelew islands",
-"Pelew",
 "Republic of Belau",
-"Republic of Palau"
+"Pelew islands",
+"Pellew",
+"Belau",
+"Republic of Palau",
+"Peeloo",
+"Pelew"
 ],
 "say": "Which country has the international dialling code plus 6 8 0?",
 "d": 3,
@@ -2773,10 +2773,10 @@
 "q": "Which country has the international dialling code +674?",
 "a": "Nauru",
 "alt": [
-"Naoero",
 "Republic of Nauru",
-"Republic of Naoero",
-"Pleasant Island"
+"Pleasant Island",
+"Naoero",
+"Republic of Naoero"
 ],
 "say": "Which country has the international dialling code plus 6 7 4?",
 "d": 3,
@@ -2800,9 +2800,9 @@
 "q": "Which country has the international dialling code +691?",
 "a": "Micronesia",
 "alt": [
-"Federated States of Micronesia, FSM",
+"Fed. Sts. of Micronesia",
 "Fed. Sts. Micronesia",
-"Fed. Sts. of Micronesia"
+"Federated States of Micronesia, FSM"
 ],
 "say": "Which country has the international dialling code plus 6 9 1?",
 "d": 3,
@@ -2874,8 +2874,8 @@
 "q": "Which country has the international dialling code +976?",
 "a": "Mongolia",
 "alt": [
-"State of Mongolia",
-"Mongol State"
+"Mongol State",
+"State of Mongolia"
 ],
 "say": "Which country has the international dialling code plus 9 7 6?",
 "d": 3,
@@ -2899,10 +2899,10 @@
 "q": "Which country has the international dialling code +679?",
 "a": "Fiji",
 "alt": [
-"Republic of Fiji",
+"Viti",
 "Matanitu Tugalala o Viti",
 "Republic of the Fiji Islands",
-"Viti"
+"Republic of Fiji"
 ],
 "say": "Which country has the international dialling code plus 6 7 9?",
 "d": 3,
@@ -2926,8 +2926,8 @@
 "q": "Which country has the international dialling code +58?",
 "a": "Venezuela",
 "alt": [
-"Republic of Venezuela",
 "BR Venezuela",
+"Republic of Venezuela",
 "Bolivarian Republic of Venezuela"
 ],
 "say": "Which country has the international dialling code plus 5 8?",
@@ -2952,10 +2952,10 @@
 "q": "Which country has the international dialling code +597?",
 "a": "Suriname",
 "alt": [
-"Republic of Suriname",
-"Dutch Guiana",
-"Republic of Surinam",
 "Surinam",
+"Republic of Suriname",
+"Republic of Surinam",
+"Dutch Guiana",
 "Surrinam"
 ],
 "say": "Which country has the international dialling code plus 5 9 7?",
@@ -3005,8 +3005,8 @@
 "q": "Which country has the international dialling code +592?",
 "a": "Guyana",
 "alt": [
-"Republic of Guyana",
-"Co-operative Republic of Guyana"
+"Co-operative Republic of Guyana",
+"Republic of Guyana"
 ],
 "say": "Which country has the international dialling code plus 5 9 2?",
 "d": 3,
@@ -3030,10 +3030,10 @@
 "q": "Which country has the international dialling code +593?",
 "a": "Ecuador",
 "alt": [
-"Republic of Equator",
 "The Ecuadorian State",
 "Republic of the Equator",
-"Republic of Ecuador"
+"Republic of Ecuador",
+"Republic of Equator"
 ],
 "say": "Which country has the international dialling code plus 5 9 3?",
 "d": 3,
@@ -3057,8 +3057,8 @@
 "q": "Which country has the international dialling code +57?",
 "a": "Colombia",
 "alt": [
-"The Republic of Colombia",
 "Republic of Colombia",
+"The Republic of Colombia",
 "Columbia"
 ],
 "say": "Which country has the international dialling code plus 5 7?",
@@ -3083,9 +3083,9 @@
 "q": "Which country has the international dialling code +591?",
 "a": "Bolivia",
 "alt": [
-"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia"
+"Plurinational State of Bolivia",
+"Republic of Bolivia"
 ],
 "say": "Which country has the international dialling code plus 5 9 1?",
 "d": 3,
@@ -3134,11 +3134,11 @@
 "q": "Which country has the international dialling code +1784?",
 "a": "Saint Vincent and the Grenadines",
 "alt": [
-"vct",
-"St Vincent",
-"St. Vincent and the Grenadines",
 "St Vincent and the Grenadines",
+"St Vincent",
 "Saint Vincent",
+"vct",
+"St. Vincent and the Grenadines",
 "St. Vincent"
 ],
 "say": "Which country has the international dialling code plus 1 7 8 4?",
@@ -3163,9 +3163,9 @@
 "q": "Which country has the international dialling code +1758?",
 "a": "Saint Lucia",
 "alt": [
-"lca",
-"St Lucia",
 "Iyonola",
+"St Lucia",
+"lca",
 "St. Lucia",
 "Hewanorra"
 ],
@@ -3191,15 +3191,15 @@
 "q": "Which country has the international dialling code +1869?",
 "a": "Saint Kitts and Nevis",
 "alt": [
-"Kitts & Nevis",
-"Federation of Saint Christopher and Nevis",
-"St. Kitts and Nevis",
 "Kitts and Nevis",
 "St Kitts and Nevis",
-"St. Kitts & Nevis",
+"St. Kitts and Nevis",
 "Federation of Saint Kitts and Nevis",
 "St Kitts & Nevis",
-"Saint Christopher and Nevis"
+"St. Kitts & Nevis",
+"Saint Christopher and Nevis",
+"Federation of Saint Christopher and Nevis",
+"Kitts & Nevis"
 ],
 "say": "Which country has the international dialling code plus 1 8 6 9?",
 "d": 3,
@@ -3317,10 +3317,10 @@
 "q": "Which country has the international dialling code +1242?",
 "a": "Bahamas",
 "alt": [
-"Commonwealth of the Bahamas",
+"Bahama Islands",
 "Commonwealth of The Bahamas",
-"Bahamas, The",
-"Bahama Islands"
+"Commonwealth of the Bahamas",
+"Bahamas, The"
 ],
 "say": "Which country has the international dialling code plus 1 2 4 2?",
 "d": 3,
@@ -3369,8 +3369,8 @@
 "q": "Which country has the international dialling code +504?",
 "a": "Honduras",
 "alt": [
-"Republic of Honduras",
-"Honduran Republic"
+"Honduran Republic",
+"Republic of Honduras"
 ],
 "say": "Which country has the international dialling code plus 5 0 4?",
 "d": 3,
@@ -3394,10 +3394,10 @@
 "q": "Which country has the international dialling code +1767?",
 "a": "Dominica",
 "alt": [
-"Island of Dominica",
-"Commonwealth of Dominica",
 "The Commonwealth of Dominica",
-"Wai'tu kubuli"
+"Commonwealth of Dominica",
+"Wai'tu kubuli",
+"Island of Dominica"
 ],
 "say": "Which country has the international dialling code plus 1 7 6 7?",
 "d": 3,
@@ -3421,11 +3421,11 @@
 "q": "Which country has the international dialling code +20?",
 "a": "Egypt",
 "alt": [
-"Arab Rep. Egypt",
 "Republic of Egypt",
 "Rep. Egypt",
 "Misr",
-"Arab Republic of Egypt"
+"Arab Republic of Egypt",
+"Arab Rep. Egypt"
 ],
 "say": "Which country has the international dialling code plus 2 0?",
 "d": 3,
@@ -3449,9 +3449,9 @@
 "q": "Which country has the international dialling code +509?",
 "a": "Haiti",
 "alt": [
-"Republic of Haiti",
-"Haitian Republic",
 "Ayiti",
+"Haitian Republic",
+"Republic of Haiti",
 "Hayti"
 ],
 "say": "Which country has the international dialling code plus 5 0 9?",
@@ -3476,8 +3476,8 @@
 "q": "Which country has the international dialling code +503?",
 "a": "El Salvador",
 "alt": [
-"Republic of El Salvador",
-"Salvador"
+"Salvador",
+"Republic of El Salvador"
 ],
 "say": "Which country has the international dialling code plus 5 0 3?",
 "d": 3,
@@ -3648,11 +3648,11 @@
 "q": "Which country has the international dialling code +962?",
 "a": "Jordan",
 "alt": [
-"Yarden",
 "Kingdom of Jordan",
+"Hashemite Kingdom of Jordan",
 "State of Jordan",
-"Giordania",
-"Hashemite Kingdom of Jordan"
+"Yarden",
+"Giordania"
 ],
 "say": "Which country has the international dialling code plus 9 6 2?",
 "d": 3,
@@ -3773,10 +3773,10 @@
 "q": "Which country has the international dialling code +961?",
 "a": "Lebanon",
 "alt": [
-"Lebanese Republic",
-"State of Lebanon",
 "Lubnan",
-"Republic of Lebanon"
+"State of Lebanon",
+"Republic of Lebanon",
+"Lebanese Republic"
 ],
 "say": "Which country has the international dialling code plus 9 6 1?",
 "d": 3,
@@ -3849,9 +3849,9 @@
 "q": "Which country has the international dialling code +95?",
 "a": "Myanmar",
 "alt": [
-"Union of Burma",
 "Birmania",
 "Republic of the Union of Myanmar",
+"Union of Burma",
 "Burma"
 ],
 "say": "Which country has the international dialling code plus 9 5?",
@@ -3876,37 +3876,37 @@
 "q": "Which country has the international dialling code +977?",
 "a": "Nepal",
 "alt": [
-"Nei-pal",
-"Nehpal",
-"Bal-po'i yul",
-"Nercerri",
-"Ni-po-louo",
-"Paï-pou",
-"Naipál",
-"Nekpal",
-"Pai-pou",
-"Palpou",
-"Ni-po-lo",
-"Bal-bo",
-"Pa-le-pou",
-"Pa-lo-pou",
-"Necbal",
 "Ne-pel",
-"Niepal",
-"Pa-eul-pou",
-"Naipala",
-"Nipal",
+"Necbal",
+"Bal-yul",
 "Nepaul",
-"Palpa",
-"Balpo",
+"Bal-po'i yul",
+"Paï-pou",
+"Nipal",
+"Palpou",
+"Naipala",
+"Pa-eul-pou",
+"Pai-pou",
 "Balpo-yul",
 "Nepall",
-"Federal Democratic Republic of Nepal",
-"Balbo",
-"Bal-yul",
+"Naipál",
+"Pa-lo-pou",
+"Nercerri",
+"Nei-pal",
+"Ni-po-lo",
+"Nehpal",
+"Balpo",
+"Nekbal",
+"Bal-bo",
+"Pa-le-pou",
+"Nekpal",
+"Ni-po-louo",
+"Palpa",
+"Niepal",
 "Népaal",
-"Naipála",
-"Nekbal"
+"Balbo",
+"Federal Democratic Republic of Nepal",
+"Naipála"
 ],
 "say": "Which country has the international dialling code plus 9 7 7?",
 "d": 3,
@@ -3930,8 +3930,8 @@
 "q": "Which country has the international dialling code +968?",
 "a": "Oman",
 "alt": [
-"omn",
 "Uman",
+"omn",
 "Sultanate of Oman"
 ],
 "say": "Which country has the international dialling code plus 9 6 8?",
@@ -3981,8 +3981,8 @@
 "q": "Which country has the international dialling code +974?",
 "a": "Qatar",
 "alt": [
-"State of Qatar",
-"qat"
+"qat",
+"State of Qatar"
 ],
 "say": "Which country has the international dialling code plus 9 7 4?",
 "d": 3,
@@ -4031,14 +4031,14 @@
 "q": "Which country has the international dialling code +94?",
 "a": "Sri Lanka",
 "alt": [
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka",
 "Ceylan",
 "sri",
-"Serendib",
 "Lanka, Sri",
 "Taprobane",
-"lke"
+"Serendib",
+"lke",
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka"
 ],
 "say": "Which country has the international dialling code plus 9 4?",
 "d": 3,
@@ -4062,8 +4062,8 @@
 "q": "Which country has the international dialling code +963?",
 "a": "Syria",
 "alt": [
-"Sūriyā",
-"Syrian Arab Republic"
+"Syrian Arab Republic",
+"Sūriyā"
 ],
 "say": "Which country has the international dialling code plus 9 6 3?",
 "d": 3,
@@ -4111,17 +4111,17 @@
 "q": "Which country has the international dialling code +886?",
 "a": "Taiwan",
 "alt": [
-"Republic of China (Taiwan)",
-"Chinese Taipei",
-"Taiwan ROC",
-"The ROC",
-"China, Republic of",
-"Free China",
-"Chunghwa Minkwo",
-"Chinese Republic",
 "Republic of China",
 "Nationalist China",
-"Chunghwa Minkuo"
+"Free China",
+"The ROC",
+"Chunghwa Minkwo",
+"China, Republic of",
+"Chinese Taipei",
+"Republic of China (Taiwan)",
+"Chunghwa Minkuo",
+"Chinese Republic",
+"Taiwan ROC"
 ],
 "say": "Which country has the international dialling code plus 8 8 6?",
 "d": 3,
@@ -4146,12 +4146,12 @@
 "a": "Thailand",
 "alt": [
 "The Kingdom of Thailand",
+"The Kingdom of Siam",
 "Kingdom of Siam",
-"Kingdom of Thailand",
 "Thai",
-"Ratcha-anachak Thai",
 "Prathet Thai",
-"The Kingdom of Siam"
+"Ratcha-anachak Thai",
+"Kingdom of Thailand"
 ],
 "say": "Which country has the international dialling code plus 6 6?",
 "d": 3,
@@ -4199,12 +4199,12 @@
 "q": "Which country has the international dialling code +971?",
 "a": "United Arab Emirates",
 "alt": [
-"the United Arab Emirates",
-"the Emirates",
 "U.A.E.",
-"the U.A.E.",
+"the UAE",
+"the Emirates",
 "Emirates",
-"the UAE"
+"the U.A.E.",
+"the United Arab Emirates"
 ],
 "say": "Which country has the international dialling code plus 9 7 1?",
 "d": 3,
@@ -4254,15 +4254,15 @@
 "a": "South Korea",
 "alt": [
 "Rep. Korea",
-"Hanguk",
-"Korea Republic",
-"S. Korea",
 "Republic of Korea",
 "Daehan Minguk",
-"Korea (South)",
 "Choson",
-"Silla",
-"Daehanminguk"
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea Republic",
+"Korea (South)",
+"Silla"
 ],
 "say": "Which country has the international dialling code plus 8 2?",
 "d": 3,
@@ -4286,13 +4286,13 @@
 "q": "Which country has the international dialling code +93?",
 "a": "Afghanistan",
 "alt": [
-"Afghanisthan",
-"Affghanisthan",
-"Afghania",
-"Affghanistan",
 "Affghaunistan",
+"Afghania",
+"Affghanisthan",
+"Afghaunistan",
+"Affghanistan",
 "Afghaunistaun",
-"Afghaunistan"
+"Afghanisthan"
 ],
 "say": "Which country has the international dialling code plus 9 3?",
 "d": 3,
@@ -4316,10 +4316,10 @@
 "q": "Which country has the international dialling code +880?",
 "a": "Bangladesh",
 "alt": [
+"Country of Bengal",
 "Bangla Desh",
-"Land of Bengal",
 "People's Republic of Bangladesh",
-"Country of Bengal"
+"Land of Bengal"
 ],
 "say": "Which country has the international dialling code plus 8 8 0?",
 "d": 3,
@@ -4441,10 +4441,10 @@
 "q": "Which country has the international dialling code +255?",
 "a": "Tanzania",
 "alt": [
-"Tanzania, United Republic of",
 "United Republic of Tanganyika and Zanzibar",
+"tza",
 "United Republic of Tanzania",
-"tza"
+"Tanzania, United Republic of"
 ],
 "say": "Which country has the international dialling code plus 2 5 5?",
 "d": 3,
@@ -4468,9 +4468,9 @@
 "q": "Which country has the international dialling code +63?",
 "a": "Philippines",
 "alt": [
-"The Philippines",
+"Philippine Islands",
 "Republic of the Philippines",
-"Philippine Islands"
+"The Philippines"
 ],
 "say": "Which country has the international dialling code plus 6 3?",
 "d": 3,
@@ -4567,8 +4567,8 @@
 "q": "Which country has the international dialling code +260?",
 "a": "Zambia",
 "alt": [
-"Zed",
-"Republic of Zambia"
+"Republic of Zambia",
+"Zed"
 ],
 "say": "Which country has the international dialling code plus 2 6 0?",
 "d": 3,
@@ -4593,8 +4593,8 @@
 "a": "Zimbabwe",
 "alt": [
 "Zimbabwe Rhodesia",
-"Rhodesia",
 "Republic of Zimbabwe",
+"Rhodesia",
 "Southern Rhodesia"
 ],
 "say": "Which country has the international dialling code plus 2 6 3?",
@@ -4619,8 +4619,8 @@
 "q": "Which country has the international dialling code +211?",
 "a": "South Sudan",
 "alt": [
-"Southern Sudan",
-"Republic of South Sudan"
+"Republic of South Sudan",
+"Southern Sudan"
 ],
 "say": "Which country has the international dialling code plus 2 1 1?",
 "d": 3,
@@ -4644,11 +4644,11 @@
 "q": "Which country has the international dialling code +52?",
 "a": "Mexico",
 "alt": [
-"United States of Mexico",
+"United Mexican States",
 "US of M",
-"Mexican United States",
+"United States of Mexico",
 "Mexican Republic",
-"United Mexican States"
+"Mexican United States"
 ],
 "say": "Which country has the international dialling code plus 5 2?",
 "d": 3,
@@ -4696,8 +4696,8 @@
 "q": "Which country has the international dialling code +267?",
 "a": "Botswana",
 "alt": [
-"Republic of Botswana",
-"Lefatshe la Botswana"
+"Lefatshe la Botswana",
+"Republic of Botswana"
 ],
 "say": "Which country has the international dialling code plus 2 6 7?",
 "d": 3,
@@ -4745,9 +4745,9 @@
 "q": "Which country has the international dialling code +257?",
 "a": "Burundi",
 "alt": [
+"Republic of Burundi",
 "Gouvernement du Burundi",
-"Republika y'Uburundi",
-"Republic of Burundi"
+"Republika y'Uburundi"
 ],
 "say": "Which country has the international dialling code plus 2 5 7?",
 "d": 3,
@@ -4771,14 +4771,14 @@
 "q": "Which country has the international dialling code +269?",
 "a": "Comoros",
 "alt": [
-"Massiwa ya komori",
-"Juzur al-Qamar",
-"Union of the Comoros",
-"Udzima wa Komori",
-"Union des Comores",
 "ouvoimoja wakomori",
+"Union des Comores",
+"Juzur al-Qumur",
 "the Comoros",
-"Juzur al-Qumur"
+"Union of the Comoros",
+"Massiwa ya komori",
+"Udzima wa Komori",
+"Juzur al-Qamar"
 ],
 "say": "Which country has the international dialling code plus 2 6 9?",
 "d": 3,
@@ -4802,12 +4802,12 @@
 "q": "Which country has the international dialling code +242?",
 "a": "Republic of the Congo",
 "alt": [
-"Republic of Congo",
-"Congo Republic",
-"Rep. Congo",
 "Congo (Brazzaville)",
+"Congo Republic",
 "Republique du Congo",
 "République du Congo",
+"Rep. Congo",
+"Republic of Congo",
 "Congo",
 "Congo Brazzaville"
 ],
@@ -4833,13 +4833,13 @@
 "q": "Which country has the international dialling code +243?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Dem. Rep. Congo",
 "Congo (Kinshasa)",
 "Dem. Republic of the Congo",
-"Dem. Republic of Congo",
 "DR Congo",
-"Democratic Republic of Congo",
 "D.R.C.",
-"Dem. Rep. Congo",
+"Democratic Republic of Congo",
+"Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
 "say": "Which country has the international dialling code plus 2 4 3?",
@@ -4864,10 +4864,10 @@
 "q": "Which country has the international dialling code +253?",
 "a": "Djibouti",
 "alt": [
-"Republic of Djibouti",
-"Gabuuti",
 "Jabuuti",
-"Jībūtī"
+"Gabuuti",
+"Jībūtī",
+"Republic of Djibouti"
 ],
 "say": "Which country has the international dialling code plus 2 5 3?",
 "d": 3,
@@ -4915,8 +4915,8 @@
 "q": "Which country has the international dialling code +291?",
 "a": "Eritrea",
 "alt": [
-"Ertrā",
 "Iritriyā",
+"Ertrā",
 "State of Eritrea"
 ],
 "say": "Which country has the international dialling code plus 2 9 1?",
