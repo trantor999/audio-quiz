@@ -452,9 +452,11 @@ function renderSettings() {
   $("set-topic").checked = settings.sayTopic;
   const vs = $("set-voice");
   vs.length = 1;
+  const best = sp.bestVoice(settings.lang);
+  vs.options[0].textContent = best ? `Automatic – best installed (${best.name})` : "Automatic – best installed";
   for (const v of sp.getVoices(settings.lang)) {
     const o = document.createElement("option");
-    o.value = v.voiceURI; o.textContent = `${v.name} (${v.lang})`;
+    o.value = v.voiceURI; o.textContent = `${v.name} · ${v.lang} · ${sp.qualityLabel(sp.voiceQuality(v))}`;
     vs.append(o);
   }
   vs.value = settings.voice;
@@ -466,6 +468,8 @@ $("set-diff").onchange = (e) => { settings.minDiff = Number(e.target.value); sav
 $("set-rate").oninput = (e) => { settings.rate = Number(e.target.value); $("rate-val").textContent = settings.rate + "×"; saveSettings(); };
 $("set-rate").onchange = () => { sp.unlock(); say("This is how fast I'll read the questions."); };
 $("set-lang").onchange = (e) => { settings.lang = e.target.value; settings.voice = ""; saveSettings(); renderSettings(); };
+// Voices can arrive a moment after the page loads (iPhone), so refresh the list when they do.
+if (sp.support.tts) speechSynthesis.addEventListener?.("voiceschanged", () => { if (!$("view-settings").hidden) renderSettings(); });
 $("set-voice").onchange = (e) => { settings.voice = e.target.value; saveSettings(); sp.unlock(); say("Hello, I'll be your quizmaster."); };
 $("set-topic").onchange = (e) => { settings.sayTopic = e.target.checked; saveSettings(); };
 $("btn-sync").onclick = async () => {

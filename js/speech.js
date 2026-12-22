@@ -28,10 +28,33 @@ if (support.tts) {
   speechSynthesis.addEventListener?.("voiceschanged", loadVoices);
 }
 
+// Novelty and old-style voices that ship with iPhones and Macs and sound robotic.
+const ROBOTIC = /\b(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Grandma|Grandpa|Eddy|Flo|Reed|Rocko|Sandy|Shelley)\b/i;
+
+// How natural a voice is likely to sound: higher is better.
+export function voiceQuality(v) {
+  const id = `${v.voiceURI} ${v.name}`;
+  if (ROBOTIC.test(v.name)) return 0;
+  if (/premium/i.test(id)) return 4;
+  if (/enhanced|neural|natural|online/i.test(id)) return 3;
+  if (/google|siri/i.test(id)) return 2;
+  if (/compact/i.test(id)) return 1;
+  return 1.5;
+}
+export const qualityLabel = (q) => ({ 0: "robotic", 1: "basic", 1.5: "standard", 2: "good", 3: "enhanced", 4: "premium" })[q] || "";
+
+// English voices, best first.
 export function getVoices(lang) {
   const list = voices.length ? voices : loadVoices();
-  const base = (lang || "en").slice(0, 2);
-  return list.filter((v) => v.lang && v.lang.toLowerCase().startsWith(base));
+  const base = (lang || "en").slice(0, 2).toLowerCase();
+  const want = (lang || "").toLowerCase().replace("_", "-");
+  const score = (v) => voiceQuality(v) * 10 + (v.lang.toLowerCase().replace("_", "-") === want ? 2 : 0) + (v.localService ? 0.5 : 0);
+  return list.filter((v) => v.lang && v.lang.toLowerCase().startsWith(base)).sort((a, b) => score(b) - score(a));
+}
+
+// The best voice available for a language (used when you haven't picked one yourself).
+export function bestVoice(lang) {
+  return getVoices(lang)[0] || null;
 }
 
 // Call from a tap handler. Primes speech output and the sound-effects channel.
@@ -80,8 +103,8 @@ export function speak(text, { lang = "en-GB", rate = 1, voiceURI = "" } = {}) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = lang;
     u.rate = rate;
-    const v = voiceURI && (voices.length ? voices : loadVoices()).find((x) => x.voiceURI === voiceURI);
-    if (v) u.voice = v;
+    const v = (voiceURI && (voices.length ? voices : loadVoices()).find((x) => x.voiceURI === voiceURI)) || bestVoice(lang);
+    if (v) { u.voice = v; u.lang = v.lang; }
     let done = false;
     const finish = () => { if (!done) { done = true; clearTimeout(timer); resolve(); } };
     // Backup in case "end" never fires: ~75ms per character at normal speed, plus slack.
