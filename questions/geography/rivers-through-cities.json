@@ -41,42 +41,42 @@
 "q": "Which river flows through Chongqing?",
 "a": "Yangtze River",
 "alt": [
-"Wu River",
 "Jialing River",
-"Wu",
-"Yangtze",
+"Wu River",
 "Jialing",
-"Wu Jiang",
-"Chang Jiang River",
-"Yangzi River",
-"Yang-tse-kiang",
-"Jiang River",
-"Changjiang River",
-"Yangtsze River",
-"Yan-tse-kian",
-"Yangtse-chiang",
-"Kyang River",
-"Chang Jiang",
+"Yangtze",
+"Wu",
+"Jialing Jiang",
 "Kyang",
+"Chang Jiang River",
+"Changjiang River",
+"Yan-tse-kian",
+"Yang-tse-kiang",
+"Kiang",
+"Jiang River",
+"Jiang",
+"Yangtsze River",
 "Yang-tsze-kiang",
-"Kian",
+"Yang-tsze",
 "Yang-tse River",
-"Yan-tse",
-"Yang-tze River",
-"Yang-tse",
 "Yangtse River",
 "Yantse Kiang",
+"Kyang River",
 "Kiang River",
-"Changjiang",
-"Jiang",
-"Yangzi",
 "Yangtzekiang",
-"Yang-tze",
-"Yang-tsze",
-"Ch'ang Chiang",
-"Kiang",
+"Changjiang",
+"Yangzi River",
 "Blue River",
-"Jialing Jiang"
+"Yang-tze",
+"Yangtse-chiang",
+"Yangzi",
+"Ch'ang Chiang",
+"Kian",
+"Chang Jiang",
+"Yang-tze River",
+"Yang-tse",
+"Yan-tse",
+"Wu Jiang"
 ],
 "d": 3,
 "src": "wikidata:Q11725 P206"
@@ -88,35 +88,35 @@
 "a": "Yangtze River",
 "alt": [
 "Yangtze",
-"Chang Jiang River",
-"Yangzi River",
-"Yang-tse-kiang",
-"Jiang River",
-"Changjiang River",
-"Yangtsze River",
-"Yan-tse-kian",
-"Yangtse-chiang",
-"Kyang River",
-"Chang Jiang",
 "Kyang",
+"Chang Jiang River",
+"Changjiang River",
+"Yan-tse-kian",
+"Yang-tse-kiang",
+"Kiang",
+"Jiang River",
+"Jiang",
+"Yangtsze River",
 "Yang-tsze-kiang",
-"Kian",
+"Yang-tsze",
 "Yang-tse River",
-"Yan-tse",
-"Yang-tze River",
-"Yang-tse",
 "Yangtse River",
 "Yantse Kiang",
+"Kyang River",
 "Kiang River",
-"Changjiang",
-"Jiang",
-"Yangzi",
 "Yangtzekiang",
+"Changjiang",
+"Yangzi River",
+"Blue River",
 "Yang-tze",
-"Yang-tsze",
+"Yangtse-chiang",
+"Yangzi",
 "Ch'ang Chiang",
-"Kiang",
-"Blue River"
+"Kian",
+"Chang Jiang",
+"Yang-tze River",
+"Yang-tse",
+"Yan-tse"
 ],
 "d": 2,
 "src": "wikidata:Q11746 P206"
@@ -160,11 +160,11 @@
 "q": "Which river flows through Ghent?",
 "a": "Scheldt",
 "alt": [
-"Zuidlede",
 "Lys",
+"Zuidlede",
+"Leie",
 "Goudne Riviere",
 "Golden River",
-"Leie",
 "Le Sceau"
 ],
 "d": 3,
@@ -176,12 +176,12 @@
 "q": "Which river flows through Maastricht?",
 "a": "Meuse",
 "alt": [
-"Moûze",
 "Mosa",
 "Meuse River",
-"Maas",
+"Moûze",
+"Maos",
 "Mouze",
-"Maos"
+"Maas"
 ],
 "d": 3,
 "src": "wikidata:Q1309 P206"
@@ -192,10 +192,10 @@
 "q": "Which river flows through Pittsburgh?",
 "a": "Ohio River",
 "alt": [
-"Monongahela River",
 "Allegheny River",
-"Monongahela",
+"Monongahela River",
 "Allegheny",
+"Monongahela",
 "Ohio",
 "Mon River"
 ],
@@ -252,10 +252,10 @@
 "q": "Which river flows through Kherson?",
 "a": "Dnieper",
 "alt": [
-"Dnieper River",
 "Dnepr",
-"Dnipro",
-"Dnipro River"
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
 ],
 "d": 3,
 "src": "wikidata:Q156732 P206"
@@ -266,10 +266,10 @@
 "q": "Which river flows through Zaporizhzhia?",
 "a": "Dnieper",
 "alt": [
-"Dnieper River",
 "Dnepr",
-"Dnipro",
-"Dnipro River"
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
 ],
 "d": 3,
 "src": "wikidata:Q157835 P206"
@@ -281,11 +281,11 @@
 "a": "Rio Grande",
 "alt": [
 "Grande",
+"Río Bravo del Norte",
+"Rio Bravo",
 "Río Bravo",
 "Rio Grande River",
-"Rio Bravo",
-"Rio Bravo del Norte",
-"Río Bravo del Norte"
+"Rio Bravo del Norte"
 ],
 "d": 3,
 "src": "wikidata:Q16562 P206"
@@ -309,23 +309,23 @@
 "a": "Pearl River",
 "alt": [
 "Pearl",
-"Zhu River",
-"Zhujiang River",
-"Great River",
-"River Zhu",
-"Zhu Jiang",
-"Chu River",
-"Da River",
 "River Canton",
-"Chu Kiang",
-"Canton River",
-"Yue River",
+"Da River",
 "River Yue",
-"Chu Chiang",
-"Chu-kiang River",
+"Chu River",
+"Zhujiang River",
+"Zhu Jiang",
+"Chu Kiang",
 "River Chu",
+"Canton River",
+"Great River",
+"Chu-kiang River",
+"Ta River",
+"Yue River",
+"Zhu River",
 "River Ta",
-"Ta River"
+"River Zhu",
+"Chu Chiang"
 ],
 "d": 3,
 "src": "wikidata:Q16572 P206"
@@ -337,35 +337,35 @@
 "a": "Yangtze River",
 "alt": [
 "Yangtze",
-"Chang Jiang River",
-"Yangzi River",
-"Yang-tse-kiang",
-"Jiang River",
-"Changjiang River",
-"Yangtsze River",
-"Yan-tse-kian",
-"Yangtse-chiang",
-"Kyang River",
-"Chang Jiang",
 "Kyang",
+"Chang Jiang River",
+"Changjiang River",
+"Yan-tse-kian",
+"Yang-tse-kiang",
+"Kiang",
+"Jiang River",
+"Jiang",
+"Yangtsze River",
 "Yang-tsze-kiang",
-"Kian",
+"Yang-tsze",
 "Yang-tse River",
-"Yan-tse",
-"Yang-tze River",
-"Yang-tse",
 "Yangtse River",
 "Yantse Kiang",
+"Kyang River",
 "Kiang River",
-"Changjiang",
-"Jiang",
-"Yangzi",
 "Yangtzekiang",
+"Changjiang",
+"Yangzi River",
+"Blue River",
 "Yang-tze",
-"Yang-tsze",
+"Yangtse-chiang",
+"Yangzi",
 "Ch'ang Chiang",
-"Kiang",
-"Blue River"
+"Kian",
+"Chang Jiang",
+"Yang-tze River",
+"Yang-tse",
+"Yan-tse"
 ],
 "d": 3,
 "src": "wikidata:Q16666 P206"
@@ -376,8 +376,8 @@
 "q": "Which river flows through Potsdam?",
 "a": "Havel",
 "alt": [
-"Wublitz",
-"Nuthe"
+"Nuthe",
+"Wublitz"
 ],
 "d": 3,
 "src": "wikidata:Q1711 P206"
@@ -400,8 +400,8 @@
 "q": "Which river flows through Mainz?",
 "a": "Rhine or Main",
 "alt": [
-"Main",
 "Rhine",
+"Main",
 "Rhine River"
 ],
 "d": 3,
@@ -424,8 +424,8 @@
 "q": "Which river flows through Munich?",
 "a": "Isar",
 "alt": [
-"Würm",
 "Schwabinger Bach",
+"Würm",
 "Iser"
 ],
 "d": 2,
@@ -438,9 +438,9 @@
 "a": "Elbe",
 "alt": [
 "Alte Elbe",
-"Łaba",
-"Elbe River",
 "Labe",
+"Elbe River",
+"Łaba",
 "Elba",
 "Łobjo"
 ],
@@ -453,8 +453,8 @@
 "q": "Which river flows through Innsbruck?",
 "a": "Inn",
 "alt": [
-"Inn River",
-"Inn river"
+"Inn river",
+"Inn River"
 ],
 "d": 3,
 "src": "wikidata:Q1735 P206"
@@ -465,9 +465,9 @@
 "q": "Which river flows through Bratislava?",
 "a": "Danube",
 "alt": [
-"Donau",
+"River Danube",
 "Danube River",
-"River Danube"
+"Donau"
 ],
 "d": 2,
 "src": "wikidata:Q1780 P206"
@@ -478,9 +478,9 @@
 "q": "Which river flows through Budapest?",
 "a": "Danube",
 "alt": [
-"Donau",
+"River Danube",
 "Danube River",
-"River Danube"
+"Donau"
 ],
 "d": 2,
 "src": "wikidata:Q1781 P206"
@@ -491,8 +491,8 @@
 "q": "Which river flows through Gdańsk?",
 "a": "Vistula",
 "alt": [
-"Wisła",
 "Visla",
+"Wisła",
 "Weichsel",
 "Wisla"
 ],
@@ -527,17 +527,17 @@
 "Bassac River",
 "Mekong",
 "Bassac",
+"Lantzan River",
+"Lancang River",
+"Mekhong",
+"Lancang R.",
+"Lantzan R.",
 "Mekhong R.",
 "Lantzan-kiang",
-"Mékong",
-"Lantzan River",
-"Mekong R.",
-"Lancang R.",
 "Lantzan Kiang",
-"Lancang Jiang",
-"Mekhong",
-"Lancang River",
-"Lantzan R."
+"Mekong R.",
+"Mékong",
+"Lancang Jiang"
 ],
 "d": 2,
 "src": "wikidata:Q1850 P206"
@@ -549,8 +549,8 @@
 "a": "Red River",
 "alt": [
 "Red",
-"Yuan River",
 "Hong River",
+"Yuan River",
 "Song Cai",
 "Sông Cái"
 ],
@@ -564,8 +564,8 @@
 "a": "Chao Phraya River",
 "alt": [
 "Chao Phraya",
-"Mae Nam Chao Phraya",
-"Maenam Chao Praya"
+"Maenam Chao Praya",
+"Mae Nam Chao Phraya"
 ],
 "d": 2,
 "src": "wikidata:Q1861 P206"
@@ -576,10 +576,10 @@
 "q": "Which river flows through Kyiv?",
 "a": "Dnieper",
 "alt": [
-"Dnieper River",
 "Dnepr",
-"Dnipro",
-"Dnipro River"
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
 ],
 "d": 2,
 "src": "wikidata:Q1899 P206"
@@ -590,14 +590,14 @@
 "q": "Which river flows through Juba?",
 "a": "Nile",
 "alt": [
-"The Nile",
-"Bahr en Nīl",
-"Nile River",
-"Nilus River",
-"Nīl River",
-"Shihor",
 "Nahr an Nīl",
+"Bahr en Nīl",
+"Shihor",
+"The Nile",
+"Nilus River",
 "River Nile",
+"Nīl River",
+"Nile River",
 "Nahr an Nil"
 ],
 "d": 3,
@@ -612,30 +612,30 @@
 "White Nile",
 "Blue Nile",
 "Nile",
+"Mountain Nile",
+"Albert Nile",
 "White Nile River",
 "El Bahr el Abyad River",
-"Albert Nile",
-"Mountain Nile",
-"Abay River",
-"Abbai River",
+"El Bahr el Azraq River",
 "Al-Bahr al-azraq",
-"Abai River",
-"El Bahr el Azraq",
 "Abai river",
-"Abbay River",
+"Abbai River",
+"Al-bahr al-Azraq",
 "Abai (river)",
 "Blue Nile River",
+"El Bahr el Azraq",
+"Abbay River",
+"Abay River",
 "Abay (river)",
-"El Bahr el Azraq River",
-"Al-bahr al-Azraq",
-"The Nile",
-"Bahr en Nīl",
-"Nile River",
-"Nilus River",
-"Nīl River",
-"Shihor",
+"Abai River",
 "Nahr an Nīl",
+"Bahr en Nīl",
+"Shihor",
+"The Nile",
+"Nilus River",
 "River Nile",
+"Nīl River",
+"Nile River",
 "Nahr an Nil"
 ],
 "d": 2,
@@ -648,8 +648,8 @@
 "a": "Adige",
 "alt": [
 "Adige River",
-"Etsch",
-"Atesis"
+"Atesis",
+"Etsch"
 ],
 "d": 3,
 "src": "wikidata:Q2028 P206"
@@ -668,10 +668,10 @@
 "q": "Which river flows through Mannheim?",
 "a": "Rhine or Neckar",
 "alt": [
-"Neckar",
 "Rhine",
-"NSU-Fiat",
-"Rhine River"
+"Neckar",
+"Rhine River",
+"NSU-Fiat"
 ],
 "d": 3,
 "src": "wikidata:Q2119 P206"
@@ -683,8 +683,8 @@
 "a": "St. Lawrence River",
 "alt": [
 "St. Lawrence",
-"Fleuve Saint-Laurent",
-"Saint Lawrence River"
+"Saint Lawrence River",
+"Fleuve Saint-Laurent"
 ],
 "d": 3,
 "src": "wikidata:Q2145 P206"
@@ -696,11 +696,11 @@
 "a": "Tiber",
 "alt": [
 "Aniene",
-"Anius",
-"Anio",
 "Rumon",
 "Tiberis",
-"Tevere"
+"Tevere",
+"Anius",
+"Anio"
 ],
 "d": 2,
 "src": "wikidata:Q220 P206"
@@ -713,9 +713,9 @@
 "alt": [
 "Seille",
 "Mosel",
-"Mosel River",
 "Moselle River",
-"Mosella River"
+"Mosella River",
+"Mosel River"
 ],
 "d": 3,
 "src": "wikidata:Q22690 P206"
@@ -743,10 +743,10 @@
 "q": "Which river flows through Smolensk?",
 "a": "Dnieper",
 "alt": [
-"Dnieper River",
 "Dnepr",
-"Dnipro",
-"Dnipro River"
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
 ],
 "d": 3,
 "src": "wikidata:Q2337 P206"
@@ -758,19 +758,19 @@
 "a": "Volga",
 "alt": [
 "Kotorosl",
-"Kotorosl River",
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
 "Volga River",
-"River Volga"
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)",
+"Kotorosl River"
 ],
 "d": 3,
 "src": "wikidata:Q2423 P206"
@@ -800,8 +800,8 @@
 "q": "Which river flows through Warsaw?",
 "a": "Vistula",
 "alt": [
-"Wisła",
 "Visla",
+"Wisła",
 "Weichsel",
 "Wisla"
 ],
@@ -815,10 +815,10 @@
 "a": "Saale",
 "alt": [
 "White Elster",
-"Weiße Elster",
-"Běły Halštrow",
 "Weisse Elster",
 "Bílý Halštrov",
+"Běły Halštrow",
+"Weiße Elster",
 "Thuringian Saale",
 "Saxon Saale"
 ],
@@ -891,9 +891,9 @@
 "alt": [
 "Regen",
 "Naab",
-"Donau",
+"River Danube",
 "Danube River",
-"River Danube"
+"Donau"
 ],
 "d": 3,
 "src": "wikidata:Q2978 P206"
@@ -913,11 +913,11 @@
 "a": "Danube",
 "alt": [
 "Iller",
-"Donau",
-"Danube River",
 "River Danube",
-"Iller River",
-"River Iller"
+"Danube River",
+"Donau",
+"River Iller",
+"Iller River"
 ],
 "d": 3,
 "src": "wikidata:Q3012 P206"
@@ -929,8 +929,8 @@
 "a": "Seine",
 "alt": [
 "Seine River",
-"the Seine",
-"river Seine"
+"river Seine",
+"the Seine"
 ],
 "d": 3,
 "src": "wikidata:Q30974 P206"
@@ -942,9 +942,9 @@
 "a": "Moselle",
 "alt": [
 "Mosel",
-"Mosel River",
 "Moselle River",
-"Mosella River"
+"Mosella River",
+"Mosel River"
 ],
 "d": 3,
 "src": "wikidata:Q3138 P206"
@@ -955,8 +955,8 @@
 "q": "Which river flows through Kraków?",
 "a": "Vistula",
 "alt": [
-"Wisła",
 "Visla",
+"Wisła",
 "Weichsel",
 "Wisla"
 ],
@@ -981,8 +981,8 @@
 "a": "St. Lawrence River",
 "alt": [
 "St. Lawrence",
-"Fleuve Saint-Laurent",
-"Saint Lawrence River"
+"Saint Lawrence River",
+"Fleuve Saint-Laurent"
 ],
 "d": 2,
 "src": "wikidata:Q340 P206"
@@ -994,11 +994,11 @@
 "a": "River Thames",
 "alt": [
 "River Cherwell",
-"Cherwell",
 "Thames",
+"Cherwell",
 "the River Thames",
-"Tamesis",
-"the Thames"
+"the Thames",
+"Tamesis"
 ],
 "d": 3,
 "src": "wikidata:Q34217 P206"
@@ -1022,11 +1022,11 @@
 "a": "Rio Grande",
 "alt": [
 "Grande",
+"Río Bravo del Norte",
+"Rio Bravo",
 "Río Bravo",
 "Rio Grande River",
-"Rio Bravo",
-"Rio Bravo del Norte",
-"Río Bravo del Norte"
+"Rio Bravo del Norte"
 ],
 "d": 3,
 "src": "wikidata:Q34804 P206"
@@ -1049,9 +1049,9 @@
 "q": "Which river flows through Porto?",
 "a": "Douro",
 "alt": [
+"Duero",
 "Duero River",
-"Douro River",
-"Duero"
+"Douro River"
 ],
 "d": 3,
 "src": "wikidata:Q36433 P206"
@@ -1098,9 +1098,9 @@
 "a": "Niger River",
 "alt": [
 "Niger",
+"Quorra",
 "fleuve Niger",
-"River Niger",
-"Quorra"
+"River Niger"
 ],
 "d": 3,
 "src": "wikidata:Q3674 P206"
@@ -1112,9 +1112,9 @@
 "a": "Niger River",
 "alt": [
 "Niger",
+"Quorra",
 "fleuve Niger",
-"River Niger",
-"Quorra"
+"River Niger"
 ],
 "d": 3,
 "src": "wikidata:Q3703 P206"
@@ -1125,12 +1125,12 @@
 "q": "Which river flows through Belgrade?",
 "a": "Danube or Sava",
 "alt": [
-"Danube",
 "Sava",
-"Donau",
-"Danube River",
+"Danube",
+"Save",
 "River Danube",
-"Save"
+"Danube River",
+"Donau"
 ],
 "d": 2,
 "src": "wikidata:Q3711 P206"
@@ -1142,8 +1142,8 @@
 "a": "Gambia River",
 "alt": [
 "Gambia",
-"River Gambia",
-"River Gambra"
+"River Gambra",
+"River Gambia"
 ],
 "d": 3,
 "src": "wikidata:Q3726 P206"
@@ -1179,9 +1179,9 @@
 "a": "Congo River",
 "alt": [
 "Congo",
-"Zaire",
+"Zaire River",
 "River Congo",
-"Zaire River"
+"Zaire"
 ],
 "d": 2,
 "src": "wikidata:Q3838 P206"
@@ -1204,9 +1204,9 @@
 "a": "Congo River",
 "alt": [
 "Congo",
-"Zaire",
+"Zaire River",
 "River Congo",
-"Zaire River"
+"Zaire"
 ],
 "d": 3,
 "src": "wikidata:Q3844 P206"
@@ -1217,18 +1217,18 @@
 "q": "Which river flows through Astrakhan?",
 "a": "Volga",
 "alt": [
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
 "Volga River",
-"River Volga"
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q3927 P206"
@@ -1240,12 +1240,12 @@
 "a": "Meuse",
 "alt": [
 "Ourthe",
-"Moûze",
 "Mosa",
 "Meuse River",
-"Maas",
+"Moûze",
+"Maos",
 "Mouze",
-"Maos"
+"Maas"
 ],
 "d": 3,
 "src": "wikidata:Q3992 P206"
@@ -1261,10 +1261,10 @@
 "Negro",
 "Amazon",
 "Negro River",
-"The Amazon",
-"Amazonian River",
+"The Amazon River",
 "River Amazon",
-"The Amazon River"
+"The Amazon",
+"Amazonian River"
 ],
 "d": 3,
 "src": "wikidata:Q40236 P206"
@@ -1288,15 +1288,15 @@
 "a": "River Clyde",
 "alt": [
 "River Kelvin",
-"Clyde",
 "Kelvin",
-"Cluaidh",
-"Uisge Chluaidh",
-"The Clyde",
+"Clyde",
+"Kelvin Water",
 "Abhainn Chluaidh",
 "The River Clyde",
+"Uisge Chluaidh",
+"The Clyde",
 "Clyde River",
-"Kelvin Water"
+"Cluaidh"
 ],
 "d": 3,
 "src": "wikidata:Q4093 P206"
@@ -1307,11 +1307,11 @@
 "q": "Which river flows through Kaunas?",
 "a": "Neman",
 "alt": [
-"Nyoman",
+"Neman River",
 "Memel",
+"Nyoman",
 "Niemen",
 "Nemunas",
-"Neman River",
 "Nioman"
 ],
 "d": 3,
@@ -1323,9 +1323,9 @@
 "q": "Which river flows through Linz?",
 "a": "Danube",
 "alt": [
-"Donau",
+"River Danube",
 "Danube River",
-"River Danube"
+"Donau"
 ],
 "d": 3,
 "src": "wikidata:Q41329 P206"
@@ -1362,8 +1362,8 @@
 "a": "Seine",
 "alt": [
 "Seine River",
-"the Seine",
-"river Seine"
+"river Seine",
+"the Seine"
 ],
 "d": 3,
 "src": "wikidata:Q42810 P206"
@@ -1410,14 +1410,14 @@
 "a": "Amur River",
 "alt": [
 "Amur",
-"Black River",
-"Saghalien Oula",
-"Saghalien River",
-"Heilong Jiang",
-"Heilong River",
-"Heilongjiang River",
 "Saghalien-Oula",
-"Black Dragon River"
+"Saghalien Oula",
+"Black Dragon River",
+"Heilongjiang River",
+"Heilong River",
+"Black River",
+"Saghalien River",
+"Heilong Jiang"
 ],
 "d": 3,
 "src": "wikidata:Q4454 P206"
@@ -1453,10 +1453,10 @@
 "q": "Which river flows through Dnipro?",
 "a": "Dnieper",
 "alt": [
-"Dnieper River",
 "Dnepr",
-"Dnipro",
-"Dnipro River"
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
 ],
 "d": 3,
 "src": "wikidata:Q48256 P206"
@@ -1467,11 +1467,11 @@
 "q": "Which river flows through Turin?",
 "a": "Po",
 "alt": [
-"Stura di Lanzo",
 "Dora Riparia",
+"Stura di Lanzo",
+"Duria",
 "River Po",
-"Po River",
-"Duria"
+"Po River"
 ],
 "d": 2,
 "src": "wikidata:Q495 P206"
@@ -1482,18 +1482,18 @@
 "q": "Which river flows through Saratov?",
 "a": "Volga",
 "alt": [
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
 "Volga River",
-"River Volga"
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q5332 P206"
@@ -1505,8 +1505,8 @@
 "a": "Kabul River",
 "alt": [
 "Kabul",
-"Cophen River",
-"Cophes"
+"Cophes",
+"Cophen River"
 ],
 "d": 2,
 "src": "wikidata:Q5838 P206"
@@ -1529,11 +1529,11 @@
 "q": "Which river flows through Lisbon?",
 "a": "Tagus",
 "alt": [
-"Tagus River",
+"Tajo River",
+"Tajo",
 "Tejo River",
 "Tejo",
-"Tajo",
-"Tajo River"
+"Tagus River"
 ],
 "d": 2,
 "src": "wikidata:Q597 P206"
@@ -1545,8 +1545,8 @@
 "a": "Hudson River",
 "alt": [
 "Bronx River",
-"Hudson",
-"Bronx"
+"Bronx",
+"Hudson"
 ],
 "d": 2,
 "src": "wikidata:Q60 P206"
@@ -1557,17 +1557,17 @@
 "q": "Which river flows through Washington, D.C.?",
 "a": "Potomac River",
 "alt": [
-"Anacostia River",
 "Rock Creek",
-"Potomac",
+"Anacostia River",
 "Anacostia",
+"Potomac",
+"Rock Creek (Potomac River tributary)",
+"Rock Creek (Potomac River)",
+"Eastern Branch of the Potomac",
 "Patawomeck River",
-"Patawmeck River",
 "Potowmac River",
 "Co-hon-go-roo-ta River",
-"Eastern Branch of the Potomac",
-"Rock Creek (Potomac River)",
-"Rock Creek (Potomac River tributary)"
+"Patawmeck River"
 ],
 "d": 2,
 "src": "wikidata:Q61 P206"
@@ -1606,8 +1606,8 @@
 "q": "Which river flows through Berlin?",
 "a": "Spree or Havel",
 "alt": [
-"Havel",
 "Spree",
+"Havel",
 "Dahme",
 "Dahme (river)"
 ],
@@ -1728,10 +1728,10 @@
 "alt": [
 "Varuna River",
 "Varuna",
-"Ganga",
 "Ganga Nadi",
-"River Ganges",
-"Ganges River"
+"Ganges River",
+"Ganga",
+"River Ganges"
 ],
 "d": 3,
 "src": "wikidata:Q79980 P206"
@@ -1744,8 +1744,8 @@
 "alt": [
 "Thames",
 "the River Thames",
-"Tamesis",
-"the Thames"
+"the Thames",
+"Tamesis"
 ],
 "d": 2,
 "src": "wikidata:Q84 P206"
@@ -1756,14 +1756,14 @@
 "q": "Which river flows through Cairo?",
 "a": "Nile",
 "alt": [
-"The Nile",
-"Bahr en Nīl",
-"Nile River",
-"Nilus River",
-"Nīl River",
-"Shihor",
 "Nahr an Nīl",
+"Bahr en Nīl",
+"Shihor",
+"The Nile",
+"Nilus River",
 "River Nile",
+"Nīl River",
+"Nile River",
 "Nahr an Nil"
 ],
 "d": 2,
@@ -1777,61 +1777,61 @@
 "alt": [
 "Huangpu River",
 "Suzhou Creek",
-"Yangtze",
 "Huangpu",
-"Chang Jiang River",
-"Yangzi River",
-"Yang-tse-kiang",
-"Jiang River",
-"Changjiang River",
-"Yangtsze River",
-"Yan-tse-kian",
-"Yangtse-chiang",
-"Kyang River",
-"Chang Jiang",
+"Yangtze",
+"Hwang Pu",
+"Shenjiang",
+"Pu Jiang",
+"Huang Pu",
+"Hwangpoo",
+"Pujiang",
+"Whangpoo River",
+"Hwang Poo",
+"Hoang-pu",
+"Chunshen Jiang",
+"Hoang-pu River",
+"Hoangpu River",
+"Hoangpu",
+"Shen Jiang",
+"Huang Poo",
+"Whangpoo",
+"Huangpoo",
+"Hwangpu",
 "Kyang",
+"Chang Jiang River",
+"Changjiang River",
+"Yan-tse-kian",
+"Yang-tse-kiang",
+"Kiang",
+"Jiang River",
+"Jiang",
+"Yangtsze River",
 "Yang-tsze-kiang",
-"Kian",
+"Yang-tsze",
 "Yang-tse River",
-"Yan-tse",
-"Yang-tze River",
-"Yang-tse",
 "Yangtse River",
 "Yantse Kiang",
+"Kyang River",
 "Kiang River",
-"Changjiang",
-"Jiang",
-"Yangzi",
 "Yangtzekiang",
-"Yang-tze",
-"Yang-tsze",
-"Ch'ang Chiang",
-"Kiang",
+"Changjiang",
+"Yangzi River",
 "Blue River",
-"Hwangpoo",
-"Hoang-pu River",
-"Hwangpu",
-"Whangpoo River",
-"Pu Jiang",
-"Huang Poo",
-"Chunshen Jiang",
-"Hwang Pu",
-"Hwang Poo",
-"Huang Pu",
-"Hoangpu",
-"Hoang-pu",
-"Shen Jiang",
-"Pujiang",
-"Huangpoo",
-"Hoangpu River",
-"Whangpoo",
-"Shenjiang",
-"Wusong River",
-"Sung River",
-"Wusong Creek",
-"Song River",
+"Yang-tze",
+"Yangtse-chiang",
+"Yangzi",
+"Ch'ang Chiang",
+"Kian",
+"Chang Jiang",
+"Yang-tze River",
+"Yang-tse",
+"Yan-tse",
 "Su-chou Creek",
-"Suchow Creek"
+"Sung River",
+"Wusong River",
+"Wusong Creek",
+"Suchow Creek",
+"Song River"
 ],
 "d": 2,
 "src": "wikidata:Q8686 P206"
@@ -1843,15 +1843,15 @@
 "a": "Ob",
 "alt": [
 "Inya",
-"Obi",
-"River Ob",
-"Ob R.",
 "Ob River",
 "R. Ob",
 "R. Obi",
+"River Ob",
+"Ob R.",
 "River Obi",
-"Obi River",
-"Obi R."
+"Obi R.",
+"Obi",
+"Obi River"
 ],
 "d": 3,
 "src": "wikidata:Q883 P206"
@@ -1862,22 +1862,22 @@
 "q": "Which river flows through Nizhny Novgorod?",
 "a": "Volga or Oka",
 "alt": [
-"Volga",
-"Pochayna",
 "Oka",
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
+"Pochayna",
+"Volga",
+"Oka River",
 "Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
 "River Volga",
-"Oka River"
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q891 P206"
@@ -1889,19 +1889,19 @@
 "a": "Volga",
 "alt": [
 "Samara",
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
+"Samara River",
 "Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
 "River Volga",
-"Samara River"
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q894 P206"
@@ -1913,19 +1913,19 @@
 "a": "Irtysh",
 "alt": [
 "Om",
-"River Irtysh",
-"Ertix River",
-"Irtish River",
 "Irtish",
-"Ertix R.",
-"Irtish R.",
-"Irtysh River",
+"River Irtysh",
+"River Irtish",
 "R. Irtish",
+"Irtysh R.",
+"Irtysh River",
+"Ertix River",
+"Ertix R.",
 "R. Irtysh",
 "R. Ertix",
-"Irtysh R.",
-"River Irtish",
 "River Ertix",
+"Irtish River",
+"Irtish R.",
 "Om River"
 ],
 "d": 3,
@@ -1938,8 +1938,8 @@
 "a": "Seine",
 "alt": [
 "Seine River",
-"the Seine",
-"river Seine"
+"river Seine",
+"the Seine"
 ],
 "d": 2,
 "src": "wikidata:Q90 P206"
@@ -1951,19 +1951,19 @@
 "a": "Volga",
 "alt": [
 "Kazanka",
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
+"Kazanka River",
 "Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
 "River Volga",
-"Kazanka River"
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q900 P206"
@@ -1974,10 +1974,10 @@
 "q": "Which river flows through Rostov-on-Don?",
 "a": "Don",
 "alt": [
-"Don River",
-"Tanais",
 "River Don",
-"Tanaïs"
+"Tanais",
+"Tanaïs",
+"Don River"
 ],
 "d": 3,
 "src": "wikidata:Q908 P206"
@@ -1988,18 +1988,18 @@
 "q": "Which river flows through Volgograd?",
 "a": "Volga",
 "alt": [
-"Rā (in Scythian)",
-"R. Volga",
-"River Wolga",
-"Wolga River",
-"Rha river (in Scythian)",
-"Volga R.",
-"R. Wolga",
-"Wolga",
-"Wolga R.",
-"Oares (in Greek)",
 "Volga River",
-"River Volga"
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
 ],
 "d": 3,
 "src": "wikidata:Q914 P206"
@@ -2021,20 +2021,20 @@
 "q": "Which river flows through Krasnoyarsk?",
 "a": "Yenisei",
 "alt": [
-"Jenisej",
-"River Yenisey",
-"River Yenisei",
+"Enisei River",
 "Yenisey",
 "River Enisei",
-"Yenisey River",
-"Enisei River",
-"Jenisej River",
+"River Enisey",
+"River Jenisej",
 "Enisei",
 "Enisey River",
+"River Yenisey",
 "Yenisei River",
-"River Enisey",
 "Enisey",
-"River Jenisej"
+"River Yenisei",
+"Jenisej River",
+"Jenisej",
+"Yenisey River"
 ],
 "d": 3,
 "src": "wikidata:Q919 P206"
@@ -2046,17 +2046,17 @@
 "a": "Mekong River",
 "alt": [
 "Mekong",
+"Lantzan River",
+"Lancang River",
+"Mekhong",
+"Lancang R.",
+"Lantzan R.",
 "Mekhong R.",
 "Lantzan-kiang",
-"Mékong",
-"Lantzan River",
-"Mekong R.",
-"Lancang R.",
 "Lantzan Kiang",
-"Lancang Jiang",
-"Mekhong",
-"Lancang River",
-"Lantzan R."
+"Mekong R.",
+"Mékong",
+"Lancang Jiang"
 ],
 "d": 3,
 "src": "wikidata:Q9326 P206"
@@ -2067,9 +2067,9 @@
 "q": "Which river flows through New Delhi?",
 "a": "Yamuna",
 "alt": [
-"Jumna river",
 "Jumna",
 "Yamuna River",
+"Jumna river",
 "Jamna"
 ],
 "d": 2,
@@ -2082,9 +2082,9 @@
 "a": "Kura River",
 "alt": [
 "Kura",
-"Kür",
 "Mtkvari",
 "Kür çayı",
+"Kür",
 "Kura Nehri"
 ],
 "d": 2,

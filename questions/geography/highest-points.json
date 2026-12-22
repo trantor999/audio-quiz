@@ -1,5 +1,16 @@
 [
 {
+"id": "geo-hp-Q1000",
+"t": "Mountains",
+"q": "What is the highest point in Gabon?",
+"a": "Mont Bengoué",
+"alt": [
+"Bengoué"
+],
+"d": 3,
+"src": "wikidata:Q1000 P610"
+},
+{
 "id": "geo-hp-Q1006",
 "t": "Mountains",
 "q": "What is the highest point in Guinea?",
@@ -52,6 +63,25 @@
 "src": "wikidata:Q1013 P610"
 },
 {
+"id": "geo-hp-Q1014",
+"t": "Mountains",
+"q": "What is the highest point in Liberia?",
+"a": "Mount Wuteve",
+"alt": [
+"Wuteve"
+],
+"d": 3,
+"src": "wikidata:Q1014 P610"
+},
+{
+"id": "geo-hp-Q1016",
+"t": "Mountains",
+"q": "What is the highest point in Libya?",
+"a": "Bikku Bitti",
+"d": 3,
+"src": "wikidata:Q1016 P610"
+},
+{
 "id": "geo-hp-Q1019",
 "t": "Mountains",
 "q": "What is the highest point in Madagascar?",
@@ -68,17 +98,67 @@
 "src": "wikidata:Q1020 P610"
 },
 {
+"id": "geo-hp-Q1025",
+"t": "Mountains",
+"q": "What is the highest point in Mauritania?",
+"a": "Kediet ej Jill",
+"d": 3,
+"src": "wikidata:Q1025 P610"
+},
+{
+"id": "geo-hp-Q1027",
+"t": "Mountains",
+"q": "What is the highest point in Mauritius?",
+"a": "Piton de la Petite Rivière Noire",
+"d": 3,
+"src": "wikidata:Q1027 P610"
+},
+{
 "id": "geo-hp-Q1028",
 "t": "Mountains",
 "q": "What is the highest point in Morocco?",
 "a": "Toubkal",
 "alt": [
+"Tubkal",
 "Jbel Toubkal",
-"Mont Toubkal Terk",
-"Tubkal"
+"Mont Toubkal Terk"
 ],
 "d": 2,
 "src": "wikidata:Q1028 P610"
+},
+{
+"id": "geo-hp-Q1029",
+"t": "Mountains",
+"q": "What is the highest point in Mozambique?",
+"a": "Monte Binga",
+"alt": [
+"Binga"
+],
+"d": 3,
+"src": "wikidata:Q1029 P610"
+},
+{
+"id": "geo-hp-Q1030",
+"t": "Mountains",
+"q": "What is the highest point in Namibia?",
+"a": "Brandberg",
+"alt": [
+"Brandberg Mountain"
+],
+"d": 3,
+"src": "wikidata:Q1030 P610"
+},
+{
+"id": "geo-hp-Q1032",
+"t": "Mountains",
+"q": "What is the highest point in Niger?",
+"a": "Mont Idoukal-n-Taghès",
+"alt": [
+"Idoukal-n-Taghès",
+"Mont Bagzane"
+],
+"d": 3,
+"src": "wikidata:Q1032 P610"
 },
 {
 "id": "geo-hp-Q1033",
@@ -113,6 +193,63 @@
 "src": "wikidata:Q1037 P610"
 },
 {
+"id": "geo-hp-Q1039",
+"t": "Mountains",
+"q": "What is the highest point in São Tomé and Príncipe?",
+"a": "Pico de São Tomé",
+"alt": [
+"de São Tomé"
+],
+"d": 3,
+"src": "wikidata:Q1039 P610"
+},
+{
+"id": "geo-hp-Q1042",
+"t": "Mountains",
+"q": "What is the highest point in the Seychelles?",
+"a": "Morne Seychellois",
+"d": 3,
+"src": "wikidata:Q1042 P610"
+},
+{
+"id": "geo-hp-Q1044",
+"t": "Mountains",
+"q": "What is the highest point in Sierra Leone?",
+"a": "Mount Bintumani",
+"alt": [
+"Bintumani"
+],
+"d": 3,
+"src": "wikidata:Q1044 P610"
+},
+{
+"id": "geo-hp-Q1045",
+"t": "Mountains",
+"q": "What is the highest point in Somalia?",
+"a": "Shimbiris",
+"alt": [
+"Mount Shimbiris"
+],
+"d": 3,
+"src": "wikidata:Q1045 P610"
+},
+{
+"id": "geo-hp-Q1049",
+"t": "Mountains",
+"q": "What is the highest point in Sudan?",
+"a": "Deriba Caldera",
+"d": 3,
+"src": "wikidata:Q1049 P610"
+},
+{
+"id": "geo-hp-Q1050",
+"t": "Mountains",
+"q": "What is the highest point in Eswatini?",
+"a": "Emlembe",
+"d": 3,
+"src": "wikidata:Q1050 P610"
+},
+{
 "id": "geo-hp-Q114",
 "t": "Mountains",
 "q": "What is the highest point in Kenya?",
@@ -134,6 +271,20 @@
 ],
 "d": 2,
 "src": "wikidata:Q115 P610"
+},
+{
+"id": "geo-hp-Q117",
+"t": "Mountains",
+"q": "What is the highest point in Ghana?",
+"a": "Mount Afadja",
+"alt": [
+"Afadja",
+"Afadjato Mountain",
+"Afadja Mountain",
+"Mount Afadjato"
+],
+"d": 3,
+"src": "wikidata:Q117 P610"
 },
 {
 "id": "geo-hp-Q1246",
@@ -164,15 +315,15 @@
 "a": "Mount Everest",
 "alt": [
 "Everest",
-"Mount Sagarmatha",
-"Mt Everest",
-"Chomolangma",
-"World highest peak",
-"Mount Qomolangma",
+"Qomolangma Feng",
 "Himalaya Peak XV",
 "Peak XV",
-"Qomolangma Feng",
-"Mount Chomolubutangma"
+"Chomolangma",
+"Mt Everest",
+"Mount Sagarmatha",
+"Mount Chomolubutangma",
+"Mount Qomolangma",
+"World highest peak"
 ],
 "d": 1,
 "src": "wikidata:Q148 P610"
@@ -195,9 +346,9 @@
 "a": "Mount Elbrus",
 "alt": [
 "Elbrus",
-"Elbruz",
 "Mingi Tau",
-"Mount Elbruz"
+"Mount Elbruz",
+"Elbruz"
 ],
 "d": 1,
 "src": "wikidata:Q159 P610"
@@ -220,12 +371,12 @@
 "a": "Mount Fuji",
 "alt": [
 "Fuji",
-"Fuji-yama",
 "Fujiyama",
-"Fuji-san",
-"Fujisan",
-"Mt. Fuji",
 "Fuji Mountain",
+"Mt. Fuji",
+"Fuji-san",
+"Fuji-yama",
+"Fujisan",
 "Mt Fuji"
 ],
 "d": 1,
@@ -246,8 +397,8 @@
 "a": "Dziaržynkaja hara",
 "alt": [
 "Skirmantava hara",
-"Sviataja hara",
-"Dzyarzhynskaya Hara"
+"Dzyarzhynskaya Hara",
+"Sviataja hara"
 ],
 "d": 2,
 "src": "wikidata:Q184 P610"
@@ -321,9 +472,9 @@
 "q": "What is the highest point in Slovenia?",
 "a": "Triglav",
 "alt": [
-"Tricorno",
+"Terglau",
 "Mount Triglav",
-"Terglau"
+"Tricorno"
 ],
 "d": 2,
 "src": "wikidata:Q215 P610"
@@ -369,6 +520,17 @@
 "src": "wikidata:Q222 P610"
 },
 {
+"id": "geo-hp-Q224",
+"t": "Mountains",
+"q": "What is the highest point in Croatia?",
+"a": "Dinara",
+"alt": [
+"Sinjal"
+],
+"d": 3,
+"src": "wikidata:Q224 P610"
+},
+{
 "id": "geo-hp-Q225",
 "t": "Mountains",
 "q": "What is the highest point in Bosnia and Herzegovina?",
@@ -404,10 +566,10 @@
 "a": "Mount Olympus",
 "alt": [
 "Olympus",
-"Chionístra",
 "Όλυμπος",
-"Troodos",
-"Χιονίστρα"
+"Chionístra",
+"Χιονίστρα",
+"Troodos"
 ],
 "d": 2,
 "src": "wikidata:Q229 P610"
@@ -427,14 +589,33 @@
 "a": "Khan Tengri",
 "alt": [
 "Khan Tengri Mtn.",
-"Mount Khan Tengri",
 "Mt. Khan Tengri",
-"Khan Tenghri",
+"Khan Tengri Mt.",
+"Mount Khan Tengri",
 "Khan Tengri Mountain",
-"Khan Tengri Mt."
+"Khan Tenghri"
 ],
 "d": 2,
 "src": "wikidata:Q232 P610"
+},
+{
+"id": "geo-hp-Q233",
+"t": "Mountains",
+"q": "What is the highest point in Malta?",
+"a": "Ta' Dmejrek",
+"d": 3,
+"src": "wikidata:Q233 P610"
+},
+{
+"id": "geo-hp-Q235",
+"t": "Mountains",
+"q": "What is the highest point in Monaco?",
+"a": "Chemin des Révoires",
+"alt": [
+"Che Des Revoires"
+],
+"d": 3,
+"src": "wikidata:Q235 P610"
 },
 {
 "id": "geo-hp-Q236",
@@ -479,6 +660,25 @@
 "src": "wikidata:Q241 P610"
 },
 {
+"id": "geo-hp-Q242",
+"t": "Mountains",
+"q": "What is the highest point in Belize?",
+"a": "Doyle's Delight",
+"d": 3,
+"src": "wikidata:Q242 P610"
+},
+{
+"id": "geo-hp-Q244",
+"t": "Mountains",
+"q": "What is the highest point in Barbados?",
+"a": "Mount Hillaby",
+"alt": [
+"Hillaby"
+],
+"d": 3,
+"src": "wikidata:Q244 P610"
+},
+{
 "id": "geo-hp-Q252",
 "t": "Mountains",
 "q": "What is the highest point in Indonesia?",
@@ -489,6 +689,14 @@
 ],
 "d": 2,
 "src": "wikidata:Q252 P610"
+},
+{
+"id": "geo-hp-Q258",
+"t": "Mountains",
+"q": "What is the highest point in South Africa?",
+"a": "Mafadi",
+"d": 3,
+"src": "wikidata:Q258 P610"
 },
 {
 "id": "geo-hp-Q262",
@@ -515,11 +723,11 @@
 "q": "What is the highest point in Ireland?",
 "a": "Carrauntoohil",
 "alt": [
-"Carrantoohil",
+"Gheraun-Tuel",
+"Carrantuohil",
 "Carrantuohill",
 "Carrauntouhil",
-"Gheraun-Tuel",
-"Carrantuohil"
+"Carrantoohil"
 ],
 "d": 2,
 "src": "wikidata:Q27 P610"
@@ -538,8 +746,8 @@
 "q": "What is the highest point in Spain?",
 "a": "Teide",
 "alt": [
-"Mount Teide",
-"El Teide"
+"El Teide",
+"Mount Teide"
 ],
 "d": 1,
 "src": "wikidata:Q29 P610"
@@ -572,11 +780,11 @@
 "q": "What is the highest point in the United States?",
 "a": "Denali",
 "alt": [
-"Mt. McKinley",
-"Mt. Denali",
-"Bolshaya Gora",
-"Tenada",
 "Mount McKinley",
+"Mt. Denali",
+"Tenada",
+"Mt. McKinley",
+"Bolshaya Gora",
 "Mount Denali"
 ],
 "d": 1,
@@ -604,11 +812,22 @@
 "q": "What is the highest point in Finland?",
 "a": "Halti",
 "alt": [
-"Háldi",
-"Haldefjäll"
+"Haldefjäll",
+"Háldi"
 ],
 "d": 2,
 "src": "wikidata:Q33 P610"
+},
+{
+"id": "geo-hp-Q334",
+"t": "Mountains",
+"q": "What is the highest point in Singapore?",
+"a": "Bukit Timah",
+"alt": [
+"Bukit Timah Hill"
+],
+"d": 3,
+"src": "wikidata:Q334 P610"
 },
 {
 "id": "geo-hp-Q34",
@@ -649,10 +868,10 @@
 "a": "Mont Blanc",
 "alt": [
 "Blanc",
-"La Dame blanche",
 "Il Bianco",
+"Mt Blanc",
 "Mt. Blanc",
-"Mt Blanc"
+"La Dame blanche"
 ],
 "d": 1,
 "src": "wikidata:Q38 P610"
@@ -667,6 +886,14 @@
 ],
 "d": 2,
 "src": "wikidata:Q39 P610"
+},
+{
+"id": "geo-hp-Q398",
+"t": "Mountains",
+"q": "What is the highest point in Bahrain?",
+"a": "Mountain of Smoke",
+"d": 3,
+"src": "wikidata:Q398 P610"
 },
 {
 "id": "geo-hp-Q399",
@@ -689,6 +916,14 @@
 ],
 "d": 2,
 "src": "wikidata:Q40 P610"
+},
+{
+"id": "geo-hp-Q403",
+"t": "Mountains",
+"q": "What is the highest point in Serbia?",
+"a": "Velika Rudoka",
+"d": 3,
+"src": "wikidata:Q403 P610"
 },
 {
 "id": "geo-hp-Q41",
@@ -725,9 +960,9 @@
 "a": "Mount Paektu",
 "alt": [
 "Paektu",
-"Baekdu",
 "Baekdu Mountains",
 "Paektu Mountain",
+"Baekdu",
 "Changbai Mountain"
 ],
 "d": 2,
@@ -748,10 +983,10 @@
 "a": "Mount Ararat",
 "alt": [
 "Ararat",
+"Mount Aghri",
 "Greater Ararat",
 "Mount Agri",
-"Agri Dagi",
-"Mount Aghri"
+"Agri Dagi"
 ],
 "d": 1,
 "src": "wikidata:Q43 P610"
@@ -808,6 +1043,36 @@
 "src": "wikidata:Q672 P610"
 },
 {
+"id": "geo-hp-Q678",
+"t": "Mountains",
+"q": "What is the highest point in Tonga?",
+"a": "Kao",
+"d": 3,
+"src": "wikidata:Q678 P610"
+},
+{
+"id": "geo-hp-Q683",
+"t": "Mountains",
+"q": "What is the highest point in Samoa?",
+"a": "Silisili",
+"alt": [
+"Mount Silisili"
+],
+"d": 3,
+"src": "wikidata:Q683 P610"
+},
+{
+"id": "geo-hp-Q685",
+"t": "Mountains",
+"q": "What is the highest point in the Solomon Islands?",
+"a": "Mount Popomanaseu",
+"alt": [
+"Popomanaseu"
+],
+"d": 3,
+"src": "wikidata:Q685 P610"
+},
+{
 "id": "geo-hp-Q686",
 "t": "Mountains",
 "q": "What is the highest point in Vanuatu?",
@@ -831,6 +1096,48 @@
 "src": "wikidata:Q691 P610"
 },
 {
+"id": "geo-hp-Q695",
+"t": "Mountains",
+"q": "What is the highest point in Palau?",
+"a": "Mount Ngerchelchuus",
+"alt": [
+"Ngerchelchuus"
+],
+"d": 3,
+"src": "wikidata:Q695 P610"
+},
+{
+"id": "geo-hp-Q697",
+"t": "Mountains",
+"q": "What is the highest point in Nauru?",
+"a": "Command Ridge",
+"alt": [
+"Command Ridge Top of Nauru"
+],
+"d": 3,
+"src": "wikidata:Q697 P610"
+},
+{
+"id": "geo-hp-Q702",
+"t": "Mountains",
+"q": "What is the highest point in Micronesia?",
+"a": "Dolohmwar",
+"d": 3,
+"src": "wikidata:Q702 P610"
+},
+{
+"id": "geo-hp-Q709",
+"t": "Mountains",
+"q": "What is the highest point in the Marshall Islands?",
+"a": "Likiep Atoll",
+"alt": [
+"Likiep",
+"Likiep Atoll, Marshall Islands"
+],
+"d": 3,
+"src": "wikidata:Q709 P610"
+},
+{
 "id": "geo-hp-Q710",
 "t": "Mountains",
 "q": "What is the highest point in Kiribati?",
@@ -847,11 +1154,23 @@
 "q": "What is the highest point in Mongolia?",
 "a": "Hüiten Peak",
 "alt": [
-"Khüiten Peak",
-"cold peak"
+"cold peak",
+"Khüiten Peak"
 ],
 "d": 3,
 "src": "wikidata:Q711 P610"
+},
+{
+"id": "geo-hp-Q712",
+"t": "Mountains",
+"q": "What is the highest point in Fiji?",
+"a": "Mount Tomanivi",
+"alt": [
+"Tomanivi",
+"Toamiivi"
+],
+"d": 3,
+"src": "wikidata:Q712 P610"
 },
 {
 "id": "geo-hp-Q717",
@@ -865,20 +1184,40 @@
 "src": "wikidata:Q717 P610"
 },
 {
+"id": "geo-hp-Q730",
+"t": "Mountains",
+"q": "What is the highest point in Suriname?",
+"a": "Julianatop",
+"d": 3,
+"src": "wikidata:Q730 P610"
+},
+{
+"id": "geo-hp-Q733",
+"t": "Mountains",
+"q": "What is the highest point in Paraguay?",
+"a": "Cerro Tres Kandú",
+"alt": [
+"Perõ",
+"Cerro Peró"
+],
+"d": 3,
+"src": "wikidata:Q733 P610"
+},
+{
 "id": "geo-hp-Q734",
 "t": "Mountains",
 "q": "What is the highest point in Guyana?",
 "a": "Mount Roraima",
 "alt": [
 "Roraima",
-"Mt. Roraima",
 "Monte Roraima",
+"Mount Rorima",
 "Roraima mountain",
 "Pico do Roraima",
-"Mount Rorima",
 "Roraima-tepui",
-"Roraima Tepui",
-"Cerro Roraima"
+"Cerro Roraima",
+"Mt. Roraima",
+"Roraima Tepui"
 ],
 "d": 2,
 "src": "wikidata:Q734 P610"
@@ -903,6 +1242,14 @@
 "src": "wikidata:Q750 P610"
 },
 {
+"id": "geo-hp-Q754",
+"t": "Mountains",
+"q": "What is the highest point in Trinidad and Tobago?",
+"a": "El Cerro del Aripo",
+"d": 3,
+"src": "wikidata:Q754 P610"
+},
+{
 "id": "geo-hp-Q756617",
 "t": "Mountains",
 "q": "What is the highest point in Denmark?",
@@ -922,6 +1269,29 @@
 "src": "wikidata:Q757 P610"
 },
 {
+"id": "geo-hp-Q760",
+"t": "Mountains",
+"q": "What is the highest point in Saint Lucia?",
+"a": "Mount Gimie",
+"alt": [
+"Gimie"
+],
+"d": 3,
+"src": "wikidata:Q760 P610"
+},
+{
+"id": "geo-hp-Q763",
+"t": "Mountains",
+"q": "What is the highest point in Saint Kitts and Nevis?",
+"a": "Mount Liamuiga",
+"alt": [
+"Liamuiga",
+"Mount Misery"
+],
+"d": 3,
+"src": "wikidata:Q763 P610"
+},
+{
 "id": "geo-hp-Q766",
 "t": "Mountains",
 "q": "What is the highest point in Jamaica?",
@@ -930,12 +1300,43 @@
 "src": "wikidata:Q766 P610"
 },
 {
+"id": "geo-hp-Q769",
+"t": "Mountains",
+"q": "What is the highest point in Grenada?",
+"a": "Mount Saint Catherine",
+"alt": [
+"Saint Catherine",
+"Saint Catherine, mount"
+],
+"d": 3,
+"src": "wikidata:Q769 P610"
+},
+{
+"id": "geo-hp-Q77",
+"t": "Mountains",
+"q": "What is the highest point in Uruguay?",
+"a": "Cerro Catedral",
+"d": 3,
+"src": "wikidata:Q77 P610"
+},
+{
 "id": "geo-hp-Q774",
 "t": "Mountains",
 "q": "What is the highest point in Guatemala?",
 "a": "Volcán Tajumulco",
 "d": 2,
 "src": "wikidata:Q774 P610"
+},
+{
+"id": "geo-hp-Q778",
+"t": "Mountains",
+"q": "What is the highest point in the Bahamas?",
+"a": "Mount Alvernia",
+"alt": [
+"Alvernia"
+],
+"d": 3,
+"src": "wikidata:Q778 P610"
 },
 {
 "id": "geo-hp-Q781",
@@ -950,6 +1351,33 @@
 "src": "wikidata:Q781 P610"
 },
 {
+"id": "geo-hp-Q783",
+"t": "Mountains",
+"q": "What is the highest point in Honduras?",
+"a": "Cerro Las Minas",
+"d": 3,
+"src": "wikidata:Q783 P610"
+},
+{
+"id": "geo-hp-Q784",
+"t": "Mountains",
+"q": "What is the highest point in Dominica?",
+"a": "Morne Diablotins",
+"d": 3,
+"src": "wikidata:Q784 P610"
+},
+{
+"id": "geo-hp-Q786",
+"t": "Mountains",
+"q": "What is the highest point in the Dominican Republic?",
+"a": "Pico Duarte",
+"alt": [
+"Duarte"
+],
+"d": 3,
+"src": "wikidata:Q786 P610"
+},
+{
 "id": "geo-hp-Q79",
 "t": "Mountains",
 "q": "What is the highest point in Egypt?",
@@ -959,6 +1387,27 @@
 ],
 "d": 2,
 "src": "wikidata:Q79 P610"
+},
+{
+"id": "geo-hp-Q790",
+"t": "Mountains",
+"q": "What is the highest point in Haiti?",
+"a": "Pic la Selle",
+"alt": [
+"la Selle",
+"Morne La Selle",
+"Peak la Selle"
+],
+"d": 3,
+"src": "wikidata:Q790 P610"
+},
+{
+"id": "geo-hp-Q792",
+"t": "Mountains",
+"q": "What is the highest point in El Salvador?",
+"a": "Cerro El Pital",
+"d": 3,
+"src": "wikidata:Q792 P610"
 },
 {
 "id": "geo-hp-Q794",
@@ -972,6 +1421,14 @@
 ],
 "d": 1,
 "src": "wikidata:Q794 P610"
+},
+{
+"id": "geo-hp-Q796",
+"t": "Mountains",
+"q": "What is the highest point in Iraq?",
+"a": "Cheekha Dar",
+"d": 3,
+"src": "wikidata:Q796 P610"
 },
 {
 "id": "geo-hp-Q800",
@@ -1013,6 +1470,28 @@
 "src": "wikidata:Q805 P610"
 },
 {
+"id": "geo-hp-Q810",
+"t": "Mountains",
+"q": "What is the highest point in Jordan?",
+"a": "Jabal Umm ad Dami",
+"alt": [
+"Umm ad Dami"
+],
+"d": 3,
+"src": "wikidata:Q810 P610"
+},
+{
+"id": "geo-hp-Q811",
+"t": "Mountains",
+"q": "What is the highest point in Nicaragua?",
+"a": "Cerro Mogotón",
+"alt": [
+"Pico Mogotón"
+],
+"d": 3,
+"src": "wikidata:Q811 P610"
+},
+{
 "id": "geo-hp-Q813",
 "t": "Mountains",
 "q": "What is the highest point in Kyrgyzstan?",
@@ -1022,6 +1501,14 @@
 ],
 "d": 2,
 "src": "wikidata:Q813 P610"
+},
+{
+"id": "geo-hp-Q817",
+"t": "Mountains",
+"q": "What is the highest point in Kuwait?",
+"a": "Mutla Ridge",
+"d": 3,
+"src": "wikidata:Q817 P610"
 },
 {
 "id": "geo-hp-Q819",
@@ -1066,15 +1553,15 @@
 "a": "Mount Everest",
 "alt": [
 "Everest",
-"Mount Sagarmatha",
-"Mt Everest",
-"Chomolangma",
-"World highest peak",
-"Mount Qomolangma",
+"Qomolangma Feng",
 "Himalaya Peak XV",
 "Peak XV",
-"Qomolangma Feng",
-"Mount Chomolubutangma"
+"Chomolangma",
+"Mt Everest",
+"Mount Sagarmatha",
+"Mount Chomolubutangma",
+"Mount Qomolangma",
+"World highest peak"
 ],
 "d": 1,
 "src": "wikidata:Q837 P610"
@@ -1086,12 +1573,12 @@
 "a": "Jebel Shams",
 "alt": [
 "Shams",
-"Wishām",
-"Wisham",
+"Jabal ash Sham",
 "Jabal ash Shām",
-"Jabal Sham",
+"Wishām",
 "Jabal Shams",
-"Jabal ash Sham"
+"Wisham",
+"Jabal Sham"
 ],
 "d": 2,
 "src": "wikidata:Q842 P610"
@@ -1109,6 +1596,25 @@
 ],
 "d": 1,
 "src": "wikidata:Q843 P610"
+},
+{
+"id": "geo-hp-Q846",
+"t": "Mountains",
+"q": "What is the highest point in Qatar?",
+"a": "Qurayn Abu al Bawl",
+"d": 3,
+"src": "wikidata:Q846 P610"
+},
+{
+"id": "geo-hp-Q851",
+"t": "Mountains",
+"q": "What is the highest point in Saudi Arabia?",
+"a": "Jabal Sawda",
+"alt": [
+"Sawda"
+],
+"d": 3,
+"src": "wikidata:Q851 P610"
 },
 {
 "id": "geo-hp-Q854",
@@ -1151,21 +1657,21 @@
 "q": "What is the highest point in Taiwan?",
 "a": "Yushan Main Peak",
 "alt": [
-"Tanungu'incu",
-"Mt. Morrison",
-"Jade Mtn.",
-"Usaviah",
+"Mount Morrison",
+"Kanasi",
 "Mount Jade",
-"Saviah",
-"Mt. Jade",
+"Usaviah",
 "Savih",
-"Gyokuzan",
-"Mount Yu",
+"Saviah",
 "Tongku Saveq",
 "Jade Mountain",
-"Kanasi",
+"Tanungu'incu",
+"Jade Mtn.",
 "Patungkuonʉ",
-"Mount Morrison"
+"Mt. Jade",
+"Mt. Morrison",
+"Mount Yu",
+"Gyokuzan"
 ],
 "d": 2,
 "src": "wikidata:Q865 P610"
@@ -1179,13 +1685,38 @@
 "src": "wikidata:Q869 P610"
 },
 {
+"id": "geo-hp-Q874",
+"t": "Mountains",
+"q": "What is the highest point in Turkmenistan?",
+"a": "Aýrybaba",
+"d": 3,
+"src": "wikidata:Q874 P610"
+},
+{
+"id": "geo-hp-Q878",
+"t": "Mountains",
+"q": "What is the highest point in the United Arab Emirates?",
+"a": "Jebel Jais",
+"alt": [
+"Jais",
+"Jabal Rawlah",
+"Jabal Jays",
+"Jabal Rawala",
+"Jabal Bu al `Ays",
+"Jabal Bil Ays",
+"Jabal Rawla"
+],
+"d": 3,
+"src": "wikidata:Q878 P610"
+},
+{
 "id": "geo-hp-Q881",
 "t": "Mountains",
 "q": "What is the highest point in Vietnam?",
 "a": "Fansipan",
 "alt": [
-"Fan Si Pan",
-"Mount Fansipan"
+"Mount Fansipan",
+"Fan Si Pan"
 ],
 "d": 2,
 "src": "wikidata:Q881 P610"
@@ -1210,6 +1741,28 @@
 "src": "wikidata:Q889 P610"
 },
 {
+"id": "geo-hp-Q902",
+"t": "Mountains",
+"q": "What is the highest point in Bangladesh?",
+"a": "Mowdok tiang",
+"alt": [
+"Saka Haphong"
+],
+"d": 3,
+"src": "wikidata:Q902 P610"
+},
+{
+"id": "geo-hp-Q912",
+"t": "Mountains",
+"q": "What is the highest point in Mali?",
+"a": "Mount Hombori",
+"alt": [
+"Hombori"
+],
+"d": 3,
+"src": "wikidata:Q912 P610"
+},
+{
 "id": "geo-hp-Q916",
 "t": "Mountains",
 "q": "What is the highest point in Angola?",
@@ -1227,11 +1780,19 @@
 "q": "What is the highest point in Bhutan?",
 "a": "Gangkhar Puensum",
 "alt": [
-"gangs dkar spun gsum",
-"Kanggar Bünsum"
+"Kanggar Bünsum",
+"gangs dkar spun gsum"
 ],
 "d": 2,
 "src": "wikidata:Q917 P610"
+},
+{
+"id": "geo-hp-Q921",
+"t": "Mountains",
+"q": "What is the highest point in Brunei?",
+"a": "Bukit Pagon",
+"d": 3,
+"src": "wikidata:Q921 P610"
 },
 {
 "id": "geo-hp-Q928",
@@ -1244,6 +1805,51 @@
 ],
 "d": 2,
 "src": "wikidata:Q928 P610"
+},
+{
+"id": "geo-hp-Q929",
+"t": "Mountains",
+"q": "What is the highest point in the Central African Republic?",
+"a": "Mont Ngaoui",
+"alt": [
+"Ngaoui"
+],
+"d": 3,
+"src": "wikidata:Q929 P610"
+},
+{
+"id": "geo-hp-Q945",
+"t": "Mountains",
+"q": "What is the highest point in Togo?",
+"a": "Mount Agou",
+"alt": [
+"Agou"
+],
+"d": 3,
+"src": "wikidata:Q945 P610"
+},
+{
+"id": "geo-hp-Q948",
+"t": "Mountains",
+"q": "What is the highest point in Tunisia?",
+"a": "Jebel ech Chambi",
+"alt": [
+"ech Chambi",
+"Mount Ash-Sha'nabi"
+],
+"d": 3,
+"src": "wikidata:Q948 P610"
+},
+{
+"id": "geo-hp-Q954",
+"t": "Mountains",
+"q": "What is the highest point in Zimbabwe?",
+"a": "Mount Nyangani",
+"alt": [
+"Nyangani"
+],
+"d": 3,
+"src": "wikidata:Q954 P610"
 },
 {
 "id": "geo-hp-Q958",
@@ -1269,17 +1875,73 @@
 "src": "wikidata:Q96 P610"
 },
 {
+"id": "geo-hp-Q962",
+"t": "Mountains",
+"q": "What is the highest point in Benin?",
+"a": "Mont Sokbaro",
+"alt": [
+"Sokbaro"
+],
+"d": 3,
+"src": "wikidata:Q962 P610"
+},
+{
+"id": "geo-hp-Q963",
+"t": "Mountains",
+"q": "What is the highest point in Botswana?",
+"a": "Otse Hill",
+"alt": [
+"Lentswe La Baratani"
+],
+"d": 3,
+"src": "wikidata:Q963 P610"
+},
+{
+"id": "geo-hp-Q965",
+"t": "Mountains",
+"q": "What is the highest point in Burkina Faso?",
+"a": "Mount Tenakourou",
+"alt": [
+"Tenakourou"
+],
+"d": 3,
+"src": "wikidata:Q965 P610"
+},
+{
+"id": "geo-hp-Q967",
+"t": "Mountains",
+"q": "What is the highest point in Burundi?",
+"a": "Mount Heha",
+"alt": [
+"Heha"
+],
+"d": 3,
+"src": "wikidata:Q967 P610"
+},
+{
 "id": "geo-hp-Q970",
 "t": "Mountains",
 "q": "What is the highest point in the Comoros?",
 "a": "Mount Karthala",
 "alt": [
 "Karthala",
-"Le Karthala",
-"Le Kartala"
+"Le Kartala",
+"Le Karthala"
 ],
 "d": 2,
 "src": "wikidata:Q970 P610"
+},
+{
+"id": "geo-hp-Q971",
+"t": "Mountains",
+"q": "What is the highest point in the Republic of the Congo?",
+"a": "Mont Nabemba",
+"alt": [
+"Nabemba",
+"Mont Nabeba"
+],
+"d": 3,
+"src": "wikidata:Q971 P610"
 },
 {
 "id": "geo-hp-Q974",
@@ -1292,5 +1954,37 @@
 ],
 "d": 2,
 "src": "wikidata:Q974 P610"
+},
+{
+"id": "geo-hp-Q977",
+"t": "Mountains",
+"q": "What is the highest point in Djibouti?",
+"a": "Mousa Ali",
+"alt": [
+"Mousa Ali Volcano"
+],
+"d": 3,
+"src": "wikidata:Q977 P610"
+},
+{
+"id": "geo-hp-Q983",
+"t": "Mountains",
+"q": "What is the highest point in Equatorial Guinea?",
+"a": "Pico Basilé",
+"alt": [
+"Basilé",
+"Pico de Santa Isabel",
+"Mount Santa Isabel"
+],
+"d": 3,
+"src": "wikidata:Q983 P610"
+},
+{
+"id": "geo-hp-Q986",
+"t": "Mountains",
+"q": "What is the highest point in Eritrea?",
+"a": "Emba Soira",
+"d": 3,
+"src": "wikidata:Q986 P610"
 }
 ]

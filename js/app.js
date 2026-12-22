@@ -8,10 +8,17 @@ import * as store from "./store.js";
 // ---------------------------------------------------------------- settings
 const SETTINGS_KEY = "aq.settings.v1";
 const defaults = {
-  subjects: ["geography"], offTopics: [], length: 0, minDiff: 1,
+  subjects: ["geography"], offTopics: [], length: 0, level: "mixed",
   voice: "rec:george", rate: 1, lang: navigator.language?.startsWith("en-") ? navigator.language : "en-GB", sayTopic: false,
 };
 let settings = { ...defaults, ...JSON.parse(localStorage.getItem(SETTINGS_KEY) || "{}") };
+// Levels: which question difficulties (1 = best known … 3 = most obscure) each one includes.
+const LEVELS = {
+  easy: { name: "Easy", d: [1, 1] }, medium: { name: "Medium", d: [1, 2] }, hard: { name: "Hard", d: [2, 3] },
+  expert: { name: "Expert", d: [3, 3] }, mixed: { name: "Mixed", d: [1, 3] },
+};
+if (!LEVELS[settings.level]) settings.level = settings.minDiff === 3 ? "expert" : settings.minDiff === 2 ? "hard" : "mixed";
+const inLevel = (q) => { const [lo, hi] = LEVELS[settings.level].d; const d = q.d || 2; return d >= lo && d <= hi; };
 const saveSettings = () => localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
 
 // ---------------------------------------------------------------- state
@@ -58,6 +65,7 @@ function renderChips() {
   $("s-w").textContent = session?.w ?? 0;
   $("s-streak").textContent = progress.streak.n;
   $("s-total").textContent = `${t.c}/${t.c + t.w}`;
+  $("s-level").textContent = LEVELS[settings.level].name;
   const wrongInPool = store.wrongIds(progress).filter((w) => bankById.has(w.id)).length;
   $("wrong-count").textContent = wrongInPool;
   $("btn-redeem-now").hidden = !wrongInPool;
@@ -83,7 +91,7 @@ async function loadBank() {
   setStatus(`Ready · ${bank.questions.length.toLocaleString()} questions`);
   renderChips();
 }
-const pool = () => bank.questions.filter((q) => !settings.offTopics.includes(q.t));
+const pool = () => bank.questions.filter((q) => !settings.offTopics.includes(q.t) && inLevel(q));
 
 // ---------------------------------------------------------------- listening helpers
 function takeButton() { const c = buttonCommand; buttonCommand = null; return c; }
@@ -216,7 +224,7 @@ async function runNormal(id) {
   for (;;) {
     guard(id);
     await waitIfPaused(id);
-    const q = pickNext(available, progress, session.asked, settings.minDiff);
+    const q = pickNext(available, progress, session.asked);
     if (!q) { await say(P.allDone); break; }
     session.asked.add(q.id);
     voice.prefetch(questionPhrases(q).slice(0, 1));
@@ -453,7 +461,14 @@ function renderSettings() {
     tl.append(lab);
   }
   $("set-length").value = String(settings.length);
-  $("set-diff").value = String(settings.minDiff);
+  const lv = $("set-level");
+  lv.length = 0;
+  const inTopics = bank.questions.filter((q) => !settings.offTopics.includes(q.t));
+  for (const [id, L] of Object.entries(LEVELS)) {
+    const n = inTopics.filter((q) => (q.d || 2) >= L.d[0] && (q.d || 2) <= L.d[1]).length;
+    lv.append(new Option(`${L.name} (${n.toLocaleString()} questions)`, id));
+  }
+  lv.value = settings.level;
   $("set-rate").value = settings.rate;
   $("rate-val").textContent = settings.rate + "×";
   $("set-lang").value = settings.lang;
@@ -474,7 +489,7 @@ function renderSettings() {
   renderSyncChip();
 }
 $("set-length").onchange = (e) => { settings.length = Number(e.target.value); saveSettings(); };
-$("set-diff").onchange = (e) => { settings.minDiff = Number(e.target.value); saveSettings(); };
+$("set-level").onchange = (e) => { settings.level = e.target.value; saveSettings(); renderChips(); };
 $("set-rate").oninput = (e) => { settings.rate = Number(e.target.value); $("rate-val").textContent = settings.rate + "×"; saveSettings(); };
 $("set-rate").onchange = () => { voice.unlock(); voice.setTtsOptions(voiceOpts()); say(P.rateSample); };
 $("set-lang").onchange = (e) => { settings.lang = e.target.value; settings.voice = ""; saveSettings(); renderSettings(); };

@@ -31,6 +31,7 @@
       <span class="chip" title="This session">✓ <b id="s-c">0</b> · ✗ <b id="s-w">0</b></span>
       <span class="chip" title="Answers in a row">🔥 <b id="s-streak">0</b></span>
       <span class="chip" title="All time">Total <b id="s-total">0/0</b></span>
+      <span class="chip" title="Level (change in Settings)">Level <b id="s-level">Mixed</b></span>
       <span class="chip" id="sync-chip" title="Online sync">☁︎ off</span>
     </div>
 
@@ -109,13 +110,8 @@
           <option value="50">50 questions</option>
         </select>
       </label>
-      <label class="row">Difficulty
-        <select id="set-diff">
-          <option value="1">Everything</option>
-          <option value="2">Skip the easiest</option>
-          <option value="3">Hard only</option>
-        </select>
-      </label>
+      <label class="row">Level <select id="set-level"></select></label>
+      <p class="muted">Easy: best-known places only · Medium: easy and middling · Hard: middling and obscure · Expert: obscure only · Mixed: everything. Questions you got wrong come back more often within your level.</p>
     </div>
     <div class="card">
       <h2>Voice</h2>

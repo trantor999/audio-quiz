@@ -1,22 +1,212 @@
 [
 {
+"id": "geo-whs-Q1010335",
+"t": "Landmarks",
+"q": "In which country would you find Burkhan Khaldun?",
+"a": "Mongolia",
+"alt": [
+"Mongol State",
+"State of Mongolia"
+],
+"d": 3,
+"src": "wikidata:Q1010335 P17"
+},
+{
+"id": "geo-whs-Q1013465",
+"t": "Landmarks",
+"q": "In which country would you find Maymand?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q1013465 P17"
+},
+{
+"id": "geo-whs-Q1025100",
+"t": "Landmarks",
+"q": "In which country would you find Ayutthaya Historical Park?",
+"a": "Thailand",
+"alt": [
+"Thai",
+"Prathet Thai",
+"Kingdom of Thailand",
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"The Kingdom of Siam",
+"Ratcha-anachak Thai"
+],
+"d": 3,
+"src": "wikidata:Q1025100 P17"
+},
+{
+"id": "geo-whs-Q1025339",
+"t": "Landmarks",
+"q": "In which country would you find Gulangyu?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1025339 P17"
+},
+{
+"id": "geo-whs-Q1025825",
+"t": "Landmarks",
+"q": "In which country would you find Shahr-e Sukhteh?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q1025825 P17"
+},
+{
+"id": "geo-whs-Q1026415",
+"t": "Landmarks",
+"q": "In which country would you find Vecrīga?",
+"a": "Latvia",
+"alt": [
+"Latvijas Republika",
+"Latvejas Republika",
+"Latvian Republic",
+"Republic of Latvia",
+"Latvija",
+"Latveja"
+],
+"d": 3,
+"src": "wikidata:Q1026415 P17"
+},
+{
+"id": "geo-whs-Q1026431",
+"t": "Landmarks",
+"q": "In which country would you find Santiniketan?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q1026431 P17"
+},
+{
+"id": "geo-whs-Q10428494",
+"t": "Landmarks",
+"q": "In which country would you find Hill Forts of Rajasthan?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q10428494 P17"
+},
+{
+"id": "geo-whs-Q1046818",
+"t": "Landmarks",
+"q": "In which country would you find Chengde Mountain Resort?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1046818 P17"
+},
+{
+"id": "geo-whs-Q1055749",
+"t": "Landmarks",
+"q": "In which country would you find Historic Monuments of Ancient Nara?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q1055749 P17"
+},
+{
+"id": "geo-whs-Q1061531",
+"t": "Landmarks",
+"q": "In which country would you find University City of Caracas?",
+"a": "Venezuela",
+"alt": [
+"Bolivarian Republic of Venezuela",
+"BR Venezuela",
+"Republic of Venezuela"
+],
+"d": 3,
+"src": "wikidata:Q1061531 P17"
+},
+{
 "id": "geo-whs-Q106187",
 "t": "Landmarks",
 "q": "In which country would you find Giant's Causeway?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 2,
 "src": "wikidata:Q106187 P17"
+},
+{
+"id": "geo-whs-Q1063133",
+"t": "Landmarks",
+"q": "In which country would you find Shrines and Temples of Nikkō?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q1063133 P17"
 },
 {
 "id": "geo-whs-Q106636",
@@ -47,13 +237,33 @@
 "q": "In which country would you find Thingvellir National Park?",
 "a": "Iceland",
 "alt": [
-"Republic of Iceland",
-"Isl.",
 "Icelandic republic",
+"Isl.",
+"Republic of Iceland",
 "Ysland"
 ],
 "d": 2,
 "src": "wikidata:Q107370 P17"
+},
+{
+"id": "geo-whs-Q1074330",
+"t": "Landmarks",
+"q": "In which country would you find Qutb Minar complex?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q1074330 P17"
 },
 {
 "id": "geo-whs-Q1075023",
@@ -62,39 +272,228 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q1075023 P17"
+},
+{
+"id": "geo-whs-Q10810559",
+"t": "Landmarks",
+"q": "In which country would you find Tràng An Scenic Landscape Complex?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q10810559 P17"
+},
+{
+"id": "geo-whs-Q1100964",
+"t": "Landmarks",
+"q": "In which country would you find Islamic Cairo?",
+"a": "Egypt",
+"alt": [
+"Misr",
+"Rep. Egypt",
+"Arab Republic of Egypt",
+"Republic of Egypt",
+"Arab Rep. Egypt"
+],
+"d": 3,
+"src": "wikidata:Q1100964 P17"
+},
+{
+"id": "geo-whs-Q1123956",
+"t": "Landmarks",
+"q": "In which country would you find Sukur?",
+"a": "Nigeria",
+"alt": [
+"Naija",
+"Federal Republic of Nigeria"
+],
+"d": 3,
+"src": "wikidata:Q1123956 P17"
+},
+{
+"id": "geo-whs-Q1128327",
+"t": "Landmarks",
+"q": "In which country would you find Temple of Kukulcan?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q1128327 P17"
+},
+{
+"id": "geo-whs-Q1129992",
+"t": "Landmarks",
+"q": "In which country would you find Le Morne Brabant?",
+"a": "Mauritius",
+"alt": [
+"Maurice",
+"Republic of Mauritius",
+"Moris"
+],
+"d": 3,
+"src": "wikidata:Q1129992 P17"
+},
+{
+"id": "geo-whs-Q1130112",
+"t": "Landmarks",
+"q": "In which country would you find Cradle of Humankind?",
+"a": "South Africa",
+"alt": [
+"zaf",
+"R.S.A.",
+"Republic of South Africa"
+],
+"d": 3,
+"src": "wikidata:Q1130112 P17"
+},
+{
+"id": "geo-whs-Q1135808",
+"t": "Landmarks",
+"q": "In which country would you find Wet Tropics of Queensland?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q1135808 P17"
+},
+{
+"id": "geo-whs-Q1137314",
+"t": "Landmarks",
+"q": "In which country would you find Laponia?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q1137314 P17"
+},
+{
+"id": "geo-whs-Q1139084",
+"t": "Landmarks",
+"q": "In which country would you find Warsaw Old Town?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q1139084 P17"
+},
+{
+"id": "geo-whs-Q1141003",
+"t": "Landmarks",
+"q": "In which country would you find Asante Traditional Buildings?",
+"a": "Ghana",
+"d": 3,
+"src": "wikidata:Q1141003 P17"
+},
+{
+"id": "geo-whs-Q1144337",
+"t": "Landmarks",
+"q": "In which country would you find Classical Gardens of Suzhou?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1144337 P17"
+},
+{
+"id": "geo-whs-Q115253",
+"t": "Landmarks",
+"q": "In which country would you find Takht-e Soleyman?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q115253 P17"
+},
+{
+"id": "geo-whs-Q11605230",
+"t": "Landmarks",
+"q": "In which country would you find Honghe Hani Rice Terraces?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q11605230 P17"
+},
+{
+"id": "geo-whs-Q1165562",
+"t": "Landmarks",
+"q": "In which country would you find Kuk Swamp?",
+"a": "Papua New Guinea",
+"alt": [
+"Independent State of Papua New Guinea"
+],
+"d": 3,
+"src": "wikidata:Q1165562 P17"
 },
 {
 "id": "geo-whs-Q11812902",
@@ -111,18 +510,59 @@
 "src": "wikidata:Q11812902 P17"
 },
 {
+"id": "geo-whs-Q118468",
+"t": "Landmarks",
+"q": "In which country would you find Land of Frankincense?",
+"a": "Oman",
+"alt": [
+"Sultanate of Oman",
+"omn",
+"Uman"
+],
+"d": 3,
+"src": "wikidata:Q118468 P17"
+},
+{
+"id": "geo-whs-Q118618",
+"t": "Landmarks",
+"q": "In which country would you find Herrenchiemsee?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q118618 P17"
+},
+{
+"id": "geo-whs-Q120314",
+"t": "Landmarks",
+"q": "In which country would you find Mount Wutai?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q120314 P17"
+},
+{
 "id": "geo-whs-Q120730",
 "t": "Landmarks",
 "q": "In which country would you find Kyoto Prefecture?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 2,
 "src": "wikidata:Q120730 P17"
@@ -142,14 +582,52 @@
 "src": "wikidata:Q1217726 P17"
 },
 {
+"id": "geo-whs-Q12193567",
+"t": "Landmarks",
+"q": "In which country would you find Al Maghtas?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Hashemite Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q12193567 P17"
+},
+{
+"id": "geo-whs-Q122026",
+"t": "Landmarks",
+"q": "In which country would you find Zollverein Coal Mine Industrial Complex?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q122026 P17"
+},
+{
+"id": "geo-whs-Q122082",
+"t": "Landmarks",
+"q": "In which country would you find Srebarna Nature Reserve?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q122082 P17"
+},
+{
 "id": "geo-whs-Q1244337",
 "t": "Landmarks",
 "q": "In which country would you find Canaima National Park?",
 "a": "Venezuela",
 "alt": [
+"Bolivarian Republic of Venezuela",
 "BR Venezuela",
-"Republic of Venezuela",
-"Bolivarian Republic of Venezuela"
+"Republic of Venezuela"
 ],
 "d": 3,
 "src": "wikidata:Q1244337 P17"
@@ -160,16 +638,28 @@
 "q": "In which country would you find Temple of Heaven?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q125445 P17"
+},
+{
+"id": "geo-whs-Q1256501",
+"t": "Landmarks",
+"q": "In which country would you find Jameh Mosque of Isfahan?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q1256501 P17"
 },
 {
 "id": "geo-whs-Q126084",
@@ -184,6 +674,17 @@
 "src": "wikidata:Q126084 P17"
 },
 {
+"id": "geo-whs-Q127754",
+"t": "Landmarks",
+"q": "In which country would you find Völklingen Ironworks?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q127754 P17"
+},
+{
 "id": "geo-whs-Q129072",
 "t": "Landmarks",
 "q": "In which country would you find Persepolis?",
@@ -196,14 +697,29 @@
 "src": "wikidata:Q129072 P17"
 },
 {
+"id": "geo-whs-Q1292442",
+"t": "Landmarks",
+"q": "In which country would you find Suomenlinna?",
+"a": "Finland",
+"alt": [
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
+"Suomen tasavalta",
+"Finnia"
+],
+"d": 3,
+"src": "wikidata:Q1292442 P17"
+},
+{
 "id": "geo-whs-Q131013",
 "t": "Landmarks",
 "q": "In which country would you find Acropolis of Athens?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 2,
 "src": "wikidata:Q131013 P17"
@@ -214,17 +730,17 @@
 "q": "In which country would you find Heard Island and McDonald Islands?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q131198 P17"
@@ -241,6 +757,48 @@
 "src": "wikidata:Q131416 P17"
 },
 {
+"id": "geo-whs-Q13220079",
+"t": "Landmarks",
+"q": "In which country would you find Ichkeul National Park?",
+"a": "Tunisia",
+"alt": [
+"Republic of Tunisia",
+"Tunisian Republic"
+],
+"d": 3,
+"src": "wikidata:Q13220079 P17"
+},
+{
+"id": "geo-whs-Q1330981",
+"t": "Landmarks",
+"q": "In which country would you find New Caledonia Barrier Reef?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q1330981 P17"
+},
+{
+"id": "geo-whs-Q1334966",
+"t": "Landmarks",
+"q": "In which country would you find Heart of Neolithic Orkney?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q1334966 P17"
+},
+{
 "id": "geo-whs-Q133575",
 "t": "Landmarks",
 "q": "In which country would you find Cave of Altamira?",
@@ -252,25 +810,135 @@
 "src": "wikidata:Q133575 P17"
 },
 {
+"id": "geo-whs-Q1343339",
+"t": "Landmarks",
+"q": "In which country would you find Ennedi Plateau?",
+"a": "Chad",
+"alt": [
+"Republic of Chad"
+],
+"d": 3,
+"src": "wikidata:Q1343339 P17"
+},
+{
+"id": "geo-whs-Q134873",
+"t": "Landmarks",
+"q": "In which country would you find Capital Cities and Tombs of the Ancient Koguryo Kingdom?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q134873 P17"
+},
+{
 "id": "geo-whs-Q134905",
 "t": "Landmarks",
 "q": "In which country would you find K'gari?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q134905 P17"
+},
+{
+"id": "geo-whs-Q1353292",
+"t": "Landmarks",
+"q": "In which country would you find Vatnajökull National Park?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q1353292 P17"
+},
+{
+"id": "geo-whs-Q1353565",
+"t": "Landmarks",
+"q": "In which country would you find Richtersveld?",
+"a": "South Africa",
+"alt": [
+"zaf",
+"R.S.A.",
+"Republic of South Africa"
+],
+"d": 3,
+"src": "wikidata:Q1353565 P17"
+},
+{
+"id": "geo-whs-Q1354033",
+"t": "Landmarks",
+"q": "In which country would you find Aljafería?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q1354033 P17"
+},
+{
+"id": "geo-whs-Q1356828",
+"t": "Landmarks",
+"q": "In which country would you find Nyungwe Forest?",
+"a": "Rwanda",
+"alt": [
+"The Land of a Thousand Hills",
+"Republic of Rwanda"
+],
+"d": 3,
+"src": "wikidata:Q1356828 P17"
+},
+{
+"id": "geo-whs-Q1362222",
+"t": "Landmarks",
+"q": "In which country would you find Sacred Mijikenda Kaya Forests?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"d": 3,
+"src": "wikidata:Q1362222 P17"
+},
+{
+"id": "geo-whs-Q138170",
+"t": "Landmarks",
+"q": "In which country would you find Tasmanian Wilderness?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q138170 P17"
 },
 {
 "id": "geo-whs-Q138986",
@@ -278,11 +946,120 @@
 "q": "In which country would you find Zabid?",
 "a": "Yemen",
 "alt": [
-"Republic of Yemen",
-"Rep. Yemen"
+"Rep. Yemen",
+"Republic of Yemen"
 ],
 "d": 3,
 "src": "wikidata:Q138986 P17"
+},
+{
+"id": "geo-whs-Q1404282",
+"t": "Landmarks",
+"q": "In which country would you find Kondoa Rock Art Sites?",
+"a": "Tanzania",
+"alt": [
+"United Republic of Tanganyika and Zanzibar",
+"tza",
+"United Republic of Tanzania",
+"Tanzania, United Republic of"
+],
+"d": 3,
+"src": "wikidata:Q1404282 P17"
+},
+{
+"id": "geo-whs-Q1405154",
+"t": "Landmarks",
+"q": "In which country would you find Tsingy de Bemaraha Strict Nature Reserve?",
+"a": "Madagascar",
+"alt": [
+"Malagaskar",
+"Malagascar",
+"Republic of Madagascar"
+],
+"d": 3,
+"src": "wikidata:Q1405154 P17"
+},
+{
+"id": "geo-whs-Q1408909",
+"t": "Landmarks",
+"q": "In which country would you find Bahla Fort?",
+"a": "Oman",
+"alt": [
+"Sultanate of Oman",
+"omn",
+"Uman"
+],
+"d": 3,
+"src": "wikidata:Q1408909 P17"
+},
+{
+"id": "geo-whs-Q143042",
+"t": "Landmarks",
+"q": "In which country would you find Studenica monastery?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"d": 3,
+"src": "wikidata:Q143042 P17"
+},
+{
+"id": "geo-whs-Q1453235",
+"t": "Landmarks",
+"q": "In which country would you find Orkhon Valley?",
+"a": "Mongolia",
+"alt": [
+"Mongol State",
+"State of Mongolia"
+],
+"d": 3,
+"src": "wikidata:Q1453235 P17"
+},
+{
+"id": "geo-whs-Q1501940",
+"t": "Landmarks",
+"q": "In which country would you find Tarraco?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q1501940 P17"
+},
+{
+"id": "geo-whs-Q15041608",
+"t": "Landmarks",
+"q": "In which country would you find Historic Centre of Odesa?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 3,
+"src": "wikidata:Q15041608 P17"
+},
+{
+"id": "geo-whs-Q1509537",
+"t": "Landmarks",
+"q": "In which country would you find Takalik Abaj?",
+"a": "Guatemala",
+"alt": [
+"Republic of Guatemala"
+],
+"d": 3,
+"src": "wikidata:Q1509537 P17"
+},
+{
+"id": "geo-whs-Q1510436",
+"t": "Landmarks",
+"q": "In which country would you find Mulanje Massif?",
+"a": "Malawi",
+"alt": [
+"Republic of Malawi"
+],
+"d": 3,
+"src": "wikidata:Q1510436 P17"
 },
 {
 "id": "geo-whs-Q151545",
@@ -318,6 +1095,135 @@
 "src": "wikidata:Q152225 P17"
 },
 {
+"id": "geo-whs-Q153430",
+"t": "Landmarks",
+"q": "In which country would you find Bryggen?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q153430 P17"
+},
+{
+"id": "geo-whs-Q1541665",
+"t": "Landmarks",
+"q": "In which country would you find Ningaloo Reef?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q1541665 P17"
+},
+{
+"id": "geo-whs-Q1544213",
+"t": "Landmarks",
+"q": "In which country would you find Great Himalayan National Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q1544213 P17"
+},
+{
+"id": "geo-whs-Q1551411",
+"t": "Landmarks",
+"q": "In which country would you find Ruins of St. Paul's?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1551411 P17"
+},
+{
+"id": "geo-whs-Q155188",
+"t": "Landmarks",
+"q": "In which country would you find Rohtas Fort?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 3,
+"src": "wikidata:Q155188 P17"
+},
+{
+"id": "geo-whs-Q155495",
+"t": "Landmarks",
+"q": "In which country would you find Golden Mountains of Altai?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q155495 P17"
+},
+{
+"id": "geo-whs-Q155699",
+"t": "Landmarks",
+"q": "In which country would you find Abbey of Saint Gall?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q155699 P17"
+},
+{
+"id": "geo-whs-Q155743",
+"t": "Landmarks",
+"q": "In which country would you find Centennial Hall?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q155743 P17"
+},
+{
+"id": "geo-whs-Q156067",
+"t": "Landmarks",
+"q": "In which country would you find Residence of Bukovinian and Dalmatian Metropolitans?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 3,
+"src": "wikidata:Q156067 P17"
+},
+{
 "id": "geo-whs-Q156093",
 "t": "Landmarks",
 "q": "In which country would you find Taxila?",
@@ -330,23 +1236,287 @@
 "src": "wikidata:Q156093 P17"
 },
 {
+"id": "geo-whs-Q156292",
+"t": "Landmarks",
+"q": "In which country would you find Augustusburg and Falkenlust Palaces?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q156292 P17"
+},
+{
+"id": "geo-whs-Q156308",
+"t": "Landmarks",
+"q": "In which country would you find Muskau Park?",
+"a": "Germany or Poland",
+"alt": [
+"Germany",
+"Federal Republic of Germany",
+"Poland",
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q156308 P17"
+},
+{
+"id": "geo-whs-Q156439",
+"t": "Landmarks",
+"q": "In which country would you find Reichenau Island?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q156439 P17"
+},
+{
+"id": "geo-whs-Q156675",
+"t": "Landmarks",
+"q": "In which country would you find Wieskirche?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q156675 P17"
+},
+{
+"id": "geo-whs-Q1569783",
+"t": "Landmarks",
+"q": "In which country would you find Jodrell Bank Observatory?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q1569783 P17"
+},
+{
+"id": "geo-whs-Q157543",
+"t": "Landmarks",
+"q": "In which country would you find Dessau-Wörlitz Garden Realm?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q157543 P17"
+},
+{
+"id": "geo-whs-Q157550",
+"t": "Landmarks",
+"q": "In which country would you find Lorsch Abbey?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q157550 P17"
+},
+{
 "id": "geo-whs-Q157603",
 "t": "Landmarks",
 "q": "In which country would you find Pantanal?",
-"a": "Brazil, Bolivia or Paraguay",
+"a": "Paraguay, Bolivia or Brazil",
 "alt": [
-"Brazil",
-"Federative Republic of Brazil",
+"Paraguay",
+"Republic of Paraguay",
+"Heart of South America",
 "Bolivia",
+"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
 "Plurinational State of Bolivia",
-"Republic of Bolivia",
-"Paraguay",
-"Heart of South America",
-"Republic of Paraguay"
+"Brazil",
+"Federative Republic of Brazil"
 ],
 "d": 2,
 "src": "wikidata:Q157603 P17"
+},
+{
+"id": "geo-whs-Q157886",
+"t": "Landmarks",
+"q": "In which country would you find Maulbronn Monastery?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q157886 P17"
+},
+{
+"id": "geo-whs-Q158822",
+"t": "Landmarks",
+"q": "In which country would you find Pontcysyllte Aqueduct?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q158822 P17"
+},
+{
+"id": "geo-whs-Q159070",
+"t": "Landmarks",
+"q": "In which country would you find White City?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q159070 P17"
+},
+{
+"id": "geo-whs-Q162052",
+"t": "Landmarks",
+"q": "In which country would you find Linderhof Palace?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q162052 P17"
+},
+{
+"id": "geo-whs-Q1632877",
+"t": "Landmarks",
+"q": "In which country would you find Rock Paintings of Hua Mountain?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1632877 P17"
+},
+{
+"id": "geo-whs-Q1642003",
+"t": "Landmarks",
+"q": "In which country would you find Decorated Farmhouses of Hälsingland?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q1642003 P17"
+},
+{
+"id": "geo-whs-Q1643788",
+"t": "Landmarks",
+"q": "In which country would you find Shulgan-Tash Cave?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q1643788 P17"
+},
+{
+"id": "geo-whs-Q1647948",
+"t": "Landmarks",
+"q": "In which country would you find Lake Turkana National Parks?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"d": 3,
+"src": "wikidata:Q1647948 P17"
+},
+{
+"id": "geo-whs-Q1648266",
+"t": "Landmarks",
+"q": "In which country would you find Nanda Devi National Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q1648266 P17"
+},
+{
+"id": "geo-whs-Q166479",
+"t": "Landmarks",
+"q": "In which country would you find St Kilda?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q166479 P17"
+},
+{
+"id": "geo-whs-Q16648",
+"t": "Landmarks",
+"q": "In which country would you find Monte San Giorgio?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q16648 P17"
+},
+{
+"id": "geo-whs-Q167298",
+"t": "Landmarks",
+"q": "In which country would you find Khajuraho Group of Monuments?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q167298 P17"
 },
 {
 "id": "geo-whs-Q170047",
@@ -365,16 +1535,16 @@
 "q": "In which country would you find Agra Fort?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q171857 P17"
@@ -386,10 +1556,10 @@
 "a": "Mexico",
 "alt": [
 "United Mexican States",
-"US of M",
 "United States of Mexico",
 "Mexican Republic",
-"Mexican United States"
+"Mexican United States",
+"US of M"
 ],
 "d": 2,
 "src": "wikidata:Q172613 P17"
@@ -406,14 +1576,37 @@
 "src": "wikidata:Q172697 P17"
 },
 {
+"id": "geo-whs-Q17277933",
+"t": "Landmarks",
+"q": "In which country would you find Silk Roads: the Routes Network of Chang'an-Tianshan Corridor?",
+"a": "China, Kyrgyzstan or Kazakhstan",
+"alt": [
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR",
+"Kyrgyzstan",
+"Kyrgyz Republic",
+"Kazakhstan",
+"Republic of Qazaqstan",
+"Republic of Kazakhstan"
+],
+"d": 3,
+"src": "wikidata:Q17277933 P17"
+},
+{
 "id": "geo-whs-Q173148",
 "t": "Landmarks",
 "q": "In which country would you find Delos?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 2,
 "src": "wikidata:Q173148 P17"
@@ -425,12 +1618,113 @@
 "a": "Lebanon",
 "alt": [
 "Lubnan",
-"State of Lebanon",
+"Lebanese Republic",
 "Republic of Lebanon",
-"Lebanese Republic"
+"State of Lebanon"
 ],
 "d": 2,
 "src": "wikidata:Q173532 P17"
+},
+{
+"id": "geo-whs-Q174139",
+"t": "Landmarks",
+"q": "In which country would you find Iwami Ginzan Silver Mine?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q174139 P17"
+},
+{
+"id": "geo-whs-Q174779",
+"t": "Landmarks",
+"q": "In which country would you find Batalha Monastery?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q174779 P17"
+},
+{
+"id": "geo-whs-Q1756286",
+"t": "Landmarks",
+"q": "In which country would you find Gammelstad Church Town?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q1756286 P17"
+},
+{
+"id": "geo-whs-Q1761052",
+"t": "Landmarks",
+"q": "In which country would you find Rock Carvings in Tanum?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q1761052 P17"
+},
+{
+"id": "geo-whs-Q1763364",
+"t": "Landmarks",
+"q": "In which country would you find Rapa Nui National Park?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q1763364 P17"
+},
+{
+"id": "geo-whs-Q1774129",
+"t": "Landmarks",
+"q": "In which country would you find Abbey Church of Saint-Savin-sur-Gartempe?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q1774129 P17"
+},
+{
+"id": "geo-whs-Q1778458",
+"t": "Landmarks",
+"q": "In which country would you find Koh Ker?",
+"a": "Cambodia",
+"alt": [
+"Camboya",
+"Kamboja",
+"Kampuchea",
+"Campuchia",
+"Kambodzha",
+"Kingdom of Cambodia"
+],
+"d": 3,
+"src": "wikidata:Q1778458 P17"
+},
+{
+"id": "geo-whs-Q1780249",
+"t": "Landmarks",
+"q": "In which country would you find Rhine Gorge?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q1780249 P17"
 },
 {
 "id": "geo-whs-Q178124",
@@ -438,9 +1732,9 @@
 "q": "In which country would you find Surtsey?",
 "a": "Iceland",
 "alt": [
-"Republic of Iceland",
-"Isl.",
 "Icelandic republic",
+"Isl.",
+"Republic of Iceland",
 "Ysland"
 ],
 "d": 2,
@@ -453,9 +1747,9 @@
 "a": "Lebanon",
 "alt": [
 "Lubnan",
-"State of Lebanon",
+"Lebanese Republic",
 "Republic of Lebanon",
-"Lebanese Republic"
+"State of Lebanon"
 ],
 "d": 2,
 "src": "wikidata:Q178835 P17"
@@ -466,19 +1760,49 @@
 "q": "In which country would you find Fatehpur Sikri?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q179046 P17"
+},
+{
+"id": "geo-whs-Q1790760",
+"t": "Landmarks",
+"q": "In which country would you find Hoh Xil?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1790760 P17"
+},
+{
+"id": "geo-whs-Q179506",
+"t": "Landmarks",
+"q": "In which country would you find Tierradentro?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q179506 P17"
 },
 {
 "id": "geo-whs-Q179570",
@@ -486,8 +1810,8 @@
 "q": "In which country would you find Kairouan?",
 "a": "Tunisia",
 "alt": [
-"Tunisian Republic",
-"Republic of Tunisia"
+"Republic of Tunisia",
+"Tunisian Republic"
 ],
 "d": 2,
 "src": "wikidata:Q179570 P17"
@@ -498,8 +1822,8 @@
 "q": "In which country would you find Aeolian Islands?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 2,
 "src": "wikidata:Q179883 P17"
@@ -521,26 +1845,26 @@
 "q": "In which country would you find Yosemite National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
@@ -564,16 +1888,16 @@
 "q": "In which country would you find Sanchi Stupa?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q181123 P17"
@@ -585,13 +1909,29 @@
 "a": "Mexico",
 "alt": [
 "United Mexican States",
-"US of M",
 "United States of Mexico",
 "Mexican Republic",
-"Mexican United States"
+"Mexican United States",
+"US of M"
 ],
 "d": 2,
 "src": "wikidata:Q181427 P17"
+},
+{
+"id": "geo-whs-Q1818746",
+"t": "Landmarks",
+"q": "In which country would you find Sambor Prei Kuk?",
+"a": "Cambodia",
+"alt": [
+"Camboya",
+"Kamboja",
+"Kampuchea",
+"Campuchia",
+"Kambodzha",
+"Kingdom of Cambodia"
+],
+"d": 3,
+"src": "wikidata:Q1818746 P17"
 },
 {
 "id": "geo-whs-Q184427",
@@ -599,16 +1939,16 @@
 "q": "In which country would you find Ajanta Caves?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q184427 P17"
@@ -624,8 +1964,8 @@
 "Rumania",
 "Ukraine",
 "Ukr.",
-"Ukraïna",
-"Ukrainia"
+"Ukrainia",
+"Ukraïna"
 ],
 "d": 2,
 "src": "wikidata:Q184429 P17"
@@ -636,8 +1976,8 @@
 "q": "In which country would you find Selimiye Mosque?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 2,
@@ -656,21 +1996,40 @@
 "src": "wikidata:Q186312 P17"
 },
 {
+"id": "geo-whs-Q18748726",
+"t": "Landmarks",
+"q": "In which country would you find Royal Botanic Gardens, Kew?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q18748726 P17"
+},
+{
 "id": "geo-whs-Q187635",
 "t": "Landmarks",
 "q": "In which country would you find Qutb Minar?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q187635 P17"
@@ -681,11 +2040,30 @@
 "q": "In which country would you find Porto Venere?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 2,
 "src": "wikidata:Q188315 P17"
+},
+{
+"id": "geo-whs-Q188617",
+"t": "Landmarks",
+"q": "In which country would you find Kew Gardens?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q188617 P17"
 },
 {
 "id": "geo-whs-Q188694",
@@ -693,12 +2071,12 @@
 "q": "In which country would you find Butrint?",
 "a": "Albania",
 "alt": [
-"Shqipërisë",
 "Republic of Albania",
-"Republika Popullore e Shqiperise",
-"People's Republic of Albania",
 "People's Socialist Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise"
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë",
+"Republika Popullore e Shqiperise"
 ],
 "d": 2,
 "src": "wikidata:Q188694 P17"
@@ -709,13 +2087,13 @@
 "q": "In which country would you find Himeji Castle?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 2,
 "src": "wikidata:Q188754 P17"
@@ -726,8 +2104,8 @@
 "q": "In which country would you find Djerba?",
 "a": "Tunisia",
 "alt": [
-"Tunisian Republic",
-"Republic of Tunisia"
+"Republic of Tunisia",
+"Tunisian Republic"
 ],
 "d": 2,
 "src": "wikidata:Q188938 P17"
@@ -746,8 +2124,8 @@
 "q": "In which country would you find Appian Way?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 2,
 "src": "wikidata:Q189417 P17"
@@ -758,16 +2136,16 @@
 "q": "In which country would you find Ellora Caves?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q189616 P17"
@@ -778,16 +2156,16 @@
 "q": "In which country would you find Humayun's tomb?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q189648 P17"
@@ -798,17 +2176,17 @@
 "q": "In which country would you find Kakadu National Park?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q189657 P17"
@@ -841,12 +2219,24 @@
 "q": "In which country would you find Tassili n'Ajjer?",
 "a": "Algeria",
 "alt": [
-"People's Democratic Republic of Algeria",
 "Dzayer",
+"People's Democratic Republic of Algeria",
 "Djazaïr"
 ],
 "d": 2,
 "src": "wikidata:Q190048 P17"
+},
+{
+"id": "geo-whs-Q190060",
+"t": "Landmarks",
+"q": "In which country would you find Citadel of the Hồ Dynasty?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q190060 P17"
 },
 {
 "id": "geo-whs-Q190128",
@@ -873,6 +2263,30 @@
 "src": "wikidata:Q190165 P17"
 },
 {
+"id": "geo-whs-Q19053",
+"t": "Landmarks",
+"q": "In which country would you find Mystras?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Greek Republic",
+"Hellenic Republic"
+],
+"d": 3,
+"src": "wikidata:Q19053 P17"
+},
+{
+"id": "geo-whs-Q19094",
+"t": "Landmarks",
+"q": "In which country would you find Berlin Modernism Housing Estates?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q19094 P17"
+},
+{
 "id": "geo-whs-Q191504",
 "t": "Landmarks",
 "q": "In which country would you find Leptis Magna?",
@@ -889,13 +2303,13 @@
 "q": "In which country would you find Itsukushima Shrine?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 2,
 "src": "wikidata:Q191763 P17"
@@ -917,9 +2331,9 @@
 "q": "In which country would you find Robben Island?",
 "a": "South Africa",
 "alt": [
-"Republic of South Africa",
+"zaf",
 "R.S.A.",
-"zaf"
+"Republic of South Africa"
 ],
 "d": 2,
 "src": "wikidata:Q192493 P17"
@@ -930,8 +2344,8 @@
 "q": "In which country would you find Shibam?",
 "a": "Yemen",
 "alt": [
-"Republic of Yemen",
-"Rep. Yemen"
+"Rep. Yemen",
+"Republic of Yemen"
 ],
 "d": 2,
 "src": "wikidata:Q192518 P17"
@@ -942,8 +2356,8 @@
 "q": "In which country would you find Çatalhöyük?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 2,
@@ -956,15 +2370,15 @@
 "a": "Belarus or Poland",
 "alt": [
 "Belarus",
+"Bielorussia",
 "White Russia",
+"Byelorussia",
 "Byeloruss",
 "Respublika Belarus'",
-"Belorussia",
 "Bielaruś",
-"Bielorussia",
-"Republic of Belarus",
+"Belorussia",
 "Respublika Bielaruś",
-"Byelorussia",
+"Republic of Belarus",
 "White Ruthenia",
 "Poland",
 "Republic of Poland"
@@ -978,16 +2392,16 @@
 "q": "In which country would you find Kaziranga National Park?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q192764 P17"
@@ -1016,6 +2430,92 @@
 "src": "wikidata:Q193325 P17"
 },
 {
+"id": "geo-whs-Q19479",
+"t": "Landmarks",
+"q": "In which country would you find Town Hall of Bremen?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q19479 P17"
+},
+{
+"id": "geo-whs-Q1974274",
+"t": "Landmarks",
+"q": "In which country would you find Cape Floristic Region?",
+"a": "South Africa",
+"alt": [
+"zaf",
+"R.S.A.",
+"Republic of South Africa"
+],
+"d": 3,
+"src": "wikidata:Q1974274 P17"
+},
+{
+"id": "geo-whs-Q1975533",
+"t": "Landmarks",
+"q": "In which country would you find Rock art of the Iberian Mediterranean Basin?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q1975533 P17"
+},
+{
+"id": "geo-whs-Q1982106",
+"t": "Landmarks",
+"q": "In which country would you find Medieval Monuments in Kosovo?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"d": 3,
+"src": "wikidata:Q1982106 P17"
+},
+{
+"id": "geo-whs-Q1984562",
+"t": "Landmarks",
+"q": "In which country would you find Niah National Park?",
+"a": "Malaysia",
+"alt": [
+"Malaysia Federation",
+"Federation of Malaysia"
+],
+"d": 3,
+"src": "wikidata:Q1984562 P17"
+},
+{
+"id": "geo-whs-Q19852428",
+"t": "Landmarks",
+"q": "In which country would you find Tusi Sites?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q19852428 P17"
+},
+{
+"id": "geo-whs-Q199234",
+"t": "Landmarks",
+"q": "In which country would you find Cordouan Lighthouse?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q199234 P17"
+},
+{
 "id": "geo-whs-Q200200",
 "t": "Landmarks",
 "q": "In which country would you find Assur?",
@@ -1025,6 +2525,25 @@
 ],
 "d": 2,
 "src": "wikidata:Q200200 P17"
+},
+{
+"id": "geo-whs-Q200521",
+"t": "Landmarks",
+"q": "In which country would you find Brimstone Hill Fortress National Park?",
+"a": "Saint Kitts and Nevis",
+"alt": [
+"Kitts and Nevis",
+"St. Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St. Kitts and Nevis",
+"Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"Kitts & Nevis",
+"Federation of Saint Kitts and Nevis",
+"St Kitts and Nevis"
+],
+"d": 3,
+"src": "wikidata:Q200521 P17"
 },
 {
 "id": "geo-whs-Q201428",
@@ -1054,11 +2573,23 @@
 "q": "In which country would you find Verona?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 1,
 "src": "wikidata:Q2028 P17"
+},
+{
+"id": "geo-whs-Q202845",
+"t": "Landmarks",
+"q": "In which country would you find Tongariro National Park?",
+"a": "New Zealand",
+"alt": [
+"Aotearoa New Zealand",
+"Dominion of New Zealand"
+],
+"d": 3,
+"src": "wikidata:Q202845 P17"
 },
 {
 "id": "geo-whs-Q203197",
@@ -1066,14 +2597,14 @@
 "q": "In which country would you find Kandy?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 2,
 "src": "wikidata:Q203197 P17"
@@ -1088,6 +2619,17 @@
 ],
 "d": 3,
 "src": "wikidata:Q205367 P17"
+},
+{
+"id": "geo-whs-Q205558",
+"t": "Landmarks",
+"q": "In which country would you find Spiš Castle?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"d": 3,
+"src": "wikidata:Q205558 P17"
 },
 {
 "id": "geo-whs-Q205711",
@@ -1106,30 +2648,80 @@
 "q": "In which country would you find Hawaiʻi Volcanoes National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
 "src": "wikidata:Q205952 P17"
+},
+{
+"id": "geo-whs-Q206194",
+"t": "Landmarks",
+"q": "In which country would you find Citadelle Laferrière?",
+"a": "Haiti",
+"alt": [
+"Hayti",
+"Republic of Haiti",
+"Haitian Republic",
+"Ayiti"
+],
+"d": 3,
+"src": "wikidata:Q206194 P17"
+},
+{
+"id": "geo-whs-Q206219",
+"t": "Landmarks",
+"q": "In which country would you find Imperial Citadel of Thăng Long?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q206219 P17"
+},
+{
+"id": "geo-whs-Q206236",
+"t": "Landmarks",
+"q": "In which country would you find Citadel of Erbil?",
+"a": "Iraq",
+"alt": [
+"Republic of Iraq"
+],
+"d": 3,
+"src": "wikidata:Q206236 P17"
+},
+{
+"id": "geo-whs-Q207193",
+"t": "Landmarks",
+"q": "In which country would you find Skellig Michael?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"d": 3,
+"src": "wikidata:Q207193 P17"
 },
 {
 "id": "geo-whs-Q207692",
@@ -1137,13 +2729,13 @@
 "q": "In which country would you find Wuyi Mountains?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 3,
 "src": "wikidata:Q207692 P17"
@@ -1154,12 +2746,42 @@
 "q": "In which country would you find Mount Nemrut?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 2,
 "src": "wikidata:Q207917 P17"
+},
+{
+"id": "geo-whs-Q207985",
+"t": "Landmarks",
+"q": "In which country would you find Bourges Cathedral?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q207985 P17"
+},
+{
+"id": "geo-whs-Q208181",
+"t": "Landmarks",
+"q": "In which country would you find Blenheim Palace?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q208181 P17"
 },
 {
 "id": "geo-whs-Q208559",
@@ -1167,11 +2789,45 @@
 "q": "In which country would you find Drottningholm Palace?",
 "a": "Sweden",
 "alt": [
-"Swedish Kingdom",
-"Kingdom of Sweden"
+"Kingdom of Sweden",
+"Swedish Kingdom"
 ],
 "d": 3,
 "src": "wikidata:Q208559 P17"
+},
+{
+"id": "geo-whs-Q209643",
+"t": "Landmarks",
+"q": "In which country would you find Mir Castle Complex?",
+"a": "Belarus",
+"alt": [
+"Bielorussia",
+"White Russia",
+"Byelorussia",
+"Byeloruss",
+"Respublika Belarus'",
+"Bielaruś",
+"Belorussia",
+"Respublika Bielaruś",
+"Republic of Belarus",
+"White Ruthenia"
+],
+"d": 3,
+"src": "wikidata:Q209643 P17"
+},
+{
+"id": "geo-whs-Q210055",
+"t": "Landmarks",
+"q": "In which country would you find Mehmed Paša Sokolović Bridge?",
+"a": "Bosnia and Herzegovina",
+"alt": [
+"Bosnia and Hercegovina",
+"Bosnia & Herzegovina",
+"B&H",
+"Bosnia-Herzegovina"
+],
+"d": 3,
+"src": "wikidata:Q210055 P17"
 },
 {
 "id": "geo-whs-Q210610",
@@ -1186,23 +2842,83 @@
 "src": "wikidata:Q210610 P17"
 },
 {
+"id": "geo-whs-Q210678",
+"t": "Landmarks",
+"q": "In which country would you find Urnes Stave Church?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q210678 P17"
+},
+{
+"id": "geo-whs-Q210957",
+"t": "Landmarks",
+"q": "In which country would you find Antonine Wall?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q210957 P17"
+},
+{
+"id": "geo-whs-Q211252",
+"t": "Landmarks",
+"q": "In which country would you find Madinat al-Zahra?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q211252 P17"
+},
+{
+"id": "geo-whs-Q2114279",
+"t": "Landmarks",
+"q": "In which country would you find Old Quebec?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q2114279 P17"
+},
+{
 "id": "geo-whs-Q211778",
 "t": "Landmarks",
 "q": "In which country would you find Lake District?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 2,
 "src": "wikidata:Q211778 P17"
+},
+{
+"id": "geo-whs-Q211962",
+"t": "Landmarks",
+"q": "In which country would you find Trinity Lavra of St. Sergius?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q211962 P17"
 },
 {
 "id": "geo-whs-Q212214",
@@ -1210,8 +2926,8 @@
 "q": "In which country would you find Amalfi Coast?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 3,
 "src": "wikidata:Q212214 P17"
@@ -1222,12 +2938,36 @@
 "q": "In which country would you find Valdés Peninsula?",
 "a": "Argentina",
 "alt": [
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina"
 ],
 "d": 3,
 "src": "wikidata:Q213237 P17"
+},
+{
+"id": "geo-whs-Q213988",
+"t": "Landmarks",
+"q": "In which country would you find Skogskyrkogården?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q213988 P17"
+},
+{
+"id": "geo-whs-Q214007",
+"t": "Landmarks",
+"q": "In which country would you find Tsodilo?",
+"a": "Botswana",
+"alt": [
+"Republic of Botswana",
+"Lefatshe la Botswana"
+],
+"d": 3,
+"src": "wikidata:Q214007 P17"
 },
 {
 "id": "geo-whs-Q214827",
@@ -1235,8 +2975,8 @@
 "q": "In which country would you find Copán?",
 "a": "Honduras",
 "alt": [
-"Honduran Republic",
-"Republic of Honduras"
+"Republic of Honduras",
+"Honduran Republic"
 ],
 "d": 3,
 "src": "wikidata:Q214827 P17"
@@ -1247,8 +2987,8 @@
 "q": "In which country would you find Göbekli Tepe?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 2,
@@ -1271,8 +3011,8 @@
 "q": "In which country would you find Castel del Monte?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 3,
 "src": "wikidata:Q215897 P17"
@@ -1283,9 +3023,9 @@
 "q": "In which country would you find Los Glaciares National Park?",
 "a": "Argentina",
 "alt": [
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina"
 ],
 "d": 2,
 "src": "wikidata:Q215992 P17"
@@ -1296,13 +3036,13 @@
 "q": "In which country would you find Mount Tai?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q216059 P17"
@@ -1313,19 +3053,46 @@
 "q": "In which country would you find Nalanda mahavihara?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q216243 P17"
+},
+{
+"id": "geo-whs-Q217447",
+"t": "Landmarks",
+"q": "In which country would you find Verla?",
+"a": "Finland",
+"alt": [
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
+"Suomen tasavalta",
+"Finnia"
+],
+"d": 3,
+"src": "wikidata:Q217447 P17"
+},
+{
+"id": "geo-whs-Q217449",
+"t": "Landmarks",
+"q": "In which country would you find Val d'Orcia?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q217449 P17"
 },
 {
 "id": "geo-whs-Q220289",
@@ -1333,26 +3100,26 @@
 "q": "In which country would you find Grand Canyon National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
@@ -1365,36 +3132,36 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q2211959 P17"
@@ -1405,9 +3172,9 @@
 "q": "In which country would you find Cueva de las Manos?",
 "a": "Argentina",
 "alt": [
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina"
 ],
 "d": 3,
 "src": "wikidata:Q223385 P17"
@@ -1418,12 +3185,12 @@
 "q": "In which country would you find Virunga National Park?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
@@ -1436,8 +3203,8 @@
 "q": "In which country would you find Troy?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 1,
@@ -1469,19 +3236,31 @@
 "src": "wikidata:Q22720 P17"
 },
 {
+"id": "geo-whs-Q2274974",
+"t": "Landmarks",
+"q": "In which country would you find Shushtar Historical Hydraulic System?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q2274974 P17"
+},
+{
 "id": "geo-whs-Q22889",
 "t": "Landmarks",
 "q": "In which country would you find Bath?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 1,
@@ -1505,13 +3284,13 @@
 "q": "In which country would you find Hiroshima Peace Memorial?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 2,
 "src": "wikidata:Q231140 P17"
@@ -1538,16 +3317,16 @@
 "q": "In which country would you find Keoladeo National Park?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q235878 P17"
@@ -1558,16 +3337,16 @@
 "q": "In which country would you find Chhatrapati Shivaji Terminus?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q235884 P17"
@@ -1578,26 +3357,26 @@
 "q": "In which country would you find Mesa Verde National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
@@ -1615,21 +3394,69 @@
 "src": "wikidata:Q23800 P17"
 },
 {
+"id": "geo-whs-Q239028",
+"t": "Landmarks",
+"q": "In which country would you find Stoclet Palace?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q239028 P17"
+},
+{
+"id": "geo-whs-Q239748",
+"t": "Landmarks",
+"q": "In which country would you find Sammallahdenmäki?",
+"a": "Finland",
+"alt": [
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
+"Suomen tasavalta",
+"Finnia"
+],
+"d": 3,
+"src": "wikidata:Q239748 P17"
+},
+{
+"id": "geo-whs-Q241074",
+"t": "Landmarks",
+"q": "In which country would you find Rocas Atoll?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q241074 P17"
+},
+{
 "id": "geo-whs-Q242176",
 "t": "Landmarks",
 "q": "In which country would you find Yakushima?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 2,
 "src": "wikidata:Q242176 P17"
+},
+{
+"id": "geo-whs-Q2425839",
+"t": "Landmarks",
+"q": "In which country would you find Royal Palaces of Abomey?",
+"a": "Benin",
+"alt": [
+"Republic of Benin"
+],
+"d": 3,
+"src": "wikidata:Q2425839 P17"
 },
 {
 "id": "geo-whs-Q242681",
@@ -1637,26 +3464,26 @@
 "q": "In which country would you find Mammoth Cave National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
@@ -1679,11 +3506,204 @@
 "q": "In which country would you find Santa Maria delle Grazie?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 3,
 "src": "wikidata:Q244952 P17"
+},
+{
+"id": "geo-whs-Q245151",
+"t": "Landmarks",
+"q": "In which country would you find Tower of Hercules?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q245151 P17"
+},
+{
+"id": "geo-whs-Q251999",
+"t": "Landmarks",
+"q": "In which country would you find Uluṟu-Kata Tjuṯa National Park?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q251999 P17"
+},
+{
+"id": "geo-whs-Q252814",
+"t": "Landmarks",
+"q": "In which country would you find Taos Pueblo?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q252814 P17"
+},
+{
+"id": "geo-whs-Q253241",
+"t": "Landmarks",
+"q": "In which country would you find Su Nuraxi?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q253241 P17"
+},
+{
+"id": "geo-whs-Q25496",
+"t": "Landmarks",
+"q": "In which country would you find Bat, Al-Khutm and Al-Ayn archaeological sites?",
+"a": "Oman",
+"alt": [
+"Sultanate of Oman",
+"omn",
+"Uman"
+],
+"d": 3,
+"src": "wikidata:Q25496 P17"
+},
+{
+"id": "geo-whs-Q257598",
+"t": "Landmarks",
+"q": "In which country would you find Gros Morne National Park?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q257598 P17"
+},
+{
+"id": "geo-whs-Q2580451",
+"t": "Landmarks",
+"q": "In which country would you find Sangha Trinational?",
+"a": "Cameroon, Central African Republic or Republic of the Congo",
+"alt": [
+"Cameroon",
+"Republic of Cameroon",
+"Central African Republic",
+"Central Africa",
+"Republic of the Congo",
+"Republic of Congo",
+"Congo (Brazzaville)",
+"République du Congo",
+"Congo Republic",
+"Republique du Congo",
+"Rep. Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"d": 3,
+"src": "wikidata:Q2580451 P17"
+},
+{
+"id": "geo-whs-Q2592613",
+"t": "Landmarks",
+"q": "In which country would you find Old Town of Lviv?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 3,
+"src": "wikidata:Q2592613 P17"
+},
+{
+"id": "geo-whs-Q259313",
+"t": "Landmarks",
+"q": "In which country would you find Semmering railway?",
+"a": "Austria",
+"alt": [
+"Republic of Austria"
+],
+"d": 3,
+"src": "wikidata:Q259313 P17"
+},
+{
+"id": "geo-whs-Q2601433",
+"t": "Landmarks",
+"q": "In which country would you find Historic Centre of Macau?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q2601433 P17"
+},
+{
+"id": "geo-whs-Q2603196",
+"t": "Landmarks",
+"q": "In which country would you find Chiribiquete National Park?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q2603196 P17"
+},
+{
+"id": "geo-whs-Q2605019",
+"t": "Landmarks",
+"q": "In which country would you find Khangchendzonga National Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q2605019 P17"
 },
 {
 "id": "geo-whs-Q2620036",
@@ -1699,24 +3719,64 @@
 "src": "wikidata:Q2620036 P17"
 },
 {
+"id": "geo-whs-Q263883",
+"t": "Landmarks",
+"q": "In which country would you find Odzala National Park?",
+"a": "Republic of the Congo",
+"alt": [
+"Republic of Congo",
+"Congo (Brazzaville)",
+"République du Congo",
+"Congo Republic",
+"Republique du Congo",
+"Rep. Congo",
+"Congo",
+"Congo Brazzaville"
+],
+"d": 3,
+"src": "wikidata:Q263883 P17"
+},
+{
 "id": "geo-whs-Q26732",
 "t": "Landmarks",
 "q": "In which country would you find Hampi?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q26732 P17"
+},
+{
+"id": "geo-whs-Q267394",
+"t": "Landmarks",
+"q": "In which country would you find Serra da Capivara National Park?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q267394 P17"
+},
+{
+"id": "geo-whs-Q270725",
+"t": "Landmarks",
+"q": "In which country would you find Novodevichy Convent?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q270725 P17"
 },
 {
 "id": "geo-whs-Q272153",
@@ -1724,14 +3784,14 @@
 "q": "In which country would you find Sigiriya?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 2,
 "src": "wikidata:Q272153 P17"
@@ -1742,11 +3802,103 @@
 "q": "In which country would you find Bosra?",
 "a": "Syria",
 "alt": [
-"Syrian Arab Republic",
-"Sūriyā"
+"Sūriyā",
+"Syrian Arab Republic"
 ],
 "d": 2,
 "src": "wikidata:Q272680 P17"
+},
+{
+"id": "geo-whs-Q2727469",
+"t": "Landmarks",
+"q": "In which country would you find Zubarah?",
+"a": "Qatar",
+"alt": [
+"State of Qatar",
+"qat"
+],
+"d": 3,
+"src": "wikidata:Q2727469 P17"
+},
+{
+"id": "geo-whs-Q272768",
+"t": "Landmarks",
+"q": "In which country would you find Aldabra?",
+"a": "Seychelles",
+"alt": [
+"Republic of Seychelles"
+],
+"d": 3,
+"src": "wikidata:Q272768 P17"
+},
+{
+"id": "geo-whs-Q272771",
+"t": "Landmarks",
+"q": "In which country would you find Calakmul?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q272771 P17"
+},
+{
+"id": "geo-whs-Q272777",
+"t": "Landmarks",
+"q": "In which country would you find Hadrian's Villa?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q272777 P17"
+},
+{
+"id": "geo-whs-Q272781",
+"t": "Landmarks",
+"q": "In which country would you find Jerónimos Monastery?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q272781 P17"
+},
+{
+"id": "geo-whs-Q273195",
+"t": "Landmarks",
+"q": "In which country would you find Carlsbad Caverns National Park?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q273195 P17"
 },
 {
 "id": "geo-whs-Q273456",
@@ -1772,31 +3924,48 @@
 "src": "wikidata:Q27356 P17"
 },
 {
+"id": "geo-whs-Q273834",
+"t": "Landmarks",
+"q": "In which country would you find Longmen Grottoes?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q273834 P17"
+},
+{
 "id": "geo-whs-Q274131",
 "t": "Landmarks",
 "q": "In which country would you find Everglades National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
@@ -1808,18 +3977,141 @@
 "q": "In which country would you find Forth Bridge?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 3,
 "src": "wikidata:Q275 P17"
+},
+{
+"id": "geo-whs-Q276553",
+"t": "Landmarks",
+"q": "In which country would you find Boyana Church?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q276553 P17"
+},
+{
+"id": "geo-whs-Q277525",
+"t": "Landmarks",
+"q": "In which country would you find Goguryeo tombs?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"d": 3,
+"src": "wikidata:Q277525 P17"
+},
+{
+"id": "geo-whs-Q277540",
+"t": "Landmarks",
+"q": "In which country would you find Chan Chan?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q277540 P17"
+},
+{
+"id": "geo-whs-Q277576",
+"t": "Landmarks",
+"q": "In which country would you find Putorana Plateau?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q277576 P17"
+},
+{
+"id": "geo-whs-Q277683",
+"t": "Landmarks",
+"q": "In which country would you find Lena Pillars?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q277683 P17"
+},
+{
+"id": "geo-whs-Q278512",
+"t": "Landmarks",
+"q": "In which country would you find Cerrado?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q278512 P17"
+},
+{
+"id": "geo-whs-Q278908",
+"t": "Landmarks",
+"q": "In which country would you find Margravial Opera House?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q278908 P17"
+},
+{
+"id": "geo-whs-Q27985",
+"t": "Landmarks",
+"q": "In which country would you find Joya de Cerén?",
+"a": "El Salvador",
+"alt": [
+"Republic of El Salvador",
+"Salvador"
+],
+"d": 3,
+"src": "wikidata:Q27985 P17"
+},
+{
+"id": "geo-whs-Q28061",
+"t": "Landmarks",
+"q": "In which country would you find Quebrada de Humahuaca?",
+"a": "Argentina",
+"alt": [
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina"
+],
+"d": 3,
+"src": "wikidata:Q28061 P17"
+},
+{
+"id": "geo-whs-Q28416",
+"t": "Landmarks",
+"q": "In which country would you find Hospicio Cabañas?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q28416 P17"
 },
 {
 "id": "geo-whs-Q2844",
@@ -1833,18 +4125,50 @@
 "src": "wikidata:Q2844 P17"
 },
 {
+"id": "geo-whs-Q289466",
+"t": "Landmarks",
+"q": "In which country would you find Dinosaur Provincial Park?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q289466 P17"
+},
+{
 "id": "geo-whs-Q2900",
 "t": "Landmarks",
 "q": "In which country would you find Quito?",
 "a": "Ecuador",
 "alt": [
-"The Ecuadorian State",
 "Republic of the Equator",
 "Republic of Ecuador",
-"Republic of Equator"
+"Republic of Equator",
+"The Ecuadorian State"
 ],
 "d": 1,
 "src": "wikidata:Q2900 P17"
+},
+{
+"id": "geo-whs-Q2914326",
+"t": "Landmarks",
+"q": "In which country would you find Roman amphitheatre of El Jem?",
+"a": "Tunisia",
+"alt": [
+"Republic of Tunisia",
+"Tunisian Republic"
+],
+"d": 3,
+"src": "wikidata:Q2914326 P17"
+},
+{
+"id": "geo-whs-Q2918723",
+"t": "Landmarks",
+"q": "In which country would you find Walls of Jerusalem?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q2918723 P17"
 },
 {
 "id": "geo-whs-Q29317",
@@ -1853,8 +4177,8 @@
 "a": "Myanmar",
 "alt": [
 "Birmania",
-"Republic of the Union of Myanmar",
 "Union of Burma",
+"Republic of the Union of Myanmar",
 "Burma"
 ],
 "d": 2,
@@ -1870,6 +4194,59 @@
 ],
 "d": 2,
 "src": "wikidata:Q2946 P17"
+},
+{
+"id": "geo-whs-Q301815",
+"t": "Landmarks",
+"q": "In which country would you find Thracian Tomb of Kazanlak?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q301815 P17"
+},
+{
+"id": "geo-whs-Q305169",
+"t": "Landmarks",
+"q": "In which country would you find Los Katíos National Park?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q305169 P17"
+},
+{
+"id": "geo-whs-Q3076575",
+"t": "Landmarks",
+"q": "In which country would you find Pamir National Park?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"d": 3,
+"src": "wikidata:Q3076575 P17"
+},
+{
+"id": "geo-whs-Q308805",
+"t": "Landmarks",
+"q": "In which country would you find Yungang Grottoes?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q308805 P17"
 },
 {
 "id": "geo-whs-Q308807",
@@ -1888,12 +4265,12 @@
 "q": "In which country would you find Garamba National Park?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
@@ -1907,8 +4284,8 @@
 "a": "Uganda",
 "alt": [
 "The Republic of Uganda",
-"Republic of Uganda",
 "Pearl of Africa",
+"Republic of Uganda",
 "Ouganda",
 "Ugandah"
 ],
@@ -1921,14 +4298,57 @@
 "q": "In which country would you find Aït Benhaddou?",
 "a": "Morocco",
 "alt": [
-"al-Maġrib",
-"Maroc",
-"Kingdom of Morocco",
 "Lmaġrib",
-"Marocco"
+"al-Maġrib",
+"Marocco",
+"Kingdom of Morocco",
+"Maroc"
 ],
 "d": 2,
 "src": "wikidata:Q309436 P17"
+},
+{
+"id": "geo-whs-Q310719",
+"t": "Landmarks",
+"q": "In which country would you find iSimangaliso Wetland Park?",
+"a": "South Africa or Mozambique",
+"alt": [
+"South Africa",
+"zaf",
+"R.S.A.",
+"Republic of South Africa",
+"Mozambique",
+"Moçambique",
+"República de Moçambique",
+"Republic of Mozambique"
+],
+"d": 3,
+"src": "wikidata:Q310719 P17"
+},
+{
+"id": "geo-whs-Q311341",
+"t": "Landmarks",
+"q": "In which country would you find Al-Ahsa Oasis?",
+"a": "Saudi Arabia",
+"alt": [
+"Saudi",
+"Kingdom of Saudi Arabia"
+],
+"d": 3,
+"src": "wikidata:Q311341 P17"
+},
+{
+"id": "geo-whs-Q312118",
+"t": "Landmarks",
+"q": "In which country would you find Glarus thrust?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q312118 P17"
 },
 {
 "id": "geo-whs-Q3125051",
@@ -1936,9 +4356,9 @@
 "q": "In which country would you find Meteora?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 2,
 "src": "wikidata:Q3125051 P17"
@@ -1949,16 +4369,50 @@
 "q": "In which country would you find Grand Canal?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q31347 P17"
+},
+{
+"id": "geo-whs-Q318181",
+"t": "Landmarks",
+"q": "In which country would you find Gobustan State Historical and Cultural Reserve?",
+"a": "Azerbaijan",
+"alt": [
+"Republic of Azerbaijan"
+],
+"d": 3,
+"src": "wikidata:Q318181 P17"
+},
+{
+"id": "geo-whs-Q318422",
+"t": "Landmarks",
+"q": "In which country would you find Quiriguá?",
+"a": "Guatemala",
+"alt": [
+"Republic of Guatemala"
+],
+"d": 3,
+"src": "wikidata:Q318422 P17"
+},
+{
+"id": "geo-whs-Q319296",
+"t": "Landmarks",
+"q": "In which country would you find Madara Rider?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q319296 P17"
 },
 {
 "id": "geo-whs-Q319821",
@@ -1966,30 +4420,42 @@
 "q": "In which country would you find Liberty Island?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
 "src": "wikidata:Q319821 P17"
+},
+{
+"id": "geo-whs-Q32378",
+"t": "Landmarks",
+"q": "In which country would you find Dougga?",
+"a": "Tunisia",
+"alt": [
+"Republic of Tunisia",
+"Tunisian Republic"
+],
+"d": 3,
+"src": "wikidata:Q32378 P17"
 },
 {
 "id": "geo-whs-Q324394",
@@ -1997,19 +4463,37 @@
 "q": "In which country would you find Sarnath?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q324394 P17"
+},
+{
+"id": "geo-whs-Q32797097",
+"t": "Landmarks",
+"q": "In which country would you find Venetian Works of Defence between the 16th and 17th centuries: Stato da Terra – Western Stato da Mar?",
+"a": "Croatia, Italy or Montenegro",
+"alt": [
+"Croatia",
+"Republic of Croatia",
+"Italy",
+"Italian Republic",
+"Republic of Italy",
+"Montenegro",
+"Republic of Montenegro",
+"Cernogoria"
+],
+"d": 3,
+"src": "wikidata:Q32797097 P17"
 },
 {
 "id": "geo-whs-Q328488",
@@ -2017,12 +4501,12 @@
 "q": "In which country would you find Salonga National Park?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
@@ -2030,24 +4514,69 @@
 "src": "wikidata:Q328488 P17"
 },
 {
+"id": "geo-whs-Q328577",
+"t": "Landmarks",
+"q": "In which country would you find Taï National Park?",
+"a": "Ivory Coast",
+"alt": [
+"Republic of Côte d'Ivoire",
+"Republic of Cote d'Ivoire",
+"The Ivory Coast",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Cote-d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote d'lvoire",
+"Republic of Ivory Coast",
+"Cote d'Ivoire",
+"Côte d'Ivoire"
+],
+"d": 3,
+"src": "wikidata:Q328577 P17"
+},
+{
+"id": "geo-whs-Q330095",
+"t": "Landmarks",
+"q": "In which country would you find Vredefort impact structure?",
+"a": "South Africa",
+"alt": [
+"zaf",
+"R.S.A.",
+"Republic of South Africa"
+],
+"d": 3,
+"src": "wikidata:Q330095 P17"
+},
+{
 "id": "geo-whs-Q331603",
 "t": "Landmarks",
 "q": "In which country would you find Bhimbetka rock shelters?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q331603 P17"
+},
+{
+"id": "geo-whs-Q331996",
+"t": "Landmarks",
+"q": "In which country would you find Vizcaya Bridge?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q331996 P17"
 },
 {
 "id": "geo-whs-Q33200",
@@ -2061,14 +4590,114 @@
 "src": "wikidata:Q33200 P17"
 },
 {
+"id": "geo-whs-Q332381",
+"t": "Landmarks",
+"q": "In which country would you find Jaú National Park?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q332381 P17"
+},
+{
+"id": "geo-whs-Q332800",
+"t": "Landmarks",
+"q": "In which country would you find Madriu-Perafita-Claror Valley?",
+"a": "Andorra",
+"alt": [
+"Principality of Andorra",
+"Principality of the Valleys of Andorra"
+],
+"d": 3,
+"src": "wikidata:Q332800 P17"
+},
+{
+"id": "geo-whs-Q333661",
+"t": "Landmarks",
+"q": "In which country would you find Cahokia?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q333661 P17"
+},
+{
+"id": "geo-whs-Q3380656",
+"t": "Landmarks",
+"q": "In which country would you find Ramappa Temple?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q3380656 P17"
+},
+{
+"id": "geo-whs-Q33934",
+"t": "Landmarks",
+"q": "In which country would you find Jesuit Missions of Chiquitos?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 3,
+"src": "wikidata:Q33934 P17"
+},
+{
+"id": "geo-whs-Q339489",
+"t": "Landmarks",
+"q": "In which country would you find Brú na Bóinne?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"d": 3,
+"src": "wikidata:Q339489 P17"
+},
+{
 "id": "geo-whs-Q35045",
 "t": "Landmarks",
 "q": "In which country would you find Potosí?",
 "a": "Bolivia",
 "alt": [
+"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia",
-"Republic of Bolivia"
+"Plurinational State of Bolivia"
 ],
 "d": 2,
 "src": "wikidata:Q35045 P17"
@@ -2079,26 +4708,26 @@
 "q": "In which country would you find Yellowstone National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 1,
@@ -2110,11 +4739,11 @@
 "q": "In which country would you find Rabat?",
 "a": "Morocco",
 "alt": [
-"al-Maġrib",
-"Maroc",
-"Kingdom of Morocco",
 "Lmaġrib",
-"Marocco"
+"al-Maġrib",
+"Marocco",
+"Kingdom of Morocco",
+"Maroc"
 ],
 "d": 1,
 "src": "wikidata:Q3551 P17"
@@ -2125,13 +4754,13 @@
 "q": "In which country would you find Huangshan?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q36034 P17"
@@ -2165,26 +4794,26 @@
 "q": "In which country would you find Olympic National Park?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
@@ -2202,18 +4831,104 @@
 "src": "wikidata:Q374096 P17"
 },
 {
+"id": "geo-whs-Q375634",
+"t": "Landmarks",
+"q": "In which country would you find Sinharaja Forest Reserve?",
+"a": "Sri Lanka",
+"alt": [
+"Taprobane",
+"sri",
+"lke",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
+],
+"d": 3,
+"src": "wikidata:Q375634 P17"
+},
+{
+"id": "geo-whs-Q379080",
+"t": "Landmarks",
+"q": "In which country would you find Fort Jesus Museum?",
+"a": "Kenya",
+"alt": [
+"Republic of Kenya"
+],
+"d": 3,
+"src": "wikidata:Q379080 P17"
+},
+{
+"id": "geo-whs-Q379652",
+"t": "Landmarks",
+"q": "In which country would you find Philippi?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Greek Republic",
+"Hellenic Republic"
+],
+"d": 3,
+"src": "wikidata:Q379652 P17"
+},
+{
+"id": "geo-whs-Q379759",
+"t": "Landmarks",
+"q": "In which country would you find Henderson Island?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q379759 P17"
+},
+{
 "id": "geo-whs-Q38095",
 "t": "Landmarks",
 "q": "In which country would you find Galapagos Islands?",
 "a": "Ecuador",
 "alt": [
-"The Ecuadorian State",
 "Republic of the Equator",
 "Republic of Ecuador",
-"Republic of Equator"
+"Republic of Equator",
+"The Ecuadorian State"
 ],
 "d": 1,
 "src": "wikidata:Q38095 P17"
+},
+{
+"id": "geo-whs-Q385086",
+"t": "Landmarks",
+"q": "In which country would you find Khirokitia?",
+"a": "Cyprus",
+"alt": [
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
+],
+"d": 3,
+"src": "wikidata:Q385086 P17"
+},
+{
+"id": "geo-whs-Q387687",
+"t": "Landmarks",
+"q": "In which country would you find churches of Moldavia?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q387687 P17"
 },
 {
 "id": "geo-whs-Q38888",
@@ -2221,12 +4936,109 @@
 "q": "In which country would you find Olympia?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 2,
 "src": "wikidata:Q38888 P17"
+},
+{
+"id": "geo-whs-Q389269",
+"t": "Landmarks",
+"q": "In which country would you find Cité de Carcassonne?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q389269 P17"
+},
+{
+"id": "geo-whs-Q390028",
+"t": "Landmarks",
+"q": "In which country would you find Independence Hall?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q390028 P17"
+},
+{
+"id": "geo-whs-Q390264",
+"t": "Landmarks",
+"q": "In which country would you find Manu National Park?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q390264 P17"
+},
+{
+"id": "geo-whs-Q391215",
+"t": "Landmarks",
+"q": "In which country would you find Volubilis?",
+"a": "Morocco",
+"alt": [
+"Lmaġrib",
+"al-Maġrib",
+"Marocco",
+"Kingdom of Morocco",
+"Maroc"
+],
+"d": 3,
+"src": "wikidata:Q391215 P17"
+},
+{
+"id": "geo-whs-Q391229",
+"t": "Landmarks",
+"q": "In which country would you find Tournai Cathedral?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q391229 P17"
+},
+{
+"id": "geo-whs-Q391338",
+"t": "Landmarks",
+"q": "In which country would you find Wood Buffalo National Park?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q391338 P17"
+},
+{
+"id": "geo-whs-Q391391",
+"t": "Landmarks",
+"q": "In which country would you find Nahanni National Park Reserve?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q391391 P17"
 },
 {
 "id": "geo-whs-Q391406",
@@ -2241,19 +5053,53 @@
 "src": "wikidata:Q391406 P17"
 },
 {
+"id": "geo-whs-Q391973",
+"t": "Landmarks",
+"q": "In which country would you find Šibenik Cathedral?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"d": 3,
+"src": "wikidata:Q391973 P17"
+},
+{
+"id": "geo-whs-Q392365",
+"t": "Landmarks",
+"q": "In which country would you find Vlkolínec?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"d": 3,
+"src": "wikidata:Q392365 P17"
+},
+{
+"id": "geo-whs-Q393841",
+"t": "Landmarks",
+"q": "In which country would you find Dead Cities?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 3,
+"src": "wikidata:Q393841 P17"
+},
+{
 "id": "geo-whs-Q394443",
 "t": "Landmarks",
 "q": "In which country would you find Polonnaruwa?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 3,
 "src": "wikidata:Q394443 P17"
@@ -2264,14 +5110,14 @@
 "q": "In which country would you find Stonehenge?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 1,
@@ -2283,14 +5129,31 @@
 "q": "In which country would you find Wadi Rum?",
 "a": "Jordan",
 "alt": [
-"Kingdom of Jordan",
+"Yarden",
 "Hashemite Kingdom of Jordan",
 "State of Jordan",
-"Yarden",
-"Giordania"
+"Giordania",
+"Kingdom of Jordan"
 ],
 "d": 2,
 "src": "wikidata:Q40729 P17"
+},
+{
+"id": "geo-whs-Q4107",
+"t": "Landmarks",
+"q": "In which country would you find Huanglong Scenic and Historic Interest Area?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q4107 P17"
 },
 {
 "id": "geo-whs-Q4111",
@@ -2298,16 +5161,28 @@
 "q": "In which country would you find Jiuzhaigou?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 3,
 "src": "wikidata:Q4111 P17"
+},
+{
+"id": "geo-whs-Q4115349",
+"t": "Landmarks",
+"q": "In which country would you find Ancient City of Aleppo?",
+"a": "Syria",
+"alt": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"d": 3,
+"src": "wikidata:Q4115349 P17"
 },
 {
 "id": "geo-whs-Q4132",
@@ -2315,13 +5190,13 @@
 "q": "In which country would you find Summer Palace?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q4132 P17"
@@ -2343,16 +5218,51 @@
 "q": "In which country would you find Wulingyuan?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 3,
 "src": "wikidata:Q4187 P17"
+},
+{
+"id": "geo-whs-Q422929",
+"t": "Landmarks",
+"q": "In which country would you find Sarazm?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"d": 3,
+"src": "wikidata:Q422929 P17"
+},
+{
+"id": "geo-whs-Q4243",
+"t": "Landmarks",
+"q": "In which country would you find Sheikh Safi al-Din Khānegāh and Shrine Ensemble?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q4243 P17"
+},
+{
+"id": "geo-whs-Q43277",
+"t": "Landmarks",
+"q": "In which country would you find Bam Citadel?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q43277 P17"
 },
 {
 "id": "geo-whs-Q43278",
@@ -2364,10 +5274,10 @@
 "Republic of Zambia",
 "Zed",
 "Zimbabwe",
-"Zimbabwe Rhodesia",
-"Republic of Zimbabwe",
 "Rhodesia",
-"Southern Rhodesia"
+"Southern Rhodesia",
+"Zimbabwe Rhodesia",
+"Republic of Zimbabwe"
 ],
 "d": 1,
 "src": "wikidata:Q43278 P17"
@@ -2378,16 +5288,54 @@
 "q": "In which country would you find Mogao Caves?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q43286 P17"
+},
+{
+"id": "geo-whs-Q433634",
+"t": "Landmarks",
+"q": "In which country would you find Rock carvings at Alta?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q433634 P17"
+},
+{
+"id": "geo-whs-Q435829",
+"t": "Landmarks",
+"q": "In which country would you find Petäjävesi Old Church?",
+"a": "Finland",
+"alt": [
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
+"Suomen tasavalta",
+"Finnia"
+],
+"d": 3,
+"src": "wikidata:Q435829 P17"
+},
+{
+"id": "geo-whs-Q4399",
+"t": "Landmarks",
+"q": "In which country would you find Tabriz Bazaar?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q4399 P17"
 },
 {
 "id": "geo-whs-Q44112",
@@ -2401,21 +5349,43 @@
 "src": "wikidata:Q44112 P17"
 },
 {
+"id": "geo-whs-Q445649",
+"t": "Landmarks",
+"q": "In which country would you find Vilnius Old Town?",
+"a": "Lithuania",
+"alt": [
+"Republic of Lithuania"
+],
+"d": 3,
+"src": "wikidata:Q445649 P17"
+},
+{
+"id": "geo-whs-Q447441",
+"t": "Landmarks",
+"q": "In which country would you find Bergpark Wilhelmshöhe?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q447441 P17"
+},
+{
 "id": "geo-whs-Q4513",
 "t": "Landmarks",
 "q": "In which country would you find Mahabodhi Temple?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q4513 P17"
@@ -2437,17 +5407,17 @@
 "q": "In which country would you find Sydney Opera House?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q45178 P17"
@@ -2515,19 +5485,49 @@
 "q": "In which country would you find Western Ghats?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q4527 P17"
+},
+{
+"id": "geo-whs-Q4531",
+"t": "Landmarks",
+"q": "In which country would you find Soltaniyeh?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q4531 P17"
+},
+{
+"id": "geo-whs-Q45690",
+"t": "Landmarks",
+"q": "In which country would you find Dambulla cave temple?",
+"a": "Sri Lanka",
+"alt": [
+"Taprobane",
+"sri",
+"lke",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
+],
+"d": 3,
+"src": "wikidata:Q45690 P17"
 },
 {
 "id": "geo-whs-Q457304",
@@ -2535,12 +5535,12 @@
 "q": "In which country would you find Okapi Wildlife Reserve?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
@@ -2553,12 +5553,12 @@
 "q": "In which country would you find Kahuzi-Biéga National Park?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],
@@ -2571,12 +5571,53 @@
 "q": "In which country would you find Djemila?",
 "a": "Algeria",
 "alt": [
-"People's Democratic Republic of Algeria",
 "Dzayer",
+"People's Democratic Republic of Algeria",
 "Djazaïr"
 ],
 "d": 3,
 "src": "wikidata:Q457362 P17"
+},
+{
+"id": "geo-whs-Q457453",
+"t": "Landmarks",
+"q": "In which country would you find Villa Tugendhat?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q457453 P17"
+},
+{
+"id": "geo-whs-Q458167",
+"t": "Landmarks",
+"q": "In which country would you find Ambohimanga?",
+"a": "Madagascar",
+"alt": [
+"Malagaskar",
+"Malagascar",
+"Republic of Madagascar"
+],
+"d": 3,
+"src": "wikidata:Q458167 P17"
+},
+{
+"id": "geo-whs-Q45949",
+"t": "Landmarks",
+"q": "In which country would you find Preah Vihear Temple?",
+"a": "Cambodia",
+"alt": [
+"Camboya",
+"Kamboja",
+"Kampuchea",
+"Campuchia",
+"Kambodzha",
+"Kingdom of Cambodia"
+],
+"d": 3,
+"src": "wikidata:Q45949 P17"
 },
 {
 "id": "geo-whs-Q45957",
@@ -2584,16 +5625,16 @@
 "q": "In which country would you find Red Fort?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 2,
 "src": "wikidata:Q45957 P17"
@@ -2604,12 +5645,182 @@
 "q": "In which country would you find Timgad?",
 "a": "Algeria",
 "alt": [
-"People's Democratic Republic of Algeria",
 "Dzayer",
+"People's Democratic Republic of Algeria",
 "Djazaïr"
 ],
 "d": 2,
 "src": "wikidata:Q459629 P17"
+},
+{
+"id": "geo-whs-Q46069",
+"t": "Landmarks",
+"q": "In which country would you find Mausoleum of Khoja Ahmed Yasawi?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Qazaqstan",
+"Republic of Kazakhstan"
+],
+"d": 3,
+"src": "wikidata:Q46069 P17"
+},
+{
+"id": "geo-whs-Q461272",
+"t": "Landmarks",
+"q": "In which country would you find Residences of the Royal House of Savoy?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q461272 P17"
+},
+{
+"id": "geo-whs-Q462702",
+"t": "Landmarks",
+"q": "In which country would you find Painted Churches in the Troödos Region?",
+"a": "Cyprus",
+"alt": [
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
+],
+"d": 3,
+"src": "wikidata:Q462702 P17"
+},
+{
+"id": "geo-whs-Q46313",
+"t": "Landmarks",
+"q": "In which country would you find Buda Castle?",
+"a": "Hungary",
+"d": 3,
+"src": "wikidata:Q46313 P17"
+},
+{
+"id": "geo-whs-Q463141",
+"t": "Landmarks",
+"q": "In which country would you find Doñana National Park?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q463141 P17"
+},
+{
+"id": "geo-whs-Q464004",
+"t": "Landmarks",
+"q": "In which country would you find Great Smoky Mountains National Park?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q464004 P17"
+},
+{
+"id": "geo-whs-Q464566",
+"t": "Landmarks",
+"q": "In which country would you find Cornwall and West Devon Mining Landscape?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q464566 P17"
+},
+{
+"id": "geo-whs-Q464695",
+"t": "Landmarks",
+"q": "In which country would you find Fasil Ghebbi?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"d": 3,
+"src": "wikidata:Q464695 P17"
+},
+{
+"id": "geo-whs-Q464904",
+"t": "Landmarks",
+"q": "In which country would you find Yinxu?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q464904 P17"
+},
+{
+"id": "geo-whs-Q464913",
+"t": "Landmarks",
+"q": "In which country would you find Cidade Velha?",
+"a": "Cape Verde",
+"alt": [
+"Republic of Cabo Verde",
+"Cape Verde Islands",
+"Republic of Cape Verde",
+"Cabo Verde"
+],
+"d": 3,
+"src": "wikidata:Q464913 P17"
+},
+{
+"id": "geo-whs-Q464918",
+"t": "Landmarks",
+"q": "In which country would you find Abbey of Fontenay?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q464918 P17"
+},
+{
+"id": "geo-whs-Q464942",
+"t": "Landmarks",
+"q": "In which country would you find Garajonay National Park?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q464942 P17"
 },
 {
 "id": "geo-whs-Q46650",
@@ -2617,17 +5828,17 @@
 "q": "In which country would you find Macquarie Island?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q46650 P17"
@@ -2644,6 +5855,67 @@
 "src": "wikidata:Q466614 P17"
 },
 {
+"id": "geo-whs-Q471765",
+"t": "Landmarks",
+"q": "In which country would you find Shangdu?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q471765 P17"
+},
+{
+"id": "geo-whs-Q474205",
+"t": "Landmarks",
+"q": "In which country would you find Iguazú National Park?",
+"a": "Argentina",
+"alt": [
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina"
+],
+"d": 3,
+"src": "wikidata:Q474205 P17"
+},
+{
+"id": "geo-whs-Q477051",
+"t": "Landmarks",
+"q": "In which country would you find General Archive of the Indies?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q477051 P17"
+},
+{
+"id": "geo-whs-Q477157",
+"t": "Landmarks",
+"q": "In which country would you find Changdeokgung?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q477157 P17"
+},
+{
 "id": "geo-whs-Q47721",
 "t": "Landmarks",
 "q": "In which country would you find Prambanan?",
@@ -2653,6 +5925,71 @@
 ],
 "d": 2,
 "src": "wikidata:Q47721 P17"
+},
+{
+"id": "geo-whs-Q477462",
+"t": "Landmarks",
+"q": "In which country would you find Kizhi Pogost?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q477462 P17"
+},
+{
+"id": "geo-whs-Q477578",
+"t": "Landmarks",
+"q": "In which country would you find Incense Route – Desert Cities in the Negev?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q477578 P17"
+},
+{
+"id": "geo-whs-Q48108",
+"t": "Landmarks",
+"q": "In which country would you find Viñales Valley?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"d": 3,
+"src": "wikidata:Q48108 P17"
+},
+{
+"id": "geo-whs-Q48153",
+"t": "Landmarks",
+"q": "In which country would you find Alexander von Humboldt National Park?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"d": 3,
+"src": "wikidata:Q48153 P17"
+},
+{
+"id": "geo-whs-Q482423",
+"t": "Landmarks",
+"q": "In which country would you find Hwaseong Fortress?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q482423 P17"
 },
 {
 "id": "geo-whs-Q48435",
@@ -2677,6 +6014,28 @@
 "src": "wikidata:Q48472 P17"
 },
 {
+"id": "geo-whs-Q48605",
+"t": "Landmarks",
+"q": "In which country would you find León Cathedral?",
+"a": "Nicaragua",
+"alt": [
+"Republic of Nicaragua"
+],
+"d": 3,
+"src": "wikidata:Q48605 P17"
+},
+{
+"id": "geo-whs-Q48608",
+"t": "Landmarks",
+"q": "In which country would you find Darién National Park?",
+"a": "Panama",
+"alt": [
+"Republic of Panama"
+],
+"d": 3,
+"src": "wikidata:Q48608 P17"
+},
+{
 "id": "geo-whs-Q487070",
 "t": "Landmarks",
 "q": "In which country would you find Dessau?",
@@ -2686,6 +6045,132 @@
 ],
 "d": 2,
 "src": "wikidata:Q487070 P17"
+},
+{
+"id": "geo-whs-Q490497",
+"t": "Landmarks",
+"q": "In which country would you find Jongmyo?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q490497 P17"
+},
+{
+"id": "geo-whs-Q495276",
+"t": "Landmarks",
+"q": "In which country would you find Royal Tombs of the Joseon Dynasty?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q495276 P17"
+},
+{
+"id": "geo-whs-Q495286",
+"t": "Landmarks",
+"q": "In which country would you find Gochang, Hwasun and Ganghwa Dolmen Sites?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q495286 P17"
+},
+{
+"id": "geo-whs-Q495501",
+"t": "Landmarks",
+"q": "In which country would you find Mount Kumgang?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"d": 3,
+"src": "wikidata:Q495501 P17"
+},
+{
+"id": "geo-whs-Q495733",
+"t": "Landmarks",
+"q": "In which country would you find Jeju Volcanic Island and Lava Tubes?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q495733 P17"
+},
+{
+"id": "geo-whs-Q499517",
+"t": "Landmarks",
+"q": "In which country would you find Qasr Amra?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Hashemite Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q499517 P17"
+},
+{
+"id": "geo-whs-Q499552",
+"t": "Landmarks",
+"q": "In which country would you find Zhoukoudian Peking Man Site?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q499552 P17"
 },
 {
 "id": "geo-whs-Q500189",
@@ -2700,25 +6185,111 @@
 "src": "wikidata:Q500189 P17"
 },
 {
+"id": "geo-whs-Q500367",
+"t": "Landmarks",
+"q": "In which country would you find Qal'at Bani Hammad?",
+"a": "Algeria",
+"alt": [
+"Dzayer",
+"People's Democratic Republic of Algeria",
+"Djazaïr"
+],
+"d": 3,
+"src": "wikidata:Q500367 P17"
+},
+{
+"id": "geo-whs-Q500376",
+"t": "Landmarks",
+"q": "In which country would you find Škocjan Caves?",
+"a": "Slovenia",
+"alt": [
+"svn",
+"Slovenija",
+"slo",
+"Republic of Slovenia"
+],
+"d": 3,
+"src": "wikidata:Q500376 P17"
+},
+{
+"id": "geo-whs-Q500397",
+"t": "Landmarks",
+"q": "In which country would you find Bwindi Impenetrable National Park?",
+"a": "Uganda",
+"alt": [
+"The Republic of Uganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ouganda",
+"Ugandah"
+],
+"d": 3,
+"src": "wikidata:Q500397 P17"
+},
+{
 "id": "geo-whs-Q501344",
 "t": "Landmarks",
 "q": "In which country would you find Comoé National Park?",
 "a": "Ivory Coast",
 "alt": [
-"Republic of Ivory Coast",
-"The Ivory Coast",
-"Republic of Cote d'Ivoire",
 "Republic of Côte d'Ivoire",
+"Republic of Cote d'Ivoire",
+"The Ivory Coast",
 "Cote Ivoire",
-"Cote d'Ivoire",
-"Cote-d'Ivoire",
 "Côte-d'Ivoire",
-"Cote d'lvoire",
+"Cote-d'Ivoire",
 "Republic of the Ivory Coast",
+"Cote d'lvoire",
+"Republic of Ivory Coast",
+"Cote d'Ivoire",
 "Côte d'Ivoire"
 ],
 "d": 2,
 "src": "wikidata:Q501344 P17"
+},
+{
+"id": "geo-whs-Q501638",
+"t": "Landmarks",
+"q": "In which country would you find Shirakami-Sanchi?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q501638 P17"
+},
+{
+"id": "geo-whs-Q501833",
+"t": "Landmarks",
+"q": "In which country would you find Wadi Al-Hitan?",
+"a": "Egypt",
+"alt": [
+"Misr",
+"Rep. Egypt",
+"Arab Republic of Egypt",
+"Republic of Egypt",
+"Arab Rep. Egypt"
+],
+"d": 3,
+"src": "wikidata:Q501833 P17"
+},
+{
+"id": "geo-whs-Q503387",
+"t": "Landmarks",
+"q": "In which country would you find Rock-hewn Churches of Ivanovo?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q503387 P17"
 },
 {
 "id": "geo-whs-Q503823",
@@ -2754,24 +6325,184 @@
 "src": "wikidata:Q504315 P17"
 },
 {
+"id": "geo-whs-Q505617",
+"t": "Landmarks",
+"q": "In which country would you find Villa Romana del Casale?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q505617 P17"
+},
+{
+"id": "geo-whs-Q506511",
+"t": "Landmarks",
+"q": "In which country would you find Manas National Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q506511 P17"
+},
+{
+"id": "geo-whs-Q508040",
+"t": "Landmarks",
+"q": "In which country would you find Koutammakou?",
+"a": "Benin or Togo",
+"alt": [
+"Benin",
+"Republic of Benin",
+"Togo",
+"Togolese Republic"
+],
+"d": 3,
+"src": "wikidata:Q508040 P17"
+},
+{
+"id": "geo-whs-Q508634",
+"t": "Landmarks",
+"q": "In which country would you find Jantar Mantar?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q508634 P17"
+},
+{
+"id": "geo-whs-Q5276996",
+"t": "Landmarks",
+"q": "In which country would you find Dilmun Burial Mounds?",
+"a": "Bahrain",
+"alt": [
+"Kingdom of Bahrain",
+"Dawlat al-Bahrain",
+"Bahrein Islands"
+],
+"d": 3,
+"src": "wikidata:Q5276996 P17"
+},
+{
 "id": "geo-whs-Q532440",
 "t": "Landmarks",
 "q": "In which country would you find Sundarbans National Park?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q532440 P17"
+},
+{
+"id": "geo-whs-Q535577",
+"t": "Landmarks",
+"q": "In which country would you find Itchan Kala?",
+"a": "Uzbekistan",
+"alt": [
+"Republic of Uzbekistan"
+],
+"d": 3,
+"src": "wikidata:Q535577 P17"
+},
+{
+"id": "geo-whs-Q539518",
+"t": "Landmarks",
+"q": "In which country would you find Banc d'Arguin National Park?",
+"a": "Mauritania",
+"alt": [
+"Agawej",
+"Moritani",
+"Murutaane",
+"Mauretania",
+"Gannaar",
+"Muritanya",
+"Islamic Republic of Mauritania",
+"Gànnaar"
+],
+"d": 3,
+"src": "wikidata:Q539518 P17"
+},
+{
+"id": "geo-whs-Q540237",
+"t": "Landmarks",
+"q": "In which country would you find Fountains Abbey?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q540237 P17"
+},
+{
+"id": "geo-whs-Q542854",
+"t": "Landmarks",
+"q": "In which country would you find Gordion?",
+"a": "Turkey",
+"alt": [
+"Republic of Türkiye",
+"Republic of Turkey",
+"Türkiye"
+],
+"d": 3,
+"src": "wikidata:Q542854 P17"
+},
+{
+"id": "geo-whs-Q543419",
+"t": "Landmarks",
+"q": "In which country would you find iron pillar of Delhi?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q543419 P17"
 },
 {
 "id": "geo-whs-Q546010",
@@ -2779,12 +6510,23 @@
 "q": "In which country would you find Ani?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 3,
 "src": "wikidata:Q546010 P17"
+},
+{
+"id": "geo-whs-Q547375",
+"t": "Landmarks",
+"q": "In which country would you find Lakes of Ounianga?",
+"a": "Chad",
+"alt": [
+"Republic of Chad"
+],
+"d": 3,
+"src": "wikidata:Q547375 P17"
 },
 {
 "id": "geo-whs-Q54898",
@@ -2807,6 +6549,31 @@
 ],
 "d": 1,
 "src": "wikidata:Q5513 P17"
+},
+{
+"id": "geo-whs-Q552106",
+"t": "Landmarks",
+"q": "In which country would you find Prehistoric Rock Art Sites in the Côa Valley and Siega Verde?",
+"a": "Portugal or Spain",
+"alt": [
+"Portugal",
+"Portuguese Republic",
+"Spain",
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q552106 P17"
+},
+{
+"id": "geo-whs-Q557337",
+"t": "Landmarks",
+"q": "In which country would you find Royal Alcázar of Segovia?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q557337 P17"
 },
 {
 "id": "geo-whs-Q5582862",
@@ -2836,6 +6603,65 @@
 "src": "wikidata:Q5595 P17"
 },
 {
+"id": "geo-whs-Q559789",
+"t": "Landmarks",
+"q": "In which country would you find Sian Kaʼan Biosphere Reserve?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q559789 P17"
+},
+{
+"id": "geo-whs-Q56004",
+"t": "Landmarks",
+"q": "In which country would you find Princely Abbey of Corvey?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q56004 P17"
+},
+{
+"id": "geo-whs-Q562529",
+"t": "Landmarks",
+"q": "In which country would you find Namhansanseong?",
+"a": "South Korea",
+"alt": [
+"Rep. Korea",
+"Silla",
+"Daehanminguk",
+"Hanguk",
+"S. Korea",
+"Korea (South)",
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
+],
+"d": 3,
+"src": "wikidata:Q562529 P17"
+},
+{
+"id": "geo-whs-Q564321",
+"t": "Landmarks",
+"q": "In which country would you find Rainforests of the Atsinanana?",
+"a": "Madagascar",
+"alt": [
+"Malagaskar",
+"Malagascar",
+"Republic of Madagascar"
+],
+"d": 3,
+"src": "wikidata:Q564321 P17"
+},
+{
 "id": "geo-whs-Q569766",
 "t": "Landmarks",
 "q": "In which country would you find Shahrisabz?",
@@ -2852,14 +6678,14 @@
 "q": "In which country would you find Anuradhapura?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 2,
 "src": "wikidata:Q5724 P17"
@@ -2877,23 +6703,56 @@
 "src": "wikidata:Q5725 P17"
 },
 {
+"id": "geo-whs-Q572895",
+"t": "Landmarks",
+"q": "In which country would you find Humberstone and Santa Laura Saltpeter Works?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q572895 P17"
+},
+{
+"id": "geo-whs-Q573558",
+"t": "Landmarks",
+"q": "In which country would you find Vallée de Mai?",
+"a": "Seychelles",
+"alt": [
+"Republic of Seychelles"
+],
+"d": 3,
+"src": "wikidata:Q573558 P17"
+},
+{
 "id": "geo-whs-Q57357",
 "t": "Landmarks",
 "q": "In which country would you find Hadrian's Wall?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 2,
 "src": "wikidata:Q57357 P17"
+},
+{
+"id": "geo-whs-Q573656",
+"t": "Landmarks",
+"q": "In which country would you find Schwerin Castle?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q573656 P17"
 },
 {
 "id": "geo-whs-Q5747",
@@ -2901,11 +6760,71 @@
 "q": "In which country would you find Palmyra?",
 "a": "Syria",
 "alt": [
-"Syrian Arab Republic",
-"Sūriyā"
+"Sūriyā",
+"Syrian Arab Republic"
 ],
 "d": 2,
 "src": "wikidata:Q5747 P17"
+},
+{
+"id": "geo-whs-Q574879",
+"t": "Landmarks",
+"q": "In which country would you find Medici villas?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q574879 P17"
+},
+{
+"id": "geo-whs-Q575035",
+"t": "Landmarks",
+"q": "In which country would you find Three Parallel Rivers?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q575035 P17"
+},
+{
+"id": "geo-whs-Q575398",
+"t": "Landmarks",
+"q": "In which country would you find Te Wahipounamu?",
+"a": "New Zealand",
+"alt": [
+"Aotearoa New Zealand",
+"Dominion of New Zealand"
+],
+"d": 3,
+"src": "wikidata:Q575398 P17"
+},
+{
+"id": "geo-whs-Q575976",
+"t": "Landmarks",
+"q": "In which country would you find Jurassic Coast?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q575976 P17"
 },
 {
 "id": "geo-whs-Q5788",
@@ -2913,14 +6832,27 @@
 "q": "In which country would you find Petra?",
 "a": "Jordan",
 "alt": [
-"Kingdom of Jordan",
+"Yarden",
 "Hashemite Kingdom of Jordan",
 "State of Jordan",
-"Yarden",
-"Giordania"
+"Giordania",
+"Kingdom of Jordan"
 ],
 "d": 1,
 "src": "wikidata:Q5788 P17"
+},
+{
+"id": "geo-whs-Q581641",
+"t": "Landmarks",
+"q": "In which country would you find Divriği Great Mosque and Hospital?",
+"a": "Turkey",
+"alt": [
+"Republic of Türkiye",
+"Republic of Turkey",
+"Türkiye"
+],
+"d": 3,
+"src": "wikidata:Q581641 P17"
 },
 {
 "id": "geo-whs-Q5832",
@@ -2934,19 +6866,69 @@
 "src": "wikidata:Q5832 P17"
 },
 {
+"id": "geo-whs-Q584125",
+"t": "Landmarks",
+"q": "In which country would you find Ban Chiang?",
+"a": "Thailand",
+"alt": [
+"Thai",
+"Prathet Thai",
+"Kingdom of Thailand",
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"The Kingdom of Siam",
+"Ratcha-anachak Thai"
+],
+"d": 3,
+"src": "wikidata:Q584125 P17"
+},
+{
 "id": "geo-whs-Q5859",
 "t": "Landmarks",
 "q": "In which country would you find Chichen Itza?",
 "a": "Mexico",
 "alt": [
 "United Mexican States",
-"US of M",
 "United States of Mexico",
 "Mexican Republic",
-"Mexican United States"
+"Mexican United States",
+"US of M"
 ],
 "d": 1,
 "src": "wikidata:Q5859 P17"
+},
+{
+"id": "geo-whs-Q588009",
+"t": "Landmarks",
+"q": "In which country would you find Lonja de la Seda?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q588009 P17"
+},
+{
+"id": "geo-whs-Q588417",
+"t": "Landmarks",
+"q": "In which country would you find Sewell?",
+"a": "Chile",
+"alt": [
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q588417 P17"
+},
+{
+"id": "geo-whs-Q589634",
+"t": "Landmarks",
+"q": "In which country would you find Churches of Peace?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q589634 P17"
 },
 {
 "id": "geo-whs-Q5908",
@@ -2960,17 +6942,253 @@
 "src": "wikidata:Q5908 P17"
 },
 {
+"id": "geo-whs-Q593147",
+"t": "Landmarks",
+"q": "In which country would you find Alcobaça Monastery?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q593147 P17"
+},
+{
+"id": "geo-whs-Q5938",
+"t": "Landmarks",
+"q": "In which country would you find Naumburg Cathedral?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q5938 P17"
+},
+{
+"id": "geo-whs-Q593870",
+"t": "Landmarks",
+"q": "In which country would you find Virgin Komi Forests?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q593870 P17"
+},
+{
+"id": "geo-whs-Q595802",
+"t": "Landmarks",
+"q": "In which country would you find Plantin–Moretus Museum?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q595802 P17"
+},
+{
+"id": "geo-whs-Q598892",
+"t": "Landmarks",
+"q": "In which country would you find Orto botanico di Padova?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q598892 P17"
+},
+{
+"id": "geo-whs-Q599223",
+"t": "Landmarks",
+"q": "In which country would you find Palace of Mafra?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q599223 P17"
+},
+{
+"id": "geo-whs-Q603622",
+"t": "Landmarks",
+"q": "In which country would you find Kazan Kremlin?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q603622 P17"
+},
+{
+"id": "geo-whs-Q604604",
+"t": "Landmarks",
+"q": "In which country would you find Kluane / Wrangell – St. Elias / Glacier Bay / Tatshenshini-Alsek?",
+"a": "Canada or United States",
+"alt": [
+"Canada",
+"United States",
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q604604 P17"
+},
+{
+"id": "geo-whs-Q605897",
+"t": "Landmarks",
+"q": "In which country would you find Valley of Flowers National Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q605897 P17"
+},
+{
+"id": "geo-whs-Q606763",
+"t": "Landmarks",
+"q": "In which country would you find Gonbad-e Qabus?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q606763 P17"
+},
+{
+"id": "geo-whs-Q60977",
+"t": "Landmarks",
+"q": "In which country would you find Anjar?",
+"a": "Lebanon",
+"alt": [
+"Lubnan",
+"Lebanese Republic",
+"Republic of Lebanon",
+"State of Lebanon"
+],
+"d": 3,
+"src": "wikidata:Q60977 P17"
+},
+{
+"id": "geo-whs-Q611345",
+"t": "Landmarks",
+"q": "In which country would you find Sacred Sites and Pilgrimage Routes in the Kii Mountain Range?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q611345 P17"
+},
+{
+"id": "geo-whs-Q614212",
+"t": "Landmarks",
+"q": "In which country would you find Stari Grad Plain?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"d": 3,
+"src": "wikidata:Q614212 P17"
+},
+{
+"id": "geo-whs-Q61535",
+"t": "Landmarks",
+"q": "In which country would you find Gunung Mulu National Park?",
+"a": "Malaysia",
+"alt": [
+"Malaysia Federation",
+"Federation of Malaysia"
+],
+"d": 3,
+"src": "wikidata:Q61535 P17"
+},
+{
+"id": "geo-whs-Q616578",
+"t": "Landmarks",
+"q": "In which country would you find Historic Centre of Saint Petersburg and Related Groups of Monuments?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q616578 P17"
+},
+{
 "id": "geo-whs-Q61750",
 "t": "Landmarks",
 "q": "In which country would you find Tiwanaku?",
 "a": "Bolivia",
 "alt": [
+"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia",
-"Republic of Bolivia"
+"Plurinational State of Bolivia"
 ],
 "d": 2,
 "src": "wikidata:Q61750 P17"
+},
+{
+"id": "geo-whs-Q61757",
+"t": "Landmarks",
+"q": "In which country would you find Hortobágy National Park?",
+"a": "Hungary",
+"d": 3,
+"src": "wikidata:Q61757 P17"
+},
+{
+"id": "geo-whs-Q621498",
+"t": "Landmarks",
+"q": "In which country would you find Osun-Osogbo?",
+"a": "Nigeria",
+"alt": [
+"Naija",
+"Federal Republic of Nigeria"
+],
+"d": 3,
+"src": "wikidata:Q621498 P17"
+},
+{
+"id": "geo-whs-Q622865",
+"t": "Landmarks",
+"q": "In which country would you find Hollókő?",
+"a": "Hungary",
+"d": 3,
+"src": "wikidata:Q622865 P17"
 },
 {
 "id": "geo-whs-Q62378",
@@ -2978,31 +7196,233 @@
 "q": "In which country would you find Tower of London?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 2,
 "src": "wikidata:Q62378 P17"
 },
 {
+"id": "geo-whs-Q629436",
+"t": "Landmarks",
+"q": "In which country would you find Morne Trois Pitons National Park?",
+"a": "Dominica",
+"alt": [
+"The Commonwealth of Dominica",
+"Wai'tu kubuli",
+"Commonwealth of Dominica",
+"Island of Dominica"
+],
+"d": 3,
+"src": "wikidata:Q629436 P17"
+},
+{
+"id": "geo-whs-Q629902",
+"t": "Landmarks",
+"q": "In which country would you find Sichuan Giant Panda Sanctuaries?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q629902 P17"
+},
+{
+"id": "geo-whs-Q631128",
+"t": "Landmarks",
+"q": "In which country would you find Miguasha National Park?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q631128 P17"
+},
+{
+"id": "geo-whs-Q636194",
+"t": "Landmarks",
+"q": "In which country would you find Mining Area of the Great Copper Mountain in Falun?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q636194 P17"
+},
+{
+"id": "geo-whs-Q636774",
+"t": "Landmarks",
+"q": "In which country would you find Valle dei Templi?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q636774 P17"
+},
+{
+"id": "geo-whs-Q63863168",
+"t": "Landmarks",
+"q": "In which country would you find Redwood National and State Parks?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q63863168 P17"
+},
+{
+"id": "geo-whs-Q639217",
+"t": "Landmarks",
+"q": "In which country would you find Messel Pit?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q639217 P17"
+},
+{
+"id": "geo-whs-Q639487",
+"t": "Landmarks",
+"q": "In which country would you find Pitons?",
+"a": "Saint Lucia",
+"alt": [
+"lca",
+"Hewanorra",
+"St Lucia",
+"St. Lucia",
+"Iyonola"
+],
+"d": 3,
+"src": "wikidata:Q639487 P17"
+},
+{
 "id": "geo-whs-Q6396",
 "t": "Landmarks",
 "q": "In which country would you find Lake Neusiedl?",
-"a": "Hungary or Austria",
+"a": "Austria or Hungary",
 "alt": [
-"Hungary",
 "Austria",
-"Republic of Austria"
+"Republic of Austria",
+"Hungary"
 ],
 "d": 2,
 "src": "wikidata:Q6396 P17"
+},
+{
+"id": "geo-whs-Q642979",
+"t": "Landmarks",
+"q": "In which country would you find Monolithic churches in Lalibela?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"d": 3,
+"src": "wikidata:Q642979 P17"
+},
+{
+"id": "geo-whs-Q645105",
+"t": "Landmarks",
+"q": "In which country would you find Euphrasian Basilica?",
+"a": "Croatia",
+"alt": [
+"Republic of Croatia"
+],
+"d": 3,
+"src": "wikidata:Q645105 P17"
+},
+{
+"id": "geo-whs-Q645157",
+"t": "Landmarks",
+"q": "In which country would you find Poblet Abbey?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q645157 P17"
+},
+{
+"id": "geo-whs-Q646076",
+"t": "Landmarks",
+"q": "In which country would you find Derwent Valley Mills?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q646076 P17"
+},
+{
+"id": "geo-whs-Q647777",
+"t": "Landmarks",
+"q": "In which country would you find Lençóis Maranhenses National Park?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q647777 P17"
+},
+{
+"id": "geo-whs-Q647958",
+"t": "Landmarks",
+"q": "In which country would you find Ironbridge Gorge?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q647958 P17"
 },
 {
 "id": "geo-whs-Q649384",
@@ -3010,19 +7430,66 @@
 "q": "In which country would you find Elephanta Caves?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q649384 P17"
+},
+{
+"id": "geo-whs-Q649738",
+"t": "Landmarks",
+"q": "In which country would you find Alto Douro?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q649738 P17"
+},
+{
+"id": "geo-whs-Q650531",
+"t": "Landmarks",
+"q": "In which country would you find Thracian Tomb of Sveshtari?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q650531 P17"
+},
+{
+"id": "geo-whs-Q650546",
+"t": "Landmarks",
+"q": "In which country would you find Bandiagara Escarpment?",
+"a": "Mali",
+"alt": [
+"Republic of Mali"
+],
+"d": 3,
+"src": "wikidata:Q650546 P17"
+},
+{
+"id": "geo-whs-Q650710",
+"t": "Landmarks",
+"q": "In which country would you find Noel Kempff Mercado National Park?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 3,
+"src": "wikidata:Q650710 P17"
 },
 {
 "id": "geo-whs-Q650872",
@@ -3030,11 +7497,64 @@
 "q": "In which country would you find Okavango Delta?",
 "a": "Botswana",
 "alt": [
-"Lefatshe la Botswana",
-"Republic of Botswana"
+"Republic of Botswana",
+"Lefatshe la Botswana"
 ],
 "d": 2,
 "src": "wikidata:Q650872 P17"
+},
+{
+"id": "geo-whs-Q651278",
+"t": "Landmarks",
+"q": "In which country would you find Dazu Rock Carvings?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q651278 P17"
+},
+{
+"id": "geo-whs-Q651314",
+"t": "Landmarks",
+"q": "In which country would you find Pirin National Park?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q651314 P17"
+},
+{
+"id": "geo-whs-Q652634",
+"t": "Landmarks",
+"q": "In which country would you find Kraków Old Town?",
+"a": "Poland",
+"alt": [
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q652634 P17"
+},
+{
+"id": "geo-whs-Q662102",
+"t": "Landmarks",
+"q": "In which country would you find Casbah of Algiers?",
+"a": "Algeria",
+"alt": [
+"Dzayer",
+"People's Democratic Republic of Algeria",
+"Djazaïr"
+],
+"d": 3,
+"src": "wikidata:Q662102 P17"
 },
 {
 "id": "geo-whs-Q66485",
@@ -3042,19 +7562,51 @@
 "q": "In which country would you find Jaipur?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 1,
 "src": "wikidata:Q66485 P17"
+},
+{
+"id": "geo-whs-Q677659",
+"t": "Landmarks",
+"q": "In which country would you find Maison carrée?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q677659 P17"
+},
+{
+"id": "geo-whs-Q679568",
+"t": "Landmarks",
+"q": "In which country would you find Purnululu National Park?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q679568 P17"
 },
 {
 "id": "geo-whs-Q679891",
@@ -3066,6 +7618,143 @@
 ],
 "d": 2,
 "src": "wikidata:Q679891 P17"
+},
+{
+"id": "geo-whs-Q679979",
+"t": "Landmarks",
+"q": "In which country would you find Gelati Monastery?",
+"a": "Georgia",
+"alt": [
+"Georgia (Sakartvelo)",
+"Georgia (country)",
+"Sakartvelo",
+"Republic of Georgia"
+],
+"d": 3,
+"src": "wikidata:Q679979 P17"
+},
+{
+"id": "geo-whs-Q680322",
+"t": "Landmarks",
+"q": "In which country would you find Qalhat?",
+"a": "Oman",
+"alt": [
+"Sultanate of Oman",
+"omn",
+"Uman"
+],
+"d": 3,
+"src": "wikidata:Q680322 P17"
+},
+{
+"id": "geo-whs-Q683110",
+"t": "Landmarks",
+"q": "In which country would you find Head-Smashed-In Buffalo Jump?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q683110 P17"
+},
+{
+"id": "geo-whs-Q685357",
+"t": "Landmarks",
+"q": "In which country would you find Port Royal?",
+"a": "Jamaica",
+"alt": [
+"Commonwealth of Jamaica"
+],
+"d": 3,
+"src": "wikidata:Q685357 P17"
+},
+{
+"id": "geo-whs-Q685476",
+"t": "Landmarks",
+"q": "In which country would you find Fagus Factory?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q685476 P17"
+},
+{
+"id": "geo-whs-Q688060",
+"t": "Landmarks",
+"q": "In which country would you find Lavaux?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q688060 P17"
+},
+{
+"id": "geo-whs-Q689454",
+"t": "Landmarks",
+"q": "In which country would you find Danevirke?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q689454 P17"
+},
+{
+"id": "geo-whs-Q695229",
+"t": "Landmarks",
+"q": "In which country would you find Great Living Chola Temples?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q695229 P17"
+},
+{
+"id": "geo-whs-Q696193",
+"t": "Landmarks",
+"q": "In which country would you find Ecbatana?",
+"a": "Iran",
+"alt": [
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"d": 3,
+"src": "wikidata:Q696193 P17"
+},
+{
+"id": "geo-whs-Q696803",
+"t": "Landmarks",
+"q": "In which country would you find Las Médulas?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q696803 P17"
+},
+{
+"id": "geo-whs-Q705132",
+"t": "Landmarks",
+"q": "In which country would you find Arslantepe?",
+"a": "Turkey",
+"alt": [
+"Republic of Türkiye",
+"Republic of Turkey",
+"Türkiye"
+],
+"d": 3,
+"src": "wikidata:Q705132 P17"
 },
 {
 "id": "geo-whs-Q71279",
@@ -3090,6 +7779,173 @@
 "src": "wikidata:Q715124 P17"
 },
 {
+"id": "geo-whs-Q718001",
+"t": "Landmarks",
+"q": "In which country would you find Fujian Tulou sites?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q718001 P17"
+},
+{
+"id": "geo-whs-Q719422",
+"t": "Landmarks",
+"q": "In which country would you find Nesvizh Castle?",
+"a": "Belarus",
+"alt": [
+"Bielorussia",
+"White Russia",
+"Byelorussia",
+"Byeloruss",
+"Respublika Belarus'",
+"Bielaruś",
+"Belorussia",
+"Respublika Bielaruś",
+"Republic of Belarus",
+"White Ruthenia"
+],
+"d": 3,
+"src": "wikidata:Q719422 P17"
+},
+{
+"id": "geo-whs-Q724484",
+"t": "Landmarks",
+"q": "In which country would you find M'zab?",
+"a": "Algeria",
+"alt": [
+"Dzayer",
+"People's Democratic Republic of Algeria",
+"Djazaïr"
+],
+"d": 3,
+"src": "wikidata:Q724484 P17"
+},
+{
+"id": "geo-whs-Q7263",
+"t": "Landmarks",
+"q": "In which country would you find Sawahlunto?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q7263 P17"
+},
+{
+"id": "geo-whs-Q726803",
+"t": "Landmarks",
+"q": "In which country would you find Tallinn Old Town?",
+"a": "Estonia",
+"alt": [
+"Republic of Estonia",
+"Estland",
+"Eesti Vabariik"
+],
+"d": 3,
+"src": "wikidata:Q726803 P17"
+},
+{
+"id": "geo-whs-Q726842",
+"t": "Landmarks",
+"q": "In which country would you find Crespi d'Adda?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q726842 P17"
+},
+{
+"id": "geo-whs-Q7293002",
+"t": "Landmarks",
+"q": "In which country would you find Rani ki Vav?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q7293002 P17"
+},
+{
+"id": "geo-whs-Q729327",
+"t": "Landmarks",
+"q": "In which country would you find Dacian Fortresses of the Orăștie Mountains?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q729327 P17"
+},
+{
+"id": "geo-whs-Q732554",
+"t": "Landmarks",
+"q": "In which country would you find Chavin de Huantar?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q732554 P17"
+},
+{
+"id": "geo-whs-Q732708",
+"t": "Landmarks",
+"q": "In which country would you find Paleochristian and Byzantine monuments of Thessaloniki?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Greek Republic",
+"Hellenic Republic"
+],
+"d": 3,
+"src": "wikidata:Q732708 P17"
+},
+{
+"id": "geo-whs-Q733069",
+"t": "Landmarks",
+"q": "In which country would you find Horezu Monastery?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q733069 P17"
+},
+{
+"id": "geo-whs-Q733676",
+"t": "Landmarks",
+"q": "In which country would you find Djoudj National Bird Sanctuary?",
+"a": "Senegal",
+"alt": [
+"Republic of Senegal"
+],
+"d": 3,
+"src": "wikidata:Q733676 P17"
+},
+{
 "id": "geo-whs-Q7341",
 "t": "Landmarks",
 "q": "In which country would you find Auschwitz?",
@@ -3106,20 +7962,109 @@
 "q": "In which country would you find Great Barrier Reef?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 1,
 "src": "wikidata:Q7343 P17"
+},
+{
+"id": "geo-whs-Q735278",
+"t": "Landmarks",
+"q": "In which country would you find Lednice–Valtice Cultural Landscape?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q735278 P17"
+},
+{
+"id": "geo-whs-Q736692",
+"t": "Landmarks",
+"q": "In which country would you find Convent of Christ?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q736692 P17"
+},
+{
+"id": "geo-whs-Q740288",
+"t": "Landmarks",
+"q": "In which country would you find Santa Cruz de Mompós?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q740288 P17"
+},
+{
+"id": "geo-whs-Q741636",
+"t": "Landmarks",
+"q": "In which country would you find Coiba?",
+"a": "Panama",
+"alt": [
+"Republic of Panama"
+],
+"d": 3,
+"src": "wikidata:Q741636 P17"
+},
+{
+"id": "geo-whs-Q742315",
+"t": "Landmarks",
+"q": "In which country would you find Iguaçu National Park?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q742315 P17"
+},
+{
+"id": "geo-whs-Q742362",
+"t": "Landmarks",
+"q": "In which country would you find Holy Trinity Column in Olomouc?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q742362 P17"
+},
+{
+"id": "geo-whs-Q743108",
+"t": "Landmarks",
+"q": "In which country would you find New Lanark?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q743108 P17"
 },
 {
 "id": "geo-whs-Q744420",
@@ -3133,24 +8078,226 @@
 "src": "wikidata:Q744420 P17"
 },
 {
+"id": "geo-whs-Q746063",
+"t": "Landmarks",
+"q": "In which country would you find Villa d'Este?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q746063 P17"
+},
+{
+"id": "geo-whs-Q747875",
+"t": "Landmarks",
+"q": "In which country would you find Willandra Lakes Region?",
+"a": "Australia",
+"alt": [
+"New Hollandia",
+"New Holland",
+"Stralia",
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
+],
+"d": 3,
+"src": "wikidata:Q747875 P17"
+},
+{
+"id": "geo-whs-Q748211",
+"t": "Landmarks",
+"q": "In which country would you find Old Town?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q748211 P17"
+},
+{
+"id": "geo-whs-Q750190",
+"t": "Landmarks",
+"q": "In which country would you find Sulaiman-Too?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"d": 3,
+"src": "wikidata:Q750190 P17"
+},
+{
+"id": "geo-whs-Q750245",
+"t": "Landmarks",
+"q": "In which country would you find Piazza dei Miracoli?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q750245 P17"
+},
+{
+"id": "geo-whs-Q750248",
+"t": "Landmarks",
+"q": "In which country would you find Royal Monastery of Saint Mary of Guadalupe?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q750248 P17"
+},
+{
 "id": "geo-whs-Q752091",
 "t": "Landmarks",
 "q": "In which country would you find Konark Sun Temple?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q752091 P17"
+},
+{
+"id": "geo-whs-Q752181",
+"t": "Landmarks",
+"q": "In which country would you find Río Plátano Biosphere Reserve?",
+"a": "Honduras",
+"alt": [
+"Republic of Honduras",
+"Honduran Republic"
+],
+"d": 3,
+"src": "wikidata:Q752181 P17"
+},
+{
+"id": "geo-whs-Q752318",
+"t": "Landmarks",
+"q": "In which country would you find Pilgrimage Church of Saint John of Nepomuk?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q752318 P17"
+},
+{
+"id": "geo-whs-Q753162",
+"t": "Landmarks",
+"q": "In which country would you find Sacri Monti of Piedmont and Lombardy?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q753162 P17"
+},
+{
+"id": "geo-whs-Q753721",
+"t": "Landmarks",
+"q": "In which country would you find Modena Cathedral?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q753721 P17"
+},
+{
+"id": "geo-whs-Q753895",
+"t": "Landmarks",
+"q": "In which country would you find El Tajín?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q753895 P17"
+},
+{
+"id": "geo-whs-Q754791",
+"t": "Landmarks",
+"q": "In which country would you find Twyfelfontein?",
+"a": "Namibia",
+"alt": [
+"Republic of Namibia"
+],
+"d": 3,
+"src": "wikidata:Q754791 P17"
+},
+{
+"id": "geo-whs-Q755514",
+"t": "Landmarks",
+"q": "In which country would you find Hypogeum of Ħal Saflieni?",
+"a": "Malta",
+"alt": [
+"Republic of Malta"
+],
+"d": 3,
+"src": "wikidata:Q755514 P17"
+},
+{
+"id": "geo-whs-Q756790",
+"t": "Landmarks",
+"q": "In which country would you find Kilimanjaro National Park?",
+"a": "Tanzania",
+"alt": [
+"United Republic of Tanganyika and Zanzibar",
+"tza",
+"United Republic of Tanzania",
+"Tanzania, United Republic of"
+],
+"d": 3,
+"src": "wikidata:Q756790 P17"
+},
+{
+"id": "geo-whs-Q757067",
+"t": "Landmarks",
+"q": "In which country would you find Saint John Abbey, Müstair?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q757067 P17"
+},
+{
+"id": "geo-whs-Q764675",
+"t": "Landmarks",
+"q": "In which country would you find Mudéjar architecture of Aragon?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q764675 P17"
 },
 {
 "id": "geo-whs-Q767128",
@@ -3165,17 +8312,263 @@
 "src": "wikidata:Q767128 P17"
 },
 {
+"id": "geo-whs-Q787425",
+"t": "Landmarks",
+"q": "In which country would you find Papahānaumokuākea Marine National Monument?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q787425 P17"
+},
+{
+"id": "geo-whs-Q794643",
+"t": "Landmarks",
+"q": "In which country would you find Aïr and Ténéré National Nature Reserve?",
+"a": "Niger",
+"alt": [
+"Republic of the Niger",
+"Republic of Niger",
+"The Niger",
+"Republic Niger"
+],
+"d": 3,
+"src": "wikidata:Q794643 P17"
+},
+{
+"id": "geo-whs-Q797120",
+"t": "Landmarks",
+"q": "In which country would you find Xochicalco?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q797120 P17"
+},
+{
+"id": "geo-whs-Q799893",
+"t": "Landmarks",
+"q": "In which country would you find Mosque City of Bagerhat?",
+"a": "Bangladesh",
+"alt": [
+"Country of Bengal",
+"Land of Bengal",
+"People's Republic of Bangladesh",
+"Bangla Desh"
+],
+"d": 3,
+"src": "wikidata:Q799893 P17"
+},
+{
 "id": "geo-whs-Q80344",
 "t": "Landmarks",
 "q": "In which country would you find Mount Olympus?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 1,
 "src": "wikidata:Q80344 P17"
+},
+{
+"id": "geo-whs-Q804881",
+"t": "Landmarks",
+"q": "In which country would you find Bale Mountains National Park?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"d": 3,
+"src": "wikidata:Q804881 P17"
+},
+{
+"id": "geo-whs-Q817164",
+"t": "Landmarks",
+"q": "In which country would you find Imperial Tombs of the Ming and Qing Dynasties?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q817164 P17"
+},
+{
+"id": "geo-whs-Q817250",
+"t": "Landmarks",
+"q": "In which country would you find Pattadakal?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q817250 P17"
+},
+{
+"id": "geo-whs-Q822842",
+"t": "Landmarks",
+"q": "In which country would you find Umm ar-Rasas?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Hashemite Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q822842 P17"
+},
+{
+"id": "geo-whs-Q824602",
+"t": "Landmarks",
+"q": "In which country would you find Puerto Princesa Subterranean River National Park?",
+"a": "Philippines",
+"alt": [
+"Republic of the Philippines",
+"Philippine Islands",
+"The Philippines"
+],
+"d": 3,
+"src": "wikidata:Q824602 P17"
+},
+{
+"id": "geo-whs-Q826452",
+"t": "Landmarks",
+"q": "In which country would you find Holašovice?",
+"a": "Czech Republic",
+"alt": [
+"the Czech Republic",
+"Czechia"
+],
+"d": 3,
+"src": "wikidata:Q826452 P17"
+},
+{
+"id": "geo-whs-Q828212",
+"t": "Landmarks",
+"q": "In which country would you find Waterton-Glacier International Peace Park?",
+"a": "Canada or United States",
+"alt": [
+"Canada",
+"United States",
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q828212 P17"
+},
+{
+"id": "geo-whs-Q828291",
+"t": "Landmarks",
+"q": "In which country would you find Los Alerces National Park?",
+"a": "Argentina",
+"alt": [
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina"
+],
+"d": 3,
+"src": "wikidata:Q828291 P17"
+},
+{
+"id": "geo-whs-Q828412",
+"t": "Landmarks",
+"q": "In which country would you find wooden churches of Maramureș?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q828412 P17"
+},
+{
+"id": "geo-whs-Q828417",
+"t": "Landmarks",
+"q": "In which country would you find Old Rauma?",
+"a": "Finland",
+"alt": [
+"Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
+"Suomen tasavalta",
+"Finnia"
+],
+"d": 3,
+"src": "wikidata:Q828417 P17"
+},
+{
+"id": "geo-whs-Q829084",
+"t": "Landmarks",
+"q": "In which country would you find Vegaøyan?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q829084 P17"
 },
 {
 "id": "geo-whs-Q830054",
@@ -3184,11 +8577,33 @@
 "a": "Ukraine",
 "alt": [
 "Ukr.",
-"Ukraïna",
-"Ukrainia"
+"Ukrainia",
+"Ukraïna"
 ],
 "d": 2,
 "src": "wikidata:Q830054 P17"
+},
+{
+"id": "geo-whs-Q832262",
+"t": "Landmarks",
+"q": "In which country would you find Chongoni Rock Art Area?",
+"a": "Malawi",
+"alt": [
+"Republic of Malawi"
+],
+"d": 3,
+"src": "wikidata:Q832262 P17"
+},
+{
+"id": "geo-whs-Q833781",
+"t": "Landmarks",
+"q": "In which country would you find Fortifications of Vauban?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q833781 P17"
 },
 {
 "id": "geo-whs-Q834893",
@@ -3196,11 +8611,135 @@
 "q": "In which country would you find Kinabalu Park?",
 "a": "Malaysia",
 "alt": [
-"Federation of Malaysia",
-"Malaysia Federation"
+"Malaysia Federation",
+"Federation of Malaysia"
 ],
 "d": 3,
 "src": "wikidata:Q834893 P17"
+},
+{
+"id": "geo-whs-Q837627",
+"t": "Landmarks",
+"q": "In which country would you find Castles and Town Walls of King Edward in Gwynedd?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q837627 P17"
+},
+{
+"id": "geo-whs-Q837642",
+"t": "Landmarks",
+"q": "In which country would you find Jesuit Block and Estancias of Córdoba?",
+"a": "Argentina",
+"alt": [
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina"
+],
+"d": 3,
+"src": "wikidata:Q837642 P17"
+},
+{
+"id": "geo-whs-Q838256",
+"t": "Landmarks",
+"q": "In which country would you find Ferapontov Monastery?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q838256 P17"
+},
+{
+"id": "geo-whs-Q838264",
+"t": "Landmarks",
+"q": "In which country would you find White Monuments of Vladimir and Suzdal?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q838264 P17"
+},
+{
+"id": "geo-whs-Q838920",
+"t": "Landmarks",
+"q": "In which country would you find Saltaire?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q838920 P17"
+},
+{
+"id": "geo-whs-Q838928",
+"t": "Landmarks",
+"q": "In which country would you find Rwenzori Mountains National Park?",
+"a": "Uganda",
+"alt": [
+"The Republic of Uganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ouganda",
+"Ugandah"
+],
+"d": 3,
+"src": "wikidata:Q838928 P17"
+},
+{
+"id": "geo-whs-Q839603",
+"t": "Landmarks",
+"q": "In which country would you find Sangay National Park?",
+"a": "Ecuador",
+"alt": [
+"Republic of the Equator",
+"Republic of Ecuador",
+"Republic of Equator",
+"The Ecuadorian State"
+],
+"d": 3,
+"src": "wikidata:Q839603 P17"
+},
+{
+"id": "geo-whs-Q842328",
+"t": "Landmarks",
+"q": "In which country would you find Sangiran?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q842328 P17"
+},
+{
+"id": "geo-whs-Q843147",
+"t": "Landmarks",
+"q": "In which country would you find Dja Faunal Reserve?",
+"a": "Cameroon",
+"alt": [
+"Republic of Cameroon"
+],
+"d": 3,
+"src": "wikidata:Q843147 P17"
 },
 {
 "id": "geo-whs-Q844417",
@@ -3217,24 +8756,426 @@
 "src": "wikidata:Q844417 P17"
 },
 {
+"id": "geo-whs-Q844427",
+"t": "Landmarks",
+"q": "In which country would you find Champaner-Pavagadh Archaeological Park?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q844427 P17"
+},
+{
+"id": "geo-whs-Q846967",
+"t": "Landmarks",
+"q": "In which country would you find Nan Madol?",
+"a": "Micronesia",
+"alt": [
+"Fed. Sts. Micronesia",
+"Federated States of Micronesia, FSM",
+"Fed. Sts. of Micronesia"
+],
+"d": 3,
+"src": "wikidata:Q846967 P17"
+},
+{
+"id": "geo-whs-Q849318",
+"t": "Landmarks",
+"q": "In which country would you find Revillagigedo Islands?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q849318 P17"
+},
+{
+"id": "geo-whs-Q849517",
+"t": "Landmarks",
+"q": "In which country would you find Visoki Dečani?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"d": 3,
+"src": "wikidata:Q849517 P17"
+},
+{
+"id": "geo-whs-Q852032",
+"t": "Landmarks",
+"q": "In which country would you find Burana Tower?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"d": 3,
+"src": "wikidata:Q852032 P17"
+},
+{
+"id": "geo-whs-Q852085",
+"t": "Landmarks",
+"q": "In which country would you find Burgess Shale?",
+"a": "Canada",
+"d": 3,
+"src": "wikidata:Q852085 P17"
+},
+{
+"id": "geo-whs-Q852427",
+"t": "Landmarks",
+"q": "In which country would you find Palaces and Parks of Potsdam and Berlin?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q852427 P17"
+},
+{
+"id": "geo-whs-Q852433",
+"t": "Landmarks",
+"q": "In which country would you find East Rennell?",
+"a": "Solomon Islands",
+"alt": [
+"the Solomon Islands"
+],
+"d": 3,
+"src": "wikidata:Q852433 P17"
+},
+{
+"id": "geo-whs-Q852546",
+"t": "Landmarks",
+"q": "In which country would you find Monarch Butterfly Biosphere Reserve?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q852546 P17"
+},
+{
+"id": "geo-whs-Q853265",
+"t": "Landmarks",
+"q": "In which country would you find Casas Grandes?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q853265 P17"
+},
+{
+"id": "geo-whs-Q854672",
+"t": "Landmarks",
+"q": "In which country would you find Nisa?",
+"a": "Turkmenistan",
+"alt": [
+"Turkmenia"
+],
+"d": 3,
+"src": "wikidata:Q854672 P17"
+},
+{
+"id": "geo-whs-Q867586",
+"t": "Landmarks",
+"q": "In which country would you find Salt?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Hashemite Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q867586 P17"
+},
+{
+"id": "geo-whs-Q870258",
+"t": "Landmarks",
+"q": "In which country would you find Plain of Jars?",
+"a": "Laos",
+"alt": [
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"d": 3,
+"src": "wikidata:Q870258 P17"
+},
+{
+"id": "geo-whs-Q873358",
+"t": "Landmarks",
+"q": "In which country would you find Mount Sanqing?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q873358 P17"
+},
+{
+"id": "geo-whs-Q874027",
+"t": "Landmarks",
+"q": "In which country would you find Historic Monuments of Ancient Kyoto?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q874027 P17"
+},
+{
+"id": "geo-whs-Q876451",
+"t": "Landmarks",
+"q": "In which country would you find El Fuerte de Samaipata?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 3,
+"src": "wikidata:Q876451 P17"
+},
+{
+"id": "geo-whs-Q877391",
+"t": "Landmarks",
+"q": "In which country would you find Sidi Bou Said?",
+"a": "Tunisia",
+"alt": [
+"Republic of Tunisia",
+"Tunisian Republic"
+],
+"d": 3,
+"src": "wikidata:Q877391 P17"
+},
+{
+"id": "geo-whs-Q877609",
+"t": "Landmarks",
+"q": "In which country would you find Dengfeng?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q877609 P17"
+},
+{
+"id": "geo-whs-Q877626",
+"t": "Landmarks",
+"q": "In which country would you find Historic Villages of Shirakawa-gō and Gokayama?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q877626 P17"
+},
+{
+"id": "geo-whs-Q89675",
+"t": "Landmarks",
+"q": "In which country would you find Villages with fortified churches in Transylvania?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q89675 P17"
+},
+{
+"id": "geo-whs-Q903792",
+"t": "Landmarks",
+"q": "In which country would you find Tlacotalpan?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q903792 P17"
+},
+{
+"id": "geo-whs-Q904128",
+"t": "Landmarks",
+"q": "In which country would you find Gamzigrad?",
+"a": "Serbia",
+"alt": [
+"Republic of Serbia"
+],
+"d": 3,
+"src": "wikidata:Q904128 P17"
+},
+{
+"id": "geo-whs-Q9055979",
+"t": "Landmarks",
+"q": "In which country would you find Ivindo National Park?",
+"a": "Gabon",
+"alt": [
+"Gabonese Republic",
+"République Gabonaise",
+"Republique Gabonaise"
+],
+"d": 3,
+"src": "wikidata:Q9055979 P17"
+},
+{
+"id": "geo-whs-Q909755",
+"t": "Landmarks",
+"q": "In which country would you find Desembarco del Granma National Park?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"d": 3,
+"src": "wikidata:Q909755 P17"
+},
+{
+"id": "geo-whs-Q910180",
+"t": "Landmarks",
+"q": "In which country would you find Mausoleum of Qin Shi Huang?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q910180 P17"
+},
+{
+"id": "geo-whs-Q910189",
+"t": "Landmarks",
+"q": "In which country would you find Castillo de San Pedro de la Roca?",
+"a": "Cuba",
+"alt": [
+"Republic of Cuba"
+],
+"d": 3,
+"src": "wikidata:Q910189 P17"
+},
+{
+"id": "geo-whs-Q911953",
+"t": "Landmarks",
+"q": "In which country would you find Camino Real de Tierra Adentro?",
+"a": "Mexico or United States",
+"alt": [
+"Mexico",
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M",
+"United States",
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q911953 P17"
+},
+{
 "id": "geo-whs-Q9141",
 "t": "Landmarks",
 "q": "In which country would you find Taj Mahal?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 1,
 "src": "wikidata:Q9141 P17"
+},
+{
+"id": "geo-whs-Q917369",
+"t": "Landmarks",
+"q": "In which country would you find Huascarán National Park?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q917369 P17"
 },
 {
 "id": "geo-whs-Q9202",
@@ -3242,30 +9183,42 @@
 "q": "In which country would you find Statue of Liberty?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 1,
 "src": "wikidata:Q9202 P17"
+},
+{
+"id": "geo-whs-Q920206",
+"t": "Landmarks",
+"q": "In which country would you find Grimeton Radio Station?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q920206 P17"
 },
 {
 "id": "geo-whs-Q9213",
@@ -3274,39 +9227,101 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q9213 P17"
+},
+{
+"id": "geo-whs-Q924276",
+"t": "Landmarks",
+"q": "In which country would you find Mount Nimba Strict Nature Reserve?",
+"a": "Guinea or Ivory Coast",
+"alt": [
+"Guinea",
+"Republic of Guinea",
+"Guinea-Conakry",
+"Ivory Coast",
+"Republic of Côte d'Ivoire",
+"Republic of Cote d'Ivoire",
+"The Ivory Coast",
+"Cote Ivoire",
+"Côte-d'Ivoire",
+"Cote-d'Ivoire",
+"Republic of the Ivory Coast",
+"Cote d'lvoire",
+"Republic of Ivory Coast",
+"Cote d'Ivoire",
+"Côte d'Ivoire"
+],
+"d": 3,
+"src": "wikidata:Q924276 P17"
+},
+{
+"id": "geo-whs-Q926729",
+"t": "Landmarks",
+"q": "In which country would you find Paraty?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q926729 P17"
+},
+{
+"id": "geo-whs-Q927108",
+"t": "Landmarks",
+"q": "In which country would you find Tubbataha Reef?",
+"a": "Philippines",
+"alt": [
+"Republic of the Philippines",
+"Philippine Islands",
+"The Philippines"
+],
+"d": 3,
+"src": "wikidata:Q927108 P17"
+},
+{
+"id": "geo-whs-Q9276",
+"t": "Landmarks",
+"q": "In which country would you find Aapravasi Ghat?",
+"a": "Mauritius",
+"alt": [
+"Maurice",
+"Republic of Mauritius",
+"Moris"
+],
+"d": 3,
+"src": "wikidata:Q9276 P17"
 },
 {
 "id": "geo-whs-Q9278",
@@ -3314,14 +9329,89 @@
 "q": "In which country would you find Abu Mena?",
 "a": "Egypt",
 "alt": [
-"Republic of Egypt",
-"Rep. Egypt",
 "Misr",
+"Rep. Egypt",
 "Arab Republic of Egypt",
+"Republic of Egypt",
 "Arab Rep. Egypt"
 ],
 "d": 2,
 "src": "wikidata:Q9278 P17"
+},
+{
+"id": "geo-whs-Q930784",
+"t": "Landmarks",
+"q": "In which country would you find Palmeral of Elche?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q930784 P17"
+},
+{
+"id": "geo-whs-Q936285",
+"t": "Landmarks",
+"q": "In which country would you find Pannonhalma Archabbey?",
+"a": "Hungary",
+"d": 3,
+"src": "wikidata:Q936285 P17"
+},
+{
+"id": "geo-whs-Q936884",
+"t": "Landmarks",
+"q": "In which country would you find Engelsberg Ironworks?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q936884 P17"
+},
+{
+"id": "geo-whs-Q938685",
+"t": "Landmarks",
+"q": "In which country would you find Khami?",
+"a": "Zimbabwe",
+"alt": [
+"Rhodesia",
+"Southern Rhodesia",
+"Zimbabwe Rhodesia",
+"Republic of Zimbabwe"
+],
+"d": 3,
+"src": "wikidata:Q938685 P17"
+},
+{
+"id": "geo-whs-Q939033",
+"t": "Landmarks",
+"q": "In which country would you find Badain Jaran Desert?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q939033 P17"
+},
+{
+"id": "geo-whs-Q941412",
+"t": "Landmarks",
+"q": "In which country would you find Río Abiseo National Park?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q941412 P17"
 },
 {
 "id": "geo-whs-Q9427",
@@ -3335,44 +9425,111 @@
 "src": "wikidata:Q9427 P17"
 },
 {
+"id": "geo-whs-Q943327",
+"t": "Landmarks",
+"q": "In which country would you find Tanbaly?",
+"a": "Kazakhstan",
+"alt": [
+"Republic of Qazaqstan",
+"Republic of Kazakhstan"
+],
+"d": 3,
+"src": "wikidata:Q943327 P17"
+},
+{
+"id": "geo-whs-Q945514",
+"t": "Landmarks",
+"q": "In which country would you find Rock Drawings in Valcamonica?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q945514 P17"
+},
+{
+"id": "geo-whs-Q9468",
+"t": "Landmarks",
+"q": "In which country would you find Dholavira?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q9468 P17"
+},
+{
 "id": "geo-whs-Q970717",
 "t": "Landmarks",
 "q": "In which country would you find Kathmandu Valley?",
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q970717 P17"
+},
+{
+"id": "geo-whs-Q993402",
+"t": "Landmarks",
+"q": "In which country would you find Cát Bà Island?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q993402 P17"
+},
+{
+"id": "geo-whs-Q99372",
+"t": "Landmarks",
+"q": "In which country would you find Boat Lifts on the Canal du Centre?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q99372 P17"
 }
 ]

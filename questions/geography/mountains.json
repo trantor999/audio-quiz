@@ -1,17 +1,59 @@
 [
 {
+"id": "geo-mtn-Q1010335",
+"t": "Mountains",
+"q": "In which country is Burkhan Khaldun?",
+"a": "Mongolia",
+"alt": [
+"Mongol State",
+"State of Mongolia"
+],
+"d": 3,
+"src": "wikidata:Q1010335 P17"
+},
+{
+"id": "geo-mtn-Q1018862",
+"t": "Mountains",
+"q": "In which country is Bárðarbunga?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q1018862 P17"
+},
+{
 "id": "geo-mtn-Q1024",
 "t": "Mountains",
 "q": "In which country is Triglav?",
 "a": "Slovenia",
 "alt": [
 "svn",
-"Republic of Slovenia",
+"Slovenija",
 "slo",
-"Slovenija"
+"Republic of Slovenia"
 ],
 "d": 3,
 "src": "wikidata:Q1024 P17"
+},
+{
+"id": "geo-mtn-Q1032440",
+"t": "Mountains",
+"q": "In which country is Jezercë?",
+"a": "Albania",
+"alt": [
+"Republic of Albania",
+"People's Socialist Republic of Albania",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë",
+"Republika Popullore e Shqiperise"
+],
+"d": 3,
+"src": "wikidata:Q1032440 P17"
 },
 {
 "id": "geo-mtn-Q1045888",
@@ -30,18 +72,35 @@
 "q": "In which country is Ben Nevis?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 2,
 "src": "wikidata:Q104674 P17"
+},
+{
+"id": "geo-mtn-Q1050238",
+"t": "Mountains",
+"q": "In which country is Namcha Barwa?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1050238 P17"
 },
 {
 "id": "geo-mtn-Q105124",
@@ -49,13 +108,13 @@
 "q": "In which country is Shishapangma?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q105124 P17"
@@ -66,9 +125,9 @@
 "q": "In which country is Mount Parnassus?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 3,
 "src": "wikidata:Q105261 P17"
@@ -77,24 +136,143 @@
 "id": "geo-mtn-Q107635",
 "t": "Mountains",
 "q": "In which country is Mount Paektu?",
-"a": "China or North Korea",
+"a": "North Korea or China",
 "alt": [
-"China",
-"The PRC",
-"Communist China",
-"P.R.C.",
-"Red China",
-"PR China",
-"China PR",
-"the People's Republic of China",
 "North Korea",
 "DPRK",
+"N. Korea",
 "Democratic People's Republic of Korea",
 "DPR Korea",
-"N. Korea"
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q107635 P17"
+},
+{
+"id": "geo-mtn-Q1137644",
+"t": "Mountains",
+"q": "In which country is Pumori?",
+"a": "Nepal or China",
+"alt": [
+"Nepal",
+"Ne-pel",
+"Balpo",
+"Nei-pal",
+"Népaal",
+"Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
+"Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1137644 P17"
+},
+{
+"id": "geo-mtn-Q1139538",
+"t": "Mountains",
+"q": "In which country is Nuptse?",
+"a": "Nepal",
+"alt": [
+"Ne-pel",
+"Balpo",
+"Nei-pal",
+"Népaal",
+"Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
+"Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
+],
+"d": 3,
+"src": "wikidata:Q1139538 P17"
+},
+{
+"id": "geo-mtn-Q1140980",
+"t": "Mountains",
+"q": "In which country is Mount Song?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q1140980 P17"
+},
+{
+"id": "geo-mtn-Q1142817",
+"t": "Mountains",
+"q": "In which country is Mount Narodnaya?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q1142817 P17"
 },
 {
 "id": "geo-mtn-Q120306",
@@ -105,31 +283,73 @@
 "src": "wikidata:Q120306 P17"
 },
 {
+"id": "geo-mtn-Q120314",
+"t": "Mountains",
+"q": "In which country is Mount Wutai?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q120314 P17"
+},
+{
+"id": "geo-mtn-Q123782",
+"t": "Mountains",
+"q": "In which country is Fansipan?",
+"a": "Vietnam",
+"alt": [
+"Socialist Republic of Viet Nam",
+"Viet Nam"
+],
+"d": 3,
+"src": "wikidata:Q123782 P17"
+},
+{
+"id": "geo-mtn-Q126804",
+"t": "Mountains",
+"q": "In which country is Mount Erciyes?",
+"a": "Turkey",
+"alt": [
+"Republic of Türkiye",
+"Republic of Turkey",
+"Türkiye"
+],
+"d": 3,
+"src": "wikidata:Q126804 P17"
+},
+{
 "id": "geo-mtn-Q130018",
 "t": "Mountains",
 "q": "In which country is Denali?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
@@ -141,9 +361,9 @@
 "q": "In which country is Mount Athos?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 2,
 "src": "wikidata:Q130321 P17"
@@ -166,47 +386,104 @@
 "q": "In which country is Mauna Kea?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
 "src": "wikidata:Q131230 P17"
 },
 {
+"id": "geo-mtn-Q1315012",
+"t": "Mountains",
+"q": "In which country is Snæfellsjökull?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q1315012 P17"
+},
+{
+"id": "geo-mtn-Q134927",
+"t": "Mountains",
+"q": "In which country is Mount Emei?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q134927 P17"
+},
+{
+"id": "geo-mtn-Q1372",
+"t": "Mountains",
+"q": "In which country is Gran Paradiso?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q1372 P17"
+},
+{
 "id": "geo-mtn-Q1374",
 "t": "Mountains",
 "q": "In which country is Matterhorn?",
-"a": "Italy or Switzerland",
+"a": "Switzerland or Italy",
 "alt": [
-"Italy",
-"Republic of Italy",
-"Italian Republic",
 "Switzerland",
 "Confoederatio Helvetica",
 "Swiss",
-"Swiss Confederation"
+"Swiss Confederation",
+"Italy",
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 2,
 "src": "wikidata:Q1374 P17"
+},
+{
+"id": "geo-mtn-Q14052",
+"t": "Mountains",
+"q": "In which country is Sangay?",
+"a": "Ecuador",
+"alt": [
+"Republic of the Equator",
+"Republic of Ecuador",
+"Republic of Equator",
+"The Ecuadorian State"
+],
+"d": 3,
+"src": "wikidata:Q14052 P17"
 },
 {
 "id": "geo-mtn-Q14081",
@@ -214,10 +491,10 @@
 "q": "In which country is Chimborazo?",
 "a": "Ecuador",
 "alt": [
-"The Ecuadorian State",
 "Republic of the Equator",
 "Republic of Ecuador",
-"Republic of Equator"
+"Republic of Equator",
+"The Ecuadorian State"
 ],
 "d": 2,
 "src": "wikidata:Q14081 P17"
@@ -228,8 +505,8 @@
 "q": "In which country is Mount Pinatubo?",
 "a": "Philippines",
 "alt": [
-"Philippine Islands",
 "Republic of the Philippines",
+"Philippine Islands",
 "The Philippines"
 ],
 "d": 2,
@@ -241,12 +518,172 @@
 "q": "In which country is Mayon?",
 "a": "Philippines",
 "alt": [
-"Philippine Islands",
 "Republic of the Philippines",
+"Philippine Islands",
 "The Philippines"
 ],
 "d": 2,
 "src": "wikidata:Q1484 P17"
+},
+{
+"id": "geo-mtn-Q148521",
+"t": "Mountains",
+"q": "In which country is Illimani?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 3,
+"src": "wikidata:Q148521 P17"
+},
+{
+"id": "geo-mtn-Q15117",
+"t": "Mountains",
+"q": "In which country is Dom?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15117 P17"
+},
+{
+"id": "geo-mtn-Q15122",
+"t": "Mountains",
+"q": "In which country is Weisshorn?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15122 P17"
+},
+{
+"id": "geo-mtn-Q15127",
+"t": "Mountains",
+"q": "In which country is Finsteraarhorn?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15127 P17"
+},
+{
+"id": "geo-mtn-Q15132",
+"t": "Mountains",
+"q": "In which country is Piz Bernina?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15132 P17"
+},
+{
+"id": "geo-mtn-Q1514176",
+"t": "Mountains",
+"q": "In which country is Mount Yamantau?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q1514176 P17"
+},
+{
+"id": "geo-mtn-Q15265",
+"t": "Mountains",
+"q": "In which country is Mount Pilatus?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15265 P17"
+},
+{
+"id": "geo-mtn-Q15312",
+"t": "Mountains",
+"q": "In which country is Jungfrau?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q15312 P17"
+},
+{
+"id": "geo-mtn-Q154372",
+"t": "Mountains",
+"q": "In which country is Monte Cassino?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q154372 P17"
+},
+{
+"id": "geo-mtn-Q155721",
+"t": "Mountains",
+"q": "In which country is Brocken?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q155721 P17"
+},
+{
+"id": "geo-mtn-Q158470",
+"t": "Mountains",
+"q": "In which country is Mount Agung?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q158470 P17"
+},
+{
+"id": "geo-mtn-Q158526",
+"t": "Mountains",
+"q": "In which country is Monte Titano?",
+"a": "San Marino",
+"alt": [
+"Most Serene Republic of San Marino"
+],
+"d": 3,
+"src": "wikidata:Q158526 P17"
+},
+{
+"id": "geo-mtn-Q16525",
+"t": "Mountains",
+"q": "In which country is Mönch?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q16525 P17"
 },
 {
 "id": "geo-mtn-Q165440",
@@ -255,39 +692,52 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q165440 P17"
+},
+{
+"id": "geo-mtn-Q16648",
+"t": "Mountains",
+"q": "In which country is Monte San Giorgio?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q16648 P17"
 },
 {
 "id": "geo-mtn-Q168702",
@@ -297,44 +747,44 @@
 "alt": [
 "Nepal",
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
 "Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
 "China",
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q168702 P17"
@@ -358,44 +808,44 @@
 "alt": [
 "Nepal",
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
 "Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
 "China",
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q169986 P17"
@@ -407,36 +857,36 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q170070 P17"
@@ -449,47 +899,64 @@
 "alt": [
 "Nepal",
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
 "Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
 "China",
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q170089 P17"
+},
+{
+"id": "geo-mtn-Q1754806",
+"t": "Mountains",
+"q": "In which country is Mount Ontake?",
+"a": "Japan",
+"alt": [
+"Nihon-koku",
+"Nippon-koku",
+"Iapon",
+"Land of the Rising Sun",
+"State of Japan",
+"Iapan",
+"Land of Rising Sun"
+],
+"d": 3,
+"src": "wikidata:Q1754806 P17"
 },
 {
 "id": "geo-mtn-Q178167",
@@ -497,17 +964,17 @@
 "q": "In which country is Mount Kosciuszko?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q178167 P17"
@@ -516,19 +983,19 @@
 "id": "geo-mtn-Q180996",
 "t": "Mountains",
 "q": "In which country is Broad Peak?",
-"a": "China or Pakistan",
+"a": "Pakistan or China",
 "alt": [
-"China",
-"The PRC",
-"Communist China",
-"P.R.C.",
-"Red China",
-"PR China",
-"China PR",
-"the People's Republic of China",
 "Pakistan",
 "Islamic Republic of Pakistan",
-"Republic of Pakistan"
+"Republic of Pakistan",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q180996 P17"
@@ -539,13 +1006,27 @@
 "q": "In which country is Cotopaxi?",
 "a": "Ecuador",
 "alt": [
-"The Ecuadorian State",
 "Republic of the Equator",
 "Republic of Ecuador",
-"Republic of Equator"
+"Republic of Equator",
+"The Ecuadorian State"
 ],
 "d": 3,
 "src": "wikidata:Q181476 P17"
+},
+{
+"id": "geo-mtn-Q182913",
+"t": "Mountains",
+"q": "In which country is Grímsvötn?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q182913 P17"
 },
 {
 "id": "geo-mtn-Q184975",
@@ -553,9 +1034,9 @@
 "q": "In which country is Hekla?",
 "a": "Iceland",
 "alt": [
-"Republic of Iceland",
-"Isl.",
 "Icelandic republic",
+"Isl.",
+"Republic of Iceland",
 "Ysland"
 ],
 "d": 3,
@@ -565,19 +1046,19 @@
 "id": "geo-mtn-Q186853",
 "t": "Mountains",
 "q": "In which country is Gasherbrum II?",
-"a": "China or Pakistan",
+"a": "Pakistan or China",
 "alt": [
-"China",
-"The PRC",
-"Communist China",
-"P.R.C.",
-"Red China",
-"PR China",
-"China PR",
-"the People's Republic of China",
 "Pakistan",
 "Islamic Republic of Pakistan",
-"Republic of Pakistan"
+"Republic of Pakistan",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q186853 P17"
@@ -586,22 +1067,34 @@
 "id": "geo-mtn-Q187138",
 "t": "Mountains",
 "q": "In which country is Gasherbrum I?",
-"a": "China or Pakistan",
+"a": "Pakistan or China",
 "alt": [
-"China",
-"The PRC",
-"Communist China",
-"P.R.C.",
-"Red China",
-"PR China",
-"China PR",
-"the People's Republic of China",
 "Pakistan",
 "Islamic Republic of Pakistan",
-"Republic of Pakistan"
+"Republic of Pakistan",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q187138 P17"
+},
+{
+"id": "geo-mtn-Q193785",
+"t": "Mountains",
+"q": "In which country is Mount Tabor?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q193785 P17"
 },
 {
 "id": "geo-mtn-Q194057",
@@ -609,26 +1102,26 @@
 "q": "In which country is Mount Rainier?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
@@ -646,6 +1139,33 @@
 "src": "wikidata:Q194215 P17"
 },
 {
+"id": "geo-mtn-Q200935",
+"t": "Mountains",
+"q": "In which country is Huascarán?",
+"a": "Peru",
+"alt": [
+"Republica del Peru",
+"Republic of Peru",
+"per"
+],
+"d": 3,
+"src": "wikidata:Q200935 P17"
+},
+{
+"id": "geo-mtn-Q201914",
+"t": "Mountains",
+"q": "In which country is Katla?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q201914 P17"
+},
+{
 "id": "geo-mtn-Q203568",
 "t": "Mountains",
 "q": "In which country is Mount Aragats?",
@@ -655,6 +1175,28 @@
 ],
 "d": 3,
 "src": "wikidata:Q203568 P17"
+},
+{
+"id": "geo-mtn-Q203942",
+"t": "Mountains",
+"q": "In which country is Galdhøpiggen?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q203942 P17"
+},
+{
+"id": "geo-mtn-Q204821",
+"t": "Mountains",
+"q": "In which country is Île Saint-Paul?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q204821 P17"
 },
 {
 "id": "geo-mtn-Q205976",
@@ -669,16 +1211,78 @@
 "src": "wikidata:Q205976 P17"
 },
 {
+"id": "geo-mtn-Q206161",
+"t": "Mountains",
+"q": "In which country is Mount Herzl?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q206161 P17"
+},
+{
+"id": "geo-mtn-Q207132",
+"t": "Mountains",
+"q": "In which country is Terich Mir?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 3,
+"src": "wikidata:Q207132 P17"
+},
+{
+"id": "geo-mtn-Q207284",
+"t": "Mountains",
+"q": "In which country is Mount Ruapehu?",
+"a": "New Zealand",
+"alt": [
+"Aotearoa New Zealand",
+"Dominion of New Zealand"
+],
+"d": 3,
+"src": "wikidata:Q207284 P17"
+},
+{
+"id": "geo-mtn-Q207323",
+"t": "Mountains",
+"q": "In which country is Vulcano?",
+"a": "Italy",
+"alt": [
+"Italian Republic",
+"Republic of Italy"
+],
+"d": 3,
+"src": "wikidata:Q207323 P17"
+},
+{
+"id": "geo-mtn-Q207421",
+"t": "Mountains",
+"q": "In which country is Tungurahua?",
+"a": "Ecuador",
+"alt": [
+"Republic of the Equator",
+"Republic of Ecuador",
+"Republic of Equator",
+"The Ecuadorian State"
+],
+"d": 3,
+"src": "wikidata:Q207421 P17"
+},
+{
 "id": "geo-mtn-Q207680",
 "t": "Mountains",
 "q": "In which country is Mount Kazbek?",
 "a": "Georgia or Russia",
 "alt": [
 "Georgia",
-"Sakartvelo",
-"Georgia (country)",
-"Republic of Georgia",
 "Georgia (Sakartvelo)",
+"Georgia (country)",
+"Sakartvelo",
+"Republic of Georgia",
 "Russia",
 "Russian Federation"
 ],
@@ -691,12 +1295,57 @@
 "q": "In which country is Mount Nemrut?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 3,
 "src": "wikidata:Q207917 P17"
+},
+{
+"id": "geo-mtn-Q208081",
+"t": "Mountains",
+"q": "In which country is Aneto?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q208081 P17"
+},
+{
+"id": "geo-mtn-Q209064",
+"t": "Mountains",
+"q": "In which country is Mont Ventoux?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q209064 P17"
+},
+{
+"id": "geo-mtn-Q209341",
+"t": "Mountains",
+"q": "In which country is Musala?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q209341 P17"
+},
+{
+"id": "geo-mtn-Q209528",
+"t": "Mountains",
+"q": "In which country is Mulhacén?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q209528 P17"
 },
 {
 "id": "geo-mtn-Q210252",
@@ -710,27 +1359,52 @@
 "src": "wikidata:Q210252 P17"
 },
 {
+"id": "geo-mtn-Q210722",
+"t": "Mountains",
+"q": "In which country is Sugarloaf Mountain?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q210722 P17"
+},
+{
 "id": "geo-mtn-Q211529",
 "t": "Mountains",
 "q": "In which country is Khan Tengri?",
-"a": "China, Kyrgyzstan or Kazakhstan",
+"a": "China, Kazakhstan or Kyrgyzstan",
 "alt": [
 "China",
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
+"Communist China",
+"The PRC",
 "the People's Republic of China",
-"Kyrgyzstan",
-"Kyrgyz Republic",
+"China PR",
 "Kazakhstan",
+"Republic of Qazaqstan",
 "Republic of Kazakhstan",
-"Republic of Qazaqstan"
+"Kyrgyzstan",
+"Kyrgyz Republic"
 ],
 "d": 3,
 "src": "wikidata:Q211529 P17"
+},
+{
+"id": "geo-mtn-Q211665",
+"t": "Mountains",
+"q": "In which country is Askja?",
+"a": "Iceland",
+"alt": [
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland",
+"Ysland"
+],
+"d": 3,
+"src": "wikidata:Q211665 P17"
 },
 {
 "id": "geo-mtn-Q213262",
@@ -738,16 +1412,16 @@
 "q": "In which country is Nanda Devi?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 3,
 "src": "wikidata:Q213262 P17"
@@ -758,12 +1432,111 @@
 "q": "In which country is Table Mountain?",
 "a": "South Africa",
 "alt": [
-"Republic of South Africa",
+"zaf",
 "R.S.A.",
-"zaf"
+"Republic of South Africa"
 ],
 "d": 2,
 "src": "wikidata:Q213360 P17"
+},
+{
+"id": "geo-mtn-Q213704",
+"t": "Mountains",
+"q": "In which country is Pico Bolívar?",
+"a": "Venezuela",
+"alt": [
+"Bolivarian Republic of Venezuela",
+"BR Venezuela",
+"Republic of Venezuela"
+],
+"d": 3,
+"src": "wikidata:Q213704 P17"
+},
+{
+"id": "geo-mtn-Q214011",
+"t": "Mountains",
+"q": "In which country is Kebnekaise?",
+"a": "Sweden",
+"alt": [
+"Kingdom of Sweden",
+"Swedish Kingdom"
+],
+"d": 3,
+"src": "wikidata:Q214011 P17"
+},
+{
+"id": "geo-mtn-Q214696",
+"t": "Mountains",
+"q": "In which country is Mount Nyiragongo?",
+"a": "Democratic Republic of the Congo",
+"alt": [
+"Democratic Republic of Congo",
+"Dem. Rep. Congo",
+"Congo (Kinshasa)",
+"D.R.C.",
+"DR Congo",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"Congo Kinshasa"
+],
+"d": 3,
+"src": "wikidata:Q214696 P17"
+},
+{
+"id": "geo-mtn-Q214916",
+"t": "Mountains",
+"q": "In which country is Llullaillaco?",
+"a": "Argentina or Chile",
+"alt": [
+"Argentina",
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina",
+"Chile",
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q214916 P17"
+},
+{
+"id": "geo-mtn-Q215138",
+"t": "Mountains",
+"q": "In which country is Fitz Roy?",
+"a": "Argentina or Chile",
+"alt": [
+"Argentina",
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina",
+"Chile",
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q215138 P17"
+},
+{
+"id": "geo-mtn-Q215516",
+"t": "Mountains",
+"q": "In which country is Mount Helicon?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Greek Republic",
+"Hellenic Republic"
+],
+"d": 3,
+"src": "wikidata:Q215516 P17"
+},
+{
+"id": "geo-mtn-Q215662",
+"t": "Mountains",
+"q": "In which country is Monte Perdido?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q215662 P17"
 },
 {
 "id": "geo-mtn-Q216059",
@@ -771,13 +1544,13 @@
 "q": "In which country is Mount Tai?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q216059 P17"
@@ -793,6 +1566,42 @@
 ],
 "d": 3,
 "src": "wikidata:Q216894 P17"
+},
+{
+"id": "geo-mtn-Q217142",
+"t": "Mountains",
+"q": "In which country is Snowdon?",
+"a": "United Kingdom",
+"alt": [
+"G B",
+"United Kingdom of Great Britain and Northern Ireland",
+"the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
+"Britain"
+],
+"d": 3,
+"src": "wikidata:Q217142 P17"
+},
+{
+"id": "geo-mtn-Q217457",
+"t": "Mountains",
+"q": "In which country is Shkhara?",
+"a": "Georgia or Russia",
+"alt": [
+"Georgia",
+"Georgia (Sakartvelo)",
+"Georgia (country)",
+"Sakartvelo",
+"Republic of Georgia",
+"Russia",
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q217457 P17"
 },
 {
 "id": "geo-mtn-Q219986",
@@ -811,32 +1620,73 @@
 "q": "In which country is Mount Kailash?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 2,
 "src": "wikidata:Q229107 P17"
 },
 {
+"id": "geo-mtn-Q231620",
+"t": "Mountains",
+"q": "In which country is Parícutin?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q231620 P17"
+},
+{
+"id": "geo-mtn-Q233351",
+"t": "Mountains",
+"q": "In which country is Nevado del Ruiz?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q233351 P17"
+},
+{
 "id": "geo-mtn-Q233836",
 "t": "Mountains",
 "q": "In which country is Ojos del Salado?",
-"a": "Chile or Argentina",
+"a": "Argentina or Chile",
 "alt": [
-"Chile",
-"Republic of Chile",
 "Argentina",
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina",
+"Chile",
+"Republic of Chile"
 ],
 "d": 2,
 "src": "wikidata:Q233836 P17"
+},
+{
+"id": "geo-mtn-Q235062",
+"t": "Mountains",
+"q": "In which country is Galeras?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q235062 P17"
 },
 {
 "id": "geo-mtn-Q235539",
@@ -844,26 +1694,26 @@
 "q": "In which country is Mount Whitney?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 3,
@@ -876,24 +1726,243 @@
 "a": "Mexico",
 "alt": [
 "United Mexican States",
-"US of M",
 "United States of Mexico",
 "Mexican Republic",
-"Mexican United States"
+"Mexican United States",
+"US of M"
 ],
 "d": 3,
 "src": "wikidata:Q238147 P17"
 },
 {
+"id": "geo-mtn-Q239485",
+"t": "Mountains",
+"q": "In which country is Phou Bia?",
+"a": "Laos",
+"alt": [
+"Lao People's Democratic Republic",
+"Lao PDR"
+],
+"d": 3,
+"src": "wikidata:Q239485 P17"
+},
+{
+"id": "geo-mtn-Q255010",
+"t": "Mountains",
+"q": "In which country is Parinacota?",
+"a": "Bolivia or Chile",
+"alt": [
+"Bolivia",
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia",
+"Chile",
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q255010 P17"
+},
+{
+"id": "geo-mtn-Q271700",
+"t": "Mountains",
+"q": "In which country is Noshaq?",
+"a": "Pakistan or Afghanistan",
+"alt": [
+"Pakistan",
+"Islamic Republic of Pakistan",
+"Republic of Pakistan",
+"Afghanistan",
+"Affghaunistan",
+"Afghaunistaun",
+"Affghanistan",
+"Afghanisthan",
+"Affghanisthan",
+"Afghaunistan",
+"Afghania"
+],
+"d": 3,
+"src": "wikidata:Q271700 P17"
+},
+{
+"id": "geo-mtn-Q272593",
+"t": "Mountains",
+"q": "In which country is Nevado Sajama?",
+"a": "Bolivia",
+"alt": [
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia"
+],
+"d": 3,
+"src": "wikidata:Q272593 P17"
+},
+{
+"id": "geo-mtn-Q275435",
+"t": "Mountains",
+"q": "In which country is Ras Dashen?",
+"a": "Ethiopia",
+"alt": [
+"Federal Democratic Republic of Ethiopia"
+],
+"d": 3,
+"src": "wikidata:Q275435 P17"
+},
+{
+"id": "geo-mtn-Q275662",
+"t": "Mountains",
+"q": "In which country is Mount Hood?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q275662 P17"
+},
+{
+"id": "geo-mtn-Q277441",
+"t": "Mountains",
+"q": "In which country is Mount Wilhelm?",
+"a": "Papua New Guinea",
+"alt": [
+"Independent State of Papua New Guinea"
+],
+"d": 3,
+"src": "wikidata:Q277441 P17"
+},
+{
+"id": "geo-mtn-Q306201",
+"t": "Mountains",
+"q": "In which country is Devils Tower?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q306201 P17"
+},
+{
+"id": "geo-mtn-Q309098",
+"t": "Mountains",
+"q": "In which country is Mount Meru?",
+"a": "Tanzania",
+"alt": [
+"United Republic of Tanganyika and Zanzibar",
+"tza",
+"United Republic of Tanzania",
+"Tanzania, United Republic of"
+],
+"d": 3,
+"src": "wikidata:Q309098 P17"
+},
+{
+"id": "geo-mtn-Q312818",
+"t": "Mountains",
+"q": "In which country is Mount Scopus?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q312818 P17"
+},
+{
+"id": "geo-mtn-Q312930",
+"t": "Mountains",
+"q": "In which country is Copahue?",
+"a": "Argentina or Chile",
+"alt": [
+"Argentina",
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina",
+"Chile",
+"Republic of Chile"
+],
+"d": 3,
+"src": "wikidata:Q312930 P17"
+},
+{
+"id": "geo-mtn-Q322824",
+"t": "Mountains",
+"q": "In which country is Signal de Botrange?",
+"a": "Belgium",
+"alt": [
+"Kingdom of Belgium"
+],
+"d": 3,
+"src": "wikidata:Q322824 P17"
+},
+{
+"id": "geo-mtn-Q332762",
+"t": "Mountains",
+"q": "In which country is Jengish Chokusu?",
+"a": "Kyrgyzstan or China",
+"alt": [
+"Kyrgyzstan",
+"Kyrgyz Republic",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q332762 P17"
+},
+{
 "id": "geo-mtn-Q3375",
 "t": "Mountains",
 "q": "In which country is Zugspitze?",
-"a": "Germany or Austria",
+"a": "Austria or Germany",
 "alt": [
-"Germany",
-"Federal Republic of Germany",
 "Austria",
-"Republic of Austria"
+"Republic of Austria",
+"Germany",
+"Federal Republic of Germany"
 ],
 "d": 2,
 "src": "wikidata:Q3375 P17"
@@ -910,19 +1979,44 @@
 "src": "wikidata:Q3388 P17"
 },
 {
+"id": "geo-mtn-Q3403",
+"t": "Mountains",
+"q": "In which country is Dufourspitze?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q3403 P17"
+},
+{
 "id": "geo-mtn-Q377485",
 "t": "Mountains",
 "q": "In which country is Mount Sinai?",
 "a": "Egypt",
 "alt": [
-"Republic of Egypt",
-"Rep. Egypt",
 "Misr",
+"Rep. Egypt",
 "Arab Republic of Egypt",
+"Republic of Egypt",
 "Arab Rep. Egypt"
 ],
 "d": 2,
 "src": "wikidata:Q377485 P17"
+},
+{
+"id": "geo-mtn-Q378943",
+"t": "Mountains",
+"q": "In which country is Vitosha?",
+"a": "Bulgaria",
+"alt": [
+"Bulgarian Republic",
+"Republic of Bulgaria"
+],
+"d": 3,
+"src": "wikidata:Q378943 P17"
 },
 {
 "id": "geo-mtn-Q38954",
@@ -941,13 +2035,13 @@
 "q": "In which country is Mount Fuji?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 1,
 "src": "wikidata:Q39231 P17"
@@ -958,12 +2052,23 @@
 "q": "In which country is Aconcagua?",
 "a": "Argentina",
 "alt": [
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina"
 ],
 "d": 2,
 "src": "wikidata:Q39739 P17"
+},
+{
+"id": "geo-mtn-Q404728",
+"t": "Mountains",
+"q": "In which country is Aiguille du Midi?",
+"a": "France",
+"alt": [
+"French Republic"
+],
+"d": 3,
+"src": "wikidata:Q404728 P17"
 },
 {
 "id": "geo-mtn-Q40758",
@@ -976,6 +2081,28 @@
 ],
 "d": 2,
 "src": "wikidata:Q40758 P17"
+},
+{
+"id": "geo-mtn-Q41413",
+"t": "Mountains",
+"q": "In which country is Ismoil Somoni Peak?",
+"a": "Tajikistan",
+"alt": [
+"Republic of Tajikistan"
+],
+"d": 3,
+"src": "wikidata:Q41413 P17"
+},
+{
+"id": "geo-mtn-Q4168",
+"t": "Mountains",
+"q": "In which country is Loreley?",
+"a": "Germany",
+"alt": [
+"Federal Republic of Germany"
+],
+"d": 3,
+"src": "wikidata:Q4168 P17"
 },
 {
 "id": "geo-mtn-Q43105",
@@ -1001,54 +2128,224 @@
 "src": "wikidata:Q43512 P17"
 },
 {
+"id": "geo-mtn-Q4425",
+"t": "Mountains",
+"q": "In which country is Eiger?",
+"a": "Switzerland",
+"alt": [
+"Confoederatio Helvetica",
+"Swiss",
+"Swiss Confederation"
+],
+"d": 3,
+"src": "wikidata:Q4425 P17"
+},
+{
+"id": "geo-mtn-Q451697",
+"t": "Mountains",
+"q": "In which country is Ama Dablam?",
+"a": "Nepal",
+"alt": [
+"Ne-pel",
+"Balpo",
+"Nei-pal",
+"Népaal",
+"Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
+"Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
+],
+"d": 3,
+"src": "wikidata:Q451697 P17"
+},
+{
+"id": "geo-mtn-Q455963",
+"t": "Mountains",
+"q": "In which country is Mount Apo?",
+"a": "Philippines",
+"alt": [
+"Republic of the Philippines",
+"Philippine Islands",
+"The Philippines"
+],
+"d": 3,
+"src": "wikidata:Q455963 P17"
+},
+{
 "id": "geo-mtn-Q4675",
 "t": "Mountains",
 "q": "In which country is Mount St. Helens?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
 "src": "wikidata:Q4675 P17"
 },
 {
+"id": "geo-mtn-Q476313",
+"t": "Mountains",
+"q": "In which country is Dykh-Tau?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q476313 P17"
+},
+{
 "id": "geo-mtn-Q4777",
 "t": "Mountains",
 "q": "In which country is Mount Roraima?",
-"a": "Venezuela, Brazil or Guyana",
+"a": "Guyana, Venezuela or Brazil",
 "alt": [
+"Guyana",
+"Republic of Guyana",
+"Co-operative Republic of Guyana",
 "Venezuela",
+"Bolivarian Republic of Venezuela",
 "BR Venezuela",
 "Republic of Venezuela",
-"Bolivarian Republic of Venezuela",
 "Brazil",
-"Federative Republic of Brazil",
-"Guyana",
-"Co-operative Republic of Guyana",
-"Republic of Guyana"
+"Federative Republic of Brazil"
 ],
 "d": 3,
 "src": "wikidata:Q4777 P17"
+},
+{
+"id": "geo-mtn-Q48877",
+"t": "Mountains",
+"q": "In which country is Shiveluch?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q48877 P17"
+},
+{
+"id": "geo-mtn-Q495501",
+"t": "Mountains",
+"q": "In which country is Mount Kumgang?",
+"a": "North Korea",
+"alt": [
+"DPRK",
+"N. Korea",
+"Democratic People's Republic of Korea",
+"DPR Korea"
+],
+"d": 3,
+"src": "wikidata:Q495501 P17"
+},
+{
+"id": "geo-mtn-Q499019",
+"t": "Mountains",
+"q": "In which country is Jebel Barkal?",
+"a": "Sudan",
+"alt": [
+"as-Sūdān",
+"Soudan",
+"the Sudan",
+"as-Sudan",
+"al-Sudan",
+"North Sudan",
+"Republic of the Sudan",
+"Republic of Sudan"
+],
+"d": 3,
+"src": "wikidata:Q499019 P17"
+},
+{
+"id": "geo-mtn-Q500275",
+"t": "Mountains",
+"q": "In which country is Yushan Main Peak?",
+"a": "Taiwan",
+"alt": [
+"Chinese Taipei",
+"Republic of China (Taiwan)",
+"Republic of China",
+"Chunghwa Minkuo",
+"Chunghwa Minkwo",
+"Chinese Republic",
+"The ROC",
+"Nationalist China",
+"Free China",
+"China, Republic of",
+"Taiwan ROC"
+],
+"d": 3,
+"src": "wikidata:Q500275 P17"
+},
+{
+"id": "geo-mtn-Q503368",
+"t": "Mountains",
+"q": "In which country is Carrauntoohil?",
+"a": "Ireland",
+"alt": [
+"Southern Ireland",
+"Irish Republic",
+"Éire"
+],
+"d": 3,
+"src": "wikidata:Q503368 P17"
+},
+{
+"id": "geo-mtn-Q503433",
+"t": "Mountains",
+"q": "In which country is Toubkal?",
+"a": "Morocco",
+"alt": [
+"Lmaġrib",
+"al-Maġrib",
+"Marocco",
+"Kingdom of Morocco",
+"Maroc"
+],
+"d": 3,
+"src": "wikidata:Q503433 P17"
 },
 {
 "id": "geo-mtn-Q5059",
@@ -1063,6 +2360,17 @@
 "src": "wikidata:Q5059 P17"
 },
 {
+"id": "geo-mtn-Q506938",
+"t": "Mountains",
+"q": "In which country is Corcovado?",
+"a": "Brazil",
+"alt": [
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q506938 P17"
+},
+{
 "id": "geo-mtn-Q513",
 "t": "Mountains",
 "q": "In which country is Mount Everest?",
@@ -1070,44 +2378,44 @@
 "alt": [
 "Nepal",
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
 "Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
 "China",
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 1,
 "src": "wikidata:Q513 P17"
@@ -1118,26 +2426,163 @@
 "q": "In which country is Mount Vesuvius?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 1,
 "src": "wikidata:Q524 P17"
 },
 {
+"id": "geo-mtn-Q540520",
+"t": "Mountains",
+"q": "In which country is Meron?",
+"a": "Israel",
+"alt": [
+"Yisrael",
+"State of Israel"
+],
+"d": 3,
+"src": "wikidata:Q540520 P17"
+},
+{
+"id": "geo-mtn-Q578862",
+"t": "Mountains",
+"q": "In which country is Pico Cristóbal Colón?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q578862 P17"
+},
+{
+"id": "geo-mtn-Q582128",
+"t": "Mountains",
+"q": "In which country is Gyachung Kang?",
+"a": "Nepal or China",
+"alt": [
+"Nepal",
+"Ne-pel",
+"Balpo",
+"Nei-pal",
+"Népaal",
+"Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
+"Federal Democratic Republic of Nepal",
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál",
+"China",
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q582128 P17"
+},
+{
 "id": "geo-mtn-Q583",
 "t": "Mountains",
 "q": "In which country is Mont Blanc?",
-"a": "Italy or France",
+"a": "France or Italy",
 "alt": [
-"Italy",
-"Republic of Italy",
-"Italian Republic",
 "France",
-"French Republic"
+"French Republic",
+"Italy",
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 1,
 "src": "wikidata:Q583 P17"
+},
+{
+"id": "geo-mtn-Q586212",
+"t": "Mountains",
+"q": "In which country is Monte Pissis?",
+"a": "Argentina",
+"alt": [
+"Argentine Republic",
+"Republica Argentina",
+"Republic of Argentina"
+],
+"d": 3,
+"src": "wikidata:Q586212 P17"
+},
+{
+"id": "geo-mtn-Q594387",
+"t": "Mountains",
+"q": "In which country is Mount Baker?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q594387 P17"
+},
+{
+"id": "geo-mtn-Q60789",
+"t": "Mountains",
+"q": "In which country is Adam's Peak?",
+"a": "Sri Lanka",
+"alt": [
+"Taprobane",
+"sri",
+"lke",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
+],
+"d": 3,
+"src": "wikidata:Q60789 P17"
 },
 {
 "id": "geo-mtn-Q60967",
@@ -1145,11 +2590,228 @@
 "q": "In which country is Mount Kinabalu?",
 "a": "Malaysia",
 "alt": [
-"Federation of Malaysia",
-"Malaysia Federation"
+"Malaysia Federation",
+"Federation of Malaysia"
 ],
 "d": 2,
 "src": "wikidata:Q60967 P17"
+},
+{
+"id": "geo-mtn-Q617511",
+"t": "Mountains",
+"q": "In which country is Sněžka?",
+"a": "Czech Republic or Poland",
+"alt": [
+"Czech Republic",
+"the Czech Republic",
+"Czechia",
+"Poland",
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q617511 P17"
+},
+{
+"id": "geo-mtn-Q622616",
+"t": "Mountains",
+"q": "In which country is Mount Lu?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q622616 P17"
+},
+{
+"id": "geo-mtn-Q62467",
+"t": "Mountains",
+"q": "In which country is Coma Pedrosa?",
+"a": "Andorra",
+"alt": [
+"Principality of Andorra",
+"Principality of the Valleys of Andorra"
+],
+"d": 3,
+"src": "wikidata:Q62467 P17"
+},
+{
+"id": "geo-mtn-Q627508",
+"t": "Mountains",
+"q": "In which country is Hoverla?",
+"a": "Ukraine",
+"alt": [
+"Ukr.",
+"Ukrainia",
+"Ukraïna"
+],
+"d": 3,
+"src": "wikidata:Q627508 P17"
+},
+{
+"id": "geo-mtn-Q630579",
+"t": "Mountains",
+"q": "In which country is Muztagh Ata?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q630579 P17"
+},
+{
+"id": "geo-mtn-Q641588",
+"t": "Mountains",
+"q": "In which country is Arenal Volcano?",
+"a": "Costa Rica",
+"alt": [
+"Republic of Costa Rica"
+],
+"d": 3,
+"src": "wikidata:Q641588 P17"
+},
+{
+"id": "geo-mtn-Q646398",
+"t": "Mountains",
+"q": "In which country is Kongur Tagh?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q646398 P17"
+},
+{
+"id": "geo-mtn-Q648551",
+"t": "Mountains",
+"q": "In which country is Nevado del Huila?",
+"a": "Colombia",
+"alt": [
+"The Republic of Colombia",
+"Republic of Colombia",
+"Columbia"
+],
+"d": 3,
+"src": "wikidata:Q648551 P17"
+},
+{
+"id": "geo-mtn-Q672936",
+"t": "Mountains",
+"q": "In which country is Rysy?",
+"a": "Slovakia or Poland",
+"alt": [
+"Slovakia",
+"Slovak Republic",
+"Poland",
+"Republic of Poland"
+],
+"d": 3,
+"src": "wikidata:Q672936 P17"
+},
+{
+"id": "geo-mtn-Q679590",
+"t": "Mountains",
+"q": "In which country is Mount Bromo?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q679590 P17"
+},
+{
+"id": "geo-mtn-Q680161",
+"t": "Mountains",
+"q": "In which country is Mount Nebo?",
+"a": "Jordan",
+"alt": [
+"Yarden",
+"Hashemite Kingdom of Jordan",
+"State of Jordan",
+"Giordania",
+"Kingdom of Jordan"
+],
+"d": 3,
+"src": "wikidata:Q680161 P17"
+},
+{
+"id": "geo-mtn-Q686841",
+"t": "Mountains",
+"q": "In which country is Hoher Dachstein?",
+"a": "Austria",
+"alt": [
+"Republic of Austria"
+],
+"d": 3,
+"src": "wikidata:Q686841 P17"
+},
+{
+"id": "geo-mtn-Q692922",
+"t": "Mountains",
+"q": "In which country is Novarupta?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q692922 P17"
+},
+{
+"id": "geo-mtn-Q695221",
+"t": "Mountains",
+"q": "In which country is Aburaj?",
+"a": "India",
+"alt": [
+"Bharata",
+"Indostan",
+"Republic of India",
+"Tianzhu",
+"Hindoostan",
+"Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan"
+],
+"d": 3,
+"src": "wikidata:Q695221 P17"
 },
 {
 "id": "geo-mtn-Q72303",
@@ -1157,26 +2819,176 @@
 "q": "In which country is Mount Ararat?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 2,
 "src": "wikidata:Q72303 P17"
 },
 {
+"id": "geo-mtn-Q724367",
+"t": "Mountains",
+"q": "In which country is Belukha Mountain?",
+"a": "Russia or Kazakhstan",
+"alt": [
+"Russia",
+"Russian Federation",
+"Kazakhstan",
+"Republic of Qazaqstan",
+"Republic of Kazakhstan"
+],
+"d": 3,
+"src": "wikidata:Q724367 P17"
+},
+{
 "id": "geo-mtn-Q725591",
 "t": "Mountains",
 "q": "In which country is Mount Bazardüzü?",
-"a": "Azerbaijan or Russia",
+"a": "Russia or Azerbaijan",
 "alt": [
-"Azerbaijan",
-"Republic of Azerbaijan",
 "Russia",
-"Russian Federation"
+"Russian Federation",
+"Azerbaijan",
+"Republic of Azerbaijan"
 ],
 "d": 2,
 "src": "wikidata:Q725591 P17"
+},
+{
+"id": "geo-mtn-Q732115",
+"t": "Mountains",
+"q": "In which country is Montserrat?",
+"a": "Spain",
+"alt": [
+"Kingdom of Spain"
+],
+"d": 3,
+"src": "wikidata:Q732115 P17"
+},
+{
+"id": "geo-mtn-Q732838",
+"t": "Mountains",
+"q": "In which country is Mount Elgon?",
+"a": "Uganda or Kenya",
+"alt": [
+"Uganda",
+"The Republic of Uganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ouganda",
+"Ugandah",
+"Kenya",
+"Republic of Kenya"
+],
+"d": 3,
+"src": "wikidata:Q732838 P17"
+},
+{
+"id": "geo-mtn-Q737859",
+"t": "Mountains",
+"q": "In which country is Mount Karisimbi?",
+"a": "Democratic Republic of the Congo or Rwanda",
+"alt": [
+"Democratic Republic of the Congo",
+"Democratic Republic of Congo",
+"Dem. Rep. Congo",
+"Congo (Kinshasa)",
+"D.R.C.",
+"DR Congo",
+"Dem. Republic of the Congo",
+"Dem. Republic of Congo",
+"Congo Kinshasa",
+"Rwanda",
+"The Land of a Thousand Hills",
+"Republic of Rwanda"
+],
+"d": 3,
+"src": "wikidata:Q737859 P17"
+},
+{
+"id": "geo-mtn-Q739484",
+"t": "Mountains",
+"q": "In which country is Pico da Neblina?",
+"a": "Venezuela or Brazil",
+"alt": [
+"Venezuela",
+"Bolivarian Republic of Venezuela",
+"BR Venezuela",
+"Republic of Venezuela",
+"Brazil",
+"Federative Republic of Brazil"
+],
+"d": 3,
+"src": "wikidata:Q739484 P17"
+},
+{
+"id": "geo-mtn-Q746524",
+"t": "Mountains",
+"q": "In which country is Moldoveanu Peak?",
+"a": "Romania",
+"alt": [
+"Roumania",
+"Rumania"
+],
+"d": 3,
+"src": "wikidata:Q746524 P17"
+},
+{
+"id": "geo-mtn-Q746787",
+"t": "Mountains",
+"q": "In which country is Ol Doinyo Lengai?",
+"a": "Tanzania",
+"alt": [
+"United Republic of Tanganyika and Zanzibar",
+"tza",
+"United Republic of Tanzania",
+"Tanzania, United Republic of"
+],
+"d": 3,
+"src": "wikidata:Q746787 P17"
+},
+{
+"id": "geo-mtn-Q748355",
+"t": "Mountains",
+"q": "In which country is Mount Shasta?",
+"a": "United States",
+"alt": [
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q748355 P17"
+},
+{
+"id": "geo-mtn-Q750190",
+"t": "Mountains",
+"q": "In which country is Sulaiman-Too?",
+"a": "Kyrgyzstan",
+"alt": [
+"Kyrgyz Republic"
+],
+"d": 3,
+"src": "wikidata:Q750190 P17"
 },
 {
 "id": "geo-mtn-Q76309",
@@ -1190,17 +3002,101 @@
 "src": "wikidata:Q76309 P17"
 },
 {
+"id": "geo-mtn-Q770496",
+"t": "Mountains",
+"q": "In which country is Mount Saint Elias?",
+"a": "Canada or United States",
+"alt": [
+"Canada",
+"United States",
+"'Murica",
+"US of A",
+"the US",
+"Merica",
+"United States of America",
+"the USA",
+"U. S.",
+"the United States",
+"the States",
+"Murica",
+"US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
+"America"
+],
+"d": 3,
+"src": "wikidata:Q770496 P17"
+},
+{
+"id": "geo-mtn-Q791652",
+"t": "Mountains",
+"q": "In which country is Avachinsky?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q791652 P17"
+},
+{
 "id": "geo-mtn-Q80344",
 "t": "Mountains",
 "q": "In which country is Mount Olympus?",
-"a": "Greece",
+"a": "Greece or Cyprus",
 "alt": [
-"Hellenic Republic",
+"Greece",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic",
+"Cyprus",
+"Greek Cypriot State",
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus"
 ],
 "d": 2,
 "src": "wikidata:Q80344 P17"
+},
+{
+"id": "geo-mtn-Q81213",
+"t": "Mountains",
+"q": "In which country is Gerlachovský štít?",
+"a": "Slovakia",
+"alt": [
+"Slovak Republic"
+],
+"d": 3,
+"src": "wikidata:Q81213 P17"
+},
+{
+"id": "geo-mtn-Q814113",
+"t": "Mountains",
+"q": "In which country is Beerenberg?",
+"a": "Norway",
+"alt": [
+"Kingdom of Norway"
+],
+"d": 3,
+"src": "wikidata:Q814113 P17"
+},
+{
+"id": "geo-mtn-Q818475",
+"t": "Mountains",
+"q": "In which country is Taal Volcano?",
+"a": "Philippines",
+"alt": [
+"Republic of the Philippines",
+"Philippine Islands",
+"The Philippines"
+],
+"d": 3,
+"src": "wikidata:Q818475 P17"
 },
 {
 "id": "geo-mtn-Q82019",
@@ -1209,51 +3105,79 @@
 "a": "India or Nepal",
 "alt": [
 "India",
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
-"Bharat Ganarajya",
 "Bharatvarsh",
+"Bharat Ganarajya",
+"Tenjiku",
+"Al Hind",
+"Hindustan",
 "Nepal",
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q82019 P17"
+},
+{
+"id": "geo-mtn-Q822326",
+"t": "Mountains",
+"q": "In which country is Mount Tahat?",
+"a": "Algeria",
+"alt": [
+"Dzayer",
+"People's Democratic Republic of Algeria",
+"Djazaïr"
+],
+"d": 3,
+"src": "wikidata:Q822326 P17"
+},
+{
+"id": "geo-mtn-Q825347",
+"t": "Mountains",
+"q": "In which country is Colima?",
+"a": "Mexico",
+"alt": [
+"United Mexican States",
+"United States of Mexico",
+"Mexican Republic",
+"Mexican United States",
+"US of M"
+],
+"d": 3,
+"src": "wikidata:Q825347 P17"
 },
 {
 "id": "geo-mtn-Q83497",
@@ -1261,29 +3185,179 @@
 "q": "In which country is Mount Rushmore?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 2,
 "src": "wikidata:Q83497 P17"
+},
+{
+"id": "geo-mtn-Q83659",
+"t": "Mountains",
+"q": "In which country is Mount Ida?",
+"a": "Greece",
+"alt": [
+"Hellas, Greece",
+"Greek Republic",
+"Hellenic Republic"
+],
+"d": 3,
+"src": "wikidata:Q83659 P17"
+},
+{
+"id": "geo-mtn-Q838587",
+"t": "Mountains",
+"q": "In which country is Lenin Peak?",
+"a": "Tajikistan or Kyrgyzstan",
+"alt": [
+"Tajikistan",
+"Republic of Tajikistan",
+"Kyrgyzstan",
+"Kyrgyz Republic"
+],
+"d": 3,
+"src": "wikidata:Q838587 P17"
+},
+{
+"id": "geo-mtn-Q839630",
+"t": "Mountains",
+"q": "In which country is Koryaksky?",
+"a": "Russia",
+"alt": [
+"Russian Federation"
+],
+"d": 3,
+"src": "wikidata:Q839630 P17"
+},
+{
+"id": "geo-mtn-Q847323",
+"t": "Mountains",
+"q": "In which country is Rinjani?",
+"a": "Indonesia",
+"alt": [
+"Republic of Indonesia"
+],
+"d": 3,
+"src": "wikidata:Q847323 P17"
+},
+{
+"id": "geo-mtn-Q854295",
+"t": "Mountains",
+"q": "In which country is Masherbrum?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 3,
+"src": "wikidata:Q854295 P17"
+},
+{
+"id": "geo-mtn-Q859376",
+"t": "Mountains",
+"q": "In which country is Volcán de Fuego?",
+"a": "Guatemala",
+"alt": [
+"Republic of Guatemala"
+],
+"d": 3,
+"src": "wikidata:Q859376 P17"
+},
+{
+"id": "geo-mtn-Q870063",
+"t": "Mountains",
+"q": "In which country is Hkakabo Razi?",
+"a": "Myanmar",
+"alt": [
+"Birmania",
+"Union of Burma",
+"Republic of the Union of Myanmar",
+"Burma"
+],
+"d": 3,
+"src": "wikidata:Q870063 P17"
+},
+{
+"id": "geo-mtn-Q873358",
+"t": "Mountains",
+"q": "In which country is Mount Sanqing?",
+"a": "China",
+"alt": [
+"Red China",
+"P.R.C.",
+"PR China",
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
+],
+"d": 3,
+"src": "wikidata:Q873358 P17"
+},
+{
+"id": "geo-mtn-Q912579",
+"t": "Mountains",
+"q": "In which country is Korab?",
+"a": "North Macedonia or Albania",
+"alt": [
+"North Macedonia",
+"Macedonia",
+"FYR Macedonia",
+"Republic of Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Former Yugoslav Republic of Macedonia",
+"Albania",
+"Republic of Albania",
+"People's Socialist Republic of Albania",
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë",
+"Republika Popullore e Shqiperise"
+],
+"d": 3,
+"src": "wikidata:Q912579 P17"
+},
+{
+"id": "geo-mtn-Q928681",
+"t": "Mountains",
+"q": "In which country is Mount Pico?",
+"a": "Portugal",
+"alt": [
+"Portuguese Republic"
+],
+"d": 3,
+"src": "wikidata:Q928681 P17"
+},
+{
+"id": "geo-mtn-Q933778",
+"t": "Mountains",
+"q": "In which country is Rakaposhi?",
+"a": "Pakistan",
+"alt": [
+"Islamic Republic of Pakistan",
+"Republic of Pakistan"
+],
+"d": 3,
+"src": "wikidata:Q933778 P17"
 }
 ]

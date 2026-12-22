@@ -1,5 +1,16 @@
 [
 {
+"id": "geo-mouth-Q103148",
+"t": "Rivers",
+"q": "Into which body of water does the Lahn river flow?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 3,
+"src": "wikidata:Q103148 P403"
+},
+{
 "id": "geo-mouth-Q104437",
 "t": "Rivers",
 "q": "Into which body of water does the Yukon River flow?",
@@ -8,16 +19,68 @@
 "src": "wikidata:Q104437 P403"
 },
 {
+"id": "geo-mouth-Q106588",
+"t": "Rivers",
+"q": "Into which body of water does the Isar river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q106588 P403"
+},
+{
 "id": "geo-mouth-Q10965",
 "t": "Rivers",
 "q": "Into which body of water does the Ebro river flow?",
 "a": "Mediterranean Sea",
 "alt": [
-"The Mediterranean",
-"the Mediterranean Sea"
+"the Mediterranean Sea",
+"The Mediterranean"
 ],
 "d": 3,
 "src": "wikidata:Q10965 P403"
+},
+{
+"id": "geo-mouth-Q118251",
+"t": "Rivers",
+"q": "Into which body of water does the Madeira River flow?",
+"a": "Amazon River",
+"alt": [
+"The Amazon River",
+"River Amazon",
+"The Amazon",
+"Amazonian River"
+],
+"d": 3,
+"src": "wikidata:Q118251 P403"
+},
+{
+"id": "geo-mouth-Q118771",
+"t": "Rivers",
+"q": "Into which body of water does Rio Negro flow?",
+"a": "Amazon River",
+"alt": [
+"The Amazon River",
+"River Amazon",
+"The Amazon",
+"Amazonian River"
+],
+"d": 3,
+"src": "wikidata:Q118771 P403"
+},
+{
+"id": "geo-mouth-Q118850",
+"t": "Rivers",
+"q": "Into which body of water does the Chao Phraya River flow?",
+"a": "Gulf of Thailand",
+"alt": [
+"Gulf of Siam"
+],
+"d": 3,
+"src": "wikidata:Q118850 P403"
 },
 {
 "id": "geo-mouth-Q1229",
@@ -25,22 +88,45 @@
 "q": "Into which body of water does the Don river flow?",
 "a": "Sea of Azov",
 "alt": [
-"Meotida",
+"Azov Sea",
 "Maeotian Sea",
 "Maeotian Swamp",
-"Azov Sea",
-"Lake of Maeotis",
-"Maeotis Sea",
-"Lake Maeotis",
-"Sea of Asov",
 "Sea of Azof",
+"Sea of Azoff",
+"Lake of Maeotis",
+"Sea of Asov",
+"Meotida",
+"Lake Maeotis",
 "Sea of Maeotis",
-"Sea of Asoff",
+"Maeotis Sea",
 "Sea of Asof",
-"Sea of Azoff"
+"Sea of Asoff"
 ],
 "d": 3,
 "src": "wikidata:Q1229 P403"
+},
+{
+"id": "geo-mouth-Q124653",
+"t": "Rivers",
+"q": "Into which body of water does the Tobol river flow?",
+"a": "Irtysh",
+"alt": [
+"Irtish",
+"River Irtysh",
+"River Irtish",
+"R. Irtish",
+"Irtysh R.",
+"Irtysh River",
+"Ertix River",
+"Ertix R.",
+"R. Irtysh",
+"R. Ertix",
+"River Ertix",
+"Irtish River",
+"Irtish R."
+],
+"d": 3,
+"src": "wikidata:Q124653 P403"
 },
 {
 "id": "geo-mouth-Q1265",
@@ -49,9 +135,9 @@
 "a": "Gulf of California",
 "alt": [
 "Sea of Cortes",
-"Sea of Cortés",
 "Sea of Cortez",
-"Vermilion Sea"
+"Vermilion Sea",
+"Sea of Cortés"
 ],
 "d": 3,
 "src": "wikidata:Q1265 P403"
@@ -63,8 +149,8 @@
 "a": "Río de la Plata",
 "alt": [
 "River Plate",
-"La Plata River",
-"Plata River"
+"Plata River",
+"La Plata River"
 ],
 "d": 3,
 "src": "wikidata:Q127892 P403"
@@ -75,18 +161,33 @@
 "q": "Into which body of water does the Irtysh river flow?",
 "a": "Ob",
 "alt": [
-"Obi",
-"River Ob",
-"Ob R.",
 "Ob River",
 "R. Ob",
 "R. Obi",
+"River Ob",
+"Ob R.",
 "River Obi",
-"Obi River",
-"Obi R."
+"Obi R.",
+"Obi",
+"Obi River"
 ],
 "d": 3,
 "src": "wikidata:Q128102 P403"
+},
+{
+"id": "geo-mouth-Q131574",
+"t": "Rivers",
+"q": "Into which body of water does the Vltava river flow?",
+"a": "Elbe",
+"alt": [
+"Labe",
+"Elbe River",
+"Łaba",
+"Elba",
+"Łobjo"
+],
+"d": 3,
+"src": "wikidata:Q131574 P403"
 },
 {
 "id": "geo-mouth-Q131792",
@@ -94,15 +195,15 @@
 "q": "Into which body of water does the Orinoco River flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 3,
@@ -114,13 +215,26 @@
 "q": "Into which body of water does the Yamuna river flow?",
 "a": "Ganges",
 "alt": [
-"Ganga",
 "Ganga Nadi",
-"River Ganges",
-"Ganges River"
+"Ganges River",
+"Ganga",
+"River Ganges"
 ],
 "d": 3,
 "src": "wikidata:Q132726 P403"
+},
+{
+"id": "geo-mouth-Q134350",
+"t": "Rivers",
+"q": "Into which body of water does the Tisza river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q134350 P403"
 },
 {
 "id": "geo-mouth-Q134750",
@@ -128,12 +242,43 @@
 "q": "Into which body of water does the St. Lawrence River flow?",
 "a": "Gulf of Saint Lawrence",
 "alt": [
-"Gulf of St. Lawrence",
 "St Lawrence Gulf",
-"Saint Lawrence Gulf"
+"Saint Lawrence Gulf",
+"Gulf of St. Lawrence"
 ],
 "d": 3,
 "src": "wikidata:Q134750 P403"
+},
+{
+"id": "geo-mouth-Q135477",
+"t": "Rivers",
+"q": "Into which body of water does the Chari River flow?",
+"a": "Lake Chad",
+"alt": [
+"Lac Tchad",
+"Tchad Lake",
+"Chad Lake"
+],
+"d": 3,
+"src": "wikidata:Q135477 P403"
+},
+{
+"id": "geo-mouth-Q13696",
+"t": "Rivers",
+"q": "Into which body of water does the Adige river flow?",
+"a": "Adriatic Sea",
+"alt": [
+"Gulf of Venice",
+"Gulph of Venice",
+"Jadran",
+"the Adriatic",
+"Adriatic Riviera",
+"Mare Adriatico",
+"Adria",
+"Riviera Adriatica"
+],
+"d": 3,
+"src": "wikidata:Q13696 P403"
 },
 {
 "id": "geo-mouth-Q13712",
@@ -144,20 +289,40 @@
 "src": "wikidata:Q13712 P403"
 },
 {
+"id": "geo-mouth-Q142148",
+"t": "Rivers",
+"q": "Into which body of water does the São Francisco River flow?",
+"a": "Atlantic Ocean",
+"alt": [
+"Atlantick",
+"the Atlantick",
+"the Atlantic Ocean",
+"Great Western Ocean",
+"Atlantic Sea",
+"Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
+"Atlantick Sea"
+],
+"d": 3,
+"src": "wikidata:Q142148 P403"
+},
+{
 "id": "geo-mouth-Q14294",
 "t": "Rivers",
 "q": "Into which body of water does the Tagus river flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 3,
@@ -169,19 +334,73 @@
 "q": "Into which body of water does the Douro river flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 3,
 "src": "wikidata:Q14299 P403"
+},
+{
+"id": "geo-mouth-Q14305",
+"t": "Rivers",
+"q": "Into which body of water does the Guadiana river flow?",
+"a": "Gulf of Cádiz",
+"d": 3,
+"src": "wikidata:Q14305 P403"
+},
+{
+"id": "geo-mouth-Q14309",
+"t": "Rivers",
+"q": "Into which body of water does the Guadalquivir river flow?",
+"a": "Gulf of Cádiz",
+"d": 3,
+"src": "wikidata:Q14309 P403"
+},
+{
+"id": "geo-mouth-Q14366",
+"t": "Rivers",
+"q": "Into which body of water does the Ticino river flow?",
+"a": "Po",
+"alt": [
+"River Po",
+"Po River"
+],
+"d": 3,
+"src": "wikidata:Q14366 P403"
+},
+{
+"id": "geo-mouth-Q14369",
+"t": "Rivers",
+"q": "Into which body of water does the Inn river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q14369 P403"
+},
+{
+"id": "geo-mouth-Q14383",
+"t": "Rivers",
+"q": "Into which body of water does the Sava river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q14383 P403"
 },
 {
 "id": "geo-mouth-Q1471",
@@ -189,11 +408,11 @@
 "q": "Into which body of water does the Seine river flow?",
 "a": "English Channel",
 "alt": [
-"Britannic Ocean",
-"the Channel",
 "British Ocean",
+"the Channel",
 "British Channel",
-"the English Channel"
+"the English Channel",
+"Britannic Ocean"
 ],
 "d": 2,
 "src": "wikidata:Q1471 P403"
@@ -204,13 +423,47 @@
 "q": "Into which body of water does the Mississippi River flow?",
 "a": "Gulf of Mexico",
 "alt": [
-"Bay of Mexico",
-"The Gulf",
 "Gulf of America",
-"Mexican Gulf"
+"Mexican Gulf",
+"The Gulf",
+"Bay of Mexico"
 ],
 "d": 2,
 "src": "wikidata:Q1497 P403"
+},
+{
+"id": "geo-mouth-Q156237",
+"t": "Rivers",
+"q": "Into which body of water does the Western Bug river flow?",
+"a": "Narew",
+"d": 3,
+"src": "wikidata:Q156237 P403"
+},
+{
+"id": "geo-mouth-Q156557",
+"t": "Rivers",
+"q": "Into which body of water does the Kura River flow?",
+"a": "Caspian Sea",
+"alt": [
+"Caspic Sea",
+"Khazar Sea"
+],
+"d": 3,
+"src": "wikidata:Q156557 P403"
+},
+{
+"id": "geo-mouth-Q157042",
+"t": "Rivers",
+"q": "Into which body of water does the Pripyat River flow?",
+"a": "Dnieper",
+"alt": [
+"Dnepr",
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
+],
+"d": 3,
+"src": "wikidata:Q157042 P403"
 },
 {
 "id": "geo-mouth-Q160636",
@@ -218,13 +471,76 @@
 "q": "Into which body of water does Rio Grande flow?",
 "a": "Gulf of Mexico",
 "alt": [
-"Bay of Mexico",
-"The Gulf",
 "Gulf of America",
-"Mexican Gulf"
+"Mexican Gulf",
+"The Gulf",
+"Bay of Mexico"
 ],
 "d": 3,
 "src": "wikidata:Q160636 P403"
+},
+{
+"id": "geo-mouth-Q160819",
+"t": "Rivers",
+"q": "Into which body of water does the Gambia River flow?",
+"a": "Atlantic Ocean",
+"alt": [
+"Atlantick",
+"the Atlantick",
+"the Atlantic Ocean",
+"Great Western Ocean",
+"Atlantic Sea",
+"Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
+"Atlantick Sea"
+],
+"d": 3,
+"src": "wikidata:Q160819 P403"
+},
+{
+"id": "geo-mouth-Q162737",
+"t": "Rivers",
+"q": "Into which body of water does the Angara river flow?",
+"a": "Yenisei",
+"alt": [
+"Enisei River",
+"Yenisey",
+"River Enisei",
+"River Enisey",
+"River Jenisej",
+"Enisei",
+"Enisey River",
+"River Yenisey",
+"Yenisei River",
+"Enisey",
+"River Yenisei",
+"Jenisej River",
+"Jenisej",
+"Yenisey River"
+],
+"d": 3,
+"src": "wikidata:Q162737 P403"
+},
+{
+"id": "geo-mouth-Q1650",
+"t": "Rivers",
+"q": "Into which body of water does the Weser river flow?",
+"a": "North Sea",
+"alt": [
+"Cimbric Sea",
+"Cymbric Sea",
+"British Ocean",
+"the British Ocean",
+"German Ocean",
+"the German Sea",
+"Cumbric Sea",
+"German Sea",
+"the North Sea"
+],
+"d": 3,
+"src": "wikidata:Q1650 P403"
 },
 {
 "id": "geo-mouth-Q1653",
@@ -232,12 +548,48 @@
 "q": "Into which body of water does the Danube river flow?",
 "a": "Black Sea",
 "alt": [
+"Rucenum mare",
 "Euxine",
-"Ponto mare",
-"Rucenum mare"
+"Ponto mare"
 ],
 "d": 2,
 "src": "wikidata:Q1653 P403"
+},
+{
+"id": "geo-mouth-Q1664",
+"t": "Rivers",
+"q": "Into which body of water does the Ruhr river flow?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 3,
+"src": "wikidata:Q1664 P403"
+},
+{
+"id": "geo-mouth-Q1667",
+"t": "Rivers",
+"q": "Into which body of water does the Moselle river flow?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 3,
+"src": "wikidata:Q1667 P403"
+},
+{
+"id": "geo-mouth-Q166966",
+"t": "Rivers",
+"q": "Into which body of water does the Shatt al-Arab river flow?",
+"a": "Persian Gulf",
+"alt": [
+"The Gulf",
+"Al-Farsi Gulf",
+"Gulf of Iran",
+"Arabian Gulf"
+],
+"d": 3,
+"src": "wikidata:Q166966 P403"
 },
 {
 "id": "geo-mouth-Q1670",
@@ -251,19 +603,202 @@
 "src": "wikidata:Q1670 P403"
 },
 {
+"id": "geo-mouth-Q1673",
+"t": "Rivers",
+"q": "Into which body of water does the Neckar river flow?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 3,
+"src": "wikidata:Q1673 P403"
+},
+{
+"id": "geo-mouth-Q1675",
+"t": "Rivers",
+"q": "Into which body of water does the Aare river flow?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 3,
+"src": "wikidata:Q1675 P403"
+},
+{
+"id": "geo-mouth-Q1678",
+"t": "Rivers",
+"q": "Into which body of water does the Saale river flow?",
+"a": "Elbe",
+"alt": [
+"Labe",
+"Elbe River",
+"Łaba",
+"Elba",
+"Łobjo"
+],
+"d": 3,
+"src": "wikidata:Q1678 P403"
+},
+{
+"id": "geo-mouth-Q1682",
+"t": "Rivers",
+"q": "Into which body of water does the Havel river flow?",
+"a": "Elbe",
+"alt": [
+"Labe",
+"Elbe River",
+"Łaba",
+"Elba",
+"Łobjo"
+],
+"d": 3,
+"src": "wikidata:Q1682 P403"
+},
+{
+"id": "geo-mouth-Q1684",
+"t": "Rivers",
+"q": "Into which body of water does the Spree river flow?",
+"a": "Havel",
+"d": 3,
+"src": "wikidata:Q1684 P403"
+},
+{
+"id": "geo-mouth-Q171009",
+"t": "Rivers",
+"q": "Into which body of water does the Drava river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q171009 P403"
+},
+{
+"id": "geo-mouth-Q171649",
+"t": "Rivers",
+"q": "Into which body of water does the Ubangi River flow?",
+"a": "Congo River",
+"alt": [
+"Zaire River",
+"River Congo",
+"Zaire"
+],
+"d": 3,
+"src": "wikidata:Q171649 P403"
+},
+{
+"id": "geo-mouth-Q172089",
+"t": "Rivers",
+"q": "Into which body of water does the Oka river flow?",
+"a": "Volga",
+"alt": [
+"Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
+],
+"d": 3,
+"src": "wikidata:Q172089 P403"
+},
+{
+"id": "geo-mouth-Q172572",
+"t": "Rivers",
+"q": "Into which body of water does the Rubicon river flow?",
+"a": "Adriatic Sea",
+"alt": [
+"Gulf of Venice",
+"Gulph of Venice",
+"Jadran",
+"the Adriatic",
+"Adriatic Riviera",
+"Mare Adriatico",
+"Adria",
+"Riviera Adriatica"
+],
+"d": 3,
+"src": "wikidata:Q172572 P403"
+},
+{
 "id": "geo-mouth-Q173017",
 "t": "Rivers",
 "q": "Into which body of water does the Limpopo River flow?",
 "a": "Indian Ocean",
 "alt": [
-"Eastern Sea",
-"Indian Sea",
 "Eastern Ocean",
+"Eastern Sea",
 "Oriental Sea",
+"Indian Sea",
 "Oriental Ocean"
 ],
 "d": 3,
 "src": "wikidata:Q173017 P403"
+},
+{
+"id": "geo-mouth-Q175117",
+"t": "Rivers",
+"q": "Into which body of water does the Moskva River flow?",
+"a": "Oka",
+"alt": [
+"Oka River"
+],
+"d": 3,
+"src": "wikidata:Q175117 P403"
+},
+{
+"id": "geo-mouth-Q179251",
+"t": "Rivers",
+"q": "Into which body of water does the Morava river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q179251 P403"
+},
+{
+"id": "geo-mouth-Q179396",
+"t": "Rivers",
+"q": "Into which body of water does the Paraguay River flow?",
+"a": "Paraná River",
+"alt": [
+"Parana"
+],
+"d": 3,
+"src": "wikidata:Q179396 P403"
+},
+{
+"id": "geo-mouth-Q179444",
+"t": "Rivers",
+"q": "Into which body of water does the Potomac River flow?",
+"a": "Chesapeake Bay",
+"d": 3,
+"src": "wikidata:Q179444 P403"
+},
+{
+"id": "geo-mouth-Q179751",
+"t": "Rivers",
+"q": "Into which body of water does the Aras River flow?",
+"a": "Kura River",
+"alt": [
+"Mtkvari",
+"Kür çayı",
+"Kür",
+"Kura Nehri"
+],
+"d": 3,
+"src": "wikidata:Q179751 P403"
 },
 {
 "id": "geo-mouth-Q181475",
@@ -271,19 +806,313 @@
 "q": "Into which body of water does the Orange River flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 3,
 "src": "wikidata:Q181475 P403"
+},
+{
+"id": "geo-mouth-Q181482",
+"t": "Rivers",
+"q": "Into which body of water does the Darling River flow?",
+"a": "Murray River",
+"alt": [
+"Indi Miky",
+"the Murray River",
+"the River Murray",
+"River Murray"
+],
+"d": 3,
+"src": "wikidata:Q181482 P403"
+},
+{
+"id": "geo-mouth-Q182343",
+"t": "Rivers",
+"q": "Into which body of water does the Niagara River flow?",
+"a": "Lake Ontario",
+"alt": [
+"Lake America"
+],
+"d": 3,
+"src": "wikidata:Q182343 P403"
+},
+{
+"id": "geo-mouth-Q182445",
+"t": "Rivers",
+"q": "Into which body of water does the Prut river flow?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Danube River",
+"Donau"
+],
+"d": 3,
+"src": "wikidata:Q182445 P403"
+},
+{
+"id": "geo-mouth-Q18278",
+"t": "Rivers",
+"q": "Into which body of water does the Uruguay River flow?",
+"a": "Río de la Plata",
+"alt": [
+"River Plate",
+"Plata River",
+"La Plata River"
+],
+"d": 3,
+"src": "wikidata:Q18278 P403"
+},
+{
+"id": "geo-mouth-Q183078",
+"t": "Rivers",
+"q": "Into which body of water does the Murray River flow?",
+"a": "Indian Ocean",
+"alt": [
+"Eastern Ocean",
+"Eastern Sea",
+"Oriental Sea",
+"Indian Sea",
+"Oriental Ocean"
+],
+"d": 3,
+"src": "wikidata:Q183078 P403"
+},
+{
+"id": "geo-mouth-Q186541",
+"t": "Rivers",
+"q": "Into which body of water does the Kasai River flow?",
+"a": "Congo River",
+"alt": [
+"Zaire River",
+"River Congo",
+"Zaire"
+],
+"d": 3,
+"src": "wikidata:Q186541 P403"
+},
+{
+"id": "geo-mouth-Q186901",
+"t": "Rivers",
+"q": "Into which body of water does the Drina river flow?",
+"a": "Sava",
+"alt": [
+"Save"
+],
+"d": 3,
+"src": "wikidata:Q186901 P403"
+},
+{
+"id": "geo-mouth-Q187834",
+"t": "Rivers",
+"q": "Into which body of water does the Saône river flow?",
+"a": "Rhône",
+"alt": [
+"Rhone River",
+"Rhône River"
+],
+"d": 3,
+"src": "wikidata:Q187834 P403"
+},
+{
+"id": "geo-mouth-Q188773",
+"t": "Rivers",
+"q": "Into which body of water does the Okavango River flow?",
+"a": "Okavango Delta",
+"alt": [
+"Okavango Grassland"
+],
+"d": 3,
+"src": "wikidata:Q188773 P403"
+},
+{
+"id": "geo-mouth-Q188871",
+"t": "Rivers",
+"q": "Into which body of water does the Orontes River flow?",
+"a": "Mediterranean Sea",
+"alt": [
+"the Mediterranean Sea",
+"The Mediterranean"
+],
+"d": 3,
+"src": "wikidata:Q188871 P403"
+},
+{
+"id": "geo-mouth-Q188940",
+"t": "Rivers",
+"q": "Into which body of water does the Southern Bug river flow?",
+"a": "Black Sea",
+"alt": [
+"Rucenum mare",
+"Euxine",
+"Ponto mare"
+],
+"d": 3,
+"src": "wikidata:Q188940 P403"
+},
+{
+"id": "geo-mouth-Q189596",
+"t": "Rivers",
+"q": "Into which body of water does the Vardar river flow?",
+"a": "Aegean Sea",
+"d": 3,
+"src": "wikidata:Q189596 P403"
+},
+{
+"id": "geo-mouth-Q190777",
+"t": "Rivers",
+"q": "Into which body of water does the Neretva river flow?",
+"a": "Adriatic Sea",
+"alt": [
+"Gulf of Venice",
+"Gulph of Venice",
+"Jadran",
+"the Adriatic",
+"Adriatic Riviera",
+"Mare Adriatico",
+"Adria",
+"Riviera Adriatica"
+],
+"d": 3,
+"src": "wikidata:Q190777 P403"
+},
+{
+"id": "geo-mouth-Q191238",
+"t": "Rivers",
+"q": "Into which body of water does the Donets river flow?",
+"a": "Don",
+"alt": [
+"River Don",
+"Tanais",
+"Tanaïs",
+"Don River"
+],
+"d": 3,
+"src": "wikidata:Q191238 P403"
+},
+{
+"id": "geo-mouth-Q191314",
+"t": "Rivers",
+"q": "Into which body of water does the Godavari River flow?",
+"a": "Bay of Bengal",
+"d": 3,
+"src": "wikidata:Q191314 P403"
+},
+{
+"id": "geo-mouth-Q191524",
+"t": "Rivers",
+"q": "Into which body of water does the Ishim river flow?",
+"a": "Irtysh",
+"alt": [
+"Irtish",
+"River Irtysh",
+"River Irtish",
+"R. Irtish",
+"Irtysh R.",
+"Irtysh River",
+"Ertix River",
+"Ertix R.",
+"R. Irtysh",
+"R. Ertix",
+"River Ertix",
+"Irtish River",
+"Irtish R."
+],
+"d": 3,
+"src": "wikidata:Q191524 P403"
+},
+{
+"id": "geo-mouth-Q191829",
+"t": "Rivers",
+"q": "Into which body of water does the Magdalena River flow?",
+"a": "Caribbean Sea",
+"alt": [
+"The Caribbean",
+"North Sea of the Spaniards",
+"Caribbean"
+],
+"d": 3,
+"src": "wikidata:Q191829 P403"
+},
+{
+"id": "geo-mouth-Q192157",
+"t": "Rivers",
+"q": "Into which body of water does the Belaya river flow?",
+"a": "Kama",
+"alt": [
+"Kama River"
+],
+"d": 3,
+"src": "wikidata:Q192157 P403"
+},
+{
+"id": "geo-mouth-Q192415",
+"t": "Rivers",
+"q": "Into which body of water does the Volta River flow?",
+"a": "Gulf of Guinea",
+"d": 3,
+"src": "wikidata:Q192415 P403"
+},
+{
+"id": "geo-mouth-Q192495",
+"t": "Rivers",
+"q": "Into which body of water does the Vyatka river flow?",
+"a": "Kama",
+"alt": [
+"Kama River"
+],
+"d": 3,
+"src": "wikidata:Q192495 P403"
+},
+{
+"id": "geo-mouth-Q192567",
+"t": "Rivers",
+"q": "Into which body of water does the Ili River flow?",
+"a": "Lake Balkhash",
+"alt": [
+"Balkash",
+"Balkhash",
+"Balkash Lake",
+"Lake Balkash",
+"Balkhash Lake"
+],
+"d": 3,
+"src": "wikidata:Q192567 P403"
+},
+{
+"id": "geo-mouth-Q193499",
+"t": "Rivers",
+"q": "Into which body of water does the Krishna River flow?",
+"a": "Bay of Bengal",
+"d": 3,
+"src": "wikidata:Q193499 P403"
+},
+{
+"id": "geo-mouth-Q193737",
+"t": "Rivers",
+"q": "Into which body of water does the Tennessee River flow?",
+"a": "Ohio River",
+"d": 3,
+"src": "wikidata:Q193737 P403"
+},
+{
+"id": "geo-mouth-Q19682",
+"t": "Rivers",
+"q": "Into which body of water does the River Severn flow?",
+"a": "Bristol Channel",
+"alt": [
+"Bristoll Channel"
+],
+"d": 3,
+"src": "wikidata:Q19682 P403"
 },
 {
 "id": "geo-mouth-Q19686",
@@ -291,18 +1120,208 @@
 "q": "Into which body of water does the River Thames flow?",
 "a": "North Sea",
 "alt": [
-"German Sea",
 "Cimbric Sea",
 "Cymbric Sea",
-"Cumbric Sea",
-"the German Sea",
 "British Ocean",
 "the British Ocean",
 "German Ocean",
+"the German Sea",
+"Cumbric Sea",
+"German Sea",
 "the North Sea"
 ],
 "d": 2,
 "src": "wikidata:Q19686 P403"
+},
+{
+"id": "geo-mouth-Q19721",
+"t": "Rivers",
+"q": "Into which body of water does the River Clyde flow?",
+"a": "Firth of Clyde",
+"alt": [
+"An Linne Ghlas",
+"Linne Chluaidh"
+],
+"d": 3,
+"src": "wikidata:Q19721 P403"
+},
+{
+"id": "geo-mouth-Q200174",
+"t": "Rivers",
+"q": "Into which body of water does the Marañón River flow?",
+"a": "Amazon River",
+"alt": [
+"The Amazon River",
+"River Amazon",
+"The Amazon",
+"Amazonian River"
+],
+"d": 3,
+"src": "wikidata:Q200174 P403"
+},
+{
+"id": "geo-mouth-Q200952",
+"t": "Rivers",
+"q": "Into which body of water does the Ucayali River flow?",
+"a": "Amazon River",
+"alt": [
+"The Amazon River",
+"River Amazon",
+"The Amazon",
+"Amazonian River"
+],
+"d": 3,
+"src": "wikidata:Q200952 P403"
+},
+{
+"id": "geo-mouth-Q201463",
+"t": "Rivers",
+"q": "Into which body of water does the Pearl River flow?",
+"a": "South China Sea",
+"alt": [
+"the South China Sea",
+"West Philippine Sea",
+"South Sea",
+"Nan Hai",
+"Nan Zhong Guo Hai",
+"South East Asia Sea",
+"East Vietnamese Sea",
+"East Sea"
+],
+"d": 3,
+"src": "wikidata:Q201463 P403"
+},
+{
+"id": "geo-mouth-Q201823",
+"t": "Rivers",
+"q": "Into which body of water does the Warta river flow?",
+"a": "Oder",
+"alt": [
+"Odra",
+"Oder River"
+],
+"d": 3,
+"src": "wikidata:Q201823 P403"
+},
+{
+"id": "geo-mouth-Q202796",
+"t": "Rivers",
+"q": "Into which body of water does the Desna river flow?",
+"a": "Dnieper",
+"alt": [
+"Dnepr",
+"Dnieper River",
+"Dnipro River",
+"Dnipro"
+],
+"d": 3,
+"src": "wikidata:Q202796 P403"
+},
+{
+"id": "geo-mouth-Q203409",
+"t": "Rivers",
+"q": "Into which body of water does the Rioni river flow?",
+"a": "Black Sea",
+"alt": [
+"Rucenum mare",
+"Euxine",
+"Ponto mare"
+],
+"d": 3,
+"src": "wikidata:Q203409 P403"
+},
+{
+"id": "geo-mouth-Q204347",
+"t": "Rivers",
+"q": "Into which body of water does the Maritsa river flow?",
+"a": "Thracian Sea",
+"alt": [
+"Thrakikon Denizi"
+],
+"d": 3,
+"src": "wikidata:Q204347 P403"
+},
+{
+"id": "geo-mouth-Q204806",
+"t": "Rivers",
+"q": "Into which body of water does the Benue River flow?",
+"a": "Niger River",
+"alt": [
+"Quorra",
+"fleuve Niger",
+"River Niger",
+"Niger"
+],
+"d": 3,
+"src": "wikidata:Q204806 P403"
+},
+{
+"id": "geo-mouth-Q208174",
+"t": "Rivers",
+"q": "Into which body of water does the Dordogne river flow?",
+"a": "Gironde estuary",
+"d": 3,
+"src": "wikidata:Q208174 P403"
+},
+{
+"id": "geo-mouth-Q209891",
+"t": "Rivers",
+"q": "Into which body of water does the Sura river flow?",
+"a": "Volga",
+"alt": [
+"Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
+],
+"d": 3,
+"src": "wikidata:Q209891 P403"
+},
+{
+"id": "geo-mouth-Q210326",
+"t": "Rivers",
+"q": "Into which body of water does the Songhua River flow?",
+"a": "Amur River",
+"alt": [
+"Saghalien-Oula",
+"Saghalien Oula",
+"Black Dragon River",
+"Heilongjiang River",
+"Heilong River",
+"Black River",
+"Saghalien River",
+"Amur",
+"Heilong Jiang"
+],
+"d": 3,
+"src": "wikidata:Q210326 P403"
+},
+{
+"id": "geo-mouth-Q214874",
+"t": "Rivers",
+"q": "Into which body of water does the Jhelum River flow?",
+"a": "Chenab River",
+"alt": [
+"Iskmati",
+"Chunab",
+"Chenab",
+"Chanab",
+"Acesines",
+"Chandrabhaga",
+"Ashkini",
+"Asikni",
+"Chanha"
+],
+"d": 3,
+"src": "wikidata:Q214874 P403"
 },
 {
 "id": "geo-mouth-Q2251",
@@ -310,25 +1329,145 @@
 "q": "Into which body of water does the Columbia River flow?",
 "a": "Pacific Ocean",
 "alt": [
-"Great Southern Ocean",
-"the Southern Sea",
-"Pacific Sea",
-"Pacifick Sea",
-"the Great Southern Sea",
-"the Great Southern Ocean",
 "the Pacific",
-"Pacifick",
-"the Southern Ocean",
-"the Pacifick",
-"Southern Sea",
-"Pacific",
-"Southern Ocean",
+"the Southern Sea",
 "the Pacific Ocean",
+"the Great Southern Sea",
+"the Pacifick",
 "Great Southern Sea",
-"Pacifick Ocean"
+"Pacific",
+"Pacifick",
+"Southern Sea",
+"the Southern Ocean",
+"Pacifick Sea",
+"Pacific Sea",
+"Great Southern Ocean",
+"Pacifick Ocean",
+"the Great Southern Ocean",
+"Southern Ocean"
 ],
 "d": 3,
 "src": "wikidata:Q2251 P403"
+},
+{
+"id": "geo-mouth-Q257785",
+"t": "Rivers",
+"q": "Into which body of water does the Kızılırmak River flow?",
+"a": "Black Sea",
+"alt": [
+"Rucenum mare",
+"Euxine",
+"Ponto mare"
+],
+"d": 3,
+"src": "wikidata:Q257785 P403"
+},
+{
+"id": "geo-mouth-Q26076",
+"t": "Rivers",
+"q": "Into which body of water does the Irrawaddy River flow?",
+"a": "Andaman Sea",
+"alt": [
+"Burma Sea"
+],
+"d": 3,
+"src": "wikidata:Q26076 P403"
+},
+{
+"id": "geo-mouth-Q26422",
+"t": "Rivers",
+"q": "Into which body of water does the Salween River flow?",
+"a": "Andaman Sea",
+"alt": [
+"Burma Sea"
+],
+"d": 3,
+"src": "wikidata:Q26422 P403"
+},
+{
+"id": "geo-mouth-Q26439",
+"t": "Rivers",
+"q": "Into which body of water does the Argun River flow?",
+"a": "Amur River",
+"alt": [
+"Saghalien-Oula",
+"Saghalien Oula",
+"Black Dragon River",
+"Heilongjiang River",
+"Heilong River",
+"Black River",
+"Saghalien River",
+"Amur",
+"Heilong Jiang"
+],
+"d": 3,
+"src": "wikidata:Q26439 P403"
+},
+{
+"id": "geo-mouth-Q272074",
+"t": "Rivers",
+"q": "Into which body of water does the Snake River flow?",
+"a": "Columbia River",
+"d": 3,
+"src": "wikidata:Q272074 P403"
+},
+{
+"id": "geo-mouth-Q273456",
+"t": "Rivers",
+"q": "Into which body of water does the Omo River flow?",
+"a": "Lake Turkana",
+"alt": [
+"Rudolf Lake",
+"Lago Rodolfo",
+"Fuchich",
+"Bas Lake",
+"Basso Narok",
+"Gulanabol",
+"Rudolf Bahir",
+"Rudolph Lake",
+"Gullopp",
+"Aman Lake",
+"Baso Lake",
+"Gallop Lake",
+"Anam Lake",
+"Basso Norok",
+"Jade Sea",
+"Lake Rudolf",
+"Galanaboy"
+],
+"d": 3,
+"src": "wikidata:Q273456 P403"
+},
+{
+"id": "geo-mouth-Q2750140",
+"t": "Rivers",
+"q": "Into which body of water does the Kagera River flow?",
+"a": "Lake Victoria",
+"alt": [
+"Victoria Nyanza",
+"Lake Nyanza"
+],
+"d": 3,
+"src": "wikidata:Q2750140 P403"
+},
+{
+"id": "geo-mouth-Q317899",
+"t": "Rivers",
+"q": "Into which body of water does the Ravi River flow?",
+"a": "Chenab River",
+"alt": [
+"Iskmati",
+"Chunab",
+"Chenab",
+"Chanab",
+"Acesines",
+"Chandrabhaga",
+"Ashkini",
+"Asikni",
+"Chanha"
+],
+"d": 3,
+"src": "wikidata:Q317899 P403"
 },
 {
 "id": "geo-mouth-Q3392",
@@ -336,11 +1475,19 @@
 "q": "Into which body of water does the Nile river flow?",
 "a": "Mediterranean Sea",
 "alt": [
-"The Mediterranean",
-"the Mediterranean Sea"
+"the Mediterranean Sea",
+"The Mediterranean"
 ],
 "d": 2,
 "src": "wikidata:Q3392 P403"
+},
+{
+"id": "geo-mouth-Q3411",
+"t": "Rivers",
+"q": "Into which body of water does the Mackenzie River flow?",
+"a": "Beaufort Sea",
+"d": 3,
+"src": "wikidata:Q3411 P403"
 },
 {
 "id": "geo-mouth-Q34589",
@@ -360,15 +1507,15 @@
 "q": "Into which body of water does the Congo River flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 2,
@@ -395,20 +1542,59 @@
 "src": "wikidata:Q35591 P403"
 },
 {
+"id": "geo-mouth-Q3569",
+"t": "Rivers",
+"q": "Into which body of water does the Senegal River flow?",
+"a": "Atlantic Ocean",
+"alt": [
+"Atlantick",
+"the Atlantick",
+"the Atlantic Ocean",
+"Great Western Ocean",
+"Atlantic Sea",
+"Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
+"Atlantick Sea"
+],
+"d": 3,
+"src": "wikidata:Q3569 P403"
+},
+{
+"id": "geo-mouth-Q37620",
+"t": "Rivers",
+"q": "Into which body of water does the Scheldt river flow?",
+"a": "North Sea",
+"alt": [
+"Cimbric Sea",
+"Cymbric Sea",
+"British Ocean",
+"the British Ocean",
+"German Ocean",
+"the German Sea",
+"Cumbric Sea",
+"German Sea",
+"the North Sea"
+],
+"d": 3,
+"src": "wikidata:Q37620 P403"
+},
+{
 "id": "geo-mouth-Q3783",
 "t": "Rivers",
 "q": "Into which body of water does the Amazon River flow?",
 "a": "Atlantic Ocean",
 "alt": [
-"the Atlantic",
+"Atlantick",
 "the Atlantick",
+"the Atlantic Ocean",
 "Great Western Ocean",
 "Atlantic Sea",
-"Atlantick",
-"Atlantic",
-"the Atlantic Ocean",
-"Oceanus",
 "Atlantick Ocean",
+"the Atlantic",
+"Oceanus",
+"Atlantic",
 "Atlantick Sea"
 ],
 "d": 2,
@@ -420,19 +1606,19 @@
 "q": "Into which body of water does the Jordan River flow?",
 "a": "Dead Sea",
 "alt": [
-"Asphaltic Lake",
-"Palus Asphaltites",
-"Death sea",
-"Salt Sea",
 "The Dead Sea",
-"Sea of Arava",
-"Sea of Lot",
-"Asphaltic Pool",
-"Sea of Zoar",
-"Lake Asphaltites",
 "Lake Asphaltitis",
 "Sea of the Arabah",
-"Sea of the Dead"
+"Asphaltic Lake",
+"Sea of the Dead",
+"Sea of Zoar",
+"Lake Asphaltites",
+"Sea of Arava",
+"Palus Asphaltites",
+"Asphaltic Pool",
+"Salt Sea",
+"Sea of Lot",
+"Death sea"
 ],
 "d": 2,
 "src": "wikidata:Q40059 P403"
@@ -443,17 +1629,30 @@
 "q": "Into which body of water does the Mekong River flow?",
 "a": "South China Sea",
 "alt": [
-"Nan Hai",
-"West Philippine Sea",
-"East Vietnamese Sea",
 "the South China Sea",
-"South East Asia Sea",
+"West Philippine Sea",
 "South Sea",
+"Nan Hai",
 "Nan Zhong Guo Hai",
+"South East Asia Sea",
+"East Vietnamese Sea",
 "East Sea"
 ],
 "d": 3,
 "src": "wikidata:Q41179 P403"
+},
+{
+"id": "geo-mouth-Q41983",
+"t": "Rivers",
+"q": "Into which body of water does the Marne river flow?",
+"a": "Seine",
+"alt": [
+"Seine River",
+"river Seine",
+"the Seine"
+],
+"d": 3,
+"src": "wikidata:Q41983 P403"
 },
 {
 "id": "geo-mouth-Q41986",
@@ -461,14 +1660,14 @@
 "q": "Into which body of water does the Meuse river flow?",
 "a": "North Sea",
 "alt": [
-"German Sea",
 "Cimbric Sea",
 "Cymbric Sea",
-"Cumbric Sea",
-"the German Sea",
 "British Ocean",
 "the British Ocean",
 "German Ocean",
+"the German Sea",
+"Cumbric Sea",
+"German Sea",
 "the North Sea"
 ],
 "d": 3,
@@ -480,10 +1679,10 @@
 "q": "Into which body of water does the Brahmaputra River flow?",
 "a": "Ganges",
 "alt": [
-"Ganga",
 "Ganga Nadi",
-"River Ganges",
-"Ganges River"
+"Ganges River",
+"Ganga",
+"River Ganges"
 ],
 "d": 3,
 "src": "wikidata:Q45403 P403"
@@ -495,6 +1694,44 @@
 "a": "Laptev Sea",
 "d": 3,
 "src": "wikidata:Q46841 P403"
+},
+{
+"id": "geo-mouth-Q4814791",
+"t": "Rivers",
+"q": "Into which body of water does the White Nile river flow?",
+"a": "Nile",
+"alt": [
+"Nahr an Nīl",
+"Bahr en Nīl",
+"Shihor",
+"The Nile",
+"Nilus River",
+"River Nile",
+"Nīl River",
+"Nile River",
+"Nahr an Nil"
+],
+"d": 3,
+"src": "wikidata:Q4814791 P403"
+},
+{
+"id": "geo-mouth-Q4915",
+"t": "Rivers",
+"q": "Into which body of water does the Ohio River flow?",
+"a": "Mississippi River",
+"alt": [
+"The Mississippi"
+],
+"d": 3,
+"src": "wikidata:Q4915 P403"
+},
+{
+"id": "geo-mouth-Q5077",
+"t": "Rivers",
+"q": "Into which body of water does the Garonne river flow?",
+"a": "Gironde estuary",
+"d": 3,
+"src": "wikidata:Q5077 P403"
 },
 {
 "id": "geo-mouth-Q5089",
@@ -510,15 +1747,15 @@
 "q": "Into which body of water does the Yangtze River flow?",
 "a": "East China Sea",
 "alt": [
+"Eastern China Sea",
+"Dong Hai",
+"Tung Hai",
 "Eastern Sea",
 "Chinese Sea",
-"Donghai",
-"Dong Hai",
-"the East China Sea",
-"Tung Hai",
 "Tung-hai",
-"East Sea",
-"Eastern China Sea"
+"Donghai",
+"the East China Sea",
+"East Sea"
 ],
 "d": 2,
 "src": "wikidata:Q5413 P403"
@@ -540,11 +1777,71 @@
 "q": "Into which body of water does the Vistula river flow?",
 "a": "Gdańsk Bay",
 "alt": [
-"Bay of Gdańsk",
-"Gulf of Gdańsk"
+"Gulf of Gdańsk",
+"Bay of Gdańsk"
 ],
 "d": 3,
 "src": "wikidata:Q548 P403"
+},
+{
+"id": "geo-mouth-Q55498",
+"t": "Rivers",
+"q": "Into which body of water does the Yalu River flow?",
+"a": "Korea Bay",
+"alt": [
+"West Korea Bay"
+],
+"d": 3,
+"src": "wikidata:Q55498 P403"
+},
+{
+"id": "geo-mouth-Q55500",
+"t": "Rivers",
+"q": "Into which body of water does the Han River flow?",
+"a": "Yellow Sea",
+"alt": [
+"Hwang Hai Sea",
+"Whang-hai Sea",
+"Whang-hai",
+"Huanghai Sea",
+"Huang Hai",
+"Hwang Hai",
+"Huanghai"
+],
+"d": 3,
+"src": "wikidata:Q55500 P403"
+},
+{
+"id": "geo-mouth-Q559661",
+"t": "Rivers",
+"q": "Into which body of water does the Liao River flow?",
+"a": "Yellow Sea",
+"alt": [
+"Hwang Hai Sea",
+"Whang-hai Sea",
+"Whang-hai",
+"Huanghai Sea",
+"Huang Hai",
+"Hwang Hai",
+"Huanghai"
+],
+"d": 3,
+"src": "wikidata:Q559661 P403"
+},
+{
+"id": "geo-mouth-Q5622",
+"t": "Rivers",
+"q": "Into which body of water does the Neman river flow?",
+"a": "Baltic Sea",
+"alt": [
+"Baltic",
+"Sarmatian Ocean",
+"the Baltic",
+"Baltick Sea",
+"East Sea"
+],
+"d": 3,
+"src": "wikidata:Q5622 P403"
 },
 {
 "id": "geo-mouth-Q584",
@@ -552,14 +1849,14 @@
 "q": "Into which body of water does the Rhine river flow?",
 "a": "North Sea",
 "alt": [
-"German Sea",
 "Cimbric Sea",
 "Cymbric Sea",
-"Cumbric Sea",
-"the German Sea",
 "British Ocean",
 "the British Ocean",
 "German Ocean",
+"the German Sea",
+"Cumbric Sea",
+"German Sea",
 "the North Sea"
 ],
 "d": 2,
@@ -571,11 +1868,23 @@
 "q": "Into which body of water does the Rhône river flow?",
 "a": "Mediterranean Sea",
 "alt": [
-"The Mediterranean",
-"the Mediterranean Sea"
+"the Mediterranean Sea",
+"The Mediterranean"
 ],
 "d": 3,
 "src": "wikidata:Q602 P403"
+},
+{
+"id": "geo-mouth-Q63109",
+"t": "Rivers",
+"q": "Into which body of water does the Adda river flow?",
+"a": "Po",
+"alt": [
+"River Po",
+"Po River"
+],
+"d": 3,
+"src": "wikidata:Q63109 P403"
 },
 {
 "id": "geo-mouth-Q643",
@@ -583,14 +1892,14 @@
 "q": "Into which body of water does the Po river flow?",
 "a": "Adriatic Sea",
 "alt": [
-"Adriatic Riviera",
-"the Adriatic",
-"Jadran",
-"Gulph of Venice",
-"Riviera Adriatica",
-"Adria",
 "Gulf of Venice",
-"Mare Adriatico"
+"Gulph of Venice",
+"Jadran",
+"the Adriatic",
+"Adriatic Riviera",
+"Mare Adriatico",
+"Adria",
+"Riviera Adriatica"
 ],
 "d": 3,
 "src": "wikidata:Q643 P403"
@@ -602,8 +1911,8 @@
 "a": "Sea of Okhotsk",
 "alt": [
 "Okhotsk Sea",
-"Kamchatka Sea",
-"Sea of Kamchatka"
+"Sea of Kamchatka",
+"Kamchatka Sea"
 ],
 "d": 3,
 "src": "wikidata:Q6862 P403"
@@ -614,11 +1923,11 @@
 "q": "Into which body of water does the Indus River flow?",
 "a": "Arabian Sea",
 "alt": [
-"Indian Sea",
-"Arab Sea",
-"Erythraean Sea",
 "Darya",
-"Akhzar Sea"
+"Arab Sea",
+"Akhzar Sea",
+"Erythraean Sea",
+"Indian Sea"
 ],
 "d": 2,
 "src": "wikidata:Q7348 P403"
@@ -629,17 +1938,62 @@
 "q": "Into which body of water does the Yellow River flow?",
 "a": "Bohai Sea",
 "alt": [
-"Bohai",
-"Bohai Gulf",
-"Beizhili Gulf",
-"Gulf of Pechili",
 "Gulf of Pe-Chili",
 "Gulf of Chihli",
+"Gulf of Bohai",
+"Bohai",
+"Beizhili Gulf",
 "Gulf of Beizhili",
-"Gulf of Bohai"
+"Gulf of Pechili",
+"Bohai Gulf"
 ],
 "d": 2,
 "src": "wikidata:Q7355 P403"
+},
+{
+"id": "geo-mouth-Q75745",
+"t": "Rivers",
+"q": "Into which body of water does the Selenga river flow?",
+"a": "Lake Baikal",
+"alt": [
+"Baykal",
+"Baikal Sea",
+"Bajkal",
+"Baikal",
+"Ozero Bajkal"
+],
+"d": 3,
+"src": "wikidata:Q75745 P403"
+},
+{
+"id": "geo-mouth-Q78879",
+"t": "Rivers",
+"q": "Into which body of water does the Kolyma river flow?",
+"a": "East Siberian Sea",
+"d": 3,
+"src": "wikidata:Q78879 P403"
+},
+{
+"id": "geo-mouth-Q79082",
+"t": "Rivers",
+"q": "Into which body of water does the Kama river flow?",
+"a": "Volga",
+"alt": [
+"Volga River",
+"Wolga R.",
+"Wolga",
+"Volga R.",
+"River Wolga",
+"R. Volga",
+"Wolga River",
+"River Volga",
+"R. Wolga",
+"Oares (in Greek)",
+"Rha river (in Scythian)",
+"Rā (in Scythian)"
+],
+"d": 3,
+"src": "wikidata:Q79082 P403"
 },
 {
 "id": "geo-mouth-Q80240",
@@ -654,6 +2008,14 @@
 "src": "wikidata:Q80240 P403"
 },
 {
+"id": "geo-mouth-Q8168",
+"t": "Rivers",
+"q": "Into which body of water does the Pechora river flow?",
+"a": "Pechora Sea",
+"d": 3,
+"src": "wikidata:Q8168 P403"
+},
+{
 "id": "geo-mouth-Q8197",
 "t": "Rivers",
 "q": "Into which body of water does the Daugava river flow?",
@@ -662,23 +2024,120 @@
 "src": "wikidata:Q8197 P403"
 },
 {
+"id": "geo-mouth-Q82207",
+"t": "Rivers",
+"q": "Into which body of water does the Indigirka river flow?",
+"a": "East Siberian Sea",
+"d": 3,
+"src": "wikidata:Q82207 P403"
+},
+{
+"id": "geo-mouth-Q82308",
+"t": "Rivers",
+"q": "Into which body of water does the Kuban river flow?",
+"a": "Sea of Azov",
+"alt": [
+"Azov Sea",
+"Maeotian Sea",
+"Maeotian Swamp",
+"Sea of Azof",
+"Sea of Azoff",
+"Lake of Maeotis",
+"Sea of Asov",
+"Meotida",
+"Lake Maeotis",
+"Sea of Maeotis",
+"Maeotis Sea",
+"Sea of Asof",
+"Sea of Asoff"
+],
+"d": 3,
+"src": "wikidata:Q82308 P403"
+},
+{
+"id": "geo-mouth-Q82776",
+"t": "Rivers",
+"q": "Into which body of water does the Terek river flow?",
+"a": "Caspian Sea",
+"alt": [
+"Caspic Sea",
+"Khazar Sea"
+],
+"d": 3,
+"src": "wikidata:Q82776 P403"
+},
+{
+"id": "geo-mouth-Q8319",
+"t": "Rivers",
+"q": "Into which body of water does the Arkansas River flow?",
+"a": "Mississippi River",
+"alt": [
+"The Mississippi"
+],
+"d": 3,
+"src": "wikidata:Q8319 P403"
+},
+{
+"id": "geo-mouth-Q8515",
+"t": "Rivers",
+"q": "Into which body of water does the Kabul River flow?",
+"a": "Indus River",
+"alt": [
+"River Indus",
+"R. Indus",
+"Mehran River",
+"Sindh River",
+"Indus",
+"Sindhu River",
+"Indus R."
+],
+"d": 3,
+"src": "wikidata:Q8515 P403"
+},
+{
 "id": "geo-mouth-Q882739",
 "t": "Rivers",
 "q": "Into which body of water does the Blue Nile river flow?",
 "a": "Nile",
 "alt": [
-"The Nile",
-"Bahr en Nīl",
-"Nile River",
-"Nilus River",
-"Nīl River",
-"Shihor",
 "Nahr an Nīl",
+"Bahr en Nīl",
+"Shihor",
+"The Nile",
+"Nilus River",
 "River Nile",
+"Nīl River",
+"Nile River",
 "Nahr an Nil"
 ],
 "d": 3,
 "src": "wikidata:Q882739 P403"
+},
+{
+"id": "geo-mouth-Q93360",
+"t": "Rivers",
+"q": "Into which body of water does the Bío Bío River flow?",
+"a": "Pacific Ocean",
+"alt": [
+"the Pacific",
+"the Southern Sea",
+"the Pacific Ocean",
+"the Great Southern Sea",
+"the Pacifick",
+"Great Southern Sea",
+"Pacific",
+"Pacifick",
+"Southern Sea",
+"the Southern Ocean",
+"Pacifick Sea",
+"Pacific Sea",
+"Great Southern Ocean",
+"Pacifick Ocean",
+"the Great Southern Ocean",
+"Southern Ocean"
+],
+"d": 3,
+"src": "wikidata:Q93360 P403"
 },
 {
 "id": "geo-mouth-Q973",
@@ -686,12 +2145,12 @@
 "q": "Into which body of water does the Ob river flow?",
 "a": "Kara Sea",
 "alt": [
-"Icy Sea",
-"the Icy Sea",
 "Karskoye More",
-"Karskoye Sea",
+"Icy Sea",
+"the Glacial Sea",
+"the Icy Sea",
 "Glacial Sea",
-"the Glacial Sea"
+"Karskoye Sea"
 ],
 "d": 3,
 "src": "wikidata:Q973 P403"

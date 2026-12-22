@@ -291,22 +291,28 @@ def batch_world_capitals(cs):
 
 
 # How well known something must be to get a question: the number of Wikipedia language
-# editions with an article about it ("sitelinks"). Raised after play-testing showed the
-# bank was too niche (minor rivers through minor cities, tributaries of tributaries).
+# editions with an article about it ("sitelinks").
+# Rule from play-testing: hard is good, but one side of the question must be familiar.
+# "Which country is <obscure place> in?" is fine (you know the countries); "Which river flows
+# through <obscure city>?" with an obscure river is not, so both must be well known there.
 FAME = {
-    "river_city": 120, "river": 60,          # Which river flows through X?
-    "river_mouth": 90, "mouth": 50,          # Into which body of water does X flow?
-    "mountain": 60, "lake": 55, "island": 70, "heritage": 55,
-    "big_city": 60, "highest_point": 30,
+    "river_city": 120, "river": 60,          # Which river flows through X? (both must be known)
+    "river_mouth": 60, "mouth": 40,          # Into which body of water does X flow?
+    "mountain": 0, "lake": 0, "island": 0, "heritage": 0,   # answer is a country: keep them hard
+    "big_city": 25, "highest_point": 10,
 }
 
 REGIONS = {  # country: (kind for "which ___?" questions)
     "Q30": "US state", "Q16": "Canadian province or territory", "Q408": "Australian state or territory",
     "Q668": "Indian state or union territory", "Q155": "Brazilian state", "Q96": "Mexican state",
-    "Q183": "German state", "Q148": "Chinese province or region", "Q17": "Japanese prefecture",
+    "Q183": "German state", "Q148": "Chinese province or region", "Q159": "Russian region",
+    "Q17": "Japanese prefecture", "Q1033": "Nigerian state", "Q414": "Argentine province",
     "Q29": "Spanish autonomous community", "Q38": "Italian region", "Q142": "French region",
-    "Q258": "South African province", "Q39": "Swiss canton", "Q40": "Austrian state", "Q55": "Dutch province",
-}  # trimmed after play-testing: Russia, Nigeria, Indonesia, Colombia, etc. were too niche
+    "Q258": "South African province", "Q843": "Pakistani province", "Q39": "Swiss canton",
+    "Q40": "Austrian state", "Q55": "Dutch province", "Q36": "Polish province", "Q833": "Malaysian state",
+    "Q717": "Venezuelan state", "Q739": "Colombian department", "Q298": "Chilean region",
+    "Q252": "Indonesian province", "Q115": "Ethiopian region", "Q212": "Ukrainian oblast",
+}
 
 
 def tidy_region(name):

@@ -5,8 +5,8 @@
 "q": "Libreville is the capital of which country?",
 "a": "Gabon",
 "alt": [
-"République Gabonaise",
 "Gabonese Republic",
+"République Gabonaise",
 "Republique Gabonaise"
 ],
 "d": 2,
@@ -42,16 +42,16 @@
 "q": "Yamoussoukro is the capital of which country?",
 "a": "Ivory Coast",
 "alt": [
-"Republic of Ivory Coast",
-"The Ivory Coast",
-"Republic of Cote d'Ivoire",
 "Republic of Côte d'Ivoire",
+"Republic of Cote d'Ivoire",
+"The Ivory Coast",
 "Cote Ivoire",
-"Cote d'Ivoire",
-"Cote-d'Ivoire",
 "Côte-d'Ivoire",
-"Cote d'lvoire",
+"Cote-d'Ivoire",
 "Republic of the Ivory Coast",
+"Cote d'lvoire",
+"Republic of Ivory Coast",
+"Cote d'Ivoire",
 "Côte d'Ivoire"
 ],
 "d": 2,
@@ -147,14 +147,14 @@
 "q": "Nouakchott is the capital of which country?",
 "a": "Mauritania",
 "alt": [
-"Muritanya",
 "Agawej",
-"Islamic Republic of Mauritania",
-"Murutaane",
 "Moritani",
-"Gànnaar",
+"Murutaane",
+"Mauretania",
 "Gannaar",
-"Mauretania"
+"Muritanya",
+"Islamic Republic of Mauritania",
+"Gànnaar"
 ],
 "d": 2,
 "src": "wikidata:Q3688 P1376"
@@ -165,9 +165,9 @@
 "q": "Port Louis is the capital of which country?",
 "a": "Mauritius",
 "alt": [
-"Moris",
 "Maurice",
-"Republic of Mauritius"
+"Republic of Mauritius",
+"Moris"
 ],
 "d": 2,
 "src": "wikidata:Q3929 P1376"
@@ -178,11 +178,11 @@
 "q": "Rabat is the capital of which country?",
 "a": "Morocco",
 "alt": [
-"al-Maġrib",
-"Maroc",
-"Kingdom of Morocco",
 "Lmaġrib",
-"Marocco"
+"al-Maġrib",
+"Marocco",
+"Kingdom of Morocco",
+"Maroc"
 ],
 "d": 2,
 "src": "wikidata:Q3551 P1376"
@@ -193,9 +193,9 @@
 "q": "Maputo is the capital of which country?",
 "a": "Mozambique",
 "alt": [
+"Moçambique",
 "República de Moçambique",
-"Republic of Mozambique",
-"Moçambique"
+"Republic of Mozambique"
 ],
 "d": 2,
 "src": "wikidata:Q3889 P1376"
@@ -217,10 +217,10 @@
 "q": "Niamey is the capital of which country?",
 "a": "Niger",
 "alt": [
-"Republic Niger",
-"Republic of Niger",
 "Republic of the Niger",
-"The Niger"
+"Republic of Niger",
+"The Niger",
+"Republic Niger"
 ],
 "d": 2,
 "src": "wikidata:Q3674 P1376"
@@ -244,8 +244,8 @@
 "a": "Uganda",
 "alt": [
 "The Republic of Uganda",
-"Republic of Uganda",
 "Pearl of Africa",
+"Republic of Uganda",
 "Ouganda",
 "Ugandah"
 ],
@@ -314,14 +314,14 @@
 "q": "Khartoum is the capital of which country?",
 "a": "Sudan",
 "alt": [
-"Republic of Sudan",
-"the Sudan",
-"Republic of the Sudan",
-"as-Sudan",
 "as-Sūdān",
 "Soudan",
+"the Sudan",
+"as-Sudan",
 "al-Sudan",
-"North Sudan"
+"North Sudan",
+"Republic of the Sudan",
+"Republic of Sudan"
 ],
 "d": 2,
 "src": "wikidata:Q1963 P1376"
@@ -332,8 +332,8 @@
 "q": "Mbabane is the capital of which country?",
 "a": "Eswatini",
 "alt": [
-"Umbuso weSwatini",
 "Kingdom of Swaziland",
+"Umbuso weSwatini",
 "Swaziland"
 ],
 "d": 2,
@@ -345,8 +345,8 @@
 "q": "Lobamba is the capital of which country?",
 "a": "Eswatini",
 "alt": [
-"Umbuso weSwatini",
 "Kingdom of Swaziland",
+"Umbuso weSwatini",
 "Swaziland"
 ],
 "d": 3,
@@ -410,14 +410,14 @@
 "q": "London is the capital of which country?",
 "a": "United Kingdom",
 "alt": [
-"Great Britain and Northern Ireland",
-"Great Britain",
-"the UK",
-"the United Kingdom",
-"U K",
-"United Kingdom of Great Britain and Northern Ireland",
 "G B",
+"United Kingdom of Great Britain and Northern Ireland",
 "the United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"Great Britain",
+"U K",
+"the United Kingdom",
+"Great Britain and Northern Ireland",
 "Britain"
 ],
 "d": 1,
@@ -429,13 +429,13 @@
 "q": "Beijing is the capital of which country?",
 "a": "China",
 "alt": [
-"The PRC",
-"Communist China",
-"P.R.C.",
 "Red China",
+"P.R.C.",
 "PR China",
-"China PR",
-"the People's Republic of China"
+"Communist China",
+"The PRC",
+"the People's Republic of China",
+"China PR"
 ],
 "d": 1,
 "src": "wikidata:Q956 P1376"
@@ -476,13 +476,13 @@
 "q": "Tokyo is the capital of which country?",
 "a": "Japan",
 "alt": [
-"Land of Rising Sun",
-"Iapan",
-"Land of the Rising Sun",
 "Nihon-koku",
+"Nippon-koku",
 "Iapon",
+"Land of the Rising Sun",
 "State of Japan",
-"Nippon-koku"
+"Iapan",
+"Land of Rising Sun"
 ],
 "d": 1,
 "src": "wikidata:Q1490 P1376"
@@ -504,15 +504,15 @@
 "q": "Minsk is the capital of which country?",
 "a": "Belarus",
 "alt": [
+"Bielorussia",
 "White Russia",
+"Byelorussia",
 "Byeloruss",
 "Respublika Belarus'",
-"Belorussia",
 "Bielaruś",
-"Bielorussia",
-"Republic of Belarus",
+"Belorussia",
 "Respublika Bielaruś",
-"Byelorussia",
+"Republic of Belarus",
 "White Ruthenia"
 ],
 "d": 1,
@@ -524,9 +524,9 @@
 "q": "Reykjavík is the capital of which country?",
 "a": "Iceland",
 "alt": [
-"Republic of Iceland",
-"Isl.",
 "Icelandic republic",
+"Isl.",
+"Republic of Iceland",
 "Ysland"
 ],
 "d": 2,
@@ -539,8 +539,8 @@
 "a": "Estonia",
 "alt": [
 "Republic of Estonia",
-"Eesti Vabariik",
-"Estland"
+"Estland",
+"Eesti Vabariik"
 ],
 "d": 1,
 "src": "wikidata:Q1770 P1376"
@@ -562,12 +562,12 @@
 "q": "Riga is the capital of which country?",
 "a": "Latvia",
 "alt": [
-"Latvija",
 "Latvijas Republika",
-"Latveja",
-"Republic of Latvia",
+"Latvejas Republika",
 "Latvian Republic",
-"Latvejas Republika"
+"Republic of Latvia",
+"Latvija",
+"Latveja"
 ],
 "d": 1,
 "src": "wikidata:Q1773 P1376"
@@ -579,8 +579,8 @@
 "a": "Ukraine",
 "alt": [
 "Ukr.",
-"Ukraïna",
-"Ukrainia"
+"Ukrainia",
+"Ukraïna"
 ],
 "d": 1,
 "src": "wikidata:Q1899 P1376"
@@ -615,9 +615,9 @@
 "a": "Slovenia",
 "alt": [
 "svn",
-"Republic of Slovenia",
+"Slovenija",
 "slo",
-"Slovenija"
+"Republic of Slovenia"
 ],
 "d": 2,
 "src": "wikidata:Q437 P1376"
@@ -663,12 +663,12 @@
 "q": "Skopje is the capital of which country?",
 "a": "North Macedonia",
 "alt": [
-"Makedonia",
-"Republic of Macedonia",
 "Macedonia",
+"FYR Macedonia",
+"Republic of Macedonia",
 "Republic of North Macedonia",
-"Former Yugoslav Republic of Macedonia",
-"FYR Macedonia"
+"Makedonia",
+"Former Yugoslav Republic of Macedonia"
 ],
 "d": 2,
 "src": "wikidata:Q384 P1376"
@@ -679,12 +679,12 @@
 "q": "Tirana is the capital of which country?",
 "a": "Albania",
 "alt": [
-"Shqipërisë",
 "Republic of Albania",
-"Republika Popullore e Shqiperise",
-"People's Republic of Albania",
 "People's Socialist Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise"
+"People's Republic of Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë",
+"Republika Popullore e Shqiperise"
 ],
 "d": 1,
 "src": "wikidata:Q19689 P1376"
@@ -706,10 +706,10 @@
 "q": "Sarajevo is the capital of which country?",
 "a": "Bosnia and Herzegovina",
 "alt": [
-"B&H",
+"Bosnia and Hercegovina",
 "Bosnia & Herzegovina",
-"Bosnia-Herzegovina",
-"Bosnia and Hercegovina"
+"B&H",
+"Bosnia-Herzegovina"
 ],
 "d": 2,
 "src": "wikidata:Q11194 P1376"
@@ -731,8 +731,8 @@
 "q": "Nicosia is the capital of which country?",
 "a": "Cyprus",
 "alt": [
-"Republic of Cyprus",
 "Greek Cypriot State",
+"Republic of Cyprus",
 "Greek Administration of Southern Cyprus"
 ],
 "d": 2,
@@ -744,10 +744,10 @@
 "q": "Tbilisi is the capital of which country?",
 "a": "Georgia",
 "alt": [
-"Sakartvelo",
+"Georgia (Sakartvelo)",
 "Georgia (country)",
-"Republic of Georgia",
-"Georgia (Sakartvelo)"
+"Sakartvelo",
+"Republic of Georgia"
 ],
 "d": 1,
 "src": "wikidata:Q994 P1376"
@@ -758,8 +758,8 @@
 "q": "Astana is the capital of which country?",
 "a": "Kazakhstan",
 "alt": [
-"Republic of Kazakhstan",
-"Republic of Qazaqstan"
+"Republic of Qazaqstan",
+"Republic of Kazakhstan"
 ],
 "d": 1,
 "src": "wikidata:Q1520 P1376"
@@ -834,9 +834,9 @@
 "q": "Cape Town is the capital of which country?",
 "a": "South Africa",
 "alt": [
-"Republic of South Africa",
+"zaf",
 "R.S.A.",
-"zaf"
+"Republic of South Africa"
 ],
 "d": 1,
 "src": "wikidata:Q5465 P1376"
@@ -847,9 +847,9 @@
 "q": "Pretoria is the capital of which country?",
 "a": "South Africa",
 "alt": [
-"Republic of South Africa",
+"zaf",
 "R.S.A.",
-"zaf"
+"Republic of South Africa"
 ],
 "d": 2,
 "src": "wikidata:Q3926 P1376"
@@ -860,9 +860,9 @@
 "q": "Bloemfontein is the capital of which country?",
 "a": "South Africa",
 "alt": [
-"Republic of South Africa",
+"zaf",
 "R.S.A.",
-"zaf"
+"Republic of South Africa"
 ],
 "d": 2,
 "src": "wikidata:Q37701 P1376"
@@ -873,8 +873,8 @@
 "q": "Algiers is the capital of which country?",
 "a": "Algeria",
 "alt": [
-"People's Democratic Republic of Algeria",
 "Dzayer",
+"People's Democratic Republic of Algeria",
 "Djazaïr"
 ],
 "d": 2,
@@ -897,8 +897,8 @@
 "q": "Dublin is the capital of which country?",
 "a": "Ireland",
 "alt": [
-"Irish Republic",
 "Southern Ireland",
+"Irish Republic",
 "Éire"
 ],
 "d": 1,
@@ -941,8 +941,8 @@
 "a": "Netherlands",
 "alt": [
 "Nederlanden",
-"the Netherlands",
 "Kingdom of Netherlands",
+"the Netherlands",
 "Holland"
 ],
 "d": 1,
@@ -954,26 +954,26 @@
 "q": "Washington, D.C. is the capital of which country?",
 "a": "United States",
 "alt": [
-"U. S. A.",
-"the U.S.",
-"the United States",
-"U. S.",
-"the US of A",
-"the U.S.A.",
-"Murica",
-"the US",
-"US of A",
-"the United States of America",
-"the U.S. of America",
 "'Murica",
-"the U.S. of A",
+"US of A",
+"the US",
 "Merica",
 "United States of America",
-"the US of America",
 "the USA",
+"U. S.",
+"the United States",
 "the States",
-"U.S. of America",
+"Murica",
 "US of America",
+"the US of A",
+"the US of America",
+"the U.S.A.",
+"the U.S. of A",
+"U. S. A.",
+"the U.S.",
+"U.S. of America",
+"the United States of America",
+"the U.S. of America",
 "America"
 ],
 "d": 1,
@@ -996,11 +996,11 @@
 "q": "Helsinki is the capital of which country?",
 "a": "Finland",
 "alt": [
-"Republic of Finland",
-"Finnia",
 "Land of Thousand Lakes",
+"Republiken Finland",
+"Republic of Finland",
 "Suomen tasavalta",
-"Republiken Finland"
+"Finnia"
 ],
 "d": 1,
 "src": "wikidata:Q1757 P1376"
@@ -1011,8 +1011,8 @@
 "q": "Stockholm is the capital of which country?",
 "a": "Sweden",
 "alt": [
-"Swedish Kingdom",
-"Kingdom of Sweden"
+"Kingdom of Sweden",
+"Swedish Kingdom"
 ],
 "d": 1,
 "src": "wikidata:Q1754 P1376"
@@ -1056,8 +1056,8 @@
 "q": "Rome is the capital of which country?",
 "a": "Italy",
 "alt": [
-"Republic of Italy",
-"Italian Republic"
+"Italian Republic",
+"Republic of Italy"
 ],
 "d": 1,
 "src": "wikidata:Q220 P1376"
@@ -1081,8 +1081,8 @@
 "q": "Manama is the capital of which country?",
 "a": "Bahrain",
 "alt": [
-"Dawlat al-Bahrain",
 "Kingdom of Bahrain",
+"Dawlat al-Bahrain",
 "Bahrein Islands"
 ],
 "d": 2,
@@ -1127,17 +1127,17 @@
 "q": "Canberra is the capital of which country?",
 "a": "Australia",
 "alt": [
-"Nova Hollandia",
 "New Hollandia",
-"Commonwealth of Australia",
 "New Holland",
-"'Straya",
-"Stria",
-"Aussieland",
-"The Commonwealth of Australia",
-"Down Under",
 "Stralia",
-"Straya"
+"Straya",
+"Down Under",
+"The Commonwealth of Australia",
+"Stria",
+"Commonwealth of Australia",
+"Aussieland",
+"'Straya",
+"Nova Hollandia"
 ],
 "d": 2,
 "src": "wikidata:Q3114 P1376"
@@ -1148,9 +1148,9 @@
 "q": "Athens is the capital of which country?",
 "a": "Greece",
 "alt": [
-"Hellenic Republic",
+"Hellas, Greece",
 "Greek Republic",
-"Hellas, Greece"
+"Hellenic Republic"
 ],
 "d": 1,
 "src": "wikidata:Q1524 P1376"
@@ -1161,9 +1161,9 @@
 "q": "Buenos Aires is the capital of which country?",
 "a": "Argentina",
 "alt": [
-"Republic of Argentina",
 "Argentine Republic",
-"Republica Argentina"
+"Republica Argentina",
+"Republic of Argentina"
 ],
 "d": 1,
 "src": "wikidata:Q1486 P1376"
@@ -1188,9 +1188,9 @@
 "a": "North Korea",
 "alt": [
 "DPRK",
+"N. Korea",
 "Democratic People's Republic of Korea",
-"DPR Korea",
-"N. Korea"
+"DPR Korea"
 ],
 "d": 2,
 "src": "wikidata:Q18808 P1376"
@@ -1201,10 +1201,10 @@
 "q": "Phnom Penh is the capital of which country?",
 "a": "Cambodia",
 "alt": [
-"Campuchia",
 "Camboya",
-"Kampuchea",
 "Kamboja",
+"Kampuchea",
+"Campuchia",
 "Kambodzha",
 "Kingdom of Cambodia"
 ],
@@ -1217,8 +1217,8 @@
 "q": "Ankara is the capital of which country?",
 "a": "Turkey",
 "alt": [
-"Republic of Turkey",
 "Republic of Türkiye",
+"Republic of Turkey",
 "Türkiye"
 ],
 "d": 1,
@@ -1241,8 +1241,8 @@
 "q": "Dili is the capital of which country?",
 "a": "Timor-Leste",
 "alt": [
-"Democratic Republic of Timor-Leste",
-"East Timor"
+"East Timor",
+"Democratic Republic of Timor-Leste"
 ],
 "d": 2,
 "src": "wikidata:Q9310 P1376"
@@ -1276,16 +1276,16 @@
 "q": "New Delhi is the capital of which country?",
 "a": "India",
 "alt": [
-"Hindustan",
 "Bharata",
-"Al Hind",
-"Tenjiku",
+"Indostan",
 "Republic of India",
 "Tianzhu",
 "Hindoostan",
-"Indostan",
+"Bharatvarsh",
 "Bharat Ganarajya",
-"Bharatvarsh"
+"Tenjiku",
+"Al Hind",
+"Hindustan"
 ],
 "d": 1,
 "src": "wikidata:Q987 P1376"
@@ -1307,9 +1307,9 @@
 "q": "Nukuʻalofa is the capital of which country?",
 "a": "Tonga",
 "alt": [
+"Kingdom of Tonga",
 "Friendly Islands",
-"Tonga Islands",
-"Kingdom of Tonga"
+"Tonga Islands"
 ],
 "d": 3,
 "src": "wikidata:Q38834 P1376"
@@ -1343,9 +1343,9 @@
 "q": "Port Vila is the capital of which country?",
 "a": "Vanuatu",
 "alt": [
-"van",
+"Republic of Vanuatu",
 "vut",
-"Republic of Vanuatu"
+"van"
 ],
 "d": 2,
 "src": "wikidata:Q37806 P1376"
@@ -1367,13 +1367,13 @@
 "q": "Ngerulmud is the capital of which country?",
 "a": "Palau",
 "alt": [
-"Republic of Belau",
-"Pelew islands",
-"Pellew",
-"Belau",
-"Republic of Palau",
 "Peeloo",
-"Pelew"
+"Pelew",
+"Pellew",
+"Pelew islands",
+"Republic of Belau",
+"Belau",
+"Republic of Palau"
 ],
 "d": 3,
 "src": "wikidata:Q515229 P1376"
@@ -1384,10 +1384,10 @@
 "q": "Yaren District is the capital of which country?",
 "a": "Nauru",
 "alt": [
+"Republic of Naoero",
 "Republic of Nauru",
-"Pleasant Island",
 "Naoero",
-"Republic of Naoero"
+"Pleasant Island"
 ],
 "d": 3,
 "src": "wikidata:Q31026 P1376"
@@ -1398,9 +1398,9 @@
 "q": "Palikir is the capital of which country?",
 "a": "Micronesia",
 "alt": [
-"Fed. Sts. of Micronesia",
 "Fed. Sts. Micronesia",
-"Federated States of Micronesia, FSM"
+"Federated States of Micronesia, FSM",
+"Fed. Sts. of Micronesia"
 ],
 "d": 3,
 "src": "wikidata:Q42751 P1376"
@@ -1445,8 +1445,8 @@
 "q": "Suva is the capital of which country?",
 "a": "Fiji",
 "alt": [
-"Viti",
 "Matanitu Tugalala o Viti",
+"Viti",
 "Republic of the Fiji Islands",
 "Republic of Fiji"
 ],
@@ -1459,9 +1459,9 @@
 "q": "Caracas is the capital of which country?",
 "a": "Venezuela",
 "alt": [
+"Bolivarian Republic of Venezuela",
 "BR Venezuela",
-"Republic of Venezuela",
-"Bolivarian Republic of Venezuela"
+"Republic of Venezuela"
 ],
 "d": 2,
 "src": "wikidata:Q1533 P1376"
@@ -1472,11 +1472,11 @@
 "q": "Paramaribo is the capital of which country?",
 "a": "Suriname",
 "alt": [
-"Surinam",
 "Republic of Suriname",
-"Republic of Surinam",
 "Dutch Guiana",
-"Surrinam"
+"Surinam",
+"Surrinam",
+"Republic of Surinam"
 ],
 "d": 2,
 "src": "wikidata:Q3001 P1376"
@@ -1487,8 +1487,8 @@
 "q": "Asunción is the capital of which country?",
 "a": "Paraguay",
 "alt": [
-"Heart of South America",
-"Republic of Paraguay"
+"Republic of Paraguay",
+"Heart of South America"
 ],
 "d": 2,
 "src": "wikidata:Q2933 P1376"
@@ -1499,8 +1499,8 @@
 "q": "Georgetown is the capital of which country?",
 "a": "Guyana",
 "alt": [
-"Co-operative Republic of Guyana",
-"Republic of Guyana"
+"Republic of Guyana",
+"Co-operative Republic of Guyana"
 ],
 "d": 2,
 "src": "wikidata:Q10717 P1376"
@@ -1511,10 +1511,10 @@
 "q": "Quito is the capital of which country?",
 "a": "Ecuador",
 "alt": [
-"The Ecuadorian State",
 "Republic of the Equator",
 "Republic of Ecuador",
-"Republic of Equator"
+"Republic of Equator",
+"The Ecuadorian State"
 ],
 "d": 2,
 "src": "wikidata:Q2900 P1376"
@@ -1525,8 +1525,8 @@
 "q": "Bogotá is the capital of which country?",
 "a": "Colombia",
 "alt": [
-"Republic of Colombia",
 "The Republic of Colombia",
+"Republic of Colombia",
 "Columbia"
 ],
 "d": 1,
@@ -1538,9 +1538,9 @@
 "q": "La Paz is the capital of which country?",
 "a": "Bolivia",
 "alt": [
+"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia",
-"Republic of Bolivia"
+"Plurinational State of Bolivia"
 ],
 "d": 2,
 "src": "wikidata:Q1491 P1376"
@@ -1551,9 +1551,9 @@
 "q": "Sucre is the capital of which country?",
 "a": "Bolivia",
 "alt": [
+"Republic of Bolivia",
 "Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia",
-"Republic of Bolivia"
+"Plurinational State of Bolivia"
 ],
 "d": 2,
 "src": "wikidata:Q2907 P1376"
@@ -1576,15 +1576,15 @@
 "q": "Copenhagen is the capital of which country?",
 "a": "Denmark",
 "alt": [
-"Danish Realm",
-"Kongeriget Danmark",
-"Danmarks Rige",
-"Danish Commonwealth",
-"Danmarkar Ríki",
 "Danmarkip Naalagaaffik",
+"Danish Realm",
 "Kongsríki Danmarkar",
 "Kunngeqarfik Danmarki",
-"Realm of Denmark"
+"Kongeriget Danmark",
+"Danish Commonwealth",
+"Realm of Denmark",
+"Danmarkar Ríki",
+"Danmarks Rige"
 ],
 "d": 1,
 "src": "wikidata:Q1748 P1376"
@@ -1596,10 +1596,10 @@
 "a": "Saint Vincent and the Grenadines",
 "alt": [
 "St Vincent and the Grenadines",
-"St Vincent",
-"Saint Vincent",
-"vct",
 "St. Vincent and the Grenadines",
+"vct",
+"Saint Vincent",
+"St Vincent",
 "St. Vincent"
 ],
 "d": 3,
@@ -1611,11 +1611,11 @@
 "q": "Castries is the capital of which country?",
 "a": "Saint Lucia",
 "alt": [
-"Iyonola",
-"St Lucia",
 "lca",
+"Hewanorra",
+"St Lucia",
 "St. Lucia",
-"Hewanorra"
+"Iyonola"
 ],
 "d": 2,
 "src": "wikidata:Q41699 P1376"
@@ -1627,14 +1627,14 @@
 "a": "Saint Kitts and Nevis",
 "alt": [
 "Kitts and Nevis",
-"St Kitts and Nevis",
-"St. Kitts and Nevis",
-"Federation of Saint Kitts and Nevis",
-"St Kitts & Nevis",
 "St. Kitts & Nevis",
-"Saint Christopher and Nevis",
 "Federation of Saint Christopher and Nevis",
-"Kitts & Nevis"
+"St. Kitts and Nevis",
+"Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"Kitts & Nevis",
+"Federation of Saint Kitts and Nevis",
+"St Kitts and Nevis"
 ],
 "d": 3,
 "src": "wikidata:Q41295 P1376"
@@ -1702,8 +1702,8 @@
 "q": "Tegucigalpa is the capital of which country?",
 "a": "Honduras",
 "alt": [
-"Honduran Republic",
-"Republic of Honduras"
+"Republic of Honduras",
+"Honduran Republic"
 ],
 "d": 2,
 "src": "wikidata:Q3238 P1376"
@@ -1715,8 +1715,8 @@
 "a": "Dominica",
 "alt": [
 "The Commonwealth of Dominica",
-"Commonwealth of Dominica",
 "Wai'tu kubuli",
+"Commonwealth of Dominica",
 "Island of Dominica"
 ],
 "d": 3,
@@ -1728,10 +1728,10 @@
 "q": "Santo Domingo is the capital of which country?",
 "a": "Dominican Republic",
 "alt": [
-"DomRep",
-"Dominicana",
 "República Dominicana",
-"Republica Dominicana"
+"Republica Dominicana",
+"Dominicana",
+"DomRep"
 ],
 "d": 2,
 "src": "wikidata:Q34820 P1376"
@@ -1742,10 +1742,10 @@
 "q": "Cairo is the capital of which country?",
 "a": "Egypt",
 "alt": [
-"Republic of Egypt",
-"Rep. Egypt",
 "Misr",
+"Rep. Egypt",
 "Arab Republic of Egypt",
+"Republic of Egypt",
 "Arab Rep. Egypt"
 ],
 "d": 1,
@@ -1757,10 +1757,10 @@
 "q": "Port-au-Prince is the capital of which country?",
 "a": "Haiti",
 "alt": [
-"Ayiti",
-"Haitian Republic",
+"Hayti",
 "Republic of Haiti",
-"Hayti"
+"Haitian Republic",
+"Ayiti"
 ],
 "d": 2,
 "src": "wikidata:Q34261 P1376"
@@ -1771,8 +1771,8 @@
 "q": "San Salvador is the capital of which country?",
 "a": "El Salvador",
 "alt": [
-"Salvador",
-"Republic of El Salvador"
+"Republic of El Salvador",
+"Salvador"
 ],
 "d": 2,
 "src": "wikidata:Q3110 P1376"
@@ -1829,8 +1829,8 @@
 "q": "Sanaa is the capital of which country?",
 "a": "Yemen",
 "alt": [
-"Republic of Yemen",
-"Rep. Yemen"
+"Rep. Yemen",
+"Republic of Yemen"
 ],
 "d": 2,
 "src": "wikidata:Q2471 P1376"
@@ -1841,8 +1841,8 @@
 "q": "Aden is the capital of which country?",
 "a": "Yemen",
 "alt": [
-"Republic of Yemen",
-"Rep. Yemen"
+"Rep. Yemen",
+"Republic of Yemen"
 ],
 "d": 3,
 "src": "wikidata:Q131694 P1376"
@@ -1853,11 +1853,11 @@
 "q": "Amman is the capital of which country?",
 "a": "Jordan",
 "alt": [
-"Kingdom of Jordan",
+"Yarden",
 "Hashemite Kingdom of Jordan",
 "State of Jordan",
-"Yarden",
-"Giordania"
+"Giordania",
+"Kingdom of Jordan"
 ],
 "d": 2,
 "src": "wikidata:Q3805 P1376"
@@ -1903,9 +1903,9 @@
 "a": "Lebanon",
 "alt": [
 "Lubnan",
-"State of Lebanon",
+"Lebanese Republic",
 "Republic of Lebanon",
-"Lebanese Republic"
+"State of Lebanon"
 ],
 "d": 2,
 "src": "wikidata:Q3820 P1376"
@@ -1927,8 +1927,8 @@
 "q": "Kuala Lumpur is the capital of which country?",
 "a": "Malaysia",
 "alt": [
-"Federation of Malaysia",
-"Malaysia Federation"
+"Malaysia Federation",
+"Federation of Malaysia"
 ],
 "d": 2,
 "src": "wikidata:Q1865 P1376"
@@ -1939,8 +1939,8 @@
 "q": "Putrajaya is the capital of which country?",
 "a": "Malaysia",
 "alt": [
-"Federation of Malaysia",
-"Malaysia Federation"
+"Malaysia Federation",
+"Federation of Malaysia"
 ],
 "d": 3,
 "src": "wikidata:Q182378 P1376"
@@ -1952,8 +1952,8 @@
 "a": "Myanmar",
 "alt": [
 "Birmania",
-"Republic of the Union of Myanmar",
 "Union of Burma",
+"Republic of the Union of Myanmar",
 "Burma"
 ],
 "d": 2,
@@ -1966,36 +1966,36 @@
 "a": "Nepal",
 "alt": [
 "Ne-pel",
-"Necbal",
-"Bal-yul",
-"Nepaul",
-"Bal-po'i yul",
-"Paï-pou",
-"Nipal",
-"Palpou",
-"Naipala",
-"Pa-eul-pou",
-"Pai-pou",
-"Balpo-yul",
-"Nepall",
-"Naipál",
-"Pa-lo-pou",
-"Nercerri",
-"Nei-pal",
-"Ni-po-lo",
-"Nehpal",
 "Balpo",
-"Nekbal",
-"Bal-bo",
-"Pa-le-pou",
-"Nekpal",
-"Ni-po-louo",
-"Palpa",
-"Niepal",
+"Nei-pal",
 "Népaal",
 "Balbo",
+"Palpa",
+"Nepall",
+"Balpo-yul",
+"Bal-bo",
+"Bal-yul",
+"Nepaul",
+"Pa-eul-pou",
+"Nekpal",
 "Federal Democratic Republic of Nepal",
-"Naipála"
+"Paï-pou",
+"Pa-lo-pou",
+"Ni-po-lo",
+"Naipala",
+"Nehpal",
+"Naipála",
+"Pai-pou",
+"Palpou",
+"Nercerri",
+"Ni-po-louo",
+"Nipal",
+"Nekbal",
+"Niepal",
+"Pa-le-pou",
+"Necbal",
+"Bal-po'i yul",
+"Naipál"
 ],
 "d": 2,
 "src": "wikidata:Q3037 P1376"
@@ -2006,9 +2006,9 @@
 "q": "Muscat is the capital of which country?",
 "a": "Oman",
 "alt": [
-"Uman",
+"Sultanate of Oman",
 "omn",
-"Sultanate of Oman"
+"Uman"
 ],
 "d": 2,
 "src": "wikidata:Q3826 P1376"
@@ -2031,8 +2031,8 @@
 "q": "Doha is the capital of which country?",
 "a": "Qatar",
 "alt": [
-"qat",
-"State of Qatar"
+"State of Qatar",
+"qat"
 ],
 "d": 2,
 "src": "wikidata:Q3861 P1376"
@@ -2055,14 +2055,14 @@
 "q": "Colombo is the capital of which country?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 2,
 "src": "wikidata:Q35381 P1376"
@@ -2073,14 +2073,14 @@
 "q": "Sri Jayawardenepura Kotte is the capital of which country?",
 "a": "Sri Lanka",
 "alt": [
-"Ceylan",
-"sri",
-"Lanka, Sri",
 "Taprobane",
-"Serendib",
+"sri",
 "lke",
-"Srilanka",
-"Democratic Socialist Republic of Sri Lanka"
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"Ceylan",
+"Serendib",
+"Srilanka"
 ],
 "d": 3,
 "src": "wikidata:Q41963 P1376"
@@ -2091,8 +2091,8 @@
 "q": "Damascus is the capital of which country?",
 "a": "Syria",
 "alt": [
-"Syrian Arab Republic",
-"Sūriyā"
+"Sūriyā",
+"Syrian Arab Republic"
 ],
 "d": 1,
 "src": "wikidata:Q3766 P1376"
@@ -2114,16 +2114,16 @@
 "q": "Taipei is the capital of which country?",
 "a": "Taiwan",
 "alt": [
-"Republic of China",
-"Nationalist China",
-"Free China",
-"The ROC",
-"Chunghwa Minkwo",
-"China, Republic of",
 "Chinese Taipei",
 "Republic of China (Taiwan)",
+"Republic of China",
 "Chunghwa Minkuo",
+"Chunghwa Minkwo",
 "Chinese Republic",
+"The ROC",
+"Nationalist China",
+"Free China",
+"China, Republic of",
 "Taiwan ROC"
 ],
 "d": 2,
@@ -2135,13 +2135,13 @@
 "q": "Bangkok is the capital of which country?",
 "a": "Thailand",
 "alt": [
-"The Kingdom of Thailand",
-"The Kingdom of Siam",
-"Kingdom of Siam",
 "Thai",
 "Prathet Thai",
-"Ratcha-anachak Thai",
-"Kingdom of Thailand"
+"Kingdom of Thailand",
+"The Kingdom of Thailand",
+"Kingdom of Siam",
+"The Kingdom of Siam",
+"Ratcha-anachak Thai"
 ],
 "d": 1,
 "src": "wikidata:Q1861 P1376"
@@ -2163,12 +2163,12 @@
 "q": "Abu Dhabi is the capital of which country?",
 "a": "United Arab Emirates",
 "alt": [
-"U.A.E.",
-"the UAE",
-"the Emirates",
-"Emirates",
 "the U.A.E.",
-"the United Arab Emirates"
+"the Emirates",
+"the United Arab Emirates",
+"the UAE",
+"U.A.E.",
+"Emirates"
 ],
 "d": 2,
 "src": "wikidata:Q1519 P1376"
@@ -2192,15 +2192,15 @@
 "a": "South Korea",
 "alt": [
 "Rep. Korea",
-"Republic of Korea",
-"Daehan Minguk",
-"Choson",
+"Silla",
 "Daehanminguk",
 "Hanguk",
 "S. Korea",
-"Korea Republic",
 "Korea (South)",
-"Silla"
+"Korea Republic",
+"Choson",
+"Daehan Minguk",
+"Republic of Korea"
 ],
 "d": 1,
 "src": "wikidata:Q8684 P1376"
@@ -2212,12 +2212,12 @@
 "a": "Afghanistan",
 "alt": [
 "Affghaunistan",
-"Afghania",
+"Afghaunistaun",
+"Affghanistan",
+"Afghanisthan",
 "Affghanisthan",
 "Afghaunistan",
-"Affghanistan",
-"Afghaunistaun",
-"Afghanisthan"
+"Afghania"
 ],
 "d": 1,
 "src": "wikidata:Q5838 P1376"
@@ -2229,9 +2229,9 @@
 "a": "Bangladesh",
 "alt": [
 "Country of Bengal",
-"Bangla Desh",
+"Land of Bengal",
 "People's Republic of Bangladesh",
-"Land of Bengal"
+"Bangla Desh"
 ],
 "d": 1,
 "src": "wikidata:Q1354 P1376"
@@ -2276,8 +2276,8 @@
 "q": "Bandar Seri Begawan is the capital of which country?",
 "a": "Brunei",
 "alt": [
-"Negara Brunei Darussalam",
-"Nation of Brunei, the Abode of Peace"
+"Nation of Brunei, the Abode of Peace",
+"Negara Brunei Darussalam"
 ],
 "d": 2,
 "src": "wikidata:Q9279 P1376"
@@ -2302,8 +2302,8 @@
 "q": "Manila is the capital of which country?",
 "a": "Philippines",
 "alt": [
-"Philippine Islands",
 "Republic of the Philippines",
+"Philippine Islands",
 "The Philippines"
 ],
 "d": 2,
@@ -2349,10 +2349,10 @@
 "q": "Harare is the capital of which country?",
 "a": "Zimbabwe",
 "alt": [
-"Zimbabwe Rhodesia",
-"Republic of Zimbabwe",
 "Rhodesia",
-"Southern Rhodesia"
+"Southern Rhodesia",
+"Zimbabwe Rhodesia",
+"Republic of Zimbabwe"
 ],
 "d": 2,
 "src": "wikidata:Q3921 P1376"
@@ -2397,8 +2397,8 @@
 "q": "Gaborone is the capital of which country?",
 "a": "Botswana",
 "alt": [
-"Lefatshe la Botswana",
-"Republic of Botswana"
+"Republic of Botswana",
+"Lefatshe la Botswana"
 ],
 "d": 2,
 "src": "wikidata:Q3919 P1376"
@@ -2420,9 +2420,9 @@
 "q": "Gitega is the capital of which country?",
 "a": "Burundi",
 "alt": [
+"Republika y'Uburundi",
 "Republic of Burundi",
-"Gouvernement du Burundi",
-"Republika y'Uburundi"
+"Gouvernement du Burundi"
 ],
 "d": 3,
 "src": "wikidata:Q167551 P1376"
@@ -2433,14 +2433,14 @@
 "q": "Moroni is the capital of which country?",
 "a": "Comoros",
 "alt": [
-"ouvoimoja wakomori",
-"Union des Comores",
-"Juzur al-Qumur",
-"the Comoros",
 "Union of the Comoros",
+"Union des Comores",
 "Massiwa ya komori",
-"Udzima wa Komori",
-"Juzur al-Qamar"
+"the Comoros",
+"ouvoimoja wakomori",
+"Juzur al-Qamar",
+"Juzur al-Qumur",
+"Udzima wa Komori"
 ],
 "d": 2,
 "src": "wikidata:Q3901 P1376"
@@ -2451,12 +2451,12 @@
 "q": "Brazzaville is the capital of which country?",
 "a": "Republic of the Congo",
 "alt": [
+"Republic of Congo",
 "Congo (Brazzaville)",
+"République du Congo",
 "Congo Republic",
 "Republique du Congo",
-"République du Congo",
 "Rep. Congo",
-"Republic of Congo",
 "Congo",
 "Congo Brazzaville"
 ],
@@ -2469,12 +2469,12 @@
 "q": "Kinshasa is the capital of which country?",
 "a": "Democratic Republic of the Congo",
 "alt": [
+"Democratic Republic of Congo",
 "Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"Dem. Republic of the Congo",
-"DR Congo",
 "D.R.C.",
-"Democratic Republic of Congo",
+"DR Congo",
+"Dem. Republic of the Congo",
 "Dem. Republic of Congo",
 "Congo Kinshasa"
 ],

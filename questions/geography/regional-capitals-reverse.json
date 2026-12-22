@@ -5,12 +5,12 @@
 "q": "Lansing is the capital of which US state?",
 "a": "Michigan",
 "alt": [
+"US-MI",
 "Great Lakes State",
 "Mich.",
+"State of Michigan",
 "Michigan, United States",
-"US-MI",
-"Wolverine State",
-"State of Michigan"
+"Wolverine State"
 ],
 "d": 1,
 "src": "wikidata:Q28237 P1376"
@@ -23,8 +23,8 @@
 "alt": [
 "American Virgin Islands",
 "US Virgin Islands",
-"the United States Virgin Islands",
-"Virgin Islands of the United States"
+"Virgin Islands of the United States",
+"the United States Virgin Islands"
 ],
 "d": 1,
 "src": "wikidata:Q51681 P1376"
@@ -36,15 +36,15 @@
 "a": "Puerto Rico",
 "alt": [
 "Island of Enchantment",
-"Territory of Porto Rico",
-"Borikén",
+"Isle of Enchantment",
 "Porto Rico",
+"Borinquen",
+"Territory of Porto Rico",
+"Commonwealth of Puerto Rico",
 "Boriquén",
 "Territory of Puerto Rico",
-"Borinquen",
-"Commonwealth of Puerto Rico",
-"Isle of Enchantment",
-"Free Associated State of Puerto Rico"
+"Free Associated State of Puerto Rico",
+"Borikén"
 ],
 "d": 1,
 "src": "wikidata:Q41211 P1376"
@@ -56,15 +56,15 @@
 "a": "Illinois",
 "alt": [
 "Ills.",
+"Prairie State",
 "US-IL",
 "Illinois, United States",
-"State of Illinois",
 "Lincoln State",
-"The Prairie State",
+"Ill.",
 "Land of Lincoln",
-"Prairie State",
 "The Land of Lincoln",
-"Ill."
+"State of Illinois",
+"The Prairie State"
 ],
 "d": 1,
 "src": "wikidata:Q28515 P1376"
@@ -75,15 +75,15 @@
 "q": "Bismarck is the capital of which US state?",
 "a": "North Dakota",
 "alt": [
-"Flickertail State",
-"Roughrider State",
-"US-ND",
 "NoDak",
-"Peace Garden State",
 "North Dakota, United States",
-"N. Dak.",
+"Flickertail State",
 "State of North Dakota",
-"N. Dakota"
+"US-ND",
+"Peace Garden State",
+"Roughrider State",
+"N. Dakota",
+"N. Dak."
 ],
 "d": 1,
 "src": "wikidata:Q37066 P1376"
@@ -94,15 +94,15 @@
 "q": "Pierre is the capital of which US state?",
 "a": "South Dakota",
 "alt": [
-"South Dakota, United States",
 "S. Dakota",
 "The Coyote State",
+"State of South Dakota",
 "S. Dak.",
 "The Mount Rushmore State",
-"SoDak",
 "US-SD",
+"SoDak",
 "S.D.",
-"State of South Dakota"
+"South Dakota, United States"
 ],
 "d": 1,
 "src": "wikidata:Q40747 P1376"
@@ -113,12 +113,12 @@
 "q": "Helena is the capital of which US state?",
 "a": "Montana",
 "alt": [
+"Mont.",
 "US-MT",
-"Big Sky Country",
+"Treasure State",
 "Montana, United States",
 "State of Montana",
-"Treasure State",
-"Mont."
+"Big Sky Country"
 ],
 "d": 1,
 "src": "wikidata:Q38733 P1376"
@@ -129,14 +129,14 @@
 "q": "Cheyenne is the capital of which US state?",
 "a": "Wyoming",
 "alt": [
-"Wyo",
-"Wyo.",
-"Wyoming, United States",
-"The Equality State",
 "State of Wyoming",
+"Wyo",
+"Big Wyoming",
+"Wyo.",
 "US-WY",
+"The Equality State",
 "The Cowboy State",
-"Big Wyoming"
+"Wyoming, United States"
 ],
 "d": 1,
 "src": "wikidata:Q39042 P1376"
@@ -147,11 +147,11 @@
 "q": "Boise is the capital of which US state?",
 "a": "Idaho",
 "alt": [
-"Gem State",
-"US-ID",
 "Potato State",
 "Idaho, United States",
-"State of Idaho"
+"Gem State",
+"State of Idaho",
+"US-ID"
 ],
 "d": 1,
 "src": "wikidata:Q35775 P1376"
@@ -162,11 +162,11 @@
 "q": "Olympia is the capital of which US state?",
 "a": "Washington",
 "alt": [
-"State of Washington",
-"Washington State",
 "US-WA",
-"Washington (state)",
-"Evergreen State"
+"Evergreen State",
+"Washington State",
+"State of Washington",
+"Washington (state)"
 ],
 "d": 1,
 "src": "wikidata:Q42735 P1376"
@@ -177,11 +177,11 @@
 "q": "Carson City is the capital of which US state?",
 "a": "Nevada",
 "alt": [
-"Silver State",
-"Nevada, United States",
+"State of Nevada",
 "The Silver State",
+"Nevada, United States",
 "US-NV",
-"State of Nevada"
+"Silver State"
 ],
 "d": 1,
 "src": "wikidata:Q40881 P1376"
@@ -192,11 +192,11 @@
 "q": "Denver is the capital of which US state?",
 "a": "Colorado",
 "alt": [
-"US-CO",
 "Centennial State",
-"State of Colorado",
+"Colorado, United States",
 "Colo.",
-"Colorado, United States"
+"State of Colorado",
+"US-CO"
 ],
 "d": 1,
 "src": "wikidata:Q16554 P1376"
@@ -207,12 +207,12 @@
 "q": "Richmond is the capital of which US state?",
 "a": "Virginia",
 "alt": [
-"Old Dominion",
 "Commonwealth of Virginia",
+"US-VA",
+"Va.",
 "Virginia, United States",
 "State of Virginia",
-"Va.",
-"US-VA"
+"Old Dominion"
 ],
 "d": 1,
 "src": "wikidata:Q43421 P1376"
@@ -223,12 +223,12 @@
 "q": "Charleston is the capital of which US state?",
 "a": "West Virginia",
 "alt": [
-"State of West Virginia",
-"West Virginia, United States",
-"W.Va.",
-"US-WV",
 "W. Va.",
+"W.Va.",
+"State of West Virginia",
 "The Mountain State",
+"West Virginia, United States",
+"US-WV",
 "Almost Heaven"
 ],
 "d": 1,
@@ -240,14 +240,14 @@
 "q": "Albany is the capital of which US state?",
 "a": "New York",
 "alt": [
+"New York (state)",
+"New York state",
+"The Empire State",
+"New York, United States",
+"NY state",
 "US-NY",
 "Empire State",
-"NY state",
-"New York (state)",
-"New York, United States",
-"New York state",
-"State of New York",
-"The Empire State"
+"State of New York"
 ],
 "d": 1,
 "src": "wikidata:Q24861 P1376"
@@ -258,22 +258,22 @@
 "q": "Providence is the capital of which US state?",
 "a": "Rhode Island",
 "alt": [
-"State of Rhode Island",
+"Providence Plantations",
 "Little Rhodie",
-"Rhode Island (U.S. state)",
+"13th State",
+"Rhode Island and Providence Plantations",
 "Rhode Island State",
 "The Ocean State",
+"Ocean State",
 "Little Rhody",
-"US-RI",
+"Rhode Island (U.S. state)",
 "Rhode Island, United States",
-"13th State",
 "State of Rhode Island and Providence Plantations",
 "The State of Rhode Island and Providence Plantations",
-"Road Island",
-"Rhode Island and Providence Plantations",
-"Ocean State",
-"Providence Plantations",
-"Rhode Island (state)"
+"Rhode Island (state)",
+"State of Rhode Island",
+"US-RI",
+"Road Island"
 ],
 "d": 1,
 "src": "wikidata:Q18383 P1376"
@@ -285,9 +285,9 @@
 "a": "Maryland",
 "alt": [
 "Md.",
-"State of Maryland",
 "Maryland, United States",
 "Old Line State",
+"State of Maryland",
 "US-MD"
 ],
 "d": 1,
@@ -299,13 +299,13 @@
 "q": "Dover is the capital of which US state?",
 "a": "Delaware",
 "alt": [
-"State of Delaware",
-"The Small Wonder",
-"Delaware, United States",
-"Blue Hen State",
 "US-DE",
+"The First State",
+"Blue Hen State",
 "The Diamond State",
-"The First State"
+"State of Delaware",
+"Delaware, United States",
+"The Small Wonder"
 ],
 "d": 1,
 "src": "wikidata:Q33518 P1376"
@@ -316,10 +316,10 @@
 "q": "Columbus is the capital of which US state?",
 "a": "Ohio",
 "alt": [
-"Ohio, United States",
-"US-OH",
 "State of Ohio",
-"Buckeye State"
+"Buckeye State",
+"Ohio, United States",
+"US-OH"
 ],
 "d": 1,
 "src": "wikidata:Q16567 P1376"
@@ -331,12 +331,12 @@
 "a": "Pennsylvania",
 "alt": [
 "State of Pennsylvania",
+"Commonwealth of Pennsylvania",
+"Keystone State",
+"Penna.",
 "US-PA",
 "Pa.",
-"Penna.",
-"Commonwealth of Pennsylvania",
-"Pennsylvania, United States",
-"Keystone State"
+"Pennsylvania, United States"
 ],
 "d": 1,
 "src": "wikidata:Q25280 P1376"
@@ -347,15 +347,15 @@
 "q": "Trenton is the capital of which US state?",
 "a": "New Jersey",
 "alt": [
-"Garden State",
 "US-NJ",
-"New Jersey, United States",
 "the State of New Jersey",
-"N.J.",
-"State of New Jersey",
-"Jersey",
-"New Iersey",
+"Garden State",
 "the Garden State",
+"New Iersey",
+"New Jersey, United States",
+"Jersey",
+"State of New Jersey",
+"N.J.",
 "Iersey"
 ],
 "d": 1,
@@ -367,10 +367,10 @@
 "q": "Indianapolis is the capital of which US state?",
 "a": "Indiana",
 "alt": [
-"Hoosier State",
 "Ind.",
 "Indiana, United States",
-"State of Indiana"
+"State of Indiana",
+"Hoosier State"
 ],
 "d": 1,
 "src": "wikidata:Q6346 P1376"
@@ -381,11 +381,11 @@
 "q": "Atlanta is the capital of which US state?",
 "a": "Georgia",
 "alt": [
-"Georgia, United States",
-"The Goober State",
 "The Empire State of the South",
 "The Peach State",
-"State of Georgia"
+"Georgia, United States",
+"State of Georgia",
+"The Goober State"
 ],
 "d": 1,
 "src": "wikidata:Q23556 P1376"
@@ -396,10 +396,10 @@
 "q": "Austin is the capital of which US state?",
 "a": "Texas",
 "alt": [
-"Texas, United States",
 "Tex.",
 "State of Texas",
 "Lone Star State",
+"Texas, United States",
 "US-TX"
 ],
 "d": 1,
@@ -411,12 +411,12 @@
 "q": "Raleigh is the capital of which US state?",
 "a": "North Carolina",
 "alt": [
+"State of North Carolina",
 "The Tar Heel State",
-"NC, United States",
 "Tar Heel State",
 "North Carolina, United States",
-"State of North Carolina",
-"North Carolina (US)"
+"North Carolina (US)",
+"NC, United States"
 ],
 "d": 1,
 "src": "wikidata:Q41087 P1376"
@@ -427,12 +427,12 @@
 "q": "Columbia is the capital of which US state?",
 "a": "South Carolina",
 "alt": [
-"Palmetto State",
-"S. C.",
-"South Carolina, United States",
 "US-SC",
 "S.C.",
-"State of South Carolina"
+"South Carolina, United States",
+"State of South Carolina",
+"S. C.",
+"Palmetto State"
 ],
 "d": 1,
 "src": "wikidata:Q38453 P1376"
@@ -443,12 +443,12 @@
 "q": "Jackson is the capital of which US state?",
 "a": "Mississippi",
 "alt": [
-"Magnolia State",
-"Mississippi, United States",
+"State of Mississippi",
+"Miss.",
 "Mississippi (state)",
 "US-MS",
-"State of Mississippi",
-"Miss."
+"Mississippi, United States",
+"Magnolia State"
 ],
 "d": 1,
 "src": "wikidata:Q28198 P1376"
@@ -459,12 +459,12 @@
 "q": "Nashville is the capital of which US state?",
 "a": "Tennessee",
 "alt": [
-"State of Tennessee",
 "Volunteer State",
-"Tenn.",
-"Tennessee, United States",
+"US-TN",
 "The Volunteer State",
-"US-TN"
+"Tenn.",
+"State of Tennessee",
+"Tennessee, United States"
 ],
 "d": 1,
 "src": "wikidata:Q23197 P1376"
@@ -475,11 +475,11 @@
 "q": "Santa Fe is the capital of which US state?",
 "a": "New Mexico",
 "alt": [
-"State of New Mexico",
 "New Mexico, United States",
 "Land of Enchantment",
-"N. Mex.",
-"N.M."
+"N.M.",
+"State of New Mexico",
+"N. Mex."
 ],
 "d": 1,
 "src": "wikidata:Q38555 P1376"
@@ -490,11 +490,11 @@
 "q": "Saint Paul is the capital of which US state?",
 "a": "Minnesota",
 "alt": [
-"Minn.",
 "US-MN",
+"Minn.",
 "North Star State",
-"Minnesota, United States",
-"State of Minnesota"
+"State of Minnesota",
+"Minnesota, United States"
 ],
 "d": 1,
 "src": "wikidata:Q28848 P1376"
@@ -505,11 +505,11 @@
 "q": "Madison is the capital of which US state?",
 "a": "Wisconsin",
 "alt": [
-"Wisconsin, United States",
 "Badger State",
 "State of Wisconsin",
-"Wis.",
-"US-WI"
+"Wisconsin, United States",
+"US-WI",
+"Wis."
 ],
 "d": 1,
 "src": "wikidata:Q43788 P1376"
@@ -520,11 +520,11 @@
 "q": "Des Moines is the capital of which US state?",
 "a": "Iowa",
 "alt": [
-"US-IA",
 "Iowa, United States",
-"Hawk-eye State",
 "State of Iowa",
-"The Land Between Two Rivers"
+"Hawk-eye State",
+"The Land Between Two Rivers",
+"US-IA"
 ],
 "d": 1,
 "src": "wikidata:Q39709 P1376"
@@ -535,12 +535,12 @@
 "q": "Lincoln is the capital of which US state?",
 "a": "Nebraska",
 "alt": [
-"Nebraska, United States",
-"Neb.",
 "State of Nebraska",
+"Nebr.",
 "Cornhusker State",
 "US-NE",
-"Nebr."
+"Nebraska, United States",
+"Neb."
 ],
 "d": 1,
 "src": "wikidata:Q28260 P1376"
@@ -551,12 +551,12 @@
 "q": "Topeka is the capital of which US state?",
 "a": "Kansas",
 "alt": [
-"Kans.",
-"Kansas, United States of America",
-"Kan.",
 "Sunflower State",
 "State of Kansas",
-"US-KS"
+"Kansas, United States of America",
+"Kans.",
+"US-KS",
+"Kan."
 ],
 "d": 1,
 "src": "wikidata:Q41057 P1376"
@@ -570,8 +570,8 @@
 "Missouri, United States",
 "State of Missouri",
 "US-MO",
-"The Show Me State",
-"Mo."
+"Mo.",
+"The Show Me State"
 ],
 "d": 1,
 "src": "wikidata:Q28180 P1376"
@@ -582,9 +582,9 @@
 "q": "Baton Rouge is the capital of which US state?",
 "a": "Louisiana",
 "alt": [
+"18th State",
 "Louisiana, United States",
 "State of Louisiana",
-"18th State",
 "Pelican State"
 ],
 "d": 1,
@@ -597,9 +597,9 @@
 "a": "Kentucky",
 "alt": [
 "Bluegrass State",
-"Commonwealth of Kentucky",
-"Kentucky, United States",
 "US-KY",
+"Kentucky, United States",
+"Commonwealth of Kentucky",
 "Ky."
 ],
 "d": 1,
@@ -612,13 +612,13 @@
 "a": "Arkansas",
 "alt": [
 "Arkensaw",
-"Arkansas, United States",
 "Arkansaw",
-"State of Arkansas",
 "The Natural State",
-"AR-kən-saw",
-"ARkənsaw",
+"State of Arkansas",
 "US-AR",
+"ARkənsaw",
+"Arkansas, United States",
+"AR-kən-saw",
 "Ark."
 ],
 "d": 1,
@@ -630,11 +630,11 @@
 "q": "Montpelier is the capital of which US state?",
 "a": "Vermont",
 "alt": [
-"Vt.",
 "The Green Mountain State",
-"State of Vermont",
 "US-VT",
-"Vermont, United States"
+"Vermont, United States",
+"State of Vermont",
+"Vt."
 ],
 "d": 1,
 "src": "wikidata:Q26426 P1376"
@@ -645,12 +645,12 @@
 "q": "Hagåtña is the capital of which US state?",
 "a": "Guam",
 "alt": [
-"Guåhån",
-"Guåhan",
 "Guam (USA)",
-"Territory of Guam",
+"Guåhån",
+"Guahan",
 "Island of Guam",
-"Guahan"
+"Guåhan",
+"Territory of Guam"
 ],
 "d": 1,
 "src": "wikidata:Q30988 P1376"
@@ -661,12 +661,12 @@
 "q": "Pago Pago is the capital of which US state?",
 "a": "American Samoa",
 "alt": [
-"East Samoa",
 "Territory of American Samoa",
-"US Samoa",
+"East Samoa",
 "Samoa (American)",
+"U.S. Samoa",
 "Samoa, United States",
-"U.S. Samoa"
+"US Samoa"
 ],
 "d": 1,
 "src": "wikidata:Q51678 P1376"
@@ -677,11 +677,11 @@
 "q": "Saipan is the capital of which US state?",
 "a": "Northern Mariana Islands",
 "alt": [
-"Commonwealth of the Northern Maria Islands",
-"the Northern Mariana Islands",
 "Northern Marianas",
 "nmi",
-"Commonwealth of the Northern Mariana Islands"
+"Commonwealth of the Northern Mariana Islands",
+"the Northern Mariana Islands",
+"Commonwealth of the Northern Maria Islands"
 ],
 "d": 1,
 "src": "wikidata:Q49755159 P1376"
@@ -692,14 +692,14 @@
 "q": "Montgomery is the capital of which US state?",
 "a": "Alabama",
 "alt": [
-"State of Alabama",
 "Ala.",
-"US-AL",
 "Yellowhammer State",
-"The Yellowhammer State",
-"Bama",
 "Ala",
-"Heart of Dixie"
+"The Yellowhammer State",
+"Heart of Dixie",
+"Bama",
+"State of Alabama",
+"US-AL"
 ],
 "d": 1,
 "src": "wikidata:Q29364 P1376"
@@ -723,8 +723,8 @@
 "alt": [
 "US-ME",
 "State of Maine",
-"Maine, United States",
-"The Pine Tree State"
+"The Pine Tree State",
+"Maine, United States"
 ],
 "d": 1,
 "src": "wikidata:Q28206 P1376"
@@ -735,11 +735,11 @@
 "q": "Concord is the capital of which US state?",
 "a": "New Hampshire",
 "alt": [
-"State of New Hampshire",
-"New Hampshire, United States",
 "The Granite State",
+"US-NH",
+"State of New Hampshire",
 "Granite State",
-"US-NH"
+"New Hampshire, United States"
 ],
 "d": 1,
 "src": "wikidata:Q28249 P1376"
@@ -750,19 +750,19 @@
 "q": "Boston is the capital of which US state?",
 "a": "Massachusetts",
 "alt": [
-"The Commonwealth of Massachusetts",
-"Massachusetts state",
-"Massachusetts (U.S. state)",
-"Taxachusetts",
-"State of Massachusetts",
-"Bay State",
-"Commonwealth of Massachusetts",
-"Massachusetts, United States",
-"6th State",
-"Commonwealth of MA",
 "The Bay State",
+"Bay State",
+"Massachusetts state",
+"State of Massachusetts",
 "Masshole Commonwealth",
-"Mass."
+"Mass.",
+"Commonwealth of Massachusetts",
+"Taxachusetts",
+"6th State",
+"Massachusetts (U.S. state)",
+"Commonwealth of MA",
+"The Commonwealth of Massachusetts",
+"Massachusetts, United States"
 ],
 "d": 1,
 "src": "wikidata:Q100 P1376"
@@ -773,20 +773,20 @@
 "q": "Hartford is the capital of which US state?",
 "a": "Connecticut",
 "alt": [
-"Constitution State",
+"Conn.",
+"The Constitution State",
+"US-CT",
 "5th State",
 "State of Connecticut",
-"Connecticut (U.S. state)",
-"Conn.",
 "Nutmeg State",
-"Connecticut (state)",
 "Connecticut, U.S.",
 "Connecticut, United States",
+"Connecticut (state)",
+"CT, USA",
+"Constitution State",
 "The Nutmeg State",
-"US-CT",
-"The Constitution State",
 "Conneticut",
-"CT, USA"
+"Connecticut (U.S. state)"
 ],
 "d": 1,
 "src": "wikidata:Q33486 P1376"
@@ -798,12 +798,12 @@
 "a": "Hawaii",
 "alt": [
 "State of Hawaii",
-"Owhyhee",
-"Hawaii, United States",
+"Hawaii State",
 "Kaimana Hila",
-"The Aloha State",
+"Hawaii, United States",
+"Owhyhee",
 "Owyhee",
-"Hawaii State"
+"The Aloha State"
 ],
 "d": 1,
 "src": "wikidata:Q18094 P1376"
@@ -815,11 +815,11 @@
 "a": "Florida",
 "alt": [
 "The Gator State",
+"The Sunshine State",
 "Sunshine State",
 "Fla.",
-"State of Florida",
-"The Sunshine State",
 "Florida, United States",
+"State of Florida",
 "Peninsular State"
 ],
 "d": 1,
@@ -831,11 +831,11 @@
 "q": "Phoenix is the capital of which US state?",
 "a": "Arizona",
 "alt": [
-"Ariz.",
 "State of Arizona",
-"Grand Canyon State",
+"Arizona, United States",
 "The Grand Canyon State",
-"Arizona, United States"
+"Grand Canyon State",
+"Ariz."
 ],
 "d": 1,
 "src": "wikidata:Q16556 P1376"
@@ -846,12 +846,12 @@
 "q": "Salem is the capital of which US state?",
 "a": "Oregon",
 "alt": [
-"Oreg.",
+"State of Oregon",
+"Oregon, United States",
 "Ore.",
 "The Beaver State",
-"Oregon, United States",
-"US-OR",
-"State of Oregon"
+"Oreg.",
+"US-OR"
 ],
 "d": 1,
 "src": "wikidata:Q43919 P1376"
@@ -862,10 +862,10 @@
 "q": "Salt Lake City is the capital of which US state?",
 "a": "Utah",
 "alt": [
-"US-UT",
-"Beehive State",
+"State of Utah",
 "Mormon State",
-"State of Utah"
+"Beehive State",
+"US-UT"
 ],
 "d": 1,
 "src": "wikidata:Q23337 P1376"
@@ -877,10 +877,10 @@
 "a": "California",
 "alt": [
 "The Golden State",
-"State of California",
-"Golden State",
+"Cal.",
 "California, United States",
-"Cal."
+"Golden State",
+"State of California"
 ],
 "d": 1,
 "src": "wikidata:Q18013 P1376"
@@ -893,9 +893,9 @@
 "alt": [
 "The Heartland Province",
 "CA-ON",
-"Province of Ontario",
+"Ont.",
 "Ontario, Canada",
-"Ont."
+"Province of Ontario"
 ],
 "d": 1,
 "src": "wikidata:Q172 P1376"
@@ -906,11 +906,11 @@
 "q": "Winnipeg is the capital of which Canadian province or territory?",
 "a": "Manitoba",
 "alt": [
-"The Keystone Province",
 "CA-MB",
-"Man.",
+"Manitoba, Canada",
 "Province of Manitoba",
-"Manitoba, Canada"
+"Man.",
+"The Keystone Province"
 ],
 "d": 1,
 "src": "wikidata:Q2135 P1376"
@@ -921,10 +921,10 @@
 "q": "Edmonton is the capital of which Canadian province or territory?",
 "a": "Alberta",
 "alt": [
-"CA-AB",
-"Wild Rose Country",
+"Province of Alberta",
 "Alta.",
-"Province of Alberta"
+"CA-AB",
+"Wild Rose Country"
 ],
 "d": 1,
 "src": "wikidata:Q2096 P1376"
@@ -935,10 +935,10 @@
 "q": "Halifax is the capital of which Canadian province or territory?",
 "a": "Nova Scotia",
 "alt": [
-"Canada's Ocean Playground",
-"Province of Nova Scotia",
 "New Scotland",
-"CA-NS"
+"CA-NS",
+"Province of Nova Scotia",
+"Canada's Ocean Playground"
 ],
 "d": 1,
 "src": "wikidata:Q2141 P1376"
@@ -949,10 +949,10 @@
 "q": "Fredericton is the capital of which Canadian province or territory?",
 "a": "New Brunswick",
 "alt": [
-"N.B.",
 "Picture Province",
 "Province of New Brunswick",
-"CA-NB"
+"CA-NB",
+"N.B."
 ],
 "d": 2,
 "src": "wikidata:Q2138 P1376"
@@ -974,14 +974,14 @@
 "q": "Charlottetown is the capital of which Canadian province or territory?",
 "a": "Prince Edward Island",
 "alt": [
-"Birthplace of Confederation",
-"CA-PE",
 "Colony of Prince Edward Island",
 "Garden of the Gulf",
 "Province of Prince Edward Island",
 "St. John's Island",
+"P.E.I.",
+"CA-PE",
 "Epekwitk",
-"P.E.I."
+"Birthplace of Confederation"
 ],
 "d": 2,
 "src": "wikidata:Q2127 P1376"
@@ -992,10 +992,10 @@
 "q": "Regina is the capital of which Canadian province or territory?",
 "a": "Saskatchewan",
 "alt": [
-"CA-SK",
-"Canada's Breadbasket",
 "Province of Saskatchewan",
-"The Land of the Living Skies"
+"The Land of the Living Skies",
+"CA-SK",
+"Canada's Breadbasket"
 ],
 "d": 1,
 "src": "wikidata:Q2123 P1376"
@@ -1006,13 +1006,13 @@
 "q": "St. John's is the capital of which Canadian province or territory?",
 "a": "Newfoundland and Labrador",
 "alt": [
-"Newfoundland",
-"NFLD",
-"CA-NL",
 "Canada's Happy Province",
-"New Foundland and Labrador",
 "Nfld.",
-"N.L."
+"NFLD",
+"Newfoundland",
+"CA-NL",
+"N.L.",
+"New Foundland and Labrador"
 ],
 "d": 1,
 "src": "wikidata:Q2082 P1376"
@@ -1023,9 +1023,9 @@
 "q": "Yellowknife is the capital of which Canadian province or territory?",
 "a": "Northwest Territories",
 "alt": [
+"Denendeh",
 "North-West Territories",
 "CA-NT",
-"Denendeh",
 "Dënéndeh"
 ],
 "d": 2,
@@ -1037,10 +1037,10 @@
 "q": "Whitehorse is the capital of which Canadian province or territory?",
 "a": "Yukon",
 "alt": [
-"The Klondike",
 "CA-YT",
-"Yukon Territory",
 "Territory of the Yukon",
+"The Klondike",
+"Yukon Territory",
 "the Yukon"
 ],
 "d": 2,
@@ -1066,10 +1066,10 @@
 "q": "Kingston is the capital of which Australian state or territory?",
 "a": "Norfolk Island",
 "alt": [
-"Norfolk Island, Australia",
 "Territory of Norfolk Island",
+"Norfolk Island, Other Territories",
 "Norfolk Island, Other Territories, Australia",
-"Norfolk Island, Other Territories"
+"Norfolk Island, Australia"
 ],
 "d": 2,
 "src": "wikidata:Q30963 P1376"
@@ -1080,9 +1080,9 @@
 "q": "Flying Fish Cove is the capital of which Australian state or territory?",
 "a": "Christmas Island",
 "alt": [
-"Christmas Island, Other Territories",
 "Territory of Christmas Island",
-"Christmas Island, Other Territories, Australia"
+"Christmas Island, Other Territories, Australia",
+"Christmas Island, Other Territories"
 ],
 "d": 1,
 "src": "wikidata:Q30980 P1376"
@@ -1093,10 +1093,10 @@
 "q": "Perth is the capital of which Australian state or territory?",
 "a": "Western Australia",
 "alt": [
-"W. Aust.",
-"State of Western Australia",
-"State of WA",
 "W.A.",
+"W. Aust.",
+"State of WA",
+"State of Western Australia",
 "Western Oz"
 ],
 "d": 1,
@@ -1108,8 +1108,8 @@
 "q": "Sydney is the capital of which Australian state or territory?",
 "a": "New South Wales",
 "alt": [
-"AU-NSW",
 "State of New South Wales",
+"AU-NSW",
 "N.S.W."
 ],
 "d": 1,
@@ -1121,8 +1121,8 @@
 "q": "Darwin is the capital of which Australian state or territory?",
 "a": "Northern Territory",
 "alt": [
-"Northern Territory of Australia",
-"N.T."
+"N.T.",
+"Northern Territory of Australia"
 ],
 "d": 2,
 "src": "wikidata:Q11568 P1376"
@@ -1133,16 +1133,16 @@
 "q": "Canberra is the capital of which Australian state or territory?",
 "a": "Australian Capital Territory",
 "alt": [
-"The Australian Capital Territory",
-"ACT-AU",
-"Capital Territory of Australia",
-"NSW-CT",
-"the Australian Capital Territory",
-"Australia Capital Territory",
 "Australian Capital Territory, Australia",
-"Yass-Canberra",
 "AU-ACT",
-"ACT, Australia"
+"ACT-AU",
+"NSW-CT",
+"Australia Capital Territory",
+"The Australian Capital Territory",
+"ACT, Australia",
+"Yass-Canberra",
+"the Australian Capital Territory",
+"Capital Territory of Australia"
 ],
 "d": 2,
 "src": "wikidata:Q3114 P1376"
@@ -1154,12 +1154,12 @@
 "a": "Tasmania",
 "alt": [
 "Lutruwita",
+"Tassie",
 "Tasmania, Australia",
 "State of Tasmania",
 "Dimens Land",
-"Tas.",
-"Tassie",
-"Van Diemen's Land"
+"Van Diemen's Land",
+"Tas."
 ],
 "d": 1,
 "src": "wikidata:Q40191 P1376"
@@ -1172,8 +1172,8 @@
 "alt": [
 "S. Aust.",
 "State of South Australia",
-"AU-SA",
-"S.A."
+"S.A.",
+"AU-SA"
 ],
 "d": 1,
 "src": "wikidata:Q5112 P1376"
@@ -1195,8 +1195,8 @@
 "q": "Brisbane is the capital of which Australian state or territory?",
 "a": "Queensland",
 "alt": [
-"State of Queensland",
 "Qld.",
+"State of Queensland",
 "AU-QLD"
 ],
 "d": 1,
@@ -1208,11 +1208,11 @@
 "q": "Melbourne is the capital of which Australian state or territory?",
 "a": "Victoria",
 "alt": [
-"State of VIC",
 "Victoria, Australia",
-"State of Victoria",
+"AU-VIC",
+"State of VIC",
 "Vic.",
-"AU-VIC"
+"State of Victoria"
 ],
 "d": 1,
 "src": "wikidata:Q3141 P1376"
@@ -1223,10 +1223,10 @@
 "q": "Gandhinagar is the capital of which Indian state or union territory?",
 "a": "Gujarat",
 "alt": [
-"IN-GJ",
 "Guzeratte",
+"State of Gujarat",
 "Guzerat",
-"State of Gujarat"
+"IN-GJ"
 ],
 "d": 1,
 "src": "wikidata:Q11910 P1376"
@@ -1248,8 +1248,8 @@
 "q": "Itanagar is the capital of which Indian state or union territory?",
 "a": "Arunachal Pradesh",
 "alt": [
-"IN-AR",
-"North-East Frontier Tracts"
+"North-East Frontier Tracts",
+"IN-AR"
 ],
 "d": 2,
 "src": "wikidata:Q41128 P1376"
@@ -1260,10 +1260,10 @@
 "q": "Dispur is the capital of which Indian state or union territory?",
 "a": "Assam",
 "alt": [
-"IN-AS",
-"Axom",
 "The Land of Red Rivers and Blue Hills",
-"Asom"
+"Axom",
+"Asom",
+"IN-AS"
 ],
 "d": 1,
 "src": "wikidata:Q271911 P1376"
@@ -1274,12 +1274,12 @@
 "q": "Patna is the capital of which Indian state or union territory?",
 "a": "Bihar",
 "alt": [
-"Bihar State",
 "Behar",
 "State of Bihar",
+"Bahar",
 "IN-BR",
 "Land of Mahavira",
-"Bahar",
+"Bihar State",
 "Land of Buddha"
 ],
 "d": 2,
@@ -1291,9 +1291,9 @@
 "q": "Raipur is the capital of which Indian state or union territory?",
 "a": "Chhattisgarh",
 "alt": [
-"Chattisgarh",
-"Chhatisgarh State",
 "IN-CT",
+"Chhatisgarh State",
+"Chattisgarh",
 "State of Chhattisgarh"
 ],
 "d": 2,
@@ -1316,11 +1316,11 @@
 "Haryana",
 "IN-HR",
 "Punjab",
-"IN-PB",
-"Punjab, India",
 "East Punjab",
+"Land of Five Rivers",
 "Punjab State",
-"Land of Five Rivers"
+"IN-PB",
+"Punjab, India"
 ],
 "d": 2,
 "src": "wikidata:Q43433 P1376"
@@ -1331,9 +1331,9 @@
 "q": "Shimla is the capital of which Indian state or union territory?",
 "a": "Himachal Pradesh",
 "alt": [
-"H. P.",
+"IN-HP",
 "Himachal",
-"IN-HP"
+"H. P."
 ],
 "d": 2,
 "src": "wikidata:Q83786 P1376"
@@ -1355,12 +1355,12 @@
 "q": "Thiruvananthapuram is the capital of which Indian state or union territory?",
 "a": "Kerala",
 "alt": [
-"God's Own Country",
-"Kerla",
 "Keral",
+"God's Own Country",
 "Keralam",
 "IN-KL",
-"Land of coconuts"
+"Land of coconuts",
+"Kerla"
 ],
 "d": 1,
 "src": "wikidata:Q167715 P1376"
@@ -1401,11 +1401,11 @@
 "q": "Kolkata is the capital of which Indian state or union territory?",
 "a": "West Bengal",
 "alt": [
-"Poshchim Bongo",
-"Paschim Banga",
 "Bangla",
+"Bengal",
+"Paschim Banga",
 "Paschimbanga",
-"Bengal"
+"Poshchim Bongo"
 ],
 "d": 1,
 "src": "wikidata:Q1348 P1376"
@@ -1427,8 +1427,8 @@
 "q": "Jaipur is the capital of which Indian state or union territory?",
 "a": "Rajasthan",
 "alt": [
-"IN-RJ",
-"Rajputana"
+"Rajputana",
+"IN-RJ"
 ],
 "d": 2,
 "src": "wikidata:Q66485 P1376"
@@ -1488,10 +1488,10 @@
 "q": "Bhubaneswar is the capital of which Indian state or union territory?",
 "a": "Odisha",
 "alt": [
-"IN-OD",
+"Utkal",
 "Kalinga",
-"Orissa",
-"Utkal"
+"IN-OD",
+"Orissa"
 ],
 "d": 1,
 "src": "wikidata:Q171771 P1376"
@@ -1525,9 +1525,9 @@
 "a": "Puducherry",
 "alt": [
 "Puduvai",
-"Pondichéry",
+"Pondy",
 "Pondicherry",
-"Pondy"
+"Pondichéry"
 ],
 "d": 2,
 "src": "wikidata:Q639421 P1376"
@@ -1579,9 +1579,9 @@
 "q": "Belo Horizonte is the capital of which Brazilian state?",
 "a": "Minas Gerais",
 "alt": [
+"Minas Gerais state",
 "Minais Gerais",
-"Minas Gerais State",
-"Minas Gerais state"
+"Minas Gerais State"
 ],
 "d": 2,
 "src": "wikidata:Q42800 P1376"
@@ -1614,9 +1614,9 @@
 "q": "Manaus is the capital of which Brazilian state?",
 "a": "Amazonas",
 "alt": [
+"State of Amazonas",
 "Amazonas State",
-"Amazonas (Brazil)",
-"State of Amazonas"
+"Amazonas (Brazil)"
 ],
 "d": 2,
 "src": "wikidata:Q40236 P1376"
@@ -1627,8 +1627,8 @@
 "q": "Fortaleza is the capital of which Brazilian state?",
 "a": "Ceará",
 "alt": [
-"Ceara State",
-"State of Ceará"
+"State of Ceará",
+"Ceara State"
 ],
 "d": 2,
 "src": "wikidata:Q43463 P1376"
@@ -1651,8 +1651,8 @@
 "q": "Salvador is the capital of which Brazilian state?",
 "a": "Bahia",
 "alt": [
-"Bahia State",
-"State of Bahia"
+"State of Bahia",
+"Bahia State"
 ],
 "d": 2,
 "src": "wikidata:Q36947 P1376"
@@ -1710,8 +1710,8 @@
 "q": "São Luís is the capital of which Brazilian state?",
 "a": "Maranhão",
 "alt": [
-"Maranhao State",
-"Maranhato"
+"Maranhato",
+"Maranhao State"
 ],
 "d": 2,
 "src": "wikidata:Q28441 P1376"
@@ -1722,8 +1722,8 @@
 "q": "Boa Vista is the capital of which Brazilian state?",
 "a": "Roraima",
 "alt": [
-"Roraima State",
-"Roraima state"
+"Roraima state",
+"Roraima State"
 ],
 "d": 2,
 "src": "wikidata:Q181056 P1376"
@@ -1768,8 +1768,8 @@
 "q": "Porto Velho is the capital of which Brazilian state?",
 "a": "Rondônia",
 "alt": [
-"Rondonia State",
-"Rondônia State"
+"Rondônia State",
+"Rondonia State"
 ],
 "d": 2,
 "src": "wikidata:Q172512 P1376"
@@ -1849,12 +1849,12 @@
 "q": "La Paz is the capital of which Mexican state?",
 "a": "Baja California Sur",
 "alt": [
-"Free and Sovereign State of Baja California Sur",
-"MX-BCS",
 "Estado de Baja California Sur",
 "South Territory of Baja California",
+"MX03",
+"Free and Sovereign State of Baja California Sur",
 "South Lower California",
-"MX03"
+"MX-BCS"
 ],
 "d": 2,
 "src": "wikidata:Q214215 P1376"
@@ -1865,8 +1865,8 @@
 "q": "Saltillo is the capital of which Mexican state?",
 "a": "Coahuila",
 "alt": [
-"Estado Libre y Soberano de Coahuila de Zaragoza",
-"Estado de Coahuila"
+"Estado de Coahuila",
+"Estado Libre y Soberano de Coahuila de Zaragoza"
 ],
 "d": 2,
 "src": "wikidata:Q53077 P1376"
@@ -1877,11 +1877,11 @@
 "q": "Mexicali is the capital of which Mexican state?",
 "a": "Baja California",
 "alt": [
-"MX02",
 "Lower California",
+"MX02",
+"MX-BCN",
 "Free and Sovereign State of Lower California",
-"Free and Sovereign State of Baja California",
-"MX-BCN"
+"Free and Sovereign State of Baja California"
 ],
 "d": 2,
 "src": "wikidata:Q199440 P1376"
@@ -1903,8 +1903,8 @@
 "q": "Xalapa is the capital of which Mexican state?",
 "a": "Veracruz",
 "alt": [
-"Veracruz de Ignacio de la Llave",
-"Free and Sovereign State of Veracruz de Ignacio de la Llave"
+"Free and Sovereign State of Veracruz de Ignacio de la Llave",
+"Veracruz de Ignacio de la Llave"
 ],
 "d": 2,
 "src": "wikidata:Q221051 P1376"
@@ -1950,8 +1950,8 @@
 "q": "Morelia is the capital of which Mexican state?",
 "a": "Michoacán",
 "alt": [
-"Michoacan State",
 "Michoacán de Ocampo",
+"Michoacan State",
 "Michoacan, Mexico"
 ],
 "d": 2,
@@ -1963,8 +1963,8 @@
 "q": "Tepic is the capital of which Mexican state?",
 "a": "Nayarit",
 "alt": [
-"Free and Sovereign State of Nayarit",
 "State of Nayarit",
+"Free and Sovereign State of Nayarit",
 "Estado de Nayarit"
 ],
 "d": 2,
@@ -1976,8 +1976,8 @@
 "q": "Chetumal is the capital of which Mexican state?",
 "a": "Quintana Roo",
 "alt": [
-"Free and Sovereign State of Quintana Roo",
-"State of Quintana Roo"
+"State of Quintana Roo",
+"Free and Sovereign State of Quintana Roo"
 ],
 "d": 2,
 "src": "wikidata:Q459553 P1376"
@@ -1999,8 +1999,8 @@
 "q": "Pachuca is the capital of which Mexican state?",
 "a": "Hidalgo",
 "alt": [
-"Estado de Hidalgo",
-"Free and Sovereign State of Hidalgo"
+"Free and Sovereign State of Hidalgo",
+"Estado de Hidalgo"
 ],
 "d": 2,
 "src": "wikidata:Q160750 P1376"
@@ -2034,8 +2034,8 @@
 "q": "Schwerin is the capital of which German state?",
 "a": "Mecklenburg-Vorpommern",
 "alt": [
-"Mecklenburg-West Pomerania",
-"Mecklenburg-Western Pomerania"
+"Mecklenburg-Western Pomerania",
+"Mecklenburg-West Pomerania"
 ],
 "d": 1,
 "src": "wikidata:Q1709 P1376"
@@ -2046,8 +2046,8 @@
 "q": "Hanover is the capital of which German state?",
 "a": "Lower Saxony",
 "alt": [
-"State of Lower Saxony",
-"DE-NI"
+"DE-NI",
+"State of Lower Saxony"
 ],
 "d": 1,
 "src": "wikidata:Q1715 P1376"
@@ -2069,12 +2069,12 @@
 "q": "Wiesbaden is the capital of which German state?",
 "a": "Hesse",
 "alt": [
+"Hassia",
 "Hassen",
 "State of Hessen",
-"Greater-Hessen",
-"Land Hessen",
 "Hessen",
-"Hassia"
+"Land Hessen",
+"Greater-Hessen"
 ],
 "d": 1,
 "src": "wikidata:Q1721 P1376"
@@ -2085,8 +2085,8 @@
 "q": "Mainz is the capital of which German state?",
 "a": "Rhineland-Palatinate",
 "alt": [
-"Rheinland-Pfalz",
-"DE-RP"
+"DE-RP",
+"Rheinland-Pfalz"
 ],
 "d": 1,
 "src": "wikidata:Q1720 P1376"
@@ -2108,10 +2108,10 @@
 "q": "Dresden is the capital of which German state?",
 "a": "Saxony",
 "alt": [
-"DE-SN",
-"Sakska",
 "Free State of Saxony",
-"Sachsen"
+"Sakska",
+"Sachsen",
+"DE-SN"
 ],
 "d": 1,
 "src": "wikidata:Q1731 P1376"
@@ -2122,9 +2122,9 @@
 "q": "Erfurt is the capital of which German state?",
 "a": "Thuringia",
 "alt": [
+"Free State of Thuringia",
 "Thüringen",
-"DE-TH",
-"Free State of Thuringia"
+"DE-TH"
 ],
 "d": 1,
 "src": "wikidata:Q1729 P1376"
@@ -2135,8 +2135,8 @@
 "q": "Magdeburg is the capital of which German state?",
 "a": "Saxony-Anhalt",
 "alt": [
-"Land Sachsen-Anhalt",
-"DE-ST"
+"DE-ST",
+"Land Sachsen-Anhalt"
 ],
 "d": 1,
 "src": "wikidata:Q1733 P1376"
@@ -2147,8 +2147,8 @@
 "q": "Potsdam is the capital of which German state?",
 "a": "Brandenburg",
 "alt": [
-"Land Brandenburg",
-"State of Brandenburg"
+"State of Brandenburg",
+"Land Brandenburg"
 ],
 "d": 1,
 "src": "wikidata:Q1711 P1376"
@@ -2159,11 +2159,11 @@
 "q": "Munich is the capital of which German state?",
 "a": "Bavaria",
 "alt": [
-"Free State of Bavaria",
 "State of Bavaria",
 "Freistaat Bayern",
-"Freistoot Bayern",
-"Bayern"
+"Free State of Bavaria",
+"Bayern",
+"Freistoot Bayern"
 ],
 "d": 1,
 "src": "wikidata:Q1726 P1376"
@@ -2174,9 +2174,9 @@
 "q": "Stuttgart is the capital of which German state?",
 "a": "Baden-Württemberg",
 "alt": [
-"BaWü",
 "Land Baden-Württemberg",
-"The Länd"
+"The Länd",
+"BaWü"
 ],
 "d": 1,
 "src": "wikidata:Q1022 P1376"
@@ -2188,22 +2188,22 @@
 "a": "Guangdong",
 "alt": [
 "Guangdong Sheng",
-"Guangdong Province",
-"Kuang-tung Sheng",
-"Kwang-tung",
-"Kwangtung Province",
-"Kwantoung",
-"Canton",
-"Kuang-tung",
-"Kwan-toung",
-"Kuang-tung Province",
-"Guang Dong Sheng",
+"Kwangtoung",
+"Province of Canton",
 "Kwangtung",
 "Guangdong province",
+"Canton",
+"Guang Dong Sheng",
+"Kwang-tung",
+"Kuang-tung Province",
+"Kwan-toung",
 "Canton Province",
-"Province of Canton",
+"Kuang-tung",
+"Kwangtung Province",
 "Province of Kwangtung",
-"Kwangtoung"
+"Guangdong Province",
+"Kwantoung",
+"Kuang-tung Sheng"
 ],
 "d": 2,
 "src": "wikidata:Q16572 P1376"
@@ -2215,19 +2215,19 @@
 "a": "Guangxi",
 "alt": [
 "Kwangsi",
-"Guangxi Region",
-"Kuanghsi",
+"Kwang-si",
+"Guangxi Autonomous Area",
 "Kwang-hsi",
 "Province of Guangxi",
-"Quang-si",
-"Guangxi Autonomous Region",
-"Guangxi Zhuang Autonomous Region",
-"Guangxi Province",
-"Kwang-si",
 "Quangsi",
-"Guangxi Autonomous Area",
+"Kuanghsi",
+"Kuang-hsi",
+"Quang-si",
+"Guangxi Region",
+"Guangxi Zhuang Autonomous Region",
 "Kwanghsi",
-"Kuang-hsi"
+"Guangxi Autonomous Region",
+"Guangxi Province"
 ],
 "d": 2,
 "src": "wikidata:Q179608 P1376"
@@ -2238,26 +2238,26 @@
 "q": "Nanjing is the capital of which Chinese province or region?",
 "a": "Jiangsu",
 "alt": [
-"Jiangsu China",
-"Province of Kiangsu",
-"Jiang Su Sheng",
-"Chiangsu Sheng",
-"Chiang-su Province",
-"Chiang-su",
-"Kiang Su",
-"Chiangsu Province",
-"Chiangsu",
-"Jiangsu Province",
-"Kiangsu Province",
-"Province of Chiangsu",
-"Jiangsu Sheng",
-"Province of Jiangsu",
 "Kiangsu Sheng",
-"Jiang Su",
-"Chiang-su Sheng",
 "Kiang-su",
+"Province of Chiangsu",
+"Kiang Su",
+"Jiangsu Sheng",
+"Jiangsu China",
+"Chiang-su Province",
+"Chiangsu Province",
+"Province of Kiangsu",
+"Province of Jiangsu",
+"Chiang-su Sheng",
+"Chiang-su",
+"Jiang Su Sheng",
 "Modern Jiangsu",
+"Jiang Su",
+"Chiangsu Sheng",
+"Jiangsu Province",
 "Kiangsu",
+"Chiangsu",
+"Kiangsu Province",
 "Province of Chiang-su"
 ],
 "d": 2,
@@ -2269,19 +2269,19 @@
 "q": "Hangzhou is the capital of which Chinese province or region?",
 "a": "Zhejiang",
 "alt": [
-"Zhejiang Province",
-"Che-kiang",
-"Tche Kiang",
-"Chekiang",
-"Chihkiang Province",
-"Tche-kiang",
-"Tchekiang",
 "Province of Zhejiang",
-"Chihkiang",
+"Zhejiang Province",
+"Tche-kiang",
+"Tche Kiang",
 "Province of Chihkiang",
+"Che-kiang",
+"Chekiang",
+"Chihkiang",
+"Tchekiang",
+"Cheh-kiang",
 "Che Kiang",
 "Kien-Kiang",
-"Cheh-kiang"
+"Chihkiang Province"
 ],
 "d": 2,
 "src": "wikidata:Q4970 P1376"
@@ -2292,13 +2292,13 @@
 "q": "Lhasa is the capital of which Chinese province or region?",
 "a": "Tibet Autonomous",
 "alt": [
-"Province of Tibet",
-"Thibet",
-"Province of Xizang",
-"Xizang Autonomous Region",
-"Xizang",
-"Xizang Province",
 "Tibetan Autonomous Region",
+"Thibet",
+"Xizang",
+"Xizang Autonomous Region",
+"Province of Xizang",
+"Province of Tibet",
+"Xizang Province",
 "Hsi-tsang"
 ],
 "d": 2,
@@ -2318,35 +2318,35 @@
 "q": "Chengdu is the capital of which Chinese province or region?",
 "a": "Sichuan",
 "alt": [
-"Szetschwan",
-"West China",
-"Szechuan",
-"Se-tchuen",
-"Sechuan",
-"Sze-tschwan",
-"Huaxi",
-"Hua-hsi",
-"Sichuan Province",
-"Sz-chuan",
-"Szechwan",
 "Su-tchuen",
-"Se-chuan",
-"Sechuen",
-"Setchouen",
-"Western China",
-"Sz-chwan",
+"Se-tchouan",
+"Sechuan",
 "Ssuchuan",
-"Ssu-ch'uan",
 "Ssuch'uan",
-"Setchuen",
-"Huahsi",
-"Sutchuen",
-"Province of Sichuan",
-"Shu",
-"Setchouan",
-"Szchuan",
+"Hua-hsi",
 "Ssu-chuan",
-"Se-tchouan"
+"Se-tchuen",
+"Western China",
+"Sichuan Province",
+"Sz-chwan",
+"Shu",
+"Sze-tschwan",
+"Szechuan",
+"Province of Sichuan",
+"Szchuan",
+"West China",
+"Szechwan",
+"Huaxi",
+"Sz-chuan",
+"Sutchuen",
+"Setchouan",
+"Ssu-ch'uan",
+"Se-chuan",
+"Setchouen",
+"Sechuen",
+"Huahsi",
+"Szetschwan",
+"Setchuen"
 ],
 "d": 2,
 "src": "wikidata:Q30002 P1376"
@@ -2368,20 +2368,20 @@
 "q": "Ürümqi is the capital of which Chinese province or region?",
 "a": "Xinjiang",
 "alt": [
-"Northwest",
 "XUAR",
-"Chinese Turkestan",
-"Xinjiang Uyghur Autonomous Region",
-"Hsin-chiang",
-"Xibei",
-"Sinkeang",
-"Sinkiang",
-"Xinjiang Uighur Autonomous Region",
-"Northwest Ethnic Area",
-"Chinese Northwest",
 "Xinjiang Province",
 "CN-65",
-"Northwest China"
+"Xibei",
+"Sinkeang",
+"Northwest",
+"Northwest China",
+"Xinjiang Uighur Autonomous Region",
+"Chinese Turkestan",
+"Sinkiang",
+"Northwest Ethnic Area",
+"Hsin-chiang",
+"Xinjiang Uyghur Autonomous Region",
+"Chinese Northwest"
 ],
 "d": 1,
 "src": "wikidata:Q16959 P1376"
@@ -2393,12 +2393,12 @@
 "a": "Anhui",
 "alt": [
 "Anhwei",
-"Ngan-hwei",
 "Nganhwei",
-"An-hwei",
-"Nganhui",
 "Ngan-hui",
 "An-hui",
+"Nganhui",
+"Ngan-hwei",
+"An-hwei",
 "Nganhoei"
 ],
 "d": 2,
@@ -2422,20 +2422,20 @@
 "q": "Fuzhou is the capital of which Chinese province or region?",
 "a": "Fujian",
 "alt": [
+"Fuchien",
+"Fu-kien",
+"Fu Kien",
+"Province of Fujian",
+"Fu Jian Sheng",
+"Fou-kien",
+"Fujiang Province",
+"Foukien",
+"Fokien",
+"Fo-kien",
+"Fo'kien",
 "Fukien",
 "Fou Kien",
-"Fujiang Province",
-"Fou-kien",
-"Fu Jian Sheng",
-"Fuchien",
-"Province of Fujian",
-"Fu Kien",
-"Foukien",
-"Fo-kien",
-"Fokien",
-"Fu-chien",
-"Fo'kien",
-"Fu-kien"
+"Fu-chien"
 ],
 "d": 2,
 "src": "wikidata:Q68481 P1376"
@@ -2457,14 +2457,14 @@
 "q": "Lanzhou is the capital of which Chinese province or region?",
 "a": "Gansu",
 "alt": [
-"Province of Gansu",
-"Kan-su",
-"Kansu",
-"Kansu Province",
-"Gansu Province",
-"Kansuh",
-"Province of Kansu",
 "Kan-sou",
+"Gansu Province",
+"Kansu",
+"Kansuh",
+"Kan-su",
+"Province of Kansu",
+"Province of Gansu",
+"Kansu Province",
 "Kansou"
 ],
 "d": 2,
@@ -2476,11 +2476,11 @@
 "q": "Kunming is the capital of which Chinese province or region?",
 "a": "Yunnan",
 "alt": [
+"Younnan",
+"Yunnan Province",
 "Yün-nan",
 "Province of Yunnan",
 "Yunan",
-"Younnan",
-"Yunnan Province",
 "Yun Nan",
 "Yun-nan"
 ],
@@ -2493,18 +2493,18 @@
 "q": "Jinan is the capital of which Chinese province or region?",
 "a": "Shandong",
 "alt": [
+"Chañtoung",
+"Chan-toung",
 "Chantong",
-"Shan-tong",
-"Chañ-toung",
+"Shantong",
 "Province of Shandong",
+"Chantoung",
 "Shantung",
 "Shan-tung",
-"Chantoung",
-"Chañtoung",
 "Chan-tong",
 "Shandong Province",
-"Shantong",
-"Chan-toung"
+"Chañ-toung",
+"Shan-tong"
 ],
 "d": 2,
 "src": "wikidata:Q170247 P1376"
@@ -2515,13 +2515,13 @@
 "q": "Zhengzhou is the capital of which Chinese province or region?",
 "a": "Henan",
 "alt": [
-"Ho Nan",
+"He Nan",
 "Honan",
-"Province of Henan",
-"Henan Sheng",
-"Ho-nan",
 "Henan Province",
-"He Nan"
+"Henan Sheng",
+"Province of Henan",
+"Ho Nan",
+"Ho-nan"
 ],
 "d": 2,
 "src": "wikidata:Q30340 P1376"
@@ -2532,17 +2532,17 @@
 "q": "Shenyang is the capital of which Chinese province or region?",
 "a": "Liaoning",
 "alt": [
-"Shengjing",
 "Province of Liaoning",
-"Shinking Province",
-"Liaodong",
 "Liao-tung",
-"Fengtian",
-"Liao-ning",
-"Shinking",
+"Liaodong",
+"Shinking Province",
+"Leaotong",
 "Shengjing Province",
+"Shinking",
+"Fengtian",
 "Liaoning Province",
-"Leaotong"
+"Shengjing",
+"Liao-ning"
 ],
 "d": 2,
 "src": "wikidata:Q11720 P1376"
@@ -2561,12 +2561,12 @@
 "q": "Changsha is the capital of which Chinese province or region?",
 "a": "Hunan",
 "alt": [
-"Hounan",
-"Hunan Province",
-"Province of Hunan",
-"Xiang",
 "Hsiang",
+"Xiang",
+"Province of Hunan",
+"Hunan Province",
 "Hu-nan",
+"Hounan",
 "Hou-nan"
 ],
 "d": 2,
@@ -2578,11 +2578,11 @@
 "q": "Xining is the capital of which Chinese province or region?",
 "a": "Qinghai",
 "alt": [
-"Ching-hai",
-"Kokonor",
-"Tsinghai",
 "Kökenuur",
-"Koko Nor"
+"Ching-hai",
+"Tsinghai",
+"Koko Nor",
+"Kokonor"
 ],
 "d": 2,
 "src": "wikidata:Q69060 P1376"
@@ -2593,13 +2593,13 @@
 "q": "Wuhan is the capital of which Chinese province or region?",
 "a": "Hubei",
 "alt": [
-"Hou-pe Province",
-"Hou-pe",
-"Hu-pei Province",
-"Hubei Province",
 "Houpe Province",
+"Hu-pei",
+"Hou-pe",
+"Hubei Province",
 "Houpe",
-"Hu-pei"
+"Hou-pe Province",
+"Hu-pei Province"
 ],
 "d": 2,
 "src": "wikidata:Q11746 P1376"
@@ -2610,18 +2610,18 @@
 "q": "Taiyuan is the capital of which Chinese province or region?",
 "a": "Shanxi",
 "alt": [
-"Shanxi Sheng",
-"Shanxi Province",
-"Chañ-si",
-"Chañsi",
-"Shansi",
-"Chan-si",
-"Shan-si",
-"Province of Shanxi",
-"Shan Hsi",
-"Jin",
 "Chansi",
-"Shan-hsi"
+"Province of Shanxi",
+"Chan-si",
+"Chañsi",
+"Shan Hsi",
+"Shanxi Province",
+"Shansi",
+"Shanxi Sheng",
+"Shan-hsi",
+"Shan-si",
+"Chañ-si",
+"Jin"
 ],
 "d": 2,
 "src": "wikidata:Q72778 P1376"
@@ -2632,20 +2632,20 @@
 "q": "Guiyang is the capital of which Chinese province or region?",
 "a": "Guizhou",
 "alt": [
-"Kuei-chou",
-"Koei-chou",
-"Guizhou (PRC)",
-"Koei-tcheou",
 "Kweichow",
-"Kweichou",
-"Hoeitcheou",
 "Koeichou",
-"Hoei-tcheou",
+"Kweichou",
+"Province of Guizhou",
+"Hoeitcheou",
+"Koei-chou",
+"Kuei-chou",
+"Koei-tcheou",
 "Koeitcheou",
-"Kweichew",
-"Guizhou Province",
 "Kueichou",
-"Province of Guizhou"
+"Kweichew",
+"Hoei-tcheou",
+"Guizhou Province",
+"Guizhou (PRC)"
 ],
 "d": 2,
 "src": "wikidata:Q192271 P1376"
@@ -2656,14 +2656,14 @@
 "q": "Xi'an is the capital of which Chinese province or region?",
 "a": "Shaanxi",
 "alt": [
-"Shaanxi Province",
 "Province of Shaanxi",
-"Shaan Xi",
-"Shen-si",
 "Shan Hsi",
-"Shan Xi",
+"Shan-hsi",
 "Shensi",
-"Shan-hsi"
+"Shaan Xi",
+"Shan Xi",
+"Shaanxi Province",
+"Shen-si"
 ],
 "d": 2,
 "src": "wikidata:Q5826 P1376"
@@ -2675,13 +2675,13 @@
 "a": "Jiangxi",
 "alt": [
 "Chiang-hsi",
-"Kiang-si",
-"Province of Jiangxi",
-"Jiangxi Sheng",
-"Chianghsi",
 "Kiangsi",
-"Kianghsi",
+"Kiang-si",
 "Kiang-hsi",
+"Chianghsi",
+"Jiangxi Sheng",
+"Kianghsi",
+"Province of Jiangxi",
 "Jiangxi Province"
 ],
 "d": 2,
@@ -2693,21 +2693,443 @@
 "q": "Yinchuan is the capital of which Chinese province or region?",
 "a": "Ningxia",
 "alt": [
+"Ningxia Province",
 "Ningxia Hui Autonomous Region",
-"Province of Ningsia",
 "Province of Ningxia",
 "Ningsia",
-"Ningxia Province",
 "Ning-hsia",
-"NHAR",
-"Ningsia Province",
-"Ningxia Region",
-"Ningxia Autonomous Region",
 "Ning-hsia Province",
-"Province of Ning-hsia"
+"Ningxia Region",
+"Ningsia Province",
+"Province of Ning-hsia",
+"NHAR",
+"Province of Ningsia",
+"Ningxia Autonomous Region"
 ],
 "d": 2,
 "src": "wikidata:Q211243 P1376"
+},
+{
+"id": "geo-rcapr-Q19566-Q15966495",
+"t": "Regional capitals",
+"q": "Simferopol is the capital of which Russian region?",
+"a": "Republic of Crimea",
+"alt": [
+"Crimea"
+],
+"d": 2,
+"src": "wikidata:Q19566 P1376"
+},
+{
+"id": "geo-rcapr-Q1895-Q1914",
+"t": "Regional capitals",
+"q": "Petrozavodsk is the capital of which Russian region?",
+"a": "Republic of Karelia",
+"alt": [
+"Respublika Kareliya",
+"Karelia (Russia)",
+"Kareliya",
+"Karjalan tazavalda",
+"Karjalan tasavalta",
+"Karelia",
+"Karjalan Tazovaldkund"
+],
+"d": 2,
+"src": "wikidata:Q1895 P1376"
+},
+{
+"id": "geo-rcapr-Q2143-Q2073",
+"t": "Regional capitals",
+"q": "Syktyvkar is the capital of which Russian region?",
+"a": "Komi Republic",
+"alt": [
+"Komi",
+"Republic of Komi"
+],
+"d": 2,
+"src": "wikidata:Q2143 P1376"
+},
+{
+"id": "geo-rcapr-Q2174-Q2164",
+"t": "Regional capitals",
+"q": "Naryan-Mar is the capital of which Russian region?",
+"a": "Nenets Autonomous Okrug",
+"alt": [
+"Nenets Autonomous District",
+"Nenets AO"
+],
+"d": 2,
+"src": "wikidata:Q2174 P1376"
+},
+{
+"id": "geo-rcapr-Q7436-Q2191",
+"t": "Regional capitals",
+"q": "Gatchina is the capital of which Russian region?",
+"a": "Leningrad Oblast",
+"alt": [
+"Leningradskaya Oblast",
+"Leningradskaja Oblast",
+"Leningrad"
+],
+"d": 2,
+"src": "wikidata:Q7436 P1376"
+},
+{
+"id": "geo-rcapr-Q2235-Q2240",
+"t": "Regional capitals",
+"q": "Veliky Novgorod is the capital of which Russian region?",
+"a": "Novgorod Oblast",
+"d": 2,
+"src": "wikidata:Q2235 P1376"
+},
+{
+"id": "geo-rcapr-Q3752-Q3734",
+"t": "Regional capitals",
+"q": "Maykop is the capital of which Russian region?",
+"a": "Adygea",
+"alt": [
+"Adyghea",
+"Adygeya",
+"Adygea Republic",
+"Republic of Adygea",
+"Adygeia"
+],
+"d": 2,
+"src": "wikidata:Q3752 P1376"
+},
+{
+"id": "geo-rcapr-Q3977-Q3953",
+"t": "Regional capitals",
+"q": "Elista is the capital of which Russian region?",
+"a": "Kalmykia",
+"alt": [
+"Kalmykiya"
+],
+"d": 2,
+"src": "wikidata:Q3977 P1376"
+},
+{
+"id": "geo-rcapr-Q959-Q4341",
+"t": "Regional capitals",
+"q": "Vladivostok is the capital of which Russian region?",
+"a": "Primorsky Krai",
+"alt": [
+"Maritime Province",
+"Primorye"
+],
+"d": 2,
+"src": "wikidata:Q959 P1376"
+},
+{
+"id": "geo-rcapr-Q5168-Q5118",
+"t": "Regional capitals",
+"q": "Makhachkala is the capital of which Russian region?",
+"a": "Dagestan",
+"alt": [
+"Daghestan"
+],
+"d": 1,
+"src": "wikidata:Q5168 P1376"
+},
+{
+"id": "geo-rcapr-Q5196-Q5187",
+"t": "Regional capitals",
+"q": "Grozny is the capital of which Russian region?",
+"a": "Chechnya",
+"alt": [
+"Chechen Republic",
+"Chechenia",
+"Chechnia"
+],
+"d": 1,
+"src": "wikidata:Q5196 P1376"
+},
+{
+"id": "geo-rcapr-Q5222-Q5219",
+"t": "Regional capitals",
+"q": "Magas is the capital of which Russian region?",
+"a": "Ingushetia",
+"alt": [
+"Ingushetiya",
+"Republic of Ingushetia"
+],
+"d": 2,
+"src": "wikidata:Q5222 P1376"
+},
+{
+"id": "geo-rcapr-Q5239-Q5237",
+"t": "Regional capitals",
+"q": "Vladikavkaz is the capital of which Russian region?",
+"a": "North Ossetia–Alania",
+"alt": [
+"Republic of North Ossetia-Alania",
+"North Ossetia",
+"North Ossetia-Alania",
+"Ossetia",
+"Alania"
+],
+"d": 2,
+"src": "wikidata:Q5239 P1376"
+},
+{
+"id": "geo-rcapr-Q5265-Q5267",
+"t": "Regional capitals",
+"q": "Nalchik is the capital of which Russian region?",
+"a": "Kabardino-Balkaria",
+"alt": [
+"Republic of Kabardino-Balkaria",
+"Kabardino-Balkariya"
+],
+"d": 2,
+"src": "wikidata:Q5265 P1376"
+},
+{
+"id": "geo-rcapr-Q5326-Q5328",
+"t": "Regional capitals",
+"q": "Cherkessk is the capital of which Russian region?",
+"a": "Karachay-Cherkessia",
+"alt": [
+"Karachay-Circassia",
+"Karachay-Cherkessiya",
+"Karachay-Circassian Republic",
+"Karachay-Cherkess Republic",
+"Karachayevo-Cheresia"
+],
+"d": 2,
+"src": "wikidata:Q5326 P1376"
+},
+{
+"id": "geo-rcapr-Q5343-Q5340",
+"t": "Regional capitals",
+"q": "Saransk is the capital of which Russian region?",
+"a": "Mordovia",
+"alt": [
+"Republic of Mordvinia",
+"Mordvinia"
+],
+"d": 2,
+"src": "wikidata:Q5343 P1376"
+},
+{
+"id": "geo-rcapr-Q5426-Q5422",
+"t": "Regional capitals",
+"q": "Izhevsk is the capital of which Russian region?",
+"a": "Udmurtia",
+"alt": [
+"Udmurtiya",
+"Republic of Udmurtia"
+],
+"d": 2,
+"src": "wikidata:Q5426 P1376"
+},
+{
+"id": "geo-rcapr-Q5449-Q5446",
+"t": "Regional capitals",
+"q": "Yoshkar-Ola is the capital of which Russian region?",
+"a": "Mari El",
+"alt": [
+"Republic of Mari El",
+"Mariy El"
+],
+"d": 2,
+"src": "wikidata:Q5449 P1376"
+},
+{
+"id": "geo-rcapr-Q887-Q5462",
+"t": "Regional capitals",
+"q": "Yekaterinburg is the capital of which Russian region?",
+"a": "Sverdlovsk Oblast",
+"d": 2,
+"src": "wikidata:Q887 P1376"
+},
+{
+"id": "geo-rcapr-Q5470-Q5466",
+"t": "Regional capitals",
+"q": "Cheboksary is the capital of which Russian region?",
+"a": "Chuvashia",
+"alt": [
+"Republic of Chuvashia",
+"Chuvashiya"
+],
+"d": 2,
+"src": "wikidata:Q5470 P1376"
+},
+{
+"id": "geo-rcapr-Q900-Q5481",
+"t": "Regional capitals",
+"q": "Kazan is the capital of which Russian region?",
+"a": "Tatarstan",
+"alt": [
+"Republic of Tatarstan",
+"Tatariya",
+"Tataria"
+],
+"d": 1,
+"src": "wikidata:Q900 P1376"
+},
+{
+"id": "geo-rcapr-Q911-Q5710",
+"t": "Regional capitals",
+"q": "Ufa is the capital of which Russian region?",
+"a": "Bashkortostan",
+"alt": [
+"Bashkiriya",
+"Bashkiria",
+"Republic of Bashkortostan",
+"Bashkortostan Republic"
+],
+"d": 1,
+"src": "wikidata:Q911 P1376"
+},
+{
+"id": "geo-rcapr-Q6014-Q5942",
+"t": "Regional capitals",
+"q": "Barnaul is the capital of which Russian region?",
+"a": "Altai Krai",
+"alt": [
+"Altai"
+],
+"d": 2,
+"src": "wikidata:Q6014 P1376"
+},
+{
+"id": "geo-rcapr-Q6025-Q5971",
+"t": "Regional capitals",
+"q": "Gorno-Altaysk is the capital of which Russian region?",
+"a": "Altai Republic",
+"alt": [
+"Altay Republic"
+],
+"d": 2,
+"src": "wikidata:Q6025 P1376"
+},
+{
+"id": "geo-rcapr-Q6494-Q6407",
+"t": "Regional capitals",
+"q": "Salekhard is the capital of which Russian region?",
+"a": "Yamalo-Nenets Autonomous Okrug",
+"alt": [
+"YNAO",
+"Yamalia",
+"Yamalo-Nenets Autonomous District",
+"Yamalo-Nenets AO"
+],
+"d": 2,
+"src": "wikidata:Q6494 P1376"
+},
+{
+"id": "geo-rcapr-Q875-Q6543",
+"t": "Regional capitals",
+"q": "Abakan is the capital of which Russian region?",
+"a": "Khakassia",
+"alt": [
+"Khakassiya",
+"Republic of Khakassia"
+],
+"d": 2,
+"src": "wikidata:Q875 P1376"
+},
+{
+"id": "geo-rcapr-Q6610-Q6605",
+"t": "Regional capitals",
+"q": "Yakutsk is the capital of which Russian region?",
+"a": "Sakha Republic",
+"alt": [
+"Sakha (Yakutia)",
+"Yakutiya",
+"Republic of Sakha",
+"Yakutia",
+"Sakha"
+],
+"d": 1,
+"src": "wikidata:Q6610 P1376"
+},
+{
+"id": "geo-rcapr-Q6816-Q6809",
+"t": "Regional capitals",
+"q": "Ulan-Ude is the capital of which Russian region?",
+"a": "Buryatia",
+"alt": [
+"Buryatiya",
+"Republic of Buryatia",
+"Republic of Buryatiya"
+],
+"d": 2,
+"src": "wikidata:Q6816 P1376"
+},
+{
+"id": "geo-rcapr-Q53139-Q6838",
+"t": "Regional capitals",
+"q": "Chita is the capital of which Russian region?",
+"a": "Zabaykalsky Krai",
+"d": 2,
+"src": "wikidata:Q53139 P1376"
+},
+{
+"id": "geo-rcapr-Q6934-Q6886",
+"t": "Regional capitals",
+"q": "Blagoveshchensk is the capital of which Russian region?",
+"a": "Amur Oblast",
+"alt": [
+"Amurskaya Oblast"
+],
+"d": 2,
+"src": "wikidata:Q6934 P1376"
+},
+{
+"id": "geo-rcapr-Q7769-Q7730",
+"t": "Regional capitals",
+"q": "Birobidzhan is the capital of which Russian region?",
+"a": "Jewish Autonomous Oblast",
+"d": 2,
+"src": "wikidata:Q7769 P1376"
+},
+{
+"id": "geo-rcapr-Q7859-Q7797",
+"t": "Regional capitals",
+"q": "Yuzhno-Sakhalinsk is the capital of which Russian region?",
+"a": "Sakhalin Oblast",
+"alt": [
+"RU-SAK"
+],
+"d": 2,
+"src": "wikidata:Q7859 P1376"
+},
+{
+"id": "geo-rcapr-Q7951-Q7948",
+"t": "Regional capitals",
+"q": "Petropavlovsk-Kamchatsky is the capital of which Russian region?",
+"a": "Kamchatka Krai",
+"alt": [
+"Kamčatka Kraj"
+],
+"d": 2,
+"src": "wikidata:Q7951 P1376"
+},
+{
+"id": "geo-rcapr-Q7978-Q7984",
+"t": "Regional capitals",
+"q": "Anadyr is the capital of which Russian region?",
+"a": "Chukotka Autonomous Okrug",
+"alt": [
+"Chukotka",
+"Chukotka Autonomous District"
+],
+"d": 2,
+"src": "wikidata:Q7978 P1376"
+},
+{
+"id": "geo-rcapr-Q6049-Q960",
+"t": "Regional capitals",
+"q": "Kyzyl is the capital of which Russian region?",
+"a": "Tuva",
+"alt": [
+"Republic of Tyva",
+"Touva",
+"Republic of Tuva"
+],
+"d": 2,
+"src": "wikidata:Q6049 P1376"
 },
 {
 "id": "geo-rcapr-Q37951-Q1037393",
@@ -2763,8 +3185,8 @@
 "a": "Hyōgo",
 "alt": [
 "Hyogo-ken",
-"Hyōgo-ken",
-"Hyougo-ken"
+"Hyougo-ken",
+"Hyōgo-ken"
 ],
 "d": 2,
 "src": "wikidata:Q48320 P1376"
@@ -2864,6 +3286,395 @@
 "src": "wikidata:Q204249 P1376"
 },
 {
+"id": "geo-rcapr-Q791766-Q117714",
+"t": "Regional capitals",
+"q": "Awka is the capital of which Nigerian state?",
+"a": "Anambra State",
+"alt": [
+"Anambra"
+],
+"d": 3,
+"src": "wikidata:Q791766 P1376"
+},
+{
+"id": "geo-rcapr-Q221436-Q130626",
+"t": "Regional capitals",
+"q": "Maiduguri is the capital of which Nigerian state?",
+"a": "Borno State",
+"alt": [
+"Home of peace"
+],
+"d": 3,
+"src": "wikidata:Q221436 P1376"
+},
+{
+"id": "geo-rcapr-Q600405-Q145793",
+"t": "Regional capitals",
+"q": "Gusau is the capital of which Nigerian state?",
+"a": "Zamfara State",
+"alt": [
+"Fansa...shik"
+],
+"d": 3,
+"src": "wikidata:Q600405 P1376"
+},
+{
+"id": "geo-rcapr-Q203301-Q320852",
+"t": "Regional capitals",
+"q": "Umuahia is the capital of which Nigerian state?",
+"a": "Abia State",
+"alt": [
+"Abia"
+],
+"d": 3,
+"src": "wikidata:Q203301 P1376"
+},
+{
+"id": "geo-rcapr-Q994114-Q337514",
+"t": "Regional capitals",
+"q": "Yola is the capital of which Nigerian state?",
+"a": "Adamawa State",
+"alt": [
+"Ngwa, Hawul LGA",
+"Borno"
+],
+"d": 3,
+"src": "wikidata:Q994114 P1376"
+},
+{
+"id": "geo-rcapr-Q994085-Q387745",
+"t": "Regional capitals",
+"q": "Lokoja is the capital of which Nigerian state?",
+"a": "Kogi State",
+"d": 3,
+"src": "wikidata:Q994085 P1376"
+},
+{
+"id": "geo-rcapr-Q1999000-Q424388",
+"t": "Regional capitals",
+"q": "Uyo is the capital of which Nigerian state?",
+"a": "Akwa Ibom State",
+"alt": [
+"Akwa Ibom"
+],
+"d": 3,
+"src": "wikidata:Q1999000 P1376"
+},
+{
+"id": "geo-rcapr-Q994096-Q429908",
+"t": "Regional capitals",
+"q": "Makurdi is the capital of which Nigerian state?",
+"a": "Benue State",
+"d": 3,
+"src": "wikidata:Q994096 P1376"
+},
+{
+"id": "geo-rcapr-Q1023720-Q463959",
+"t": "Regional capitals",
+"q": "Jalingo is the capital of which Nigerian state?",
+"a": "Taraba State",
+"alt": [
+"Taraba"
+],
+"d": 3,
+"src": "wikidata:Q1023720 P1376"
+},
+{
+"id": "geo-rcapr-Q587085-Q464953",
+"t": "Regional capitals",
+"q": "Ilorin is the capital of which Nigerian state?",
+"a": "Kwara State",
+"alt": [
+"State of Harmony"
+],
+"d": 3,
+"src": "wikidata:Q587085 P1376"
+},
+{
+"id": "geo-rcapr-Q183298-Q503905",
+"t": "Regional capitals",
+"q": "Ibadan is the capital of which Nigerian state?",
+"a": "Oyo State",
+"d": 3,
+"src": "wikidata:Q183298 P1376"
+},
+{
+"id": "geo-rcapr-Q1061665-Q503910",
+"t": "Regional capitals",
+"q": "Asaba is the capital of which Nigerian state?",
+"a": "Delta State",
+"d": 3,
+"src": "wikidata:Q1061665 P1376"
+},
+{
+"id": "geo-rcapr-Q217432-Q503923",
+"t": "Regional capitals",
+"q": "Port Harcourt is the capital of which Nigerian state?",
+"a": "Rivers State",
+"d": 3,
+"src": "wikidata:Q217432 P1376"
+},
+{
+"id": "geo-rcapr-Q321079-Q503928",
+"t": "Regional capitals",
+"q": "Jos is the capital of which Nigerian state?",
+"a": "Plateau State",
+"d": 3,
+"src": "wikidata:Q321079 P1376"
+},
+{
+"id": "geo-rcapr-Q994105-Q503932",
+"t": "Regional capitals",
+"q": "Minna is the capital of which Nigerian state?",
+"a": "Niger State",
+"d": 3,
+"src": "wikidata:Q994105 P1376"
+},
+{
+"id": "geo-rcapr-Q304976-Q506808",
+"t": "Regional capitals",
+"q": "Abakaliki is the capital of which Nigerian state?",
+"a": "Ebonyi State",
+"d": 3,
+"src": "wikidata:Q304976 P1376"
+},
+{
+"id": "geo-rcapr-Q3787-Q509300",
+"t": "Regional capitals",
+"q": "Abuja is the capital of which Nigerian state?",
+"a": "Federal Capital Territory",
+"d": 3,
+"src": "wikidata:Q3787 P1376"
+},
+{
+"id": "geo-rcapr-Q648749-Q532153",
+"t": "Regional capitals",
+"q": "Yenegoa is the capital of which Nigerian state?",
+"a": "Bayelsa State",
+"d": 3,
+"src": "wikidata:Q648749 P1376"
+},
+{
+"id": "geo-rcapr-Q359955-Q534917",
+"t": "Regional capitals",
+"q": "Ado Ekiti is the capital of which Nigerian state?",
+"a": "Ekiti State",
+"alt": [
+"Ekiti"
+],
+"d": 3,
+"src": "wikidata:Q359955 P1376"
+},
+{
+"id": "geo-rcapr-Q1023713-Q682691",
+"t": "Regional capitals",
+"q": "Dutse is the capital of which Nigerian state?",
+"a": "Jigawa State",
+"alt": [
+"Land of beauty"
+],
+"d": 3,
+"src": "wikidata:Q1023713 P1376"
+},
+{
+"id": "geo-rcapr-Q320704-Q682704",
+"t": "Regional capitals",
+"q": "Benin City is the capital of which Nigerian state?",
+"a": "Edo State",
+"alt": [
+"Edo"
+],
+"d": 3,
+"src": "wikidata:Q320704 P1376"
+},
+{
+"id": "geo-rcapr-Q868203-Q682721",
+"t": "Regional capitals",
+"q": "Osogbo is the capital of which Nigerian state?",
+"a": "Osun State",
+"d": 3,
+"src": "wikidata:Q868203 P1376"
+},
+{
+"id": "geo-rcapr-Q1023722-Q682777",
+"t": "Regional capitals",
+"q": "Damaturu is the capital of which Nigerian state?",
+"a": "Yobe State",
+"alt": [
+"Yobe"
+],
+"d": 3,
+"src": "wikidata:Q1023722 P1376"
+},
+{
+"id": "geo-rcapr-Q844091-Q739676",
+"t": "Regional capitals",
+"q": "Calabar is the capital of which Nigerian state?",
+"a": "Cross River State",
+"d": 3,
+"src": "wikidata:Q844091 P1376"
+},
+{
+"id": "geo-rcapr-Q865828-Q748523",
+"t": "Regional capitals",
+"q": "Birnin Kebbi is the capital of which Nigerian state?",
+"a": "Kebbi State",
+"alt": [
+"NG-KE"
+],
+"d": 3,
+"src": "wikidata:Q865828 P1376"
+},
+{
+"id": "geo-rcapr-Q1024647-Q815913",
+"t": "Regional capitals",
+"q": "Ikeja is the capital of which Nigerian state?",
+"a": "Lagos State",
+"alt": [
+"Lasgidi",
+"Eko"
+],
+"d": 3,
+"src": "wikidata:Q1024647 P1376"
+},
+{
+"id": "geo-rcapr-Q1023721-Q836645",
+"t": "Regional capitals",
+"q": "Lafia is the capital of which Nigerian state?",
+"a": "Nasarawa State",
+"d": 3,
+"src": "wikidata:Q1023721 P1376"
+},
+{
+"id": "geo-rcapr-Q423831-Q836654",
+"t": "Regional capitals",
+"q": "Akure is the capital of which Nigerian state?",
+"a": "Ondo State",
+"alt": [
+"Sunshine state"
+],
+"d": 3,
+"src": "wikidata:Q423831 P1376"
+},
+{
+"id": "geo-rcapr-Q206484-Q836657",
+"t": "Regional capitals",
+"q": "Abeokuta is the capital of which Nigerian state?",
+"a": "Ogun State",
+"d": 3,
+"src": "wikidata:Q206484 P1376"
+},
+{
+"id": "geo-rcapr-Q583619-Q842939",
+"t": "Regional capitals",
+"q": "Owerri is the capital of which Nigerian state?",
+"a": "Imo State",
+"d": 3,
+"src": "wikidata:Q583619 P1376"
+},
+{
+"id": "geo-rcapr-Q44059-Q44754",
+"t": "Regional capitals",
+"q": "La Plata is the capital of which Argentine province?",
+"a": "Buenos Aires",
+"alt": [
+"Province of Buenos Aires"
+],
+"d": 2,
+"src": "wikidata:Q44059 P1376"
+},
+{
+"id": "geo-rcapr-Q44162-Q44756",
+"t": "Regional capitals",
+"q": "San Fernando del Valle de Catamarca is the capital of which Argentine province?",
+"a": "Catamarca",
+"d": 2,
+"src": "wikidata:Q44162 P1376"
+},
+{
+"id": "geo-rcapr-Q44206-Q44757",
+"t": "Regional capitals",
+"q": "Resistencia is the capital of which Argentine province?",
+"a": "Chaco",
+"d": 2,
+"src": "wikidata:Q44206 P1376"
+},
+{
+"id": "geo-rcapr-Q44213-Q44762",
+"t": "Regional capitals",
+"q": "Paraná is the capital of which Argentine province?",
+"a": "Entre Ríos",
+"d": 2,
+"src": "wikidata:Q44213 P1376"
+},
+{
+"id": "geo-rcapr-Q44217-Q44764",
+"t": "Regional capitals",
+"q": "San Salvador de Jujuy is the capital of which Argentine province?",
+"a": "Jujuy",
+"d": 2,
+"src": "wikidata:Q44217 P1376"
+},
+{
+"id": "geo-rcapr-Q44215-Q44795",
+"t": "Regional capitals",
+"q": "Santa Rosa is the capital of which Argentine province?",
+"a": "La Pampa",
+"alt": [
+"La Pampa, Argentina"
+],
+"d": 2,
+"src": "wikidata:Q44215 P1376"
+},
+{
+"id": "geo-rcapr-Q44238-Q44798",
+"t": "Regional capitals",
+"q": "Posadas is the capital of which Argentine province?",
+"a": "Misiones",
+"d": 2,
+"src": "wikidata:Q44238 P1376"
+},
+{
+"id": "geo-rcapr-Q44240-Q44802",
+"t": "Regional capitals",
+"q": "Viedma is the capital of which Argentine province?",
+"a": "Río Negro",
+"d": 2,
+"src": "wikidata:Q44240 P1376"
+},
+{
+"id": "geo-rcapr-Q44242-Q44821",
+"t": "Regional capitals",
+"q": "Río Gallegos is the capital of which Argentine province?",
+"a": "Santa Cruz",
+"d": 2,
+"src": "wikidata:Q44242 P1376"
+},
+{
+"id": "geo-rcapr-Q44255-Q44829",
+"t": "Regional capitals",
+"q": "San Miguel de Tucumán is the capital of which Argentine province?",
+"a": "Tucumán",
+"d": 2,
+"src": "wikidata:Q44255 P1376"
+},
+{
+"id": "geo-rcapr-Q44254-Q44832",
+"t": "Regional capitals",
+"q": "Ushuaia is the capital of which Argentine province?",
+"a": "Tierra del Fuego",
+"d": 2,
+"src": "wikidata:Q44254 P1376"
+},
+{
+"id": "geo-rcapr-Q44208-Q45007",
+"t": "Regional capitals",
+"q": "Rawson is the capital of which Argentine province?",
+"a": "Chubut",
+"d": 2,
+"src": "wikidata:Q44208 P1376"
+},
+{
 "id": "geo-rcapr-Q8826-Q107356467",
 "t": "Regional capitals",
 "q": "Palma de Mallorca is the capital of which Spanish autonomous community?",
@@ -2877,8 +3688,8 @@
 "q": "Santiago de Compostela is the capital of which Spanish autonomous community?",
 "a": "Galicia",
 "alt": [
-"Galiza",
-"Galicia (Spain)"
+"Galicia (Spain)",
+"Galiza"
 ],
 "d": 1,
 "src": "wikidata:Q14314 P1376"
@@ -2914,12 +3725,12 @@
 "alt": [
 "Autonomous Community of the Basque Country",
 "Vascongadas",
-"Euskal Autonomia Erkidegoa",
+"Basque Autonomous Community",
 "País Vasco",
 "Euskadi",
-"Pais Vasco",
-"Basque Autonomous Community",
-"Basque Country (autonomous community)"
+"Basque Country (autonomous community)",
+"Euskal Autonomia Erkidegoa",
+"Pais Vasco"
 ],
 "d": 1,
 "src": "wikidata:Q14318 P1376"
@@ -2930,9 +3741,9 @@
 "q": "Pamplona is the capital of which Spanish autonomous community?",
 "a": "Navarre",
 "alt": [
-"Chartered Community of Navarre",
 "Foral Community of Navarre",
-"Navarra"
+"Navarra",
+"Chartered Community of Navarre"
 ],
 "d": 2,
 "src": "wikidata:Q10282 P1376"
@@ -2944,11 +3755,11 @@
 "a": "Catalonia",
 "alt": [
 "Cat.",
-"Comunitat Autònoma de Catalunya",
-"Catalonha",
-"Community of Catalonia",
-"Cataluña",
 "Autonomous Community of Catalonia",
+"Comunitat Autònoma de Catalunya",
+"Community of Catalonia",
+"Catalonha",
+"Cataluña",
 "ES-CT"
 ],
 "d": 1,
@@ -2960,8 +3771,8 @@
 "q": "Logroño is the capital of which Spanish autonomous community?",
 "a": "La Rioja",
 "alt": [
-"Logroño province",
-"La Rioja (Spain)"
+"La Rioja (Spain)",
+"Logroño province"
 ],
 "d": 2,
 "src": "wikidata:Q31917806 P1376"
@@ -2972,10 +3783,10 @@
 "q": "Toledo is the capital of which Spanish autonomous community?",
 "a": "Castilla–La Mancha",
 "alt": [
-"Castilla La Mancha",
-"Castilla-La Mancha Autonomous Community",
 "Castilla-La Mancha",
-"Castile-La Mancha"
+"Castile-La Mancha",
+"Castilla La Mancha",
+"Castilla-La Mancha Autonomous Community"
 ],
 "d": 2,
 "src": "wikidata:Q5836 P1376"
@@ -2998,8 +3809,8 @@
 "q": "Seville is the capital of which Spanish autonomous community?",
 "a": "Andalusia",
 "alt": [
-"Andalucía",
-"Andalucia"
+"Andalucia",
+"Andalucía"
 ],
 "d": 1,
 "src": "wikidata:Q8717 P1376"
@@ -3029,10 +3840,10 @@
 "q": "Trento is the capital of which Italian region?",
 "a": "Trentino-South Tyrol",
 "alt": [
-"Trentino",
-"Trentino-Alto Adige region",
 "Trentino-Alto Adige",
 "Trentino-Alto Adige/Südtirol",
+"Trentino-Alto Adige region",
+"Trentino",
 "South Tyrol-Trentino"
 ],
 "d": 2,
@@ -3131,8 +3942,8 @@
 "q": "Naples is the capital of which Italian region?",
 "a": "Campania",
 "alt": [
-"Campania, Italy",
-"Region of Campania"
+"Region of Campania",
+"Campania, Italy"
 ],
 "d": 2,
 "src": "wikidata:Q2634 P1376"
@@ -3167,8 +3978,8 @@
 "q": "Potenza is the capital of which Italian region?",
 "a": "Basilicata",
 "alt": [
-"Lucania region",
-"Basilicata region"
+"Basilicata region",
+"Lucania region"
 ],
 "d": 2,
 "src": "wikidata:Q3543 P1376"
@@ -3198,14 +4009,14 @@
 "q": "Cagliari is the capital of which Italian region?",
 "a": "Sardinia",
 "alt": [
-"Autonomous Region of Sardinia",
-"IT88",
+"Sardegna",
 "IT-88",
-"Sardigna",
-"Sardinia (Italy)",
+"IT88",
 "Sardinian Autonomous Region",
+"Autonomous Region of Sardinia",
 "Sardinia, Italy",
-"Sardegna"
+"Sardigna",
+"Sardinia (Italy)"
 ],
 "d": 1,
 "src": "wikidata:Q1897 P1376"
@@ -3228,11 +4039,11 @@
 "q": "Marigot is the capital of which French region?",
 "a": "Saint-Martin",
 "alt": [
-"Saint Martin (France)",
-"Saint Martin (French part)",
-"St. Martin",
 "Collectivity of Saint Martin",
 "St Martin",
+"Saint Martin (France)",
+"St. Martin",
+"Saint Martin (French part)",
 "St. Martin (French part)",
 "FR-MF"
 ],
@@ -3256,13 +4067,13 @@
 "q": "Paris is the capital of which French region?",
 "a": "Île-de-France",
 "alt": [
-"IdF",
-"FR-IDF",
-"Region Ile-de-France",
-"Paris Region",
+"Parisian Region",
 "Région Île-de-France",
-"Island of France",
-"Parisian Region"
+"IdF",
+"Region Ile-de-France",
+"FR-IDF",
+"Paris Region",
+"Island of France"
 ],
 "d": 2,
 "src": "wikidata:Q90 P1376"
@@ -3273,11 +4084,11 @@
 "q": "Orléans is the capital of which French region?",
 "a": "Centre-Val de Loire",
 "alt": [
-"Centre and Loire Valley",
-"Centre",
-"Région Centre",
+"Centre-Loire Valley",
 "Centre Region",
-"Centre-Loire Valley"
+"Centre",
+"Centre and Loire Valley",
+"Région Centre"
 ],
 "d": 2,
 "src": "wikidata:Q6548 P1376"
@@ -3288,9 +4099,9 @@
 "q": "Ajaccio is the capital of which French region?",
 "a": "Corsica",
 "alt": [
-"Collectivity of Corsica",
 "Island of Beauty",
-"Territorial Collectivity of Corsica"
+"Territorial Collectivity of Corsica",
+"Collectivity of Corsica"
 ],
 "d": 1,
 "src": "wikidata:Q40104 P1376"
@@ -3301,13 +4112,13 @@
 "q": "Marseille is the capital of which French region?",
 "a": "Provence-Alpes-Côte d'Azur",
 "alt": [
-"Provença-Alps-Còsta d'Azur",
-"région Sud",
-"Provença-Aups-Còsta d'Azur",
 "Provence-Alps-French Riviera",
 "région PACA",
 "the Southern Region",
-"Southern Region"
+"Provença-Aups-Còsta d'Azur",
+"Southern Region",
+"région Sud",
+"Provença-Alps-Còsta d'Azur"
 ],
 "d": 2,
 "src": "wikidata:Q23482 P1376"
@@ -3330,9 +4141,9 @@
 "q": "Basse-Terre is the capital of which French region?",
 "a": "Guadeloupe",
 "alt": [
+"Gwada",
 "Gwadloup",
-"Karukera",
-"Gwada"
+"Karukera"
 ],
 "d": 1,
 "src": "wikidata:Q167024 P1376"
@@ -3343,15 +4154,15 @@
 "q": "Fort-de-France is the capital of which French region?",
 "a": "Martinique",
 "alt": [
-"Madinina",
-"Matinino",
 "Matnik",
 "Matinik",
-"Territorial Collectivity of Martinique",
 "Madiana",
-"Wanakaera",
+"Martinica",
+"Madinina",
+"Matinino",
 "Jouanacaëra",
-"Martinica"
+"Wanakaera",
+"Territorial Collectivity of Martinique"
 ],
 "d": 1,
 "src": "wikidata:Q81621 P1376"
@@ -3373,15 +4184,15 @@
 "q": "Saint-Denis is the capital of which French region?",
 "a": "Réunion",
 "alt": [
-"Île de La Réunion",
-"Reunion Island",
-"Bourbon Island",
-"La Réunion Island",
 "Île de la Réunion",
-"La Reunion",
 "Île de Bourbon",
+"Reunion Island",
+"La Reunion",
+"La Réunion Island",
+"La Réunion",
 ".re",
-"La Réunion"
+"Bourbon Island",
+"Île de La Réunion"
 ],
 "d": 1,
 "src": "wikidata:Q47045 P1376"
@@ -3426,9 +4237,9 @@
 "q": "Bordeaux is the capital of which French region?",
 "a": "Nouvelle-Aquitaine",
 "alt": [
+"Novéle-Aguiéne",
 "Nòva Aquitània",
-"New Aquitaine",
-"Novéle-Aguiéne"
+"New Aquitaine"
 ],
 "d": 2,
 "src": "wikidata:Q1479 P1376"
@@ -3439,9 +4250,9 @@
 "q": "Toulouse is the capital of which French region?",
 "a": "Occitania",
 "alt": [
+"Languedoc-Roussillon-Midi-Pyrénées",
 "Region of Occitania",
-"LRMP",
-"Languedoc-Roussillon-Midi-Pyrénées"
+"LRMP"
 ],
 "d": 2,
 "src": "wikidata:Q7880 P1376"
@@ -3452,26 +4263,26 @@
 "q": "Gustavia is the capital of which French region?",
 "a": "Saint Barthélemy",
 "alt": [
+"Collectivity of Saint Barthélemy",
+"St barts",
+"St. Barthélemy",
+"Saint Barths",
+"St. Barthelemy",
+"St. Barts",
 "St barthelemy",
+"Saint Bartz",
+"Collectivité de Saint-Barthélemy",
+"Ouanalao",
+"Collectivity of Saint Barthelemy",
+"St barths",
 "Ile Saint-Barthélemy",
 "St. Barth",
 "Ile Saint-Barthelemy",
-"Saint Bartz",
-"Collectivite de Saint-Barthelemy",
-"St. Barths",
-"Saint Barts",
-"St. Barts",
-"Collectivity of Saint Barthelemy",
-"St. Barthelemy",
-"Collectivity of Saint Barthélemy",
-"St barths",
-"Saint Barth",
-"St. Barthélemy",
 "Île Saint-Barthélemy",
-"Ouanalao",
-"Saint Barths",
-"Collectivité de Saint-Barthélemy",
-"St barts"
+"Saint Barts",
+"St. Barths",
+"Collectivite de Saint-Barthelemy",
+"Saint Barth"
 ],
 "d": 2,
 "src": "wikidata:Q34112 P1376"
@@ -3482,10 +4293,10 @@
 "q": "Papeete is the capital of which French region?",
 "a": "French Polynesia",
 "alt": [
-"Territory of French Polynesia",
-"French Establishments in Oceania",
+"French Settlements in Oceania",
 "French Oceania",
-"French Settlements in Oceania"
+"French Establishments in Oceania",
+"Territory of French Polynesia"
 ],
 "d": 1,
 "src": "wikidata:Q130800 P1376"
@@ -3496,8 +4307,8 @@
 "q": "Nouméa is the capital of which French region?",
 "a": "New Caledonia",
 "alt": [
-"Territory of New Caledonia and Dependencies",
-"New Cal"
+"New Cal",
+"Territory of New Caledonia and Dependencies"
 ],
 "d": 1,
 "src": "wikidata:Q9733 P1376"
@@ -3508,8 +4319,8 @@
 "q": "Mata-Utu is the capital of which French region?",
 "a": "Wallis and Futuna",
 "alt": [
-"Wallis & Futuna",
-"Wallis and Futuna Islands"
+"Wallis and Futuna Islands",
+"Wallis & Futuna"
 ],
 "d": 2,
 "src": "wikidata:Q31002 P1376"
@@ -3520,8 +4331,8 @@
 "q": "Cayenne is the capital of which French region?",
 "a": "French Guiana",
 "alt": [
-"Guyane",
 "Guiana",
+"Guyane",
 "Guiana, France"
 ],
 "d": 1,
@@ -3546,8 +4357,8 @@
 "q": "Bhisho is the capital of which South African province?",
 "a": "Eastern Cape",
 "alt": [
-"province of Eastern Cape",
 "Eastern Cape Province",
+"province of Eastern Cape",
 "province of the Eastern Cape"
 ],
 "d": 2,
@@ -3559,8 +4370,8 @@
 "q": "Mbombela is the capital of which South African province?",
 "a": "Mpumalanga",
 "alt": [
-"Eastern Transvaal",
-"Mpumalanga Province"
+"Mpumalanga Province",
+"Eastern Transvaal"
 ],
 "d": 2,
 "src": "wikidata:Q170313 P1376"
@@ -3571,9 +4382,9 @@
 "q": "Kimberley is the capital of which South African province?",
 "a": "Northern Cape",
 "alt": [
+"province of the Northern Cape",
 "Northern Cape Province",
-"province of Northern Cape",
-"province of the Northern Cape"
+"province of Northern Cape"
 ],
 "d": 2,
 "src": "wikidata:Q125905 P1376"
@@ -3598,8 +4409,8 @@
 "a": "Limpopo",
 "alt": [
 "Northern Province",
-"Limpopo Province",
-"Northern Transvaal"
+"Northern Transvaal",
+"Limpopo Province"
 ],
 "d": 2,
 "src": "wikidata:Q131662 P1376"
@@ -3610,10 +4421,10 @@
 "q": "Bloemfontein is the capital of which South African province?",
 "a": "Free State",
 "alt": [
-"Orange Free State",
+"province of the Free State",
 "province of Free State",
 "Free State Province",
-"province of the Free State"
+"Orange Free State"
 ],
 "d": 2,
 "src": "wikidata:Q37701 P1376"
@@ -3624,8 +4435,8 @@
 "q": "Mahikeng is the capital of which South African province?",
 "a": "North West",
 "alt": [
-"North-West Province",
-"North West Province"
+"North West Province",
+"North-West Province"
 ],
 "d": 2,
 "src": "wikidata:Q211055 P1376"
@@ -3643,18 +4454,94 @@
 "src": "wikidata:Q185591 P1376"
 },
 {
+"id": "geo-rcapr-Q185458-Q163239",
+"t": "Regional capitals",
+"q": "Quetta is the capital of which Pakistani province?",
+"a": "Balochistan",
+"alt": [
+"Beloochistan",
+"Baloutchistan",
+"Balochistan province",
+"Balouchistan",
+"Baluchistan",
+"Baluchestan"
+],
+"d": 2,
+"src": "wikidata:Q185458 P1376"
+},
+{
+"id": "geo-rcapr-Q1113311-Q183314",
+"t": "Regional capitals",
+"q": "Peshawar is the capital of which Pakistani province?",
+"a": "Khyber Pakhtunkhwa",
+"alt": [
+"Sarhad Province"
+],
+"d": 2,
+"src": "wikidata:Q1113311 P1376"
+},
+{
+"id": "geo-rcapr-Q461307-Q200130",
+"t": "Regional capitals",
+"q": "Muzaffarabad is the capital of which Pakistani province?",
+"a": "Azad Kashmir",
+"alt": [
+"Azad Jammu & Kashmir",
+"Azad Jammu and Kashmir",
+"AJ&K"
+],
+"d": 2,
+"src": "wikidata:Q461307 P1376"
+},
+{
+"id": "geo-rcapr-Q8660-Q37211",
+"t": "Regional capitals",
+"q": "Karachi is the capital of which Pakistani province?",
+"a": "Sindh",
+"alt": [
+"Sindhu",
+"Province of Sind",
+"Sind",
+"Sinde Province",
+"Sinde",
+"Mehran",
+"Province of Sindhu",
+"Sind Province",
+"Sindh Province",
+"Province of Sindh",
+"Sindhu Province",
+"Province of Sinde"
+],
+"d": 2,
+"src": "wikidata:Q8660 P1376"
+},
+{
+"id": "geo-rcapr-Q11739-Q4478",
+"t": "Regional capitals",
+"q": "Lahore is the capital of which Pakistani province?",
+"a": "Punjab",
+"alt": [
+"Punjab, Pakistan",
+"Panjab",
+"Punjab (Pakistan)",
+"Punjab Province"
+],
+"d": 2,
+"src": "wikidata:Q11739 P1376"
+},
+{
 "id": "geo-rcapr-Q69007-Q11925",
 "t": "Regional capitals",
 "q": "Chur is the capital of which Swiss canton?",
 "a": "Grisons",
 "alt": [
-"Grigioni",
-"Canton of Grisons",
-"Graubünden",
-"Grischun",
-"the Grisons",
 "Graubunden",
-"Rhaetian League"
+"Graubünden",
+"Rhaetian League",
+"the Grisons",
+"Canton of Grisons",
+"Grigioni",
+"Grischun"
 ],
 "d": 2,
 "src": "wikidata:Q69007 P1376"
@@ -3665,9 +4552,9 @@
 "q": "Aarau is the capital of which Swiss canton?",
 "a": "Aargau",
 "alt": [
+"Canton of Argovia",
 "Argovia",
-"Kanton Aargau",
-"Canton of Argovia"
+"Kanton Aargau"
 ],
 "d": 2,
 "src": "wikidata:Q14274 P1376"
@@ -3678,15 +4565,15 @@
 "q": "Liestal is the capital of which Swiss canton?",
 "a": "Basel-Landschaft",
 "alt": [
-"Basle-Country",
-"Bâle-Campagne",
-"Kanton Basel-Landschaft",
-"Baselbiet",
-"Baselland",
 "Kanton Basel-Land",
-"Canton of Basel-Country",
+"Basle-Country",
+"Baselland",
+"Bâle-Campagne",
 "Basle-Campagne",
-"Canton of Basel-Land"
+"Kanton Basel-Landschaft",
+"Canton of Basel-Country",
+"Canton of Basel-Land",
+"Baselbiet"
 ],
 "d": 2,
 "src": "wikidata:Q68972 P1376"
@@ -3697,8 +4584,8 @@
 "q": "Altdorf is the capital of which Swiss canton?",
 "a": "Uri",
 "alt": [
-"Kanton Uri",
-"Uri, Switzerland"
+"Uri, Switzerland",
+"Kanton Uri"
 ],
 "d": 2,
 "src": "wikidata:Q68150 P1376"
@@ -3709,8 +4596,8 @@
 "q": "Sarnen is the capital of which Swiss canton?",
 "a": "Obwalden",
 "alt": [
-"Kanton Obwalden",
 "Unterwalden ob dem Wald",
+"Kanton Obwalden",
 "Canton of Obwald"
 ],
 "d": 2,
@@ -3723,9 +4610,9 @@
 "a": "Nidwalden",
 "alt": [
 "Kanton Nidwalden",
-"Unterwalden nid dem Wald",
+"Canton of Nidwald",
 "Nidwald",
-"Canton of Nidwald"
+"Unterwalden nid dem Wald"
 ],
 "d": 2,
 "src": "wikidata:Q63931 P1376"
@@ -3736,8 +4623,8 @@
 "q": "Frauenfeld is the capital of which Swiss canton?",
 "a": "Thurgau",
 "alt": [
-"Thurgovia",
-"Kanton Thurgau"
+"Kanton Thurgau",
+"Thurgovia"
 ],
 "d": 2,
 "src": "wikidata:Q68120 P1376"
@@ -3759,11 +4646,11 @@
 "q": "Delémont is the capital of which Swiss canton?",
 "a": "Jura",
 "alt": [
+"Republic of Jura",
 "République du Jura",
-"Canton du Jura",
 "Canton Jura",
 "Canton and Republic of Jura",
-"Republic of Jura"
+"Canton du Jura"
 ],
 "d": 2,
 "src": "wikidata:Q63896 P1376"
@@ -3786,8 +4673,8 @@
 "q": "Sion is the capital of which Swiss canton?",
 "a": "Valais",
 "alt": [
-"Canton of Wallis",
-"Canton Valais"
+"Canton Valais",
+"Canton of Wallis"
 ],
 "d": 2,
 "src": "wikidata:Q68136 P1376"
@@ -3871,10 +4758,10 @@
 "q": "Maastricht is the capital of which Dutch province?",
 "a": "Limburg",
 "alt": [
-"Province of Limburg",
-"Limburg, Netherlands",
 "Dutch Limburg",
-"Limburg, NL"
+"Province of Limburg",
+"Limburg, NL",
+"Limburg, Netherlands"
 ],
 "d": 2,
 "src": "wikidata:Q1309 P1376"
@@ -3885,8 +4772,8 @@
 "q": "'s-Hertogenbosch is the capital of which Dutch province?",
 "a": "North Brabant",
 "alt": [
-"NL-NB",
-"Noord-Brabant"
+"Noord-Brabant",
+"NL-NB"
 ],
 "d": 2,
 "src": "wikidata:Q2766547 P1376"
@@ -3949,10 +4836,10 @@
 "q": "Middelburg is the capital of which Dutch province?",
 "a": "Zeeland",
 "alt": [
+"Provincie Zeeland",
 "Zealand",
-"NL-ZE",
 "Province of Zeeland",
-"Provincie Zeeland"
+"NL-ZE"
 ],
 "d": 2,
 "src": "wikidata:Q52101 P1376"
@@ -4006,5 +4893,1332 @@
 ],
 "d": 2,
 "src": "wikidata:Q1310 P1376"
+},
+{
+"id": "geo-rcapr-Q1799-Q54150",
+"t": "Regional capitals",
+"q": "Wrocław is the capital of which Polish province?",
+"a": "Lower Silesian",
+"alt": [
+"Lower Silesia",
+"Lower Silesia Province"
+],
+"d": 2,
+"src": "wikidata:Q1799 P1376"
+},
+{
+"id": "geo-rcapr-Q104731-Q54157",
+"t": "Regional capitals",
+"q": "Gorzów Wielkopolski is the capital of which Polish province?",
+"a": "Lubusz",
+"alt": [
+"Lubuskie Province"
+],
+"d": 2,
+"src": "wikidata:Q104731 P1376"
+},
+{
+"id": "geo-rcapr-Q31487-Q54159",
+"t": "Regional capitals",
+"q": "Kraków is the capital of which Polish province?",
+"a": "Lesser Poland",
+"alt": [
+"Małopolska Province",
+"Małopolska Voivodeship"
+],
+"d": 2,
+"src": "wikidata:Q31487 P1376"
+},
+{
+"id": "geo-rcapr-Q270-Q54169",
+"t": "Regional capitals",
+"q": "Warsaw is the capital of which Polish province?",
+"a": "Masovian",
+"alt": [
+"Mazovian Voivodeship",
+"Wojewodztwo mazowieckie",
+"Województwo mazowieckie",
+"Mazovia Province"
+],
+"d": 2,
+"src": "wikidata:Q270 P1376"
+},
+{
+"id": "geo-rcapr-Q598-Q54175",
+"t": "Regional capitals",
+"q": "Rzeszów is the capital of which Polish province?",
+"a": "Podkarpackie",
+"alt": [
+"Subcarpathian Voivodeship",
+"Subcarpathia Province",
+"PL-18"
+],
+"d": 2,
+"src": "wikidata:Q598 P1376"
+},
+{
+"id": "geo-rcapr-Q761-Q54177",
+"t": "Regional capitals",
+"q": "Białystok is the capital of which Polish province?",
+"a": "Podlaskie",
+"d": 2,
+"src": "wikidata:Q761 P1376"
+},
+{
+"id": "geo-rcapr-Q588-Q54181",
+"t": "Regional capitals",
+"q": "Katowice is the capital of which Polish province?",
+"a": "Silesian",
+"alt": [
+"Silesia Province"
+],
+"d": 2,
+"src": "wikidata:Q588 P1376"
+},
+{
+"id": "geo-rcapr-Q102317-Q54183",
+"t": "Regional capitals",
+"q": "Kielce is the capital of which Polish province?",
+"a": "Świętokrzyskie",
+"alt": [
+"Województwo świętokrzyskie",
+"Holy Cross Voivodeship"
+],
+"d": 2,
+"src": "wikidata:Q102317 P1376"
+},
+{
+"id": "geo-rcapr-Q82765-Q54184",
+"t": "Regional capitals",
+"q": "Olsztyn is the capital of which Polish province?",
+"a": "Warmian–Masurian",
+"alt": [
+"Warmian-Masurian Voivodeship"
+],
+"d": 2,
+"src": "wikidata:Q82765 P1376"
+},
+{
+"id": "geo-rcapr-Q268-Q54187",
+"t": "Regional capitals",
+"q": "Poznań is the capital of which Polish province?",
+"a": "Greater Poland",
+"alt": [
+"Wielkopolska Province",
+"Wielkopolska Voivodeship",
+"pl-wp"
+],
+"d": 2,
+"src": "wikidata:Q268 P1376"
+},
+{
+"id": "geo-rcapr-Q393-Q54188",
+"t": "Regional capitals",
+"q": "Szczecin is the capital of which Polish province?",
+"a": "West Pomeranian",
+"alt": [
+"West Pomerania Province"
+],
+"d": 2,
+"src": "wikidata:Q393 P1376"
+},
+{
+"id": "geo-rcapr-Q220445-Q170462",
+"t": "Regional capitals",
+"q": "Kuching is the capital of which Malaysian state?",
+"a": "Sarawak",
+"alt": [
+"State of Sarawak"
+],
+"d": 2,
+"src": "wikidata:Q220445 P1376"
+},
+{
+"id": "geo-rcapr-Q137271-Q179029",
+"t": "Regional capitals",
+"q": "Kota Kinabalu is the capital of which Malaysian state?",
+"a": "Sabah",
+"alt": [
+"State of Sabah",
+"Land Below the Wind"
+],
+"d": 2,
+"src": "wikidata:Q137271 P1376"
+},
+{
+"id": "geo-rcapr-Q651131-Q185944",
+"t": "Regional capitals",
+"q": "Kota Bharu is the capital of which Malaysian state?",
+"a": "Kelantan",
+"alt": [
+"Kelantan Darul Naim",
+"Klate"
+],
+"d": 3,
+"src": "wikidata:Q651131 P1376"
+},
+{
+"id": "geo-rcapr-Q61092-Q188096",
+"t": "Regional capitals",
+"q": "George Town is the capital of which Malaysian state?",
+"a": "Penang",
+"alt": [
+"Pinang",
+"Pulau Pinang"
+],
+"d": 2,
+"src": "wikidata:Q61092 P1376"
+},
+{
+"id": "geo-rcapr-Q474868-Q188947",
+"t": "Regional capitals",
+"q": "Alor Setar is the capital of which Malaysian state?",
+"a": "Kedah",
+"alt": [
+"Queda",
+"Kedah Darul Aman"
+],
+"d": 2,
+"src": "wikidata:Q474868 P1376"
+},
+{
+"id": "geo-rcapr-Q271619-Q188953",
+"t": "Regional capitals",
+"q": "Ipoh is the capital of which Malaysian state?",
+"a": "Perak",
+"alt": [
+"Peghok",
+"Perak Darul Ridzuan"
+],
+"d": 3,
+"src": "wikidata:Q271619 P1376"
+},
+{
+"id": "geo-rcapr-Q846502-Q189701",
+"t": "Regional capitals",
+"q": "Kuala Terengganu is the capital of which Malaysian state?",
+"a": "Terengganu",
+"alt": [
+"Terengganu Darul Iman",
+"Tringganu",
+"Trengganu",
+"Terangganu"
+],
+"d": 3,
+"src": "wikidata:Q846502 P1376"
+},
+{
+"id": "geo-rcapr-Q500033-Q189710",
+"t": "Regional capitals",
+"q": "Shah Alam is the capital of which Malaysian state?",
+"a": "Selangor",
+"alt": [
+"Selangor Darul Ehsan"
+],
+"d": 2,
+"src": "wikidata:Q500033 P1376"
+},
+{
+"id": "geo-rcapr-Q817578-Q191346",
+"t": "Regional capitals",
+"q": "Kuantan is the capital of which Malaysian state?",
+"a": "Pahang",
+"alt": [
+"Paha",
+"Pahaq",
+"Pahang Darul Makmur",
+"Pahaeng"
+],
+"d": 2,
+"src": "wikidata:Q817578 P1376"
+},
+{
+"id": "geo-rcapr-Q921155-Q213467",
+"t": "Regional capitals",
+"q": "Kangar is the capital of which Malaysian state?",
+"a": "Perlis",
+"alt": [
+"Perlis Indera Kayangan",
+"Peghelih"
+],
+"d": 3,
+"src": "wikidata:Q921155 P1376"
+},
+{
+"id": "geo-rcapr-Q847610-Q213893",
+"t": "Regional capitals",
+"q": "Seremban is the capital of which Malaysian state?",
+"a": "Negeri Sembilan",
+"alt": [
+"Negeri Sembilan Darul Khusus",
+"Negri Sembilan",
+"Nogori Sombilan"
+],
+"d": 3,
+"src": "wikidata:Q847610 P1376"
+},
+{
+"id": "geo-rcapr-Q2363616-Q214504",
+"t": "Regional capitals",
+"q": "Victoria is the capital of which Malaysian state?",
+"a": "Labuan",
+"alt": [
+"Federal Territory of Labuan",
+"Maida Island (during Japanese WW2 occupation)"
+],
+"d": 3,
+"src": "wikidata:Q2363616 P1376"
+},
+{
+"id": "geo-rcapr-Q372920-Q170453",
+"t": "Regional capitals",
+"q": "Puerto Ayacucho is the capital of which Venezuelan state?",
+"a": "Amazonas",
+"alt": [
+"estado indígena de Amazonas",
+"Amazonas State",
+"estado Amazonas"
+],
+"d": 3,
+"src": "wikidata:Q372920 P1376"
+},
+{
+"id": "geo-rcapr-Q333928-Q190687",
+"t": "Regional capitals",
+"q": "Maracay is the capital of which Venezuelan state?",
+"a": "Aragua",
+"alt": [
+"Aragua state"
+],
+"d": 3,
+"src": "wikidata:Q333928 P1376"
+},
+{
+"id": "geo-rcapr-Q26906-Q191164",
+"t": "Regional capitals",
+"q": "Ciudad Bolívar is the capital of which Venezuelan state?",
+"a": "Bolívar",
+"alt": [
+"Bolivar State"
+],
+"d": 3,
+"src": "wikidata:Q26906 P1376"
+},
+{
+"id": "geo-rcapr-Q695631-Q191174",
+"t": "Regional capitals",
+"q": "Los Teques is the capital of which Venezuelan state?",
+"a": "Miranda",
+"alt": [
+"Miranda state"
+],
+"d": 3,
+"src": "wikidata:Q695631 P1376"
+},
+{
+"id": "geo-rcapr-Q54880-Q191186",
+"t": "Regional capitals",
+"q": "Valencia is the capital of which Venezuelan state?",
+"a": "Carabobo",
+"alt": [
+"Carabobo state"
+],
+"d": 3,
+"src": "wikidata:Q54880 P1376"
+},
+{
+"id": "geo-rcapr-Q965754-Q201121",
+"t": "Regional capitals",
+"q": "San Felipe is the capital of which Venezuelan state?",
+"a": "Yaracuy",
+"alt": [
+"Yaracuy State"
+],
+"d": 3,
+"src": "wikidata:Q965754 P1376"
+},
+{
+"id": "geo-rcapr-Q179007-Q201137",
+"t": "Regional capitals",
+"q": "Tucupita is the capital of which Venezuelan state?",
+"a": "Delta Amacuro",
+"alt": [
+"Delta Amacuro State"
+],
+"d": 3,
+"src": "wikidata:Q179007 P1376"
+},
+{
+"id": "geo-rcapr-Q1134454-Q202071",
+"t": "Regional capitals",
+"q": "Coro is the capital of which Venezuelan state?",
+"a": "Falcón",
+"alt": [
+"Falcón State",
+"Falcon State"
+],
+"d": 3,
+"src": "wikidata:Q1134454 P1376"
+},
+{
+"id": "geo-rcapr-Q999117-Q202075",
+"t": "Regional capitals",
+"q": "San Juan de Los Morros is the capital of which Venezuelan state?",
+"a": "Guárico",
+"alt": [
+"Guárico State",
+"State of Guárico"
+],
+"d": 3,
+"src": "wikidata:Q999117 P1376"
+},
+{
+"id": "geo-rcapr-Q860689-Q204876",
+"t": "Regional capitals",
+"q": "La Asunción is the capital of which Venezuelan state?",
+"a": "Nueva Esparta",
+"alt": [
+"Nueva Esparta State"
+],
+"d": 3,
+"src": "wikidata:Q860689 P1376"
+},
+{
+"id": "geo-rcapr-Q995718-Q205460",
+"t": "Regional capitals",
+"q": "San Carlos is the capital of which Venezuelan state?",
+"a": "Cojedes",
+"alt": [
+"Cojedes State"
+],
+"d": 3,
+"src": "wikidata:Q995718 P1376"
+},
+{
+"id": "geo-rcapr-Q842779-Q205776",
+"t": "Regional capitals",
+"q": "Maturín is the capital of which Venezuelan state?",
+"a": "Monagas",
+"alt": [
+"Monagas state"
+],
+"d": 3,
+"src": "wikidata:Q842779 P1376"
+},
+{
+"id": "geo-rcapr-Q733005-Q205784",
+"t": "Regional capitals",
+"q": "Guanare is the capital of which Venezuelan state?",
+"a": "Portuguesa",
+"d": 3,
+"src": "wikidata:Q733005 P1376"
+},
+{
+"id": "geo-rcapr-Q4709-Q205796",
+"t": "Regional capitals",
+"q": "Barquisimeto is the capital of which Venezuelan state?",
+"a": "Lara",
+"alt": [
+"Lara (state)",
+"Lara (Venezuela)",
+"Lara State"
+],
+"d": 3,
+"src": "wikidata:Q4709 P1376"
+},
+{
+"id": "geo-rcapr-Q319476-Q205824",
+"t": "Regional capitals",
+"q": "Cumaná is the capital of which Venezuelan state?",
+"a": "Sucre",
+"alt": [
+"Sucre State"
+],
+"d": 3,
+"src": "wikidata:Q319476 P1376"
+},
+{
+"id": "geo-rcapr-Q820235-Q41144",
+"t": "Regional capitals",
+"q": "San Cristóbal is the capital of which Venezuelan state?",
+"a": "Táchira",
+"alt": [
+"Tachira state"
+],
+"d": 3,
+"src": "wikidata:Q820235 P1376"
+},
+{
+"id": "geo-rcapr-Q990764-Q41146",
+"t": "Regional capitals",
+"q": "San Fernando de Apure is the capital of which Venezuelan state?",
+"a": "Apure",
+"alt": [
+"Estado Apure"
+],
+"d": 3,
+"src": "wikidata:Q990764 P1376"
+},
+{
+"id": "geo-rcapr-Q171632-Q43269",
+"t": "Regional capitals",
+"q": "Maracaibo is the capital of which Venezuelan state?",
+"a": "Zulia",
+"alt": [
+"Zulia state"
+],
+"d": 3,
+"src": "wikidata:Q171632 P1376"
+},
+{
+"id": "geo-rcapr-Q1533-Q492791",
+"t": "Regional capitals",
+"q": "Caracas is the capital of which Venezuelan state?",
+"a": "Capital District",
+"alt": [
+"Distrito Capital"
+],
+"d": 3,
+"src": "wikidata:Q1533 P1376"
+},
+{
+"id": "geo-rcapr-Q236744-Q121233",
+"t": "Regional capitals",
+"q": "Tunja is the capital of which Colombian department?",
+"a": "Boyacá",
+"d": 3,
+"src": "wikidata:Q236744 P1376"
+},
+{
+"id": "geo-rcapr-Q48278-Q123304",
+"t": "Regional capitals",
+"q": "Medellín is the capital of which Colombian department?",
+"a": "Antioquia",
+"alt": [
+"Antioquia Department",
+"Department of Antioquia"
+],
+"d": 3,
+"src": "wikidata:Q48278 P1376"
+},
+{
+"id": "geo-rcapr-Q13591-Q13984",
+"t": "Regional capitals",
+"q": "Yopal is the capital of which Colombian department?",
+"a": "Casanare",
+"d": 3,
+"src": "wikidata:Q13591 P1376"
+},
+{
+"id": "geo-rcapr-Q849859-Q13985",
+"t": "Regional capitals",
+"q": "Florencia is the capital of which Colombian department?",
+"a": "Caquetá",
+"d": 3,
+"src": "wikidata:Q849859 P1376"
+},
+{
+"id": "geo-rcapr-Q51103-Q13990",
+"t": "Regional capitals",
+"q": "Cali is the capital of which Colombian department?",
+"a": "Valle del Cauca",
+"d": 3,
+"src": "wikidata:Q51103 P1376"
+},
+{
+"id": "geo-rcapr-Q51111-Q13993",
+"t": "Regional capitals",
+"q": "Pereira is the capital of which Colombian department?",
+"a": "Risaralda",
+"d": 3,
+"src": "wikidata:Q51111 P1376"
+},
+{
+"id": "geo-rcapr-Q328518-Q13995",
+"t": "Regional capitals",
+"q": "Armenia is the capital of which Colombian department?",
+"a": "Quindío",
+"d": 3,
+"src": "wikidata:Q328518 P1376"
+},
+{
+"id": "geo-rcapr-Q209016-Q199910",
+"t": "Regional capitals",
+"q": "Santa Marta is the capital of which Colombian department?",
+"a": "Magdalena",
+"d": 3,
+"src": "wikidata:Q209016 P1376"
+},
+{
+"id": "geo-rcapr-Q320015-Q230217",
+"t": "Regional capitals",
+"q": "Pasto is the capital of which Colombian department?",
+"a": "Nariño",
+"d": 3,
+"src": "wikidata:Q320015 P1376"
+},
+{
+"id": "geo-rcapr-Q816420-Q230584",
+"t": "Regional capitals",
+"q": "Quibdó is the capital of which Colombian department?",
+"a": "Chocó",
+"d": 3,
+"src": "wikidata:Q816420 P1376"
+},
+{
+"id": "geo-rcapr-Q335135-Q230602",
+"t": "Regional capitals",
+"q": "Popayán is the capital of which Colombian department?",
+"a": "Cauca",
+"d": 3,
+"src": "wikidata:Q335135 P1376"
+},
+{
+"id": "geo-rcapr-Q235190-Q230607",
+"t": "Regional capitals",
+"q": "Manizales is the capital of which Colombian department?",
+"a": "Caldas",
+"d": 3,
+"src": "wikidata:Q235190 P1376"
+},
+{
+"id": "geo-rcapr-Q62823-Q230882",
+"t": "Regional capitals",
+"q": "Barranquilla is the capital of which Colombian department?",
+"a": "Atlántico",
+"d": 3,
+"src": "wikidata:Q62823 P1376"
+},
+{
+"id": "geo-rcapr-Q2841-Q232564",
+"t": "Regional capitals",
+"q": "Bogotá is the capital of which Colombian department?",
+"a": "Cundinamarca",
+"d": 3,
+"src": "wikidata:Q2841 P1376"
+},
+{
+"id": "geo-rcapr-Q579803-Q232953",
+"t": "Regional capitals",
+"q": "Mocoa is the capital of which Colombian department?",
+"a": "Putumayo",
+"d": 3,
+"src": "wikidata:Q579803 P1376"
+},
+{
+"id": "geo-rcapr-Q222755-Q234501",
+"t": "Regional capitals",
+"q": "Ibagué is the capital of which Colombian department?",
+"a": "Tolima",
+"d": 3,
+"src": "wikidata:Q222755 P1376"
+},
+{
+"id": "geo-rcapr-Q130242-Q234505",
+"t": "Regional capitals",
+"q": "Mitú is the capital of which Colombian department?",
+"a": "Vaupés",
+"d": 3,
+"src": "wikidata:Q130242 P1376"
+},
+{
+"id": "geo-rcapr-Q852725-Q234912",
+"t": "Regional capitals",
+"q": "Montería is the capital of which Colombian department?",
+"a": "Córdoba",
+"d": 3,
+"src": "wikidata:Q852725 P1376"
+},
+{
+"id": "geo-rcapr-Q376903-Q234916",
+"t": "Regional capitals",
+"q": "Valledupar is the capital of which Colombian department?",
+"a": "Cesar",
+"d": 3,
+"src": "wikidata:Q376903 P1376"
+},
+{
+"id": "geo-rcapr-Q638260-Q234920",
+"t": "Regional capitals",
+"q": "Neiva is the capital of which Colombian department?",
+"a": "Huila",
+"d": 3,
+"src": "wikidata:Q638260 P1376"
+},
+{
+"id": "geo-rcapr-Q243766-Q235166",
+"t": "Regional capitals",
+"q": "Bucaramanga is the capital of which Colombian department?",
+"a": "Santander",
+"d": 3,
+"src": "wikidata:Q243766 P1376"
+},
+{
+"id": "geo-rcapr-Q1043513-Q235188",
+"t": "Regional capitals",
+"q": "Sincelejo is the capital of which Colombian department?",
+"a": "Sucre",
+"d": 3,
+"src": "wikidata:Q1043513 P1376"
+},
+{
+"id": "geo-rcapr-Q749224-Q238629",
+"t": "Regional capitals",
+"q": "Villavicencio is the capital of which Colombian department?",
+"a": "Meta",
+"alt": [
+"Meta Department"
+],
+"d": 3,
+"src": "wikidata:Q749224 P1376"
+},
+{
+"id": "geo-rcapr-Q130281-Q238645",
+"t": "Regional capitals",
+"q": "Inírida is the capital of which Colombian department?",
+"a": "Guainía",
+"d": 3,
+"src": "wikidata:Q130281 P1376"
+},
+{
+"id": "geo-rcapr-Q826566-Q272747",
+"t": "Regional capitals",
+"q": "Riohacha is the capital of which Colombian department?",
+"a": "La Guajira",
+"d": 3,
+"src": "wikidata:Q826566 P1376"
+},
+{
+"id": "geo-rcapr-Q864675-Q272885",
+"t": "Regional capitals",
+"q": "San José del Guaviare is the capital of which Colombian department?",
+"a": "Guaviare",
+"d": 3,
+"src": "wikidata:Q864675 P1376"
+},
+{
+"id": "geo-rcapr-Q214913-Q44724",
+"t": "Regional capitals",
+"q": "Leticia is the capital of which Colombian department?",
+"a": "Amazonas",
+"d": 3,
+"src": "wikidata:Q214913 P1376"
+},
+{
+"id": "geo-rcapr-Q14440-Q2114",
+"t": "Regional capitals",
+"q": "Iquique is the capital of which Chilean region?",
+"a": "Tarapacá",
+"d": 3,
+"src": "wikidata:Q14440 P1376"
+},
+{
+"id": "geo-rcapr-Q3868-Q2120",
+"t": "Regional capitals",
+"q": "Copiapó is the capital of which Chilean region?",
+"a": "Atacama",
+"alt": [
+"III Atacama Region"
+],
+"d": 3,
+"src": "wikidata:Q3868 P1376"
+},
+{
+"id": "geo-rcapr-Q14467-Q2121",
+"t": "Regional capitals",
+"q": "La Serena is the capital of which Chilean region?",
+"a": "Coquimbo",
+"alt": [
+"IV Coquimbo Region"
+],
+"d": 3,
+"src": "wikidata:Q14467 P1376"
+},
+{
+"id": "geo-rcapr-Q4582-Q2133",
+"t": "Regional capitals",
+"q": "Rancagua is the capital of which Chilean region?",
+"a": "O'Higgins",
+"alt": [
+"Sixth Region",
+"VI Region",
+"VI Libertador General Bernardo O'Higgins Region",
+"VI Región",
+"Region of O'Higgins",
+"Sexta Región",
+"Región de O'Higgins",
+"Libertador General Bernardo O'Higgins Region"
+],
+"d": 3,
+"src": "wikidata:Q4582 P1376"
+},
+{
+"id": "geo-rcapr-Q1880-Q2170",
+"t": "Regional capitals",
+"q": "Concepción is the capital of which Chilean region?",
+"a": "Biobío",
+"alt": [
+"VIII Region",
+"Bío Bío Region"
+],
+"d": 2,
+"src": "wikidata:Q1880 P1376"
+},
+{
+"id": "geo-rcapr-Q82128-Q2176",
+"t": "Regional capitals",
+"q": "Temuco is the capital of which Chilean region?",
+"a": "Araucanía",
+"alt": [
+"IX La Araucania Region",
+"IX La Araucanía Region"
+],
+"d": 3,
+"src": "wikidata:Q82128 P1376"
+},
+{
+"id": "geo-rcapr-Q160687-Q2177",
+"t": "Regional capitals",
+"q": "Valdivia is the capital of which Chilean region?",
+"a": "Los Ríos",
+"alt": [
+"XIV Los Rios Region",
+"XIV Los Ríos Region"
+],
+"d": 3,
+"src": "wikidata:Q160687 P1376"
+},
+{
+"id": "geo-rcapr-Q36214-Q2178",
+"t": "Regional capitals",
+"q": "Puerto Montt is the capital of which Chilean region?",
+"a": "Los Lagos",
+"alt": [
+"Region of the Lakes",
+"X Region de Los Lagos",
+"X Región de Los Lagos"
+],
+"d": 3,
+"src": "wikidata:Q36214 P1376"
+},
+{
+"id": "geo-rcapr-Q3810-Q2181",
+"t": "Regional capitals",
+"q": "Coyhaique is the capital of which Chilean region?",
+"a": "Aysén",
+"alt": [
+"Aisén",
+"Aisen",
+"XI Aysén del General Carlos Ibáñez del Campo Region"
+],
+"d": 3,
+"src": "wikidata:Q3810 P1376"
+},
+{
+"id": "geo-rcapr-Q51599-Q2189",
+"t": "Regional capitals",
+"q": "Punta Arenas is the capital of which Chilean region?",
+"a": "Magellan and the Chilean Antarctic",
+"alt": [
+"Magallanes Region",
+"XII Magallanes y la Antártica Chilena Region",
+"Region of Magallanes",
+"Magallanes y la Antartica Chilena Region",
+"XII Magallanes y la Antartica Chilena Region"
+],
+"d": 3,
+"src": "wikidata:Q51599 P1376"
+},
+{
+"id": "geo-rcapr-Q3774-Q24076693",
+"t": "Regional capitals",
+"q": "Chillán is the capital of which Chilean region?",
+"a": "Ñuble",
+"d": 3,
+"src": "wikidata:Q3774 P1376"
+},
+{
+"id": "geo-rcapr-Q26837-Q115253263",
+"t": "Regional capitals",
+"q": "Sorong is the capital of which Indonesian province?",
+"a": "Southwest Papua",
+"alt": [
+"Papua Barat Daya",
+"Far West Papua",
+"Southwest Papua Province"
+],
+"d": 3,
+"src": "wikidata:Q26837 P1376"
+},
+{
+"id": "geo-rcapr-Q5779-Q1823",
+"t": "Regional capitals",
+"q": "Banda Aceh is the capital of which Indonesian province?",
+"a": "Aceh",
+"alt": [
+"Aceh Province",
+"Provinsi Aceh"
+],
+"d": 2,
+"src": "wikidata:Q5779 P1376"
+},
+{
+"id": "geo-rcapr-Q8179-Q1866",
+"t": "Regional capitals",
+"q": "Pangkal Pinang is the capital of which Indonesian province?",
+"a": "Bangka Belitung Islands",
+"alt": [
+"Babel",
+"Bangka Belitung Islands Province"
+],
+"d": 3,
+"src": "wikidata:Q8179 P1376"
+},
+{
+"id": "geo-rcapr-Q8156-Q2110",
+"t": "Regional capitals",
+"q": "Bandar Lampung is the capital of which Indonesian province?",
+"a": "Lampung",
+"alt": [
+"Lampung Province"
+],
+"d": 2,
+"src": "wikidata:Q8156 P1376"
+},
+{
+"id": "geo-rcapr-Q5972-Q2140",
+"t": "Regional capitals",
+"q": "Medan is the capital of which Indonesian province?",
+"a": "North Sumatra",
+"alt": [
+"North Sumatra Province"
+],
+"d": 2,
+"src": "wikidata:Q5972 P1376"
+},
+{
+"id": "geo-rcapr-Q7786-Q2175",
+"t": "Regional capitals",
+"q": "Pekanbaru is the capital of which Indonesian province?",
+"a": "Riau",
+"alt": [
+"Siak Sri indrapura",
+"Riau Province"
+],
+"d": 2,
+"src": "wikidata:Q7786 P1376"
+},
+{
+"id": "geo-rcapr-Q10104-Q2223",
+"t": "Regional capitals",
+"q": "Tanjungpinang is the capital of which Indonesian province?",
+"a": "Riau Islands",
+"alt": [
+"Riau Islands Province",
+"Provinsi Kepulauan Riau"
+],
+"d": 2,
+"src": "wikidata:Q10104 P1376"
+},
+{
+"id": "geo-rcapr-Q8131-Q2271",
+"t": "Regional capitals",
+"q": "Palembang is the capital of which Indonesian province?",
+"a": "South Sumatra",
+"alt": [
+"Sumatra Selatan",
+"South Sumatra Province"
+],
+"d": 3,
+"src": "wikidata:Q8131 P1376"
+},
+{
+"id": "geo-rcapr-Q7253-Q2772",
+"t": "Regional capitals",
+"q": "Padang is the capital of which Indonesian province?",
+"a": "West Sumatra",
+"alt": [
+"West Sumatra Province"
+],
+"d": 2,
+"src": "wikidata:Q7253 P1376"
+},
+{
+"id": "geo-rcapr-Q10126-Q3540",
+"t": "Regional capitals",
+"q": "Serang is the capital of which Indonesian province?",
+"a": "Banten",
+"alt": [
+"Banten Province"
+],
+"d": 2,
+"src": "wikidata:Q10126 P1376"
+},
+{
+"id": "geo-rcapr-Q11025-Q3557",
+"t": "Regional capitals",
+"q": "Semarang is the capital of which Indonesian province?",
+"a": "Central Java",
+"alt": [
+"Jateng",
+"Province of Central Java",
+"Provinsi Jawa Tengah",
+"Jawa Tengah",
+"Jawa Tengah Province",
+"Central Java Province"
+],
+"d": 2,
+"src": "wikidata:Q11025 P1376"
+},
+{
+"id": "geo-rcapr-Q11462-Q3586",
+"t": "Regional capitals",
+"q": "Surabaya is the capital of which Indonesian province?",
+"a": "East Java",
+"alt": [
+"Jatim",
+"East Java province",
+"Jawa Timur",
+"East Java Province",
+"Province of East Java"
+],
+"d": 2,
+"src": "wikidata:Q11462 P1376"
+},
+{
+"id": "geo-rcapr-Q10389-Q3724",
+"t": "Regional capitals",
+"q": "Bandung is the capital of which Indonesian province?",
+"a": "West Java",
+"alt": [
+"Provinsi Jawa Barat",
+"Province of West Java",
+"West Java Province",
+"Jabar"
+],
+"d": 2,
+"src": "wikidata:Q10389 P1376"
+},
+{
+"id": "geo-rcapr-Q14499-Q3899",
+"t": "Regional capitals",
+"q": "Samarinda is the capital of which Indonesian province?",
+"a": "East Kalimantan",
+"alt": [
+"East Kalimantan Province",
+"Eastern Kalimantan",
+"Eastern Borneo",
+"East Borneo",
+"Kalimantan Timur"
+],
+"d": 2,
+"src": "wikidata:Q14499 P1376"
+},
+{
+"id": "geo-rcapr-Q10855339-Q3903",
+"t": "Regional capitals",
+"q": "Tanjung Selor is the capital of which Indonesian province?",
+"a": "North Kalimantan",
+"alt": [
+"Northern Borneo",
+"Kalimantan Utara",
+"North Borneo",
+"North Kalimantan Province",
+"Northern Kalimantan"
+],
+"d": 3,
+"src": "wikidata:Q10855339 P1376"
+},
+{
+"id": "geo-rcapr-Q14181-Q3906",
+"t": "Regional capitals",
+"q": "Banjarbaru is the capital of which Indonesian province?",
+"a": "South Kalimantan",
+"alt": [
+"Kalimantan Selatan",
+"South Borneo",
+"Southern Borneo",
+"South Kalimantan Province"
+],
+"d": 3,
+"src": "wikidata:Q14181 P1376"
+},
+{
+"id": "geo-rcapr-Q14168-Q3916",
+"t": "Regional capitals",
+"q": "Pontianak is the capital of which Indonesian province?",
+"a": "West Kalimantan",
+"alt": [
+"West Kalimantan Province",
+"West Borneo",
+"Kalimantan Barat",
+"Western Borneo"
+],
+"d": 2,
+"src": "wikidata:Q14168 P1376"
+},
+{
+"id": "geo-rcapr-Q14155-Q5061",
+"t": "Regional capitals",
+"q": "Kupang is the capital of which Indonesian province?",
+"a": "East Nusa Tenggara",
+"alt": [
+"Nusa Tenggara Timor province",
+"Southeast East Nusa",
+"Province of Nusa Tenggara Timur",
+"East Nusa Tenggara Province"
+],
+"d": 3,
+"src": "wikidata:Q14155 P1376"
+},
+{
+"id": "geo-rcapr-Q14126-Q5062",
+"t": "Regional capitals",
+"q": "Mataram is the capital of which Indonesian province?",
+"a": "West Nusa Tenggara",
+"alt": [
+"West Nusa Tenggara, Indonesia",
+"Nusa Tenggara Barat",
+"West Nusa Tenggara Province"
+],
+"d": 3,
+"src": "wikidata:Q14126 P1376"
+},
+{
+"id": "geo-rcapr-Q15826-Q5065",
+"t": "Regional capitals",
+"q": "Palu is the capital of which Indonesian province?",
+"a": "Central Sulawesi",
+"alt": [
+"Sulawesi Tengah Province",
+"Sulteng",
+"Central Sulawesi Province"
+],
+"d": 3,
+"src": "wikidata:Q15826 P1376"
+},
+{
+"id": "geo-rcapr-Q15847-Q5068",
+"t": "Regional capitals",
+"q": "Manado is the capital of which Indonesian province?",
+"a": "North Sulawesi",
+"alt": [
+"North Sulawesi Province",
+"Sulawesi Utara"
+],
+"d": 3,
+"src": "wikidata:Q15847 P1376"
+},
+{
+"id": "geo-rcapr-Q14634-Q5078",
+"t": "Regional capitals",
+"q": "Makassar is the capital of which Indonesian province?",
+"a": "South Sulawesi",
+"alt": [
+"South Sulawesi Province"
+],
+"d": 3,
+"src": "wikidata:Q14634 P1376"
+},
+{
+"id": "geo-rcapr-Q1070920-Q5082",
+"t": "Regional capitals",
+"q": "Mamuju is the capital of which Indonesian province?",
+"a": "West Sulawesi",
+"alt": [
+"West Sulawesi Province"
+],
+"d": 3,
+"src": "wikidata:Q1070920 P1376"
+},
+{
+"id": "geo-rcapr-Q18970-Q5093",
+"t": "Regional capitals",
+"q": "Ambon is the capital of which Indonesian province?",
+"a": "Maluku",
+"alt": [
+"Maluku Province"
+],
+"d": 3,
+"src": "wikidata:Q18970 P1376"
+},
+{
+"id": "geo-rcapr-Q65300020-Q5094",
+"t": "Regional capitals",
+"q": "Sofifi is the capital of which Indonesian province?",
+"a": "North Maluku",
+"alt": [
+"North Maluku Province"
+],
+"d": 3,
+"src": "wikidata:Q65300020 P1376"
+},
+{
+"id": "geo-rcapr-Q27860-Q5095",
+"t": "Regional capitals",
+"q": "Jayapura is the capital of which Indonesian province?",
+"a": "Papua",
+"alt": [
+"Papua Province"
+],
+"d": 2,
+"src": "wikidata:Q27860 P1376"
+},
+{
+"id": "geo-rcapr-Q848672-Q5096",
+"t": "Regional capitals",
+"q": "Manokwari is the capital of which Indonesian province?",
+"a": "West Papua",
+"alt": [
+"West Papua Province",
+"West Irian Jaya",
+"Irian Jaya Barat"
+],
+"d": 3,
+"src": "wikidata:Q848672 P1376"
+},
+{
+"id": "geo-rcapr-Q755765-Q1070673",
+"t": "Regional capitals",
+"q": "Hawaasa is the capital of which Ethiopian region?",
+"a": "Sidama",
+"d": 3,
+"src": "wikidata:Q755765 P1376"
+},
+{
+"id": "geo-rcapr-Q977149-Q109788993",
+"t": "Regional capitals",
+"q": "Bonga is the capital of which Ethiopian region?",
+"a": "Southwest Ethiopia Regional State",
+"alt": [
+"Southwest Ethiopia Region"
+],
+"d": 3,
+"src": "wikidata:Q977149 P1376"
+},
+{
+"id": "geo-rcapr-Q673275-Q122148951",
+"t": "Regional capitals",
+"q": "Wolaita Sodo is the capital of which Ethiopian region?",
+"a": "South Ethiopia Regional State",
+"d": 3,
+"src": "wikidata:Q673275 P1376"
+},
+{
+"id": "geo-rcapr-Q2754082-Q122415622",
+"t": "Regional capitals",
+"q": "Hosaena is the capital of which Ethiopian region?",
+"a": "Central Ethiopia Regional State",
+"alt": [
+"coc center"
+],
+"d": 3,
+"src": "wikidata:Q2754082 P1376"
+},
+{
+"id": "geo-rcapr-Q2750619-Q193494",
+"t": "Regional capitals",
+"q": "Semera is the capital of which Ethiopian region?",
+"a": "Afar",
+"d": 3,
+"src": "wikidata:Q2750619 P1376"
+},
+{
+"id": "geo-rcapr-Q332319-Q200127",
+"t": "Regional capitals",
+"q": "Mekele is the capital of which Ethiopian region?",
+"a": "Tigray",
+"alt": [
+"Tigray Regional State",
+"Tigray Federal State",
+"Tigray National Regional State",
+"Tigrai",
+"Tigrai State",
+"State of Tigray",
+"Tigray State",
+"Tigray Regional National State"
+],
+"d": 3,
+"src": "wikidata:Q332319 P1376"
+},
+{
+"id": "geo-rcapr-Q755763-Q202800",
+"t": "Regional capitals",
+"q": "Jijiga is the capital of which Ethiopian region?",
+"a": "Somali",
+"d": 3,
+"src": "wikidata:Q755763 P1376"
+},
+{
+"id": "geo-rcapr-Q464699-Q203009",
+"t": "Regional capitals",
+"q": "Bahir Dar is the capital of which Ethiopian region?",
+"a": "Amhara",
+"d": 3,
+"src": "wikidata:Q464699 P1376"
+},
+{
+"id": "geo-rcapr-Q532102-Q207635",
+"t": "Regional capitals",
+"q": "Asosa is the capital of which Ethiopian region?",
+"a": "Benishangul-Gumuz",
+"alt": [
+"Benshangul/Gumaz",
+"Region 6"
+],
+"d": 3,
+"src": "wikidata:Q532102 P1376"
+},
+{
+"id": "geo-rcapr-Q7550-Q167859",
+"t": "Regional capitals",
+"q": "Lutsk is the capital of which Ukrainian oblast?",
+"a": "Volyn Oblast",
+"alt": [
+"Volyn, Ukraine",
+"Volyn'",
+"Wolyn'",
+"Volyn Region",
+"Volyn Province"
+],
+"d": 2,
+"src": "wikidata:Q7550 P1376"
+},
+{
+"id": "geo-rcapr-Q156711-Q170213",
+"t": "Regional capitals",
+"q": "Uzhhorod is the capital of which Ukrainian oblast?",
+"a": "Zakarpattia Oblast",
+"alt": [
+"Transcarpathia oblast",
+"Zakarpatska oblast"
+],
+"d": 2,
+"src": "wikidata:Q156711 P1376"
+},
+{
+"id": "geo-rcapr-Q158292-Q180981",
+"t": "Regional capitals",
+"q": "Kropyvnytskyi is the capital of which Ukrainian oblast?",
+"a": "Kirovohrad Oblast",
+"alt": [
+"Kirovohradschyna",
+"Kirovograd Oblast",
+"Kropyvnytskyi Oblast",
+"Kirowogradskaja oblast"
+],
+"d": 2,
+"src": "wikidata:Q158292 P1376"
+},
+{
+"id": "geo-rcapr-Q19566-Q756294",
+"t": "Regional capitals",
+"q": "Simferopol is the capital of which Ukrainian oblast?",
+"a": "Autonomous Republic of Crimea",
+"alt": [
+"Crimea"
+],
+"d": 2,
+"src": "wikidata:Q19566 P1376"
 }
 ]

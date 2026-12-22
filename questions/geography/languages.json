@@ -52,9 +52,9 @@
 "Portuguese",
 "Cape Verdean Creole",
 "Portuguese language",
-"Kriolu",
-"Cape Verde Portuguese",
 "Cape Verdean Portuguese",
+"Cape Verde Portuguese",
+"Kriolu",
 "Kabuverdianu",
 "kea"
 ],
@@ -69,13 +69,13 @@
 "alt": [
 "Arabic",
 "Modern Standard Arabic",
-"Arabian language",
 "Arabian",
 "Arabic language",
+"Arabian language",
 "Modern Written Arabic",
-"Modern Arabic",
 "Modern Literary Arabic",
-"Standard Arabic"
+"Standard Arabic",
+"Modern Arabic"
 ],
 "d": 2,
 "src": "wikidata:Q1016 P37"
@@ -103,9 +103,9 @@
 "French",
 "Arabic",
 "French language",
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 2,
 "src": "wikidata:Q1025 P37"
@@ -118,9 +118,9 @@
 "alt": [
 "Arabic",
 "Standard Moroccan Tamazight",
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 2,
 "src": "wikidata:Q1028 P37"
@@ -184,11 +184,11 @@
 "alt": [
 "Arabic",
 "Somali",
-"Arabian language",
 "Arabian",
 "Arabic language",
-"Af Soomaali, Somali",
-"Somali language"
+"Arabian language",
+"Somali language",
+"Af Soomaali, Somali"
 ],
 "d": 1,
 "src": "wikidata:Q1045 P37"
@@ -211,8 +211,8 @@
 "Serbian",
 "Shqip",
 "Albanian language",
-"Srpski",
-"Serbian language"
+"Serbian language",
+"Srpski"
 ],
 "d": 2,
 "src": "wikidata:Q1246 P37"
@@ -239,19 +239,19 @@
 "Putonghua",
 "Chinese language",
 "Chinese languages",
-"Kuo-yü",
-"Standard Mandarin Chinese",
-"Standard Beijing Mandarin",
-"Modern Standard Mandarin",
-"Guoyu",
-"Guanhua",
 "Mandarin",
-"Huayu",
-"Kwanhoa",
-"Standard Northern Mandarin",
 "Standard Mandarin",
-"Mandarin Chinese",
+"Modern Standard Mandarin",
+"Standard Beijing Mandarin",
+"Kuo-yü",
 "Modern Standard Chinese language",
+"Standard Northern Mandarin",
+"Kwanhoa",
+"Guoyu",
+"Mandarin Chinese",
+"Guanhua",
+"Standard Mandarin Chinese",
+"Huayu",
 "Chinese (China)"
 ],
 "d": 1,
@@ -266,9 +266,9 @@
 "Portuguese",
 "Brazilian Sign Language",
 "Portuguese language",
+"Brazilian Cities Sign Language",
 "LSCB",
-"Libras",
-"Brazilian Cities Sign Language"
+"Libras"
 ],
 "d": 1,
 "src": "wikidata:Q155 P37"
@@ -279,8 +279,8 @@
 "q": "What is the official language of Japan?",
 "a": "Japanese",
 "alt": [
-"Japanese language",
-"Japanesic"
+"Japanesic",
+"Japanese language"
 ],
 "d": 1,
 "src": "wikidata:Q17 P37"
@@ -304,30 +304,30 @@
 "alt": [
 "Russian",
 "Belarusian",
+"Russkiy yazyk",
 "Russkiy",
 "Russian language",
-"Russkiy yazyk",
-"Belorusian",
+"Byelorussian",
 "White Russian",
-"Belarussian",
-"Bielarusian language",
-"Byelorussian language",
-"Bielorusian language",
-"Belarussian language",
-"Bielorussian",
-"Bielarusian",
-"Belorussian language",
-"White Russian language",
-"Belorussian",
-"Bielorussian language",
-"Belorusian language",
-"Bielaruskaja",
 "Belarusian language",
-"Belarus language",
-"Belarusan language",
-"Bielorusian",
 "Belarusan",
-"Byelorussian"
+"Bielorussian",
+"Bielorussian language",
+"Bielaruskaja",
+"Bielorusian language",
+"Belorusian",
+"Belarussian",
+"Belarussian language",
+"Belarusan language",
+"Byelorussian language",
+"Bielorusian",
+"Belorussian",
+"Belorussian language",
+"Belarus language",
+"Bielarusian",
+"Belorusian language",
+"White Russian language",
+"Bielarusian language"
 ],
 "d": 1,
 "src": "wikidata:Q184 P37"
@@ -338,9 +338,9 @@
 "q": "What is the official language of Iceland?",
 "a": "Icelandic",
 "alt": [
+"Icelandic language",
 "Iſlandic tongue",
-"Íslenska",
-"Icelandic language"
+"Íslenska"
 ],
 "d": 1,
 "src": "wikidata:Q189 P37"
@@ -353,8 +353,8 @@
 "alt": [
 "North Estonian language",
 "Northern Estonian",
-"Estonian language",
 "North Estonian",
+"Estonian language",
 "Northern Estonian language"
 ],
 "d": 1,
@@ -371,17 +371,17 @@
 "Nynorsk",
 "Bokmål",
 "Norwegian language",
+"Sámi languages",
 "Lappic",
-"Lappish",
+"Samic",
 "Saami",
 "Saami languages",
 "Sami languages",
-"Sámi languages",
-"Samic",
-"Norwegian Nynorsk",
-"Norwegian Nynorsk language",
-"New Norwegian",
+"Lappish",
 "Neo Norwegian",
+"New Norwegian",
+"Norwegian Nynorsk language",
+"Norwegian Nynorsk",
 "Norwegian Bokmål",
 "bokmaal"
 ],
@@ -394,10 +394,10 @@
 "q": "What is the official language of Latvia?",
 "a": "Latvian",
 "alt": [
-"Lettish language",
 "Latvian language",
-"Lettish",
-"Latviešu"
+"Latviešu",
+"Lettish language",
+"Lettish"
 ],
 "d": 1,
 "src": "wikidata:Q211 P37"
@@ -408,8 +408,8 @@
 "q": "What is the official language of Ukraine?",
 "a": "Ukrainian",
 "alt": [
-"Ukrainska",
-"Ukrainian language"
+"Ukrainian language",
+"Ukrainska"
 ],
 "d": 1,
 "src": "wikidata:Q212 P37"
@@ -421,9 +421,9 @@
 "a": "Czech",
 "alt": [
 "Bohemian language",
-"Czech language",
 "Čeština",
 "Bohemian",
+"Czech language",
 "Český"
 ],
 "d": 1,
@@ -435,8 +435,8 @@
 "q": "What is the official language of Slovakia?",
 "a": "Slovak",
 "alt": [
-"Slovakian language",
 "Slovak language",
+"Slovakian language",
 "Slovakian"
 ],
 "d": 1,
@@ -453,16 +453,16 @@
 "Slovene",
 "Italiana",
 "Italian language",
-"Modern Hungarian",
 "Magyar language",
-"Magyar",
 "Hungarian language",
+"Magyar",
+"Modern Hungarian",
 "Modern Hungarian language",
 "Slovenski",
-"Slovenian",
-"Slovene language",
+"Slovenščina",
 "Slovenian language",
-"Slovenščina"
+"Slovene language",
+"Slovenian"
 ],
 "d": 1,
 "src": "wikidata:Q215 P37"
@@ -473,17 +473,17 @@
 "q": "What is the official language of Moldova?",
 "a": "Romanian",
 "alt": [
-"Moldovan language",
+"Rumanian language",
+"Roumanian language",
+"Rumanian",
 "Daco-Romanian language",
+"Română",
 "Daco-Romanian",
 "Moldovan",
-"Rumanian",
-"Română",
-"Românește",
 "Romanian language",
-"Rumanian language",
 "Roumanian",
-"Roumanian language"
+"Moldovan language",
+"Românește"
 ],
 "d": 3,
 "src": "wikidata:Q217 P37"
@@ -494,17 +494,17 @@
 "q": "What is the official language of Romania?",
 "a": "Romanian",
 "alt": [
-"Moldovan language",
+"Rumanian language",
+"Roumanian language",
+"Rumanian",
 "Daco-Romanian language",
+"Română",
 "Daco-Romanian",
 "Moldovan",
-"Rumanian",
-"Română",
-"Românește",
 "Romanian language",
-"Rumanian language",
 "Roumanian",
-"Roumanian language"
+"Moldovan language",
+"Românește"
 ],
 "d": 1,
 "src": "wikidata:Q218 P37"
@@ -515,8 +515,8 @@
 "q": "What is the official language of Bulgaria?",
 "a": "Bulgarian",
 "alt": [
-"Bulgarian language",
-"Bŭlgarski"
+"Bŭlgarski",
+"Bulgarian language"
 ],
 "d": 1,
 "src": "wikidata:Q219 P37"
@@ -531,9 +531,9 @@
 "Macedonian",
 "Shqip",
 "Albanian language",
-"Slavic Macedonian",
 "Makedonski",
 "Slavomacedonian",
+"Slavic Macedonian",
 "Macedonian language"
 ],
 "d": 2,
@@ -557,8 +557,8 @@
 "q": "What is the official language of Croatia?",
 "a": "Croatian",
 "alt": [
-"Hrvatski",
-"Croatian language"
+"Croatian language",
+"Hrvatski"
 ],
 "d": 1,
 "src": "wikidata:Q224 P37"
@@ -572,14 +572,14 @@
 "Croatian",
 "Serbian",
 "Bosnian",
-"Hrvatski",
 "Croatian language",
-"Srpski",
+"Hrvatski",
 "Serbian language",
-"Bosniak",
-"Bosanski",
+"Srpski",
 "Bosniak language",
-"Bosnian language"
+"Bosniak",
+"Bosnian language",
+"Bosanski"
 ],
 "d": 1,
 "src": "wikidata:Q225 P37"
@@ -592,14 +592,14 @@
 "alt": [
 "Azerbaijani",
 "Azerbaijani Sign Language",
-"Azeri Turkish",
-"Azeri",
 "Azerbaijani Turkic",
 "Azerbaijani Turkish",
-"Azerbaijani language",
 "Azerbaijani Turkic language",
-"AİD",
-"AzSL"
+"Azeri Turkish",
+"Azeri",
+"Azerbaijani language",
+"AzSL",
+"AİD"
 ],
 "d": 1,
 "src": "wikidata:Q227 P37"
@@ -610,15 +610,15 @@
 "q": "What is the official language of Andorra?",
 "a": "Catalan",
 "alt": [
-"East Iberian",
-"Valencià",
 "Valencian",
-"Catalan language",
-"Català",
-"Alguerés",
-"Algherese",
+"Valencià",
 "Catalan-Valencian-Balearic",
-"Alguerès"
+"Alguerés",
+"Català",
+"Alguerès",
+"Catalan language",
+"Algherese",
+"East Iberian"
 ],
 "d": 3,
 "src": "wikidata:Q228 P37"
@@ -631,9 +631,9 @@
 "alt": [
 "Turkish",
 "Modern Greek",
-"Turkish of Turkey",
-"Istanbul Turkish",
 "Turkish language",
+"Istanbul Turkish",
+"Turkish of Turkey",
 "Türkçe",
 "Anatolian Turkish",
 "Modern Greek language"
@@ -647,12 +647,12 @@
 "q": "What is the official language of Georgia?",
 "a": "Georgian",
 "alt": [
+"Kharthuli + Imeruli",
+"Gruzinski",
 "Georgian language",
 "Georgic",
-"Kartuli ena",
-"Kharthuli + Imeruli",
 "Kartuli",
-"Gruzinski"
+"Kartuli ena"
 ],
 "d": 1,
 "src": "wikidata:Q230 P37"
@@ -665,13 +665,13 @@
 "alt": [
 "Russian",
 "Kazakh",
+"Russkiy yazyk",
 "Russkiy",
 "Russian language",
-"Russkiy yazyk",
-"Qazaq",
-"Qazaqşa",
 "Kazakh language",
-"Qazaq language"
+"Qazaqşa",
+"Qazaq language",
+"Qazaq"
 ],
 "d": 1,
 "src": "wikidata:Q232 P37"
@@ -698,16 +698,16 @@
 "Serbian",
 "Bosnian",
 "Montenegrin",
-"Hrvatski",
 "Croatian language",
+"Hrvatski",
 "Shqip",
 "Albanian language",
-"Srpski",
 "Serbian language",
-"Bosniak",
-"Bosanski",
+"Srpski",
 "Bosniak language",
+"Bosniak",
 "Bosnian language",
+"Bosanski",
 "Montenegrin language",
 "Crnogorski"
 ],
@@ -723,8 +723,8 @@
 "Latin",
 "Italian",
 "Latina",
-"Latinum",
 "Latin language",
+"Latinum",
 "Italiana",
 "Italian language"
 ],
@@ -749,9 +749,9 @@
 "q": "What is the official language of Cuba?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q241 P37"
@@ -762,9 +762,9 @@
 "q": "What is the official language of Indonesia?",
 "a": "Indonesian",
 "alt": [
-"bahasa Indonesia",
+"Indonesian language",
 "Bahasa",
-"Indonesian language"
+"bahasa Indonesia"
 ],
 "d": 1,
 "src": "wikidata:Q252 P37"
@@ -777,9 +777,9 @@
 "alt": [
 "Arabic",
 "Standard Algerian Berber",
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 2,
 "src": "wikidata:Q262 P37"
@@ -793,8 +793,8 @@
 "Uzbek",
 "Karakalpak",
 "Uzbek language",
-"Qaraqalpaq",
-"Karakalpak language"
+"Karakalpak language",
+"Qaraqalpaq"
 ],
 "d": 1,
 "src": "wikidata:Q265 P37"
@@ -805,10 +805,10 @@
 "q": "What is the official language of Hungary?",
 "a": "Hungarian",
 "alt": [
-"Modern Hungarian",
 "Magyar language",
-"Magyar",
 "Hungarian language",
+"Magyar",
+"Modern Hungarian",
 "Modern Hungarian language"
 ],
 "d": 1,
@@ -825,28 +825,28 @@
 "Basque",
 "Occitan",
 "Galician",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"East Iberian",
-"Valencià",
 "Valencian",
-"Catalan language",
-"Català",
-"Alguerés",
-"Algherese",
+"Valencià",
 "Catalan-Valencian-Balearic",
+"Alguerés",
+"Català",
 "Alguerès",
+"Catalan language",
+"Algherese",
+"East Iberian",
 "Basque language",
 "Euskara",
-"Occitanic languages",
-"Provençal language",
-"lenga d'òc",
 "Occitanic",
-"Provençal",
-"Langue d'oc",
 "Occitan language",
+"Provençal",
+"lenga d'òc",
 "Langues d'oc",
+"Provençal language",
+"Occitanic languages",
+"Langue d'oc",
 "Galician language"
 ],
 "d": 2,
@@ -858,9 +858,9 @@
 "q": "What is the official language of Chile?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q298 P37"
@@ -871,9 +871,9 @@
 "q": "What is the official language of the Netherlands?",
 "a": "Dutch",
 "alt": [
-"Netherlandic language",
-"Netherlandish",
 "Netherlandic",
+"Netherlandish",
+"Netherlandic language",
 "Dutch language",
 "Netherlandish language"
 ],
@@ -891,21 +891,21 @@
 "Samoan",
 "Chamorro",
 "Carolinian",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Hawaiʻian language",
-"ʻŌlelo Hawaiʻi",
 "Hawaiian language",
+"ʻŌlelo Hawaiʻi",
+"Hawaiʻian language",
 "Samoan language",
 "Chamorro language",
 "Saipan",
-"Saipan Carolinian language",
-"Southern Carolinian",
 "Saipan lauguage",
 "Carolinian language",
+"Saipan Carolinian language",
+"cal",
 "Saipan Carolinian",
-"cal"
+"Southern Carolinian"
 ],
 "d": 2,
 "src": "wikidata:Q30 P37"
@@ -921,9 +921,9 @@
 "Dutch",
 "German language",
 "French language",
-"Netherlandic language",
-"Netherlandish",
 "Netherlandic",
+"Netherlandish",
+"Netherlandic language",
 "Dutch language",
 "Netherlandish language"
 ],
@@ -941,10 +941,10 @@
 "Luxembourgish",
 "German language",
 "French language",
-"Lëtzebuergesch",
-"Luxembourgeois",
-"Luxembourgish language",
 "Luxemburgish language",
+"Luxembourgish language",
+"Luxembourgeois",
+"Lëtzebuergesch",
 "Luxemburgish",
 "Luxembourg language"
 ],
@@ -959,12 +959,12 @@
 "alt": [
 "Swedish",
 "Finnish",
-"Swedish language",
 "Svenska",
-"Finnish language",
-"Suomi",
+"Swedish language",
 "Nuclear Finnish",
-"Nuclear Finnish languages"
+"Finnish language",
+"Nuclear Finnish languages",
+"Suomi"
 ],
 "d": 2,
 "src": "wikidata:Q33 P37"
@@ -981,43 +981,43 @@
 "Romani",
 "Sámi",
 "Meänkieli",
-"Swedish language",
 "Svenska",
-"Finnish language",
-"Suomi",
+"Swedish language",
 "Nuclear Finnish",
+"Finnish language",
 "Nuclear Finnish languages",
-"Taytsh",
-"Idish",
-"Mame-loshn",
-"Yidish",
-"Ashkenazish language",
-"Yidish Taytsh",
-"Yiddish language",
-"Loshn-ashknaz",
-"Judaeo-German",
+"Suomi",
 "Yidish-Taitsh",
-"Jewish German",
+"Idish",
+"Yidish",
+"Yidish Taytsh",
 "Ashkenazish",
+"Yiddish language",
+"Taytsh",
+"Ashkenazish language",
+"Mame-loshn",
+"Jewish German",
+"Loshn-ashknaz",
 "Judeo-German",
-"Romany",
-"Gypsy",
+"Judaeo-German",
 "romanes",
-"Gipsy",
-"Roma",
-"Romany language",
-"rmy",
 "Roma language",
-"Rromani",
-"Romani language",
+"Romany language",
 "Rroma",
+"rmy",
+"Gypsy",
+"Roma",
+"Rromani",
+"Gipsy",
+"Romany",
+"Romani language",
+"Sámi languages",
 "Lappic",
-"Lappish",
+"Samic",
 "Saami",
 "Saami languages",
 "Sami languages",
-"Sámi languages",
-"Samic",
+"Lappish",
 "Tornedalen Finnish",
 "fit"
 ],
@@ -1046,34 +1046,34 @@
 "Silesian",
 "Kashubian",
 "Polish language",
-"Belorusian",
-"White Russian",
-"Belarussian",
-"Bielarusian language",
-"Byelorussian language",
-"Bielorusian language",
-"Belarussian language",
-"Bielorussian",
-"Bielarusian",
-"Belorussian language",
-"White Russian language",
-"Belorussian",
-"Bielorussian language",
-"Belorusian language",
-"Bielaruskaja",
-"Belarusian language",
-"Belarus language",
-"Belarusan language",
-"Bielorusian",
-"Belarusan",
 "Byelorussian",
+"White Russian",
+"Belarusian language",
+"Belarusan",
+"Bielorussian",
+"Bielorussian language",
+"Bielaruskaja",
+"Bielorusian language",
+"Belorusian",
+"Belarussian",
+"Belarussian language",
+"Belarusan language",
+"Byelorussian language",
+"Bielorusian",
+"Belorussian",
+"Belorussian language",
+"Belarus language",
+"Bielarusian",
+"Belorusian language",
+"White Russian language",
+"Bielarusian language",
 "Silesian dialect",
-"Silesian language",
 "Upper Silesian",
+"Silesian language",
 "Cassubian language",
-"Kaszëbsczi",
 "Kashubian language",
-"Cassubian"
+"Cassubian",
+"Kaszëbsczi"
 ],
 "d": 2,
 "src": "wikidata:Q36 P37"
@@ -1116,18 +1116,18 @@
 "French language",
 "Italiana",
 "Italian language",
-"Romanche language",
-"Rumàntsch",
-"Romontsch",
 "Romansh language",
-"Romansch",
-"Rumantsh",
-"Rumantsch language",
-"Romanche",
-"Rumantsh language",
-"Romansch language",
+"Romontsch",
 "Rumantsch",
-"Rumauntsch"
+"Rumàntsch",
+"Romanche language",
+"Rumauntsch",
+"Rumantsch language",
+"Rumantsh",
+"Romanche",
+"Romansch",
+"Rumantsh language",
+"Romansch language"
 ],
 "d": 2,
 "src": "wikidata:Q39 P37"
@@ -1138,9 +1138,9 @@
 "q": "What is the official language of Bahrain?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q398 P37"
@@ -1151,8 +1151,8 @@
 "q": "What is the official language of Armenia?",
 "a": "Armenian",
 "alt": [
-"Armenian language",
-"Hayeren"
+"Hayeren",
+"Armenian language"
 ],
 "d": 1,
 "src": "wikidata:Q399 P37"
@@ -1177,8 +1177,8 @@
 "q": "What is the official language of Serbia?",
 "a": "Serbian",
 "alt": [
-"Srpski",
-"Serbian language"
+"Serbian language",
+"Srpski"
 ],
 "d": 1,
 "src": "wikidata:Q403 P37"
@@ -1200,9 +1200,9 @@
 "q": "What is the official language of Argentina?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q414 P37"
@@ -1216,17 +1216,17 @@
 "Spanish",
 "Quechua",
 "Aymara",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Quichua",
 "runa simi",
+"Quichua",
 "Quechuan languages",
-"Aymara language",
+"Aymará language",
 "Caranga language",
 "Aimara language",
-"Aymará language",
-"Aymara languages"
+"Aymara languages",
+"Aymara language"
 ],
 "d": 2,
 "src": "wikidata:Q419 P37"
@@ -1241,11 +1241,11 @@
 "North Korean standard language",
 "North Korean standard",
 "Korean language",
+"ko-kp",
 "North Korean dialect",
-"ko-KP",
 "Munhwaŏ",
 "ko_KP",
-"ko-kp"
+"ko-KP"
 ],
 "d": 1,
 "src": "wikidata:Q423 P37"
@@ -1256,8 +1256,8 @@
 "q": "What is the official language of Cambodia?",
 "a": "Khmer",
 "alt": [
-"Khmer language",
 "Cambodian language",
+"Khmer language",
 "Central Khmer"
 ],
 "d": 3,
@@ -1269,9 +1269,9 @@
 "q": "What is the official language of Turkey?",
 "a": "Turkish",
 "alt": [
-"Turkish of Turkey",
-"Istanbul Turkish",
 "Turkish language",
+"Istanbul Turkish",
+"Turkish of Turkey",
 "Türkçe",
 "Anatolian Turkish"
 ],
@@ -1298,16 +1298,16 @@
 "Portuguese",
 "Tetum",
 "Portuguese language",
-"Tetung",
-"tet",
-"Belu",
-"Tetun",
-"Belo",
-"Fehan",
-"Tettum",
-"Teto",
 "Tetum language",
-"Tetun Belu"
+"Tetun Belu",
+"Fehan",
+"Tetun",
+"Tetung",
+"Tettum",
+"Belu",
+"Belo",
+"Teto",
+"tet"
 ],
 "d": 2,
 "src": "wikidata:Q574 P37"
@@ -1321,9 +1321,9 @@
 "French",
 "Arabic",
 "French language",
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 2,
 "src": "wikidata:Q657 P37"
@@ -1334,8 +1334,8 @@
 "q": "What is the official language of Mongolia?",
 "a": "Mongolian",
 "alt": [
-"Khalka",
 "Mongol",
+"Khalka",
 "Mongolian language"
 ],
 "d": 1,
@@ -1349,9 +1349,9 @@
 "alt": [
 "Spanish",
 "Venezuelan Sign Language",
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 1,
 "src": "wikidata:Q717 P37"
@@ -1362,9 +1362,9 @@
 "q": "What is the official language of Suriname?",
 "a": "Dutch",
 "alt": [
-"Netherlandic language",
-"Netherlandish",
 "Netherlandic",
+"Netherlandish",
+"Netherlandic language",
 "Dutch language",
 "Netherlandish language"
 ],
@@ -1379,11 +1379,11 @@
 "alt": [
 "Spanish",
 "Guarani",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Guarani language",
-"Guarani dialects"
+"Guarani dialects",
+"Guarani language"
 ],
 "d": 2,
 "src": "wikidata:Q733 P37"
@@ -1397,13 +1397,13 @@
 "Spanish",
 "Northern Quichua",
 "Shuar",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Quichua",
-"quechua",
-"Colombia-Ecuador Quechua IIB",
 "Kichwa",
+"Colombia-Ecuador Quechua IIB",
+"quechua",
+"Quichua",
 "Shuar language"
 ],
 "d": 2,
@@ -1415,9 +1415,9 @@
 "q": "What is the official language of Colombia?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q739 P37"
@@ -1432,19 +1432,19 @@
 "Quechua",
 "Guarani",
 "Aymara",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Quichua",
 "runa simi",
+"Quichua",
 "Quechuan languages",
-"Guarani language",
 "Guarani dialects",
-"Aymara language",
+"Guarani language",
+"Aymará language",
 "Caranga language",
 "Aimara language",
-"Aymará language",
-"Aymara languages"
+"Aymara languages",
+"Aymara language"
 ],
 "d": 2,
 "src": "wikidata:Q750 P37"
@@ -1460,21 +1460,21 @@
 "Greenlandic",
 "Danish language",
 "South Scandinavian",
-"Føroyskt",
+"Modern Faroese",
+"Faeroese",
 "Føroyskt mál",
+"Faeroese language",
+"Føroyskt",
 "Færoese language",
 "Faroese language",
-"Faeroese language",
-"Faeroese",
-"Modern Faroese",
-"Greenlandic Inuktitut language",
-"Greenlandic Inuit language",
-"Greenlandic Eskimo",
 "Greenlandic language",
-"Kalaallisut language",
-"Greenlandic Eskimo language",
 "Kalaallisut",
-"Greenlandic Inuktitut"
+"Greenlandic Eskimo",
+"Greenlandic Inuit language",
+"Greenlandic Eskimo language",
+"Greenlandic Inuktitut language",
+"Greenlandic Inuktitut",
+"Kalaallisut language"
 ],
 "d": 2,
 "src": "wikidata:Q756617 P37"
@@ -1485,9 +1485,9 @@
 "q": "What is the official language of Guatemala?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q774 P37"
@@ -1498,9 +1498,9 @@
 "q": "What is the official language of Honduras?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q783 P37"
@@ -1511,9 +1511,9 @@
 "q": "What is the official language of the Dominican Republic?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q786 P37"
@@ -1524,9 +1524,9 @@
 "q": "What is the official language of Egypt?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q79 P37"
@@ -1540,8 +1540,8 @@
 "French",
 "Haitian Creole",
 "French language",
-"Haitian Creole language",
-"Haitian language"
+"Haitian language",
+"Haitian Creole language"
 ],
 "d": 1,
 "src": "wikidata:Q790 P37"
@@ -1552,9 +1552,9 @@
 "q": "What is the official language of El Salvador?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q792 P37"
@@ -1566,8 +1566,8 @@
 "a": "Persian",
 "alt": [
 "Farsi",
-"Persian language",
 "Farsi language",
+"Persian language",
 "Farsic-Caucasian Tat"
 ],
 "d": 3,
@@ -1582,12 +1582,12 @@
 "Arabic",
 "Kurdish language",
 "Kurdish",
-"Arabian language",
 "Arabian",
 "Arabic language",
-"Kurdi",
+"Arabian language",
 "Kurdish languages",
-"Kurdish dialects"
+"Kurdish dialects",
+"Kurdi"
 ],
 "d": 2,
 "src": "wikidata:Q796 P37"
@@ -1598,9 +1598,9 @@
 "q": "What is the official language of Costa Rica?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q800 P37"
@@ -1611,9 +1611,9 @@
 "q": "What is the official language of Israel?",
 "a": "Hebrew",
 "alt": [
-"Hebrew language",
 "Ivrit",
-"Iwrit"
+"Iwrit",
+"Hebrew language"
 ],
 "d": 3,
 "src": "wikidata:Q801 P37"
@@ -1624,9 +1624,9 @@
 "q": "What is the official language of Panama?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q804 P37"
@@ -1637,9 +1637,9 @@
 "q": "What is the official language of Yemen?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q805 P37"
@@ -1650,9 +1650,9 @@
 "q": "What is the official language of Jordan?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q810 P37"
@@ -1663,9 +1663,9 @@
 "q": "What is the official language of Nicaragua?",
 "a": "Spanish",
 "alt": [
+"Castilian language",
 "Spanish language",
-"Castilian",
-"Castilian language"
+"Castilian"
 ],
 "d": 3,
 "src": "wikidata:Q811 P37"
@@ -1678,14 +1678,14 @@
 "alt": [
 "Russian",
 "Kyrgyz",
+"Russkiy yazyk",
 "Russkiy",
 "Russian language",
-"Russkiy yazyk",
-"Kirghiz language",
-"Kirgiz language",
 "Kirghiz",
 "Kirgiz",
-"Kyrgyz language"
+"Kyrgyz language",
+"Kirgiz language",
+"Kirghiz language"
 ],
 "d": 1,
 "src": "wikidata:Q813 P37"
@@ -1696,9 +1696,9 @@
 "q": "What is the official language of Kuwait?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q817 P37"
@@ -1709,9 +1709,9 @@
 "q": "What is the official language of Laos?",
 "a": "Lao",
 "alt": [
-"Laotian",
 "Laotian language",
-"Lao language"
+"Lao language",
+"Laotian"
 ],
 "d": 3,
 "src": "wikidata:Q819 P37"
@@ -1722,9 +1722,9 @@
 "q": "What is the official language of Lebanon?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q822 P37"
@@ -1735,10 +1735,10 @@
 "q": "What is the official language of the Maldives?",
 "a": "Maldivian",
 "alt": [
-"Maldivian language",
 "Dhivehi language",
 "Divehi",
-"Dhivehi"
+"Dhivehi",
+"Maldivian language"
 ],
 "d": 1,
 "src": "wikidata:Q826 P37"
@@ -1749,8 +1749,8 @@
 "q": "What is the official language of Malaysia?",
 "a": "Malay",
 "alt": [
-"Malay macrolanguage",
 "Malay-Indonesian",
+"Malay macrolanguage",
 "Malay language"
 ],
 "d": 1,
@@ -1775,9 +1775,9 @@
 "a": "Nepali",
 "alt": [
 "Nepalese",
-"Gorkhali",
 "Nepali language",
-"Nepal"
+"Nepal",
+"Gorkhali"
 ],
 "d": 1,
 "src": "wikidata:Q837 P37"
@@ -1788,9 +1788,9 @@
 "q": "What is the official language of Oman?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q842 P37"
@@ -1801,9 +1801,9 @@
 "q": "What is the official language of Qatar?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q846 P37"
@@ -1814,9 +1814,9 @@
 "q": "What is the official language of Saudi Arabia?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q851 P37"
@@ -1830,11 +1830,11 @@
 "Tamil",
 "Sinhala",
 "Tamil language",
-"Sinhalese language",
-"Helabasa",
 "Sinhalese",
-"Singhalese language",
-"Sinhala language"
+"Sinhala language",
+"Helabasa",
+"Sinhalese language",
+"Singhalese language"
 ],
 "d": 2,
 "src": "wikidata:Q854 P37"
@@ -1845,9 +1845,9 @@
 "q": "What is the official language of Syria?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q858 P37"
@@ -1860,18 +1860,18 @@
 "alt": [
 "Russian",
 "Tajik",
+"Russkiy yazyk",
 "Russkiy",
 "Russian language",
-"Russkiy yazyk",
-"Tadzhik",
-"Tajiki Persian",
+"Tadjik",
 "Tadjik language",
+"Tajiki language",
+"Tajiki Persian",
+"Tajik Persian",
 "Tajiki",
 "Tadzhik language",
-"Tajik Persian",
 "Tajik language",
-"Tajiki language",
-"Tadjik"
+"Tadzhik"
 ],
 "d": 1,
 "src": "wikidata:Q863 P37"
@@ -1882,10 +1882,10 @@
 "q": "What is the official language of Thailand?",
 "a": "Thai",
 "alt": [
-"Thai language",
 "Central Thai",
-"Siamese",
-"Siamese language"
+"Thai language",
+"Siamese language",
+"Siamese"
 ],
 "d": 1,
 "src": "wikidata:Q869 P37"
@@ -1907,9 +1907,9 @@
 "q": "What is the official language of the United Arab Emirates?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q878 P37"
@@ -1946,8 +1946,8 @@
 "a": "Bangla",
 "alt": [
 "Bangla language",
-"Bengali",
-"Bengali language"
+"Bengali language",
+"Bengali"
 ],
 "d": 1,
 "src": "wikidata:Q902 P37"
@@ -1969,8 +1969,8 @@
 "q": "What is the official language of Bhutan?",
 "a": "Dzongkha",
 "alt": [
-"Ngalopkha language",
-"Dzongkha language"
+"Dzongkha language",
+"Ngalopkha language"
 ],
 "d": 3,
 "src": "wikidata:Q917 P37"
@@ -1983,14 +1983,14 @@
 "alt": [
 "Malay",
 "British English",
-"Malay macrolanguage",
 "Malay-Indonesian",
+"Malay macrolanguage",
 "Malay language",
-"Commonwealth English",
-"English (United Kingdom)",
 "United Kingdom English",
 "Oxford English",
+"Commonwealth English",
 "UK English",
+"English (United Kingdom)",
 "BrE"
 ],
 "d": 2,
@@ -2005,9 +2005,9 @@
 "French",
 "Sango",
 "French language",
-"Sango language",
 "Sangho",
-"sag"
+"sag",
+"Sango language"
 ],
 "d": 2,
 "src": "wikidata:Q929 P37"
@@ -2029,9 +2029,9 @@
 "q": "What is the official language of Tunisia?",
 "a": "Arabic",
 "alt": [
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 3,
 "src": "wikidata:Q948 P37"
@@ -2045,25 +2045,25 @@
 "Spanish",
 "Nahuatl",
 "Yucatec Maya",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
-"Aztec",
-"Mexicano language",
-"Mexican",
+"Mexican language",
 "Nāhuatl language",
 "Nahuatl language",
-"Nahuatl languages",
-"Mexican language",
-"Aztec language",
 "Mexicano",
-"Yucatec Maya language",
-"Maya language",
+"Aztec language",
+"Aztec",
+"Nahuatl languages",
+"Mexicano language",
+"Mexican",
 "Yucatec",
 "Maaya",
 "Yukatek Maya",
+"Yucatec Maya language",
+"Yucateco",
 "Yucatec Mayan",
-"Yucateco"
+"Maya language"
 ],
 "d": 2,
 "src": "wikidata:Q96 P37"
@@ -2089,21 +2089,21 @@
 "Dioula",
 "Bissa",
 "Moré",
-"More",
-"Mossi",
-"mos",
-"Moore language",
 "Mossi language",
+"Mossi",
+"More",
+"Moore language",
+"mos",
 "Moshi",
-"Dioula, Dyula",
-"Dioula language",
-"Dyula",
 "Dyula language",
-"dyu",
+"Dyula",
+"Dioula language",
+"Dioula, Dyula",
 "Jula language",
+"dyu",
 "Bissagiella",
-"Bisa",
-"Bissa language"
+"Bissa language",
+"Bisa"
 ],
 "d": 2,
 "src": "wikidata:Q965 P37"
@@ -2118,9 +2118,9 @@
 "Arabic",
 "Comorian",
 "French language",
-"Arabian language",
 "Arabian",
 "Arabic language",
+"Arabian language",
 "Comorian language"
 ],
 "d": 1,
@@ -2157,9 +2157,9 @@
 "French",
 "Arabic",
 "French language",
-"Arabian language",
 "Arabian",
-"Arabic language"
+"Arabic language",
+"Arabian language"
 ],
 "d": 2,
 "src": "wikidata:Q977 P37"
@@ -2174,9 +2174,9 @@
 "Spanish",
 "Portuguese",
 "French language",
+"Castilian language",
 "Spanish language",
 "Castilian",
-"Castilian language",
 "Portuguese language"
 ],
 "d": 2,
