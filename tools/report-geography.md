@@ -1,55 +1,33 @@
 # Geography bank build report
 
-Built 2026-12-22 from Wikidata. Total: **4334** questions.
+Built 2026-12-24 from Wikidata. Total: **3183** questions.
 
 | Batch | Questions |
 |---|---|
 | world-capitals | 196 |
 | world-capitals-reverse | 190 |
-| regional-capitals | 496 |
-| regional-capitals-reverse | 495 |
-| currencies | 196 |
+| currencies | 194 |
 | languages | 133 |
 | neighbours | 88 |
 | dialling-codes | 378 |
 | internet-domains | 192 |
 | highest-points | 186 |
-| big-cities | 253 |
-| rivers-through-cities | 135 |
+| big-cities | 178 |
+| rivers-through-cities | 62 |
 | river-mouths | 152 |
 | mountains | 201 |
 | lakes | 144 |
-| islands | 239 |
-| heritage-sites | 660 |
+| islands | 233 |
+| heritage-sites | 656 |
 
 ## capital: only P17 backs it (1)
 
 - Singapore (Q334) for Singapore
 
-## regional capital dropped (no matching 'capital of') (16)
+## currency skipped (too many listed) (2)
 
-- Banjarmasin for Central Kalimantan
-- Ceuta for Ceuta
-- Ciudad Victoria for Tamaulipas
-- Gdańsk for Pomeranian Voivodeship
-- Junagadh for Junagadh and Manavadar
-- Kramatorsk for Donetsk Oblast
-- Krasnogorsk for Moscow Oblast
-- Lille for Hauts-de-France
-- Metz for Lorraine
-- None for Alaska
-- None for Anzoátegui
-- None for Norte de Santander Department
-- Puerto Carreño for Vichada Department
-- Talca for Maule Region
-- Toluca for State of Mexico
-- Zaragoza for Aragon
-
-## merged (3)
-
-- Chandigarh is the capital of which Indian state or union territory? -> Haryana / Punjab
-- In which country is Mount Olympus? -> Greece / Cyprus
-- In which country is the city of Hyderabad? -> India / Pakistan
+- Kingdom of the Netherlands: euro, United States dollar, Aruban florin, Caribbean guilder
+- Zimbabwe: euro, United States dollar, yen, pound sterling, renminbi, Indian rupee, Australian dollar, rand, Zimbabwean dollar
 
 ## neighbour dropped (one-way or overseas) (50)
 
@@ -138,3 +116,7 @@ Built 2026-12-22 from Wikidata. Total: **4334** questions.
 - United Kingdom / Norway
 - United States / Dominican Republic
 - United States / Haiti
+
+## merged (1)
+
+- In which country is Mount Olympus? -> Greece / Cyprus

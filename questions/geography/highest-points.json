@@ -120,8 +120,8 @@
 "a": "Toubkal",
 "alt": [
 "Tubkal",
-"Jbel Toubkal",
-"Mont Toubkal Terk"
+"Mont Toubkal Terk",
+"Jbel Toubkal"
 ],
 "d": 2,
 "src": "wikidata:Q1028 P610"
@@ -279,9 +279,9 @@
 "a": "Mount Afadja",
 "alt": [
 "Afadja",
+"Mount Afadjato",
 "Afadjato Mountain",
-"Afadja Mountain",
-"Mount Afadjato"
+"Afadja Mountain"
 ],
 "d": 3,
 "src": "wikidata:Q117 P610"
@@ -315,14 +315,14 @@
 "a": "Mount Everest",
 "alt": [
 "Everest",
-"Qomolangma Feng",
-"Himalaya Peak XV",
-"Peak XV",
-"Chomolangma",
 "Mt Everest",
-"Mount Sagarmatha",
 "Mount Chomolubutangma",
+"Himalaya Peak XV",
+"Qomolangma Feng",
+"Chomolangma",
 "Mount Qomolangma",
+"Mount Sagarmatha",
+"Peak XV",
 "World highest peak"
 ],
 "d": 1,
@@ -347,8 +347,8 @@
 "alt": [
 "Elbrus",
 "Mingi Tau",
-"Mount Elbruz",
-"Elbruz"
+"Elbruz",
+"Mount Elbruz"
 ],
 "d": 1,
 "src": "wikidata:Q159 P610"
@@ -371,13 +371,13 @@
 "a": "Mount Fuji",
 "alt": [
 "Fuji",
+"Fuji-san",
+"Mt Fuji",
+"Mt. Fuji",
 "Fujiyama",
 "Fuji Mountain",
-"Mt. Fuji",
-"Fuji-san",
-"Fuji-yama",
 "Fujisan",
-"Mt Fuji"
+"Fuji-yama"
 ],
 "d": 1,
 "src": "wikidata:Q17 P610"
@@ -396,9 +396,9 @@
 "q": "What is the highest point in Belarus?",
 "a": "Dziaržynkaja hara",
 "alt": [
+"Sviataja hara",
 "Skirmantava hara",
-"Dzyarzhynskaya Hara",
-"Sviataja hara"
+"Dzyarzhynskaya Hara"
 ],
 "d": 2,
 "src": "wikidata:Q184 P610"
@@ -472,8 +472,8 @@
 "q": "What is the highest point in Slovenia?",
 "a": "Triglav",
 "alt": [
-"Terglau",
 "Mount Triglav",
+"Terglau",
 "Tricorno"
 ],
 "d": 2,
@@ -566,10 +566,10 @@
 "a": "Mount Olympus",
 "alt": [
 "Olympus",
-"Όλυμπος",
+"Troodos",
 "Chionístra",
-"Χιονίστρα",
-"Troodos"
+"Όλυμπος",
+"Χιονίστρα"
 ],
 "d": 2,
 "src": "wikidata:Q229 P610"
@@ -588,11 +588,11 @@
 "q": "What is the highest point in Kazakhstan?",
 "a": "Khan Tengri",
 "alt": [
-"Khan Tengri Mtn.",
 "Mt. Khan Tengri",
 "Khan Tengri Mt.",
-"Mount Khan Tengri",
 "Khan Tengri Mountain",
+"Khan Tengri Mtn.",
+"Mount Khan Tengri",
 "Khan Tenghri"
 ],
 "d": 2,
@@ -684,8 +684,8 @@
 "q": "What is the highest point in Indonesia?",
 "a": "Puncak Jaya",
 "alt": [
-"Mount Carstensz",
-"Carstensz Pyramid"
+"Carstensz Pyramid",
+"Mount Carstensz"
 ],
 "d": 2,
 "src": "wikidata:Q252 P610"
@@ -723,11 +723,11 @@
 "q": "What is the highest point in Ireland?",
 "a": "Carrauntoohil",
 "alt": [
-"Gheraun-Tuel",
-"Carrantuohil",
-"Carrantuohill",
 "Carrauntouhil",
-"Carrantoohil"
+"Carrantoohil",
+"Carrantuohil",
+"Gheraun-Tuel",
+"Carrantuohill"
 ],
 "d": 2,
 "src": "wikidata:Q27 P610"
@@ -746,8 +746,8 @@
 "q": "What is the highest point in Spain?",
 "a": "Teide",
 "alt": [
-"El Teide",
-"Mount Teide"
+"Mount Teide",
+"El Teide"
 ],
 "d": 1,
 "src": "wikidata:Q29 P610"
@@ -780,12 +780,12 @@
 "q": "What is the highest point in the United States?",
 "a": "Denali",
 "alt": [
-"Mount McKinley",
-"Mt. Denali",
 "Tenada",
 "Mt. McKinley",
 "Bolshaya Gora",
-"Mount Denali"
+"Mt. Denali",
+"Mount Denali",
+"Mount McKinley"
 ],
 "d": 1,
 "src": "wikidata:Q30 P610"
@@ -868,9 +868,9 @@
 "a": "Mont Blanc",
 "alt": [
 "Blanc",
-"Il Bianco",
-"Mt Blanc",
 "Mt. Blanc",
+"Mt Blanc",
+"Il Bianco",
 "La Dame blanche"
 ],
 "d": 1,
@@ -960,10 +960,10 @@
 "a": "Mount Paektu",
 "alt": [
 "Paektu",
-"Baekdu Mountains",
 "Paektu Mountain",
-"Baekdu",
-"Changbai Mountain"
+"Baekdu Mountains",
+"Changbai Mountain",
+"Baekdu"
 ],
 "d": 2,
 "src": "wikidata:Q423 P610"
@@ -983,10 +983,10 @@
 "a": "Mount Ararat",
 "alt": [
 "Ararat",
-"Mount Aghri",
 "Greater Ararat",
-"Mount Agri",
-"Agri Dagi"
+"Mount Aghri",
+"Agri Dagi",
+"Mount Agri"
 ],
 "d": 1,
 "src": "wikidata:Q43 P610"
@@ -1154,8 +1154,8 @@
 "q": "What is the highest point in Mongolia?",
 "a": "Hüiten Peak",
 "alt": [
-"cold peak",
-"Khüiten Peak"
+"Khüiten Peak",
+"cold peak"
 ],
 "d": 3,
 "src": "wikidata:Q711 P610"
@@ -1210,13 +1210,13 @@
 "a": "Mount Roraima",
 "alt": [
 "Roraima",
-"Monte Roraima",
-"Mount Rorima",
-"Roraima mountain",
-"Pico do Roraima",
 "Roraima-tepui",
 "Cerro Roraima",
+"Roraima mountain",
+"Mount Rorima",
+"Monte Roraima",
 "Mt. Roraima",
+"Pico do Roraima",
 "Roraima Tepui"
 ],
 "d": 2,
@@ -1416,8 +1416,8 @@
 "a": "Mount Damavand",
 "alt": [
 "Damavand",
-"Mount Demavend",
-"Demavend"
+"Demavend",
+"Mount Demavend"
 ],
 "d": 1,
 "src": "wikidata:Q794 P610"
@@ -1553,14 +1553,14 @@
 "a": "Mount Everest",
 "alt": [
 "Everest",
-"Qomolangma Feng",
-"Himalaya Peak XV",
-"Peak XV",
-"Chomolangma",
 "Mt Everest",
-"Mount Sagarmatha",
 "Mount Chomolubutangma",
+"Himalaya Peak XV",
+"Qomolangma Feng",
+"Chomolangma",
 "Mount Qomolangma",
+"Mount Sagarmatha",
+"Peak XV",
 "World highest peak"
 ],
 "d": 1,
@@ -1573,12 +1573,12 @@
 "a": "Jebel Shams",
 "alt": [
 "Shams",
-"Jabal ash Sham",
 "Jabal ash Shām",
-"Wishām",
 "Jabal Shams",
 "Wisham",
-"Jabal Sham"
+"Jabal Sham",
+"Wishām",
+"Jabal ash Sham"
 ],
 "d": 2,
 "src": "wikidata:Q842 P610"
@@ -1589,10 +1589,10 @@
 "q": "What is the highest point in Pakistan?",
 "a": "K2",
 "alt": [
+"Mount K2",
 "Mt. Qogir",
-"Chhogori",
 "Mount Godwin-Austen",
-"Mount K2"
+"Chhogori"
 ],
 "d": 1,
 "src": "wikidata:Q843 P610"
@@ -1622,8 +1622,8 @@
 "q": "What is the highest point in Sri Lanka?",
 "a": "Pidurutalagala",
 "alt": [
-"Piduruthalagala",
-"Mount Pedro"
+"Mount Pedro",
+"Piduruthalagala"
 ],
 "d": 2,
 "src": "wikidata:Q854 P610"
@@ -1657,21 +1657,21 @@
 "q": "What is the highest point in Taiwan?",
 "a": "Yushan Main Peak",
 "alt": [
-"Mount Morrison",
+"Mount Yu",
 "Kanasi",
-"Mount Jade",
 "Usaviah",
-"Savih",
+"Jade Mtn.",
+"Mount Morrison",
+"Mt. Jade",
 "Saviah",
-"Tongku Saveq",
+"Gyokuzan",
+"Patungkuonʉ",
+"Mount Jade",
+"Mt. Morrison",
 "Jade Mountain",
 "Tanungu'incu",
-"Jade Mtn.",
-"Patungkuonʉ",
-"Mt. Jade",
-"Mt. Morrison",
-"Mount Yu",
-"Gyokuzan"
+"Tongku Saveq",
+"Savih"
 ],
 "d": 2,
 "src": "wikidata:Q865 P610"
@@ -1699,12 +1699,12 @@
 "a": "Jebel Jais",
 "alt": [
 "Jais",
-"Jabal Rawlah",
-"Jabal Jays",
 "Jabal Rawala",
-"Jabal Bu al `Ays",
+"Jabal Rawlah",
 "Jabal Bil Ays",
-"Jabal Rawla"
+"Jabal Rawla",
+"Jabal Bu al `Ays",
+"Jabal Jays"
 ],
 "d": 3,
 "src": "wikidata:Q878 P610"

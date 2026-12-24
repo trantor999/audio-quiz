@@ -16,8 +16,8 @@
 "q": "What is the capital of the Gambia?",
 "a": "Banjul",
 "alt": [
-"Bathurst",
-"City of Banjul"
+"City of Banjul",
+"Bathurst"
 ],
 "d": 2,
 "src": "wikidata:Q1005 P36"
@@ -52,9 +52,9 @@
 "q": "What is the capital of Cameroon?",
 "a": "Yaoundé",
 "alt": [
-"Yaounde, Cameroon",
 "Ongola",
-"Yaoundé, Cameroon"
+"Yaoundé, Cameroon",
+"Yaounde, Cameroon"
 ],
 "d": 2,
 "src": "wikidata:Q1009 P36"
@@ -121,11 +121,11 @@
 "q": "What is the capital of Mauritania?",
 "a": "Nouakchott",
 "alt": [
-"Nouakchot",
 "Noukchott",
-"Capital of Mauritania",
 "Nawakshut",
-"Nouakchott, Mauritania"
+"Nouakchott, Mauritania",
+"Capital of Mauritania",
+"Nouakchot"
 ],
 "d": 2,
 "src": "wikidata:Q1025 P36"
@@ -171,8 +171,8 @@
 "q": "What is the capital of Namibia?",
 "a": "Windhoek",
 "alt": [
-"ǀAi-ǁGams",
 "Windhök",
+"ǀAi-ǁGams",
 "Windhuk",
 "Otjomuise"
 ],
@@ -240,8 +240,8 @@
 "q": "What is the capital of the Seychelles?",
 "a": "Victoria",
 "alt": [
-"Port Victoria",
-"Victoria, Seychelles"
+"Victoria, Seychelles",
+"Port Victoria"
 ],
 "d": 2,
 "src": "wikidata:Q1042 P36"
@@ -260,9 +260,9 @@
 "q": "What is the capital of Somalia?",
 "a": "Mogadishu",
 "alt": [
-"Maqadīshū",
-"Hamar",
 "Mogadishu, Somalia",
+"Hamar",
+"Maqadīshū",
 "Xamar",
 "The Seat of the Shah"
 ],
@@ -298,11 +298,11 @@
 "q": "What is the capital of Kenya?",
 "a": "Nairobi",
 "alt": [
-"Nairobi, Kenya",
-"Kenya's capital",
-"Kenyan capital",
 "Kenya capital city",
-"Kenya capital"
+"Kenya's capital",
+"Nairobi, Kenya",
+"Kenya capital",
+"Kenyan capital"
 ],
 "d": 1,
 "src": "wikidata:Q114 P36"
@@ -347,9 +347,9 @@
 "q": "What is the capital of France?",
 "a": "Paris",
 "alt": [
-"City of Light",
+"City of Love",
 "Lutetia",
-"City of Love"
+"City of Light"
 ],
 "d": 1,
 "src": "wikidata:Q142 P36"
@@ -360,33 +360,33 @@
 "q": "What is the capital of the United Kingdom?",
 "a": "London",
 "alt": [
-"Londinion",
-"London, UK",
-"Trinovantum",
-"Lond.",
-"Lon.",
-"Londinio",
-"Loñ",
-"Lundenburh",
-"the Big Smoke",
 "London, England",
-"Londinium",
-"Loñ.",
+"Lon.",
 "Lunden",
-"London, United Kingdom",
-"Augusta",
-"Llan Dian",
+"Londinion",
 "Lundenwic",
-"London UK",
-"Kaerlud",
-"Karelundein",
-"London U.K.",
-"Loniniensi",
-"Llyn Dain",
-"Londiniensium",
 "Lundenburgh",
+"Lond.",
+"London U.K.",
+"the Big Smoke",
 "Londini",
-"Big Smoke"
+"London, UK",
+"Londiniensium",
+"Llyn Dain",
+"Londinio",
+"Llan Dian",
+"Lundenburh",
+"Big Smoke",
+"Karelundein",
+"Loñ",
+"Trinovantum",
+"London UK",
+"Loñ.",
+"Kaerlud",
+"London, United Kingdom",
+"Londinium",
+"Loniniensi",
+"Augusta"
 ],
 "d": 1,
 "src": "wikidata:Q145 P36"
@@ -397,38 +397,38 @@
 "q": "What is the capital of China?",
 "a": "Beijing",
 "alt": [
+"Khanbaliq",
+"Shun-t'ien",
+"Pei-ching",
+"Pei-p'ing",
 "Pe-king",
 "Poh-cin",
-"Pei-p'ing",
-"Shuntianfu",
+"Yan-ching",
 "Chi",
-"Shun-tien",
-"Bākgīng",
-"Jicheng",
-"Shun-t'ien",
-"Yanjing",
-"Chi-ch'eng",
-"Pak-kiann",
-"Beijing Shi",
-"Zhongdu",
-"Peking Shi",
-"Pei-ping",
-"Khanbalik",
-"Chungtu",
-"Chung-tu",
-"Pei-ching",
 "Bei Jing Shi",
-"Khanbaliq",
-"Shuntian",
+"Peiping",
+"Chi-ch'eng",
 "Beiping",
 "Beeijing",
-"Peip'ing",
-"Peiping",
-"Pekin",
-"Chi-cheng",
 "Shuntian Fu",
-"Yanking",
-"Yan-ching"
+"Bākgīng",
+"Shun-tien",
+"Pekin",
+"Beijing Shi",
+"Chungtu",
+"Pei-ping",
+"Peking Shi",
+"Shuntian",
+"Chung-tu",
+"Shuntianfu",
+"Chi-cheng",
+"Yanjing",
+"Peip'ing",
+"Pak-kiann",
+"Khanbalik",
+"Jicheng",
+"Zhongdu",
+"Yanking"
 ],
 "d": 1,
 "src": "wikidata:Q148 P36"
@@ -447,20 +447,20 @@
 "q": "What is the capital of Russia?",
 "a": "Moscow",
 "alt": [
-"Moscow, Soviet Union",
-"Mosky",
-"Moscow, Russia",
-"Moskvë",
 "City of Moscow",
-"Moskva Federal City, Russia",
-"Moskovĭ",
+"Moscow, Soviet Union",
 "Moskvi",
 "Moskva, Russia",
 "Moscow, Russian SFSR",
-"Moscow, Russian Federation",
 "Moscow, USSR",
+"Moscow, Russian Federation",
 "Moskve",
-"Moskva, Rossiya"
+"Moskva, Rossiya",
+"Mosky",
+"Moscow, Russia",
+"Moskovĭ",
+"Moskva Federal City, Russia",
+"Moskvë"
 ],
 "d": 1,
 "src": "wikidata:Q159 P36"
@@ -471,9 +471,9 @@
 "q": "What is the capital of Canada?",
 "a": "Ottawa",
 "alt": [
-"Ottawa, ON",
 "City of Ottawa",
-"Ottawa, Ontario"
+"Ottawa, Ontario",
+"Ottawa, ON"
 ],
 "d": 1,
 "src": "wikidata:Q16 P36"
@@ -484,19 +484,19 @@
 "q": "What is the capital of Japan?",
 "a": "Tokyo",
 "alt": [
-"Jedo",
-"Tokyo (Japan)",
-"Tokyo, Japan",
-"Edo",
-"Tokei",
-"Tokyo Metropolitan prefecture",
-"Tōkyō-to",
 "Tokyo-to",
-"Yedo",
 "Tokyo Prefecture",
-"Tokio",
+"Tokei",
+"Edo",
+"Jedo",
 "Tokyo Metropolis",
-"Tôkyô-to"
+"Tokio",
+"Tōkyō-to",
+"Yedo",
+"Tokyo, Japan",
+"Tokyo Metropolitan prefecture",
+"Tôkyô-to",
+"Tokyo (Japan)"
 ],
 "d": 1,
 "src": "wikidata:Q17 P36"
@@ -507,8 +507,8 @@
 "q": "What is the capital of Germany?",
 "a": "Berlin",
 "alt": [
-"DE-BE",
-"Berlin, Germany"
+"Berlin, Germany",
+"DE-BE"
 ],
 "d": 1,
 "src": "wikidata:Q183 P36"
@@ -519,9 +519,9 @@
 "q": "What is the capital of Belarus?",
 "a": "Minsk",
 "alt": [
-"Mensk",
 "Miensk",
-"Minskas"
+"Minskas",
+"Mensk"
 ],
 "d": 1,
 "src": "wikidata:Q184 P36"
@@ -532,8 +532,8 @@
 "q": "What is the capital of Iceland?",
 "a": "Reykjavík",
 "alt": [
-"Reykjavíkurborg",
-"Reykjavikurborg"
+"Reykjavikurborg",
+"Reykjavíkurborg"
 ],
 "d": 1,
 "src": "wikidata:Q189 P36"
@@ -544,12 +544,12 @@
 "q": "What is the capital of Estonia?",
 "a": "Tallinn",
 "alt": [
-"Lindanäs",
 "Revel",
-"Tallinn, Estonia",
 "Reuel",
-"Rewel",
+"Tallinn, Estonia",
 "Lyndanisse",
+"Lindanäs",
+"Rewel",
 "Kolywan"
 ],
 "d": 1,
@@ -561,8 +561,8 @@
 "q": "What is the capital of Norway?",
 "a": "Oslo",
 "alt": [
-"Oslo, Norway",
-"NOOSL"
+"NOOSL",
+"Oslo, Norway"
 ],
 "d": 1,
 "src": "wikidata:Q20 P36"
@@ -573,9 +573,9 @@
 "q": "What is the capital of Latvia?",
 "a": "Riga",
 "alt": [
-"Riia",
-"Rija",
 "Rīgõ",
+"Rija",
+"Riia",
 "Rige"
 ],
 "d": 1,
@@ -587,18 +587,18 @@
 "q": "What is the capital of Ukraine?",
 "a": "Kyiv",
 "alt": [
-"Kief",
-"Kyiw",
-"Kiyev",
 "Kyjiw",
-"Kiowia",
-"Kiew",
-"Kiou",
-"Kiof",
+"Kiyev",
 "Kioff",
-"Kieff",
+"Kiou",
+"Kief",
+"Kiovia",
+"Kiof",
+"Kiowia",
+"Kyiw",
+"Kiew",
 "Kiow",
-"Kiovia"
+"Kieff"
 ],
 "d": 1,
 "src": "wikidata:Q212 P36"
@@ -609,8 +609,8 @@
 "q": "What is the capital of the Czech Republic?",
 "a": "Prague",
 "alt": [
-"City of Prague",
-"Hlavní město Praha"
+"Hlavní město Praha",
+"City of Prague"
 ],
 "d": 1,
 "src": "wikidata:Q213 P36"
@@ -629,8 +629,8 @@
 "q": "What is the capital of Slovenia?",
 "a": "Ljubljana",
 "alt": [
-"Lublana",
 "Labacum",
+"Lublana",
 "Ljubljana, Slovenia"
 ],
 "d": 1,
@@ -642,20 +642,20 @@
 "q": "What is the capital of Moldova?",
 "a": "Chișinău",
 "alt": [
-"Kishinev",
-"Kişinev",
-"Kischinew",
-"Kishinef",
-"Kišinìv",
-"Kishinëv",
 "Chisnau",
-"Khisinau",
-"Kischiniov",
-"Kiszyniów",
+"Kishinef",
 "Kyshyniv",
-"Keshinov",
+"Khisinau",
+"Kishinev",
+"Keshenev",
 "Kiscinev",
-"Keshenev"
+"Kischinew",
+"Kişinev",
+"Kischiniov",
+"Keshinov",
+"Kishinëv",
+"Kiszyniów",
+"Kišinìv"
 ],
 "d": 2,
 "src": "wikidata:Q217 P36"
@@ -666,11 +666,11 @@
 "q": "What is the capital of Romania?",
 "a": "Bucharest",
 "alt": [
-"Bucharest, Romania",
+"Bucureşti",
 "Paris of the East",
 "Little Paris",
-"Bucureşti",
 "Bucuresti",
+"Bucharest, Romania",
 "București"
 ],
 "d": 1,
@@ -682,9 +682,9 @@
 "q": "What is the capital of Bulgaria?",
 "a": "Sofia",
 "alt": [
-"Sredez",
-"Sredets",
 "Sofija",
+"Sredets",
+"Sredez",
 "Serdica"
 ],
 "d": 1,
@@ -696,11 +696,11 @@
 "q": "What is the capital of North Macedonia?",
 "a": "Skopje",
 "alt": [
-"Üsküb",
-"Escópia",
-"Shkup",
 "Shkupi",
-"Skoplje"
+"Skoplje",
+"Escópia",
+"Üsküb",
+"Shkup"
 ],
 "d": 2,
 "src": "wikidata:Q221 P36"
@@ -760,18 +760,18 @@
 "q": "What is the capital of Cyprus?",
 "a": "Nicosia",
 "alt": [
-"Ledroi",
-"Lefkosia",
-"Leucotheon",
-"Ledra",
-"Leuteon",
-"Leucopolis",
-"Ledron",
-"Ledrae",
-"Leukoi Theoi",
-"Leucosia",
 "Nicosie",
-"Lefkosa"
+"Lefkosa",
+"Leucosia",
+"Ledroi",
+"Ledra",
+"Lefkosia",
+"Leukoi Theoi",
+"Leuteon",
+"Leucotheon",
+"Ledrae",
+"Leucopolis",
+"Ledron"
 ],
 "d": 1,
 "src": "wikidata:Q229 P36"
@@ -782,12 +782,12 @@
 "q": "What is the capital of Georgia?",
 "a": "Tbilisi",
 "alt": [
-"Tpilisi",
-"Tpilissi",
-"Tiflis",
 "Tbilisi, Georgia",
+"Tpilissi",
+"Tpilisi",
+"Tblisi",
 "Tbilissi",
-"Tblisi"
+"Tiflis"
 ],
 "d": 1,
 "src": "wikidata:Q230 P36"
@@ -798,11 +798,11 @@
 "q": "What is the capital of Kazakhstan?",
 "a": "Astana",
 "alt": [
-"Nur-Sultan",
-"Akmola",
 "Tselinograd",
-"Akmolinsk",
-"Aqmola"
+"Aqmola",
+"Akmola",
+"Nur-Sultan",
+"Akmolinsk"
 ],
 "d": 1,
 "src": "wikidata:Q232 P36"
@@ -813,11 +813,11 @@
 "q": "What is the capital of Malta?",
 "a": "Valletta",
 "alt": [
-"Citta Umilissima",
 "Città Umilissima",
 "La Valleta",
+"Capital of Malta",
 "Il-Belt Valletta",
-"Capital of Malta"
+"Citta Umilissima"
 ],
 "d": 2,
 "src": "wikidata:Q233 P36"
@@ -828,14 +828,14 @@
 "q": "What is the capital of Monaco?",
 "a": "Monaco",
 "alt": [
+"Fort-Hercule",
+"Principato di Monaco",
 "Mùnegu",
-"Principatu de Mu̍negu",
+"Prinçipatu de Mùnegu",
+"Principauté de Monaco",
 "Principality of Monaco",
 "Principality and Diocese of Monaco",
-"Principato di Monaco",
-"Fort-Hercule",
-"Prinçipatu de Mùnegu",
-"Principauté de Monaco"
+"Principatu de Mu̍negu"
 ],
 "d": 1,
 "src": "wikidata:Q235 P36"
@@ -846,8 +846,8 @@
 "q": "What is the capital of Montenegro?",
 "a": "Podgorica",
 "alt": [
-"Capital of Montenegro",
-"Burguriçe"
+"Burguriçe",
+"Capital of Montenegro"
 ],
 "d": 2,
 "src": "wikidata:Q236 P36"
@@ -858,15 +858,15 @@
 "q": "What is the capital of Vatican City?",
 "a": "Vatican City",
 "alt": [
-"The Vatican",
-"Status Civitatis Vaticanae",
-"Città del Vaticano",
-"Papal State",
-"Vatican City State",
-"Stato della Città del Vaticano",
-"State of Vatican City",
 "Vatican",
-"Holy See"
+"Papal State",
+"The Vatican",
+"Stato della Città del Vaticano",
+"Vatican City State",
+"Status Civitatis Vaticanae",
+"Holy See",
+"State of Vatican City",
+"Città del Vaticano"
 ],
 "d": 1,
 "src": "wikidata:Q237 P36"
@@ -888,9 +888,9 @@
 "q": "What is the capital of Cuba?",
 "a": "Havana",
 "alt": [
-"Havana, Cuba",
 "La Habana",
-"Habana"
+"Habana",
+"Havana, Cuba"
 ],
 "d": 2,
 "src": "wikidata:Q241 P36"
@@ -922,9 +922,9 @@
 "q": "What is the capital of Indonesia?",
 "a": "Jakarta",
 "alt": [
+"Specific Region of Jakarta",
 "Specific Capital Region of Jakarta",
 "Jakarta Province",
-"Specific Region of Jakarta",
 "Jakarta, Indonesia",
 "Jakarta Specific Region"
 ],
@@ -938,19 +938,19 @@
 "a": "Cape Town, Pretoria or Bloemfontein",
 "alt": [
 "Cape Town",
-"Kaap",
-"Tavern of the Seas",
+"iKapa",
+"Cape Town, South Africa",
 "Cape",
 "West side",
-"Cape Town, South Africa",
-"iKapa",
+"Tavern of the Seas",
+"Kaap",
 "Mother City",
 "Pretoria",
-"Pretoria, S Africa",
-"Pretoria, Gauteng",
 "Pretoria, S. Africa",
-"Pretoria, Gauteng, South Africa",
+"Pretoria, Gauteng",
 "Pretoria, South Africa",
+"Pretoria, Gauteng, South Africa",
+"Pretoria, S Africa",
 "Bloemfontein"
 ],
 "d": 2,
@@ -970,13 +970,13 @@
 "q": "What is the capital of Uzbekistan?",
 "a": "Tashkent",
 "alt": [
+"Choch",
+"Shash",
+"Chach",
 "Shosh",
 "Binkath",
-"Shash",
-"Choch",
 "Toshkent",
-"Tashkand",
-"Chach"
+"Tashkand"
 ],
 "d": 2,
 "src": "wikidata:Q265 P36"
@@ -987,9 +987,9 @@
 "q": "What is the capital of Ireland?",
 "a": "Dublin",
 "alt": [
-"Dublin, Ireland",
 "City of Dublin",
-"Dublin city"
+"Dublin city",
+"Dublin, Ireland"
 ],
 "d": 1,
 "src": "wikidata:Q27 P36"
@@ -1000,21 +1000,21 @@
 "q": "What is the capital of Hungary?",
 "a": "Budapest",
 "alt": [
-"Budim",
+"Alt-Ofen",
+"Budon",
 "Pest",
 "Budapesta",
-"Budapeszt",
-"Pešť",
-"Alt-Ofen",
-"Budín",
-"Budon",
-"Buda-Pest",
-"Buda-Pesth",
-"Buda",
-"Ofen",
 "Pešta",
 "Buda Pest",
-"Budapest, Hungary"
+"Ofen",
+"Pešť",
+"Buda-Pesth",
+"Buda-Pest",
+"Budim",
+"Budín",
+"Buda",
+"Budapest, Hungary",
+"Budapeszt"
 ],
 "d": 1,
 "src": "wikidata:Q28 P36"
@@ -1045,10 +1045,10 @@
 "q": "What is the capital of the Netherlands?",
 "a": "Amsterdam",
 "alt": [
-"Amsterdam, North Holland",
-"A'dam",
-"Amsterdam, Netherlands",
 "Mokum",
+"A'dam",
+"Amsterdam, North Holland",
+"Amsterdam, Netherlands",
 "Amsterdam, NL"
 ],
 "d": 1,
@@ -1060,15 +1060,15 @@
 "q": "What is the capital of the United States?",
 "a": "Washington, D.C.",
 "alt": [
-"The District",
-"Nation's Capital (D.C.)",
-"City of Washington, D.C.",
-"D.C.",
 "Washington, District of Columbia",
+"Federal City (D.C.)",
+"D.C.",
+"City of Washington, D.C.",
+"D.C. Washington",
 "District of Columbia",
 "Washington City, D.C.",
-"Federal City (D.C.)",
-"D.C. Washington"
+"Nation's Capital (D.C.)",
+"The District"
 ],
 "d": 1,
 "src": "wikidata:Q30 P36"
@@ -1080,8 +1080,8 @@
 "a": "Brussels",
 "alt": [
 "Brussels City",
-"City of Brussels",
-"Brussels (municipality)"
+"Brussels (municipality)",
+"City of Brussels"
 ],
 "d": 1,
 "src": "wikidata:Q31 P36"
@@ -1092,9 +1092,9 @@
 "q": "What is the capital of Luxembourg?",
 "a": "Luxembourg",
 "alt": [
-"Luxembourg City",
+"Luxemburg",
 "City of Luxembourg",
-"Luxemburg"
+"Luxembourg City"
 ],
 "d": 2,
 "src": "wikidata:Q32 P36"
@@ -1107,8 +1107,8 @@
 "alt": [
 "Stadi",
 "Helsingia",
-"Helsingin kaupunki",
-"Hesa"
+"Hesa",
+"Helsingin kaupunki"
 ],
 "d": 1,
 "src": "wikidata:Q33 P36"
@@ -1119,11 +1119,11 @@
 "q": "What is the capital of Singapore?",
 "a": "Singapore",
 "alt": [
-"Republic of Singapore",
+"Garden City",
+"S'pore",
 "Lion City",
 "Singapore City",
-"S'pore",
-"Garden City"
+"Republic of Singapore"
 ],
 "d": 1,
 "src": "wikidata:Q334 P36"
@@ -1165,11 +1165,11 @@
 "q": "What is the capital of Lithuania?",
 "a": "Vilnius",
 "alt": [
+"Vilno",
 "Vilnė",
 "Viļņa",
 "Vilnia",
 "Viĺnia",
-"Vilno",
 "Vilnyus"
 ],
 "d": 1,
@@ -1181,14 +1181,14 @@
 "q": "What is the capital of Italy?",
 "a": "Rome",
 "alt": [
-"The Capital of the World",
-"The Eternal City",
-"City of Seven Hills",
-"The City of Marble",
-"Rome, Italy",
 "Capital of the World",
+"The City of Marble",
+"The Capital of the World",
+"Eternal City",
 "City of Marble",
-"Eternal City"
+"City of Seven Hills",
+"Rome, Italy",
+"The Eternal City"
 ],
 "d": 1,
 "src": "wikidata:Q38 P36"
@@ -1199,9 +1199,9 @@
 "q": "What is the capital of Switzerland?",
 "a": "Bern",
 "alt": [
+"Berna",
 "city of Bern",
-"Berne",
-"Berna"
+"Berne"
 ],
 "d": 1,
 "src": "wikidata:Q39 P36"
@@ -1223,12 +1223,12 @@
 "q": "What is the capital of Armenia?",
 "a": "Yerevan",
 "alt": [
-"Erivan",
 "Irevan",
-"Ravan",
+"Revan",
 "The Pink City",
-"Iravan",
-"Revan"
+"Ravan",
+"Erivan",
+"Iravan"
 ],
 "d": 1,
 "src": "wikidata:Q399 P36"
@@ -1309,9 +1309,9 @@
 "q": "What is the capital of North Korea?",
 "a": "Pyongyang",
 "alt": [
-"Capital of Revolution",
+"Pyeongyang",
 "Ryugyong",
-"Pyeongyang"
+"Capital of Revolution"
 ],
 "d": 1,
 "src": "wikidata:Q423 P36"
@@ -1368,14 +1368,14 @@
 "q": "What is the capital of New Zealand?",
 "a": "Wellington",
 "alt": [
-"Port Nick",
-"Te Whanganui-a-Tara",
-"Pōneke",
-"Wellington metropolitan area",
 "Wellington, New Zealand",
 "Port Nicholson",
+"Te Whanga-nui-a-Tara",
 "Wellington, NZ",
-"Te Whanga-nui-a-Tara"
+"Port Nick",
+"Te Whanganui-a-Tara",
+"Wellington metropolitan area",
+"Pōneke"
 ],
 "d": 2,
 "src": "wikidata:Q664 P36"
@@ -1386,10 +1386,10 @@
 "q": "What is the capital of India?",
 "a": "New Delhi",
 "alt": [
-"New Delhi Municipal Council Area",
-"NDMC area",
 "Nayi Dilli",
-"Nai Dilli"
+"New Delhi Municipal Council Area",
+"Nai Dilli",
+"NDMC area"
 ],
 "d": 1,
 "src": "wikidata:Q668 P36"
@@ -1462,9 +1462,9 @@
 "q": "What is the capital of Nauru?",
 "a": "Yaren District",
 "alt": [
-"Yaren",
 "Moqua",
-"Makwa"
+"Makwa",
+"Yaren"
 ],
 "d": 3,
 "src": "wikidata:Q697 P36"
@@ -1483,8 +1483,8 @@
 "q": "What is the capital of the Marshall Islands?",
 "a": "Majuro",
 "alt": [
-"Mājro",
-"Majuro, Marshall Islands"
+"Majuro, Marshall Islands",
+"Mājro"
 ],
 "d": 2,
 "src": "wikidata:Q709 P36"
@@ -1503,16 +1503,16 @@
 "q": "What is the capital of Mongolia?",
 "a": "Ulaanbaatar",
 "alt": [
+"Hüree",
 "Khüree",
-"Ikh Khüree",
+"Khan of Urga",
+"Niislel Hüree",
+"East Hüree",
+"Wulan Batuo",
 "Ih Huree",
 "Örgöö",
 "Kulun",
-"Wulan Batuo",
-"Hüree",
-"Niislel Hüree",
-"East Hüree",
-"Khan of Urga"
+"Ikh Khüree"
 ],
 "d": 2,
 "src": "wikidata:Q711 P36"
@@ -1578,8 +1578,8 @@
 "q": "What is the capital of Ecuador?",
 "a": "Quito",
 "alt": [
-"Kitu",
-"Quito, Ecuador"
+"Quito, Ecuador",
+"Kitu"
 ],
 "d": 2,
 "src": "wikidata:Q736 P36"
@@ -1590,9 +1590,9 @@
 "q": "What is the capital of Colombia?",
 "a": "Bogotá",
 "alt": [
-"Bogotá, D.C.",
+"Santafé de Bogotá",
 "Bogota, Colombia",
-"Santafé de Bogotá"
+"Bogotá, D.C."
 ],
 "d": 1,
 "src": "wikidata:Q739 P36"
@@ -1604,9 +1604,9 @@
 "a": "La Paz or Sucre",
 "alt": [
 "La Paz",
-"Chuqi Yapu",
-"Chuqiyapu",
 "Nuestra Señora de La Paz",
+"Chuqiyapu",
+"Chuqi Yapu",
 "Sucre",
 "Charcas",
 "The Illustrious and Heroic Sucre",
@@ -1622,8 +1622,8 @@
 "q": "What is the capital of Trinidad and Tobago?",
 "a": "Port of Spain",
 "alt": [
-"Puerto España",
-"Cumucurapo"
+"Cumucurapo",
+"Puerto España"
 ],
 "d": 2,
 "src": "wikidata:Q754 P36"
@@ -1634,12 +1634,12 @@
 "q": "What is the capital of Denmark?",
 "a": "Copenhagen",
 "alt": [
-"Kobenhavn",
+"Kopenhagen",
 "Hafn",
+"Kbh.",
 "Köbenhavn",
 "Copenhagen, Denmark",
-"Kopenhagen",
-"Kbh."
+"Kobenhavn"
 ],
 "d": 1,
 "src": "wikidata:Q756617 P36"
@@ -1686,12 +1686,12 @@
 "q": "What is the capital of Grenada?",
 "a": "St. George's",
 "alt": [
-"St Georges, Granada",
-"Saint George's, Grenada",
-"Saint Georges",
 "Saint Georges, Granada",
+"St. George's, Grenada",
+"St Georges, Granada",
 "Saint George's",
-"St. George's, Grenada"
+"Saint Georges",
+"Saint George's, Grenada"
 ],
 "d": 2,
 "src": "wikidata:Q769 P36"
@@ -1713,12 +1713,12 @@
 "q": "What is the capital of Guatemala?",
 "a": "Guatemala City",
 "alt": [
-"City of Guatemala",
 "Guatemala (Guatemala)",
 "New Guatemala of Assumption",
+"Guatemala",
+"City of Guatemala",
 "Nueva Guatemala de la Asunción",
-"Guate",
-"Guatemala"
+"Guate"
 ],
 "d": 2,
 "src": "wikidata:Q774 P36"
@@ -1740,8 +1740,8 @@
 "q": "What is the capital of Antigua and Barbuda?",
 "a": "St. John's",
 "alt": [
-"St. John's City",
-"Saint John's, Antigua and Barbuda"
+"Saint John's, Antigua and Barbuda",
+"St. John's City"
 ],
 "d": 2,
 "src": "wikidata:Q781 P36"
@@ -1769,8 +1769,8 @@
 "a": "Santo Domingo",
 "alt": [
 "San Domingo",
-"Santo Domingo de Guzman",
-"Santo Domingo, Dominican Republic"
+"Santo Domingo, Dominican Republic",
+"Santo Domingo de Guzman"
 ],
 "d": 2,
 "src": "wikidata:Q786 P36"
@@ -1836,9 +1836,9 @@
 "q": "What is the capital of Israel?",
 "a": "Jerusalem",
 "alt": [
-"J'lem",
 "Mint of Aelia Capitolina",
-"Aelia Capitolina"
+"Aelia Capitolina",
+"J'lem"
 ],
 "d": 1,
 "src": "wikidata:Q801 P36"
@@ -1851,8 +1851,8 @@
 "alt": [
 "Ciudad de Panamá",
 "Ciudad de Panama",
-"Panama",
-"Panamá"
+"Panamá",
+"Panama"
 ],
 "d": 2,
 "src": "wikidata:Q804 P36"
@@ -1865,8 +1865,8 @@
 "alt": [
 "Sanaa",
 "San'a'",
-"Sana",
 "Sana'a",
+"Sana",
 "Aden"
 ],
 "d": 3,
@@ -1878,10 +1878,10 @@
 "q": "What is the capital of Jordan?",
 "a": "Amman",
 "alt": [
-"Amman, Jordan",
-"Philadelphia",
 "Aman",
+"Amman, Jordan",
 "Mint of Philadelphia",
+"Philadelphia",
 "Ammon"
 ],
 "d": 2,
@@ -1893,11 +1893,11 @@
 "q": "What is the capital of Nicaragua?",
 "a": "Managua",
 "alt": [
-"Managua (City)",
 "City of Managua",
-"City of Managua (City)",
+"Managua (City)",
+"Santiago de Managua",
 "Managua City",
-"Santiago de Managua"
+"City of Managua (City)"
 ],
 "d": 3,
 "src": "wikidata:Q811 P36"
@@ -1919,9 +1919,9 @@
 "q": "What is the capital of Kuwait?",
 "a": "Kuwait City",
 "alt": [
+"Al Kuwait",
 "al-Kuwait",
-"Kuwait",
-"Al Kuwait"
+"Kuwait"
 ],
 "d": 2,
 "src": "wikidata:Q817 P36"
@@ -1932,20 +1932,20 @@
 "q": "What is the capital of Laos?",
 "a": "Vientiane",
 "alt": [
-"Viengchan",
-"Vien Chang",
-"Vieng-Cæn",
-"Wīangčhan",
-"Wei-t'ien",
+"Vientane",
 "urban Vientiane",
+"Vyentyan",
 "Bientani",
+"Viengchan",
+"Wei-t'ien",
+"Vien Chang",
+"Wīangčhan",
 "Viangchan",
 "Vienchan",
-"Vyentyan",
+"Viang chan",
 "Nakhon Viangchan",
-"Wiangcan",
-"Vientane",
-"Viang chan"
+"Vieng-Cæn",
+"Wiangcan"
 ],
 "d": 2,
 "src": "wikidata:Q819 P36"
@@ -1993,8 +1993,8 @@
 "q": "What is the capital of Myanmar?",
 "a": "Naypyidaw",
 "alt": [
-"Naypyitaw",
-"Nay Pyi Taw"
+"Nay Pyi Taw",
+"Naypyitaw"
 ],
 "d": 2,
 "src": "wikidata:Q836 P36"
@@ -2005,21 +2005,21 @@
 "q": "What is the capital of Nepal?",
 "a": "Kathmandu",
 "alt": [
-"Kantipur",
-"Katmandu",
-"Kasthamandap",
-"Katmandou",
-"Yen",
-"Yambu",
-"Catmandir",
-"Katmandir",
 "Kathmandu Valley",
+"Catmeduour",
+"Katmandu",
+"Katmandou",
 "Kadmendu",
+"Yambu",
 "Cadmendu",
+"Yen",
+"Kasthamandap",
 "Khatmandu",
-"City of Temples",
 "Kathmandu Metropolitan City",
-"Catmeduour"
+"Kantipur",
+"Catmandir",
+"City of Temples",
+"Katmandir"
 ],
 "d": 2,
 "src": "wikidata:Q837 P36"
@@ -2030,8 +2030,8 @@
 "q": "What is the capital of Oman?",
 "a": "Muscat",
 "alt": [
-"Muskat",
-"Maskat"
+"Maskat",
+"Muskat"
 ],
 "d": 2,
 "src": "wikidata:Q842 P36"
@@ -2058,11 +2058,11 @@
 "q": "What is the capital of Saudi Arabia?",
 "a": "Riyadh",
 "alt": [
-"Ar-Riyadh",
-"Al Riyadh",
 "Al-Riyadh",
+"Reyadh",
+"Ar-Riyadh",
 "AlRiyadh",
-"Reyadh"
+"Al Riyadh"
 ],
 "d": 2,
 "src": "wikidata:Q851 P36"
@@ -2085,8 +2085,8 @@
 "q": "What is the capital of Syria?",
 "a": "Damascus",
 "alt": [
-"Mint of Damascus",
 "Jasmine city",
+"Mint of Damascus",
 "Sham city"
 ],
 "d": 1,
@@ -2098,8 +2098,8 @@
 "q": "What is the capital of Tajikistan?",
 "a": "Dushanbe",
 "alt": [
-"Stalinabad",
-"Dyushambe"
+"Dyushambe",
+"Stalinabad"
 ],
 "d": 2,
 "src": "wikidata:Q863 P36"
@@ -2110,17 +2110,17 @@
 "q": "What is the capital of Taiwan?",
 "a": "Taipei",
 "alt": [
-"City of Taipei",
-"Tai Pei",
-"Taipak",
-"Thoipet",
-"Tâi-pak",
 "Thòi-pet",
+"Tâi-pak",
 "Tanshoui",
-"Taipei City",
 "Taibei",
+"The City of Azaleas",
+"Taipei City",
 "Taihoku",
-"The City of Azaleas"
+"Tai Pei",
+"City of Taipei",
+"Taipak",
+"Thoipet"
 ],
 "d": 1,
 "src": "wikidata:Q865 P36"
@@ -2131,8 +2131,8 @@
 "q": "What is the capital of Thailand?",
 "a": "Bangkok",
 "alt": [
-"Krung Thep",
 "Bangkok, Thailand",
+"Krung Thep",
 "Sia-Yut'hia"
 ],
 "d": 1,
@@ -2144,20 +2144,20 @@
 "q": "What is the capital of Turkmenistan?",
 "a": "Ashgabat",
 "alt": [
-"Askhabad",
-"`Ishqábád",
-"'Ishqabad",
-"Ashabad",
-"Konjikala",
 "Ishqabad",
-"Ak-Gaudan",
-"Askabad",
-"Ashkabat",
+"`Ishqabad",
+"`Ishqábád",
 "Ishqabat",
+"'Ishqabad",
+"Askabad",
+"Aschchabad",
+"Ak-Gaudan",
+"Ashabad",
+"Ashkabat",
 "Ashkabad",
 "Ashqabad",
-"Aschchabad",
-"`Ishqabad"
+"Askhabad",
+"Konjikala"
 ],
 "d": 2,
 "src": "wikidata:Q874 P36"
@@ -2180,9 +2180,9 @@
 "a": "Hanoi",
 "alt": [
 "Thang Long",
-"Dong Do",
 "Ha Noi",
-"Tonkin"
+"Tonkin",
+"Dong Do"
 ],
 "d": 1,
 "src": "wikidata:Q881 P36"
@@ -2193,15 +2193,15 @@
 "q": "What is the capital of South Korea?",
 "a": "Seoul",
 "alt": [
-"Keijō",
-"Keijou",
-"Hanseong",
-"Gyeongseong",
-"Namgyeong",
 "Hanyang",
-"Wiryeseong",
 "Seoul Special City",
-"Sŏul T'ŭkpyŏlsi"
+"Gyeongseong",
+"Hanseong",
+"Namgyeong",
+"Keijō",
+"Wiryeseong",
+"Sŏul T'ŭkpyŏlsi",
+"Keijou"
 ],
 "d": 1,
 "src": "wikidata:Q884 P36"
@@ -2212,11 +2212,11 @@
 "q": "What is the capital of Afghanistan?",
 "a": "Kabul",
 "alt": [
-"Kaboul",
+"Caubul",
 "Cabul",
-"Kabol",
 "Cabool",
-"Caubul"
+"Kaboul",
+"Kabol"
 ],
 "d": 1,
 "src": "wikidata:Q889 P36"
@@ -2227,8 +2227,8 @@
 "q": "What is the capital of Bangladesh?",
 "a": "Dhaka",
 "alt": [
-"Dacca",
-"Dhaka City"
+"Dhaka City",
+"Dacca"
 ],
 "d": 1,
 "src": "wikidata:Q902 P36"
@@ -2247,20 +2247,20 @@
 "q": "What is the capital of Angola?",
 "a": "Luanda",
 "alt": [
-"São Paulo de Loanda",
-"Loanda, Angola",
-"Sao Paulo, Angola",
-"Luanda, Angola",
 "St Paul of Loanda",
-"St. Paul of Loanda",
-"St. Paul of Luanda",
-"São Paulo da Assunção de Loanda",
-"Sao Paulo de Loanda",
 "Saint Paul of Luanda",
-"Loanda",
+"Luanda, Angola",
+"São Paulo de Loanda",
+"St Paul of Luanda",
 "São Paulo, Angola",
+"St. Paul of Luanda",
+"Sao Paulo de Loanda",
+"Loanda, Angola",
+"St. Paul of Loanda",
 "Saint Paul of Loanda",
-"St Paul of Luanda"
+"São Paulo da Assunção de Loanda",
+"Sao Paulo, Angola",
+"Loanda"
 ],
 "d": 2,
 "src": "wikidata:Q916 P36"
@@ -2282,10 +2282,10 @@
 "q": "What is the capital of Brunei?",
 "a": "Bandar Seri Begawan",
 "alt": [
+"Brunei Town",
 "Bandar",
-"Bandar Brunei",
 "Seri Begawan",
-"Brunei Town"
+"Bandar Brunei"
 ],
 "d": 2,
 "src": "wikidata:Q921 P36"
@@ -2308,8 +2308,8 @@
 "a": "Manila",
 "alt": [
 "Pearl of the Orient",
-"Queen City of the Pacific and others",
-"City of Manila"
+"City of Manila",
+"Queen City of the Pacific and others"
 ],
 "d": 1,
 "src": "wikidata:Q928 P36"
@@ -2328,8 +2328,8 @@
 "q": "What is the capital of Togo?",
 "a": "Lomé",
 "alt": [
-"Lome, Togo",
-"Lomé, Togo"
+"Lomé, Togo",
+"Lome, Togo"
 ],
 "d": 2,
 "src": "wikidata:Q945 P36"
@@ -2356,9 +2356,9 @@
 "q": "What is the capital of Zimbabwe?",
 "a": "Harare",
 "alt": [
+"Salisbury, Rhodesia",
 "Salisbury, Zimbabwe",
-"Fort Salisbury",
-"Salisbury, Rhodesia"
+"Fort Salisbury"
 ],
 "d": 2,
 "src": "wikidata:Q954 P36"
@@ -2392,8 +2392,8 @@
 "a": "Porto-Novo or Cotonou",
 "alt": [
 "Porto-Novo",
-"Ajashe",
 "Hogbonu",
+"Ajashe",
 "Cotonou",
 "Kútɔ̀nú"
 ],
@@ -2406,9 +2406,9 @@
 "q": "What is the capital of Botswana?",
 "a": "Gaborone",
 "alt": [
-"Gabs",
 "Gaberones",
-"Motse-Mshate"
+"Motse-Mshate",
+"Gabs"
 ],
 "d": 2,
 "src": "wikidata:Q963 P36"
@@ -2473,8 +2473,8 @@
 "q": "What is the capital of Djibouti?",
 "a": "Djibouti",
 "alt": [
-"Djibouti City",
-"Djibouti (city)"
+"Djibouti (city)",
+"Djibouti City"
 ],
 "d": 2,
 "src": "wikidata:Q977 P36"

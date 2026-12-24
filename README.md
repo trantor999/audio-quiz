@@ -1,6 +1,6 @@
 # Audio Quiz
 
-A hands-free quiz for iPhone and AirPods. It reads each question aloud, listens for your spoken answer, tells you whether you were right, and goes straight on to the next one. It starts with world capitals and wider geography, and you can add other subjects.
+A hands-free quiz for iPhone and AirPods. It reads each question aloud, listens for your spoken answer, tells you whether you were right, and goes straight on to the next one. It starts with world capitals and wider geography, aimed at a UK pub-quiz player, and you can add other subjects.
 
 - **Voice in and out:** the questions are pre-recorded in a natural British voice ("George"), and your answers go through the phone's built-in speech recognition. Nothing calls an AI while you play.
 - **Forgiving answers:** it accepts other names (Burma, Myanmar), recogniser spellings ("Wagadugu"), missing words ("Atlantic" for Atlantic Ocean) and filler ("I think it's…"). It still rejects look-alikes such as Niger/Nigeria, Slovenia/Slovakia and Iran/Iraq.
@@ -95,7 +95,8 @@ The token is kept only in the browser's storage on each device. It never goes in
 The questions are JSON files in `questions/<subject>/`, listed in `questions/index.json`. The geography bank was built from **Wikidata** by `tools/build_geography.py`, one batch file per question type. It only uses current statements: nothing with an end date, nothing deprecated. It also cross-checks the data:
 
 - a country's capital is kept only if the capital city also lists that country as the place it is "capital of", or lies in that country. Anything else is dropped and logged;
-- regional capitals must match both ways;
+- "which river flows through…" questions need both a well-known city and a well-known river, with at most five cities per country;
+- answers with several parts are always listed in the same order (best known first), so the recordings stay matched;
 - questions that read the same but have different answers are merged, so either answer is accepted;
 - easy giveaways are dropped, such as "Mexico City is the capital of which country?" or "Lake Malawi is in which country?".
 

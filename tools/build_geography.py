@@ -204,6 +204,11 @@ def diff(sl, easy, medium):
     return 1 if sl >= easy else 2 if sl >= medium else 3
 
 
+def ordered(items):
+    """Best known first, then by id: the same order on every build, so recordings stay matched."""
+    return sorted(items, key=lambda q: (-SL(q), str(q)))
+
+
 def join_or(names):
     names = list(dict.fromkeys(names))
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " or " + names[-1]
@@ -276,7 +281,7 @@ def batch_world_capitals(cs):
         if not good:
             report["country with no confirmed capital"].append(f"{L(c)} ({c})")
             continue
-        good.sort(key=lambda x: -SL(x))
+        good = ordered(good)
         name = country_name(c)
         fwd.append(Q(f"geo-cap-{c}", "World capitals", f"What is the capital of {name}?",
                      join_or([L(x) for x in good]), [n for x in good for n in [L(x)] + alts_for(x)],
@@ -303,16 +308,15 @@ FAME = {
 }
 
 REGIONS = {  # country: (kind for "which ___?" questions)
+    # Kept to regions familiar from pub quizzes; provinces of other countries were too obscure.
     "Q30": "US state", "Q16": "Canadian province or territory", "Q408": "Australian state or territory",
-    "Q668": "Indian state or union territory", "Q155": "Brazilian state", "Q96": "Mexican state",
-    "Q183": "German state", "Q148": "Chinese province or region", "Q159": "Russian region",
-    "Q17": "Japanese prefecture", "Q1033": "Nigerian state", "Q414": "Argentine province",
-    "Q29": "Spanish autonomous community", "Q38": "Italian region", "Q142": "French region",
-    "Q258": "South African province", "Q843": "Pakistani province", "Q39": "Swiss canton",
-    "Q40": "Austrian state", "Q55": "Dutch province", "Q36": "Polish province", "Q833": "Malaysian state",
-    "Q717": "Venezuelan state", "Q739": "Colombian department", "Q298": "Chilean region",
-    "Q252": "Indonesian province", "Q115": "Ethiopian region", "Q212": "Ukrainian oblast",
+    "Q183": "German state", "Q38": "Italian region", "Q29": "Spanish autonomous community",
 }
+
+
+# Listed under the US but not states: no "which US state?" questions for these.
+NOT_STATES = {"Puerto Rico", "Guam", "American Samoa", "Northern Mariana Islands", "United States Virgin Islands",
+              "District of Columbia", "Washington, D.C."}
 
 
 def tidy_region(name):
@@ -334,7 +338,7 @@ SELECT ?s WHERE {{ VALUES ?s {{ {' '.join('wd:' + q for q in sorted(all_divs))} 
     for country, kind in REGIONS.items():
         cname = country_name(country)
         for d in sorted(divs.get(country, [])):
-            if d in dissolved or not L(d) or is_qid(L(d)):
+            if d in dissolved or not L(d) or is_qid(L(d)) or L(d) in NOT_STATES:
                 continue
             good = [c for c in caps.get(d, []) if L(c) and d in capital_of.get(c, set())]
             dropped = [c for c in caps.get(d, []) if c not in good]
@@ -358,12 +362,19 @@ SELECT ?s WHERE {{ VALUES ?s {{ {' '.join('wd:' + q for q in sorted(all_divs))} 
     write("regional-capitals-reverse", rev)
 
 
+JUNK_CURRENCY = re.compile(r"coin|Classifier|centavo|banknote|talonas|^SOV$|Pesewa|ZiG", re.I)
+
+
 def batch_currencies(cs):
     cur = current_values("currencies", cs, "P38")
     labels({x for v in cur.values() for x in v}, "currencies")
     items = []
     for c in cs:
-        vals = [x for x in cur.get(c, []) if L(x) and not is_qid(L(x))]
+        vals = ordered(x for x in cur.get(c, []) if L(x) and not is_qid(L(x))
+                       and not JUNK_CURRENCY.search(L(x)) and SL(x) >= 10)
+        if len(vals) > 3:
+            report["currency skipped (too many listed)"].append(f"{L(c)}: {', '.join(L(x) for x in vals)}")
+            continue
         if not vals:
             continue
         accepted = []
@@ -423,7 +434,7 @@ def batch_languages(cs):
         vals = [x for x in langs.get(c, []) if L(x) and not is_qid(L(x)) and not L(x).lower().startswith("languages of")]
         if not vals or english in vals or len(vals) > 6:
             continue
-        vals.sort(key=lambda x: -SL(x))
+        vals = ordered(vals)
         names = [L(x) for x in vals]
         accepted = names + [n.replace(" language", "") for n in names] + [a for x in vals for a in alts_for(x)]
         stem = fold(bare(country_name(c)))[:4]
@@ -521,7 +532,7 @@ SELECT DISTINCT ?x WHERE {{
     items = []
     for x in sorted(xs):
         name = L(x)
-        ctry = [c for c in where.get(x, []) if c in cs]
+        ctry = ordered(c for c in where.get(x, []) if c in cs)
         if not name or is_qid(name) or not ctry or len(ctry) > 4 or SL(x) < fame:
             continue
         cnames = [bare(country_name(c)) for c in ctry]
@@ -547,17 +558,24 @@ SELECT DISTINCT ?city ?river WHERE {
     for r in rows:
         pairs[qid(r["city"])].add(qid(r["river"]))
     labels(set(pairs) | {v for s in pairs.values() for v in s}, "river-cities")
+    city_country = current_values("river-city-country", set(pairs), "P17")
+    per_country = defaultdict(int)
     items = []
-    for city, rivers in sorted(pairs.items()):
+    for city in ordered(pairs):  # best-known cities first
+        rivers = pairs[city]
         rv = [r for r in rivers if L(r) and not is_qid(L(r))]
         famous = [r for r in rv if SL(r) >= FAME["river"]]
         if not L(city) or SL(city) < FAME["river_city"] or not famous or len(rv) > 3:
             continue
+        country = next(iter(ordered(city_country.get(city, []))), None)
+        if country and per_country[country] >= 5:
+            continue  # at most 5 cities per country, so no one country dominates
+        per_country[country] += 1
         # Read out only the well-known river(s); still accept any river that flows through.
         names = [L(r) for r in rv]
         accepted = names + [re.sub(r"^(River|Rio|Río)\s+|\s+(River|river)$", "", n) for n in names] + \
             [a for r in rv for a in alts_for(r)]
-        names = [L(r) for r in sorted(famous, key=lambda r: -SL(r))]
+        names = [L(r) for r in ordered(famous)]
         items.append(Q(f"geo-rivc-{city}", "Rivers", f"Which river flows through {L(city)}?", join_or(names),
                        accepted, diff(SL(city), 9999, 180), f"wikidata:{city} P206"))
     write("rivers-through-cities", items)
@@ -623,7 +641,7 @@ def main():
     cs = countries()
     print(f"{len(cs)} countries")
     batch_world_capitals(cs)
-    batch_regional_capitals()
+    # batch_regional_capitals()  # removed after play-testing: "not great questions"
     batch_currencies(cs)
     batch_languages(cs)
     batch_neighbours(cs)

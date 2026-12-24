@@ -85,12 +85,12 @@
 "id": "geo-cur-Q1013",
 "t": "Currencies",
 "q": "What is the currency of Lesotho?",
-"a": "loti or rand",
+"a": "rand or loti",
 "alt": [
-"loti",
-"Lesotho loti",
 "rand",
-"South African rand"
+"South African rand",
+"loti",
+"Lesotho loti"
 ],
 "d": 2,
 "src": "wikidata:Q1013 P38"
@@ -99,29 +99,29 @@
 "id": "geo-cur-Q1014",
 "t": "Currencies",
 "q": "What is the currency of Liberia?",
-"a": "Liberian dollar or United States dollar",
+"a": "United States dollar or Liberian dollar",
 "alt": [
-"Liberian dollar",
-"dollar",
 "United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar",
+"Liberian dollar"
 ],
 "d": 1,
 "src": "wikidata:Q1014 P38"
@@ -143,8 +143,8 @@
 "q": "What is the currency of Madagascar?",
 "a": "ariary",
 "alt": [
-"Madagascan ariary",
-"Malagasy ariary"
+"Malagasy ariary",
+"Madagascan ariary"
 ],
 "d": 2,
 "src": "wikidata:Q1019 P38"
@@ -212,12 +212,12 @@
 "id": "geo-cur-Q1030",
 "t": "Currencies",
 "q": "What is the currency of Namibia?",
-"a": "Namibian dollar or rand",
+"a": "rand or Namibian dollar",
 "alt": [
-"Namibian dollar",
-"dollar",
 "rand",
-"South African rand"
+"South African rand",
+"Namibian dollar",
+"dollar"
 ],
 "d": 2,
 "src": "wikidata:Q1030 P38"
@@ -251,8 +251,8 @@
 "q": "What is the currency of Uganda?",
 "a": "Ugandan shilling",
 "alt": [
-"USh",
 "Uganda shilling",
+"USh",
 "shilling"
 ],
 "d": 2,
@@ -348,10 +348,10 @@
 "q": "What is the currency of Eswatini?",
 "a": "lilangeni",
 "alt": [
+"Eswatini lilangeni",
 "emalangeni",
-"Swazi lilangeni",
 "Swaziland lilangeni",
-"Eswatini lilangeni"
+"Swazi lilangeni"
 ],
 "d": 2,
 "src": "wikidata:Q1050 P38"
@@ -374,8 +374,8 @@
 "q": "What is the currency of Ethiopia?",
 "a": "bir",
 "alt": [
-"Ethiopian birr",
-"Ethiopian dollar"
+"Ethiopian dollar",
+"Ethiopian birr"
 ],
 "d": 2,
 "src": "wikidata:Q115 P38"
@@ -384,13 +384,8 @@
 "id": "geo-cur-Q117",
 "t": "Currencies",
 "q": "What is the currency of Ghana?",
-"a": "Ghana Pesewa or Ghana cedi",
+"a": "Ghana cedi",
 "alt": [
-"Ghana Pesewa",
-"pesewas",
-"pesewa",
-"Pesewa",
-"Ghana cedi",
 "cedi"
 ],
 "d": 2,
@@ -412,9 +407,9 @@
 "alt": [
 "euro",
 "CFP Franc",
-"Pacific Franc",
-"Franc Pacifique",
 "franc",
+"Franc Pacifique",
+"Pacific Franc",
 "Franc"
 ],
 "d": 1,
@@ -426,15 +421,15 @@
 "q": "What is the currency of the United Kingdom?",
 "a": "pound sterling",
 "alt": [
-"sterling",
-"British pound",
-"pounds",
-"pence",
 "Great British pound",
-"pound",
+"pounds",
+"livre sterling",
 "penny",
-"quid",
-"livre sterling"
+"pence",
+"pound",
+"British pound",
+"sterling",
+"quid"
 ],
 "d": 1,
 "src": "wikidata:Q145 P38"
@@ -446,9 +441,9 @@
 "a": "renminbi",
 "alt": [
 "yuan RMB",
-"yuan renminbi",
 "Chinese Yuan",
-"yuan"
+"yuan",
+"yuan renminbi"
 ],
 "d": 2,
 "src": "wikidata:Q148 P38"
@@ -481,9 +476,9 @@
 "q": "What is the currency of Canada?",
 "a": "Canadian dollar",
 "alt": [
-"CA$",
-"CAN$",
 "dollar of Canada",
+"CAN$",
+"CA$",
 "dollar"
 ],
 "d": 2,
@@ -695,12 +690,7 @@
 "id": "geo-cur-Q229",
 "t": "Currencies",
 "q": "What is the currency of Cyprus?",
-"a": "All-Russian Classifier of Currencies or euro",
-"alt": [
-"All-Russian Classifier of Currencies",
-"Currencies",
-"euro"
-],
+"a": "euro",
 "d": 1,
 "src": "wikidata:Q229 P38"
 },
@@ -851,12 +841,7 @@
 "id": "geo-cur-Q27",
 "t": "Currencies",
 "q": "What is the currency of Ireland?",
-"a": "euro or Irish euro coin",
-"alt": [
-"euro",
-"Irish euro coin",
-"coin"
-],
+"a": "euro",
 "d": 1,
 "src": "wikidata:Q27 P38"
 },
@@ -883,51 +868,12 @@
 "id": "geo-cur-Q298",
 "t": "Currencies",
 "q": "What is the currency of Chile?",
-"a": "Unidad de Fomento or Chilean peso",
+"a": "Chilean peso",
 "alt": [
-"Unidad de Fomento",
-"Fomento",
-"Chilean peso",
 "peso"
 ],
 "d": 2,
 "src": "wikidata:Q298 P38"
-},
-{
-"id": "geo-cur-Q29999",
-"t": "Currencies",
-"q": "What is the currency of the Netherlands?",
-"a": "Caribbean guilder, euro, United States dollar or Aruban florin",
-"alt": [
-"Caribbean guilder",
-"guilder",
-"euro",
-"United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
-"$USD",
-"USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
-"United States dollars",
-"American dollars",
-"Aruban florin",
-"Afl.",
-"florin"
-],
-"d": 1,
-"src": "wikidata:Q29999 P38"
 },
 {
 "id": "geo-cur-Q30",
@@ -935,25 +881,25 @@
 "q": "What is the currency of the United States?",
 "a": "United States dollar",
 "alt": [
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q30 P38"
@@ -988,9 +934,9 @@
 "q": "What is the currency of Singapore?",
 "a": "Singapore dollar",
 "alt": [
+"dollar",
 "dollars",
-"Ringgit Singapore",
-"dollar"
+"Ringgit Singapore"
 ],
 "d": 2,
 "src": "wikidata:Q334 P38"
@@ -1012,17 +958,17 @@
 "q": "What is the currency of Liechtenstein?",
 "a": "Swiss franc",
 "alt": [
-"Swiss Franken",
-"Franc",
-"Swiss franco",
-"CHF (Swiss Franc)",
-"Schweizer Franken",
 "Swiss Frank",
-"Franc suisse",
+"Confœderatio Helvetica Franc",
 "Franco svizzero",
+"Franc suisse",
+"Franc",
 "Chf",
 "Swiss francs",
-"Confœderatio Helvetica Franc",
+"Schweizer Franken",
+"Swiss Franken",
+"Swiss franco",
+"CHF (Swiss Franc)",
 "franc"
 ],
 "d": 2,
@@ -1034,9 +980,9 @@
 "q": "What is the currency of Poland?",
 "a": "złoty",
 "alt": [
-"Polish złoty",
+"zloty",
 "Polish zloty",
-"zloty"
+"Polish złoty"
 ],
 "d": 2,
 "src": "wikidata:Q36 P38"
@@ -1045,12 +991,7 @@
 "id": "geo-cur-Q37",
 "t": "Currencies",
 "q": "What is the currency of Lithuania?",
-"a": "euro or Lithuanian talonas",
-"alt": [
-"euro",
-"Lithuanian talonas",
-"talonas"
-],
+"a": "euro",
 "d": 1,
 "src": "wikidata:Q37 P38"
 },
@@ -1068,17 +1009,17 @@
 "q": "What is the currency of Switzerland?",
 "a": "Swiss franc",
 "alt": [
-"Swiss Franken",
-"Franc",
-"Swiss franco",
-"CHF (Swiss Franc)",
-"Schweizer Franken",
 "Swiss Frank",
-"Franc suisse",
+"Confœderatio Helvetica Franc",
 "Franco svizzero",
+"Franc suisse",
+"Franc",
 "Chf",
 "Swiss francs",
-"Confœderatio Helvetica Franc",
+"Schweizer Franken",
+"Swiss Franken",
+"Swiss franco",
+"CHF (Swiss Franc)",
 "franc"
 ],
 "d": 2,
@@ -1120,8 +1061,8 @@
 "q": "What is the currency of Serbia?",
 "a": "Serbian dinar",
 "alt": [
-"Serbia dinar",
-"dinar"
+"dinar",
+"Serbia dinar"
 ],
 "d": 2,
 "src": "wikidata:Q403 P38"
@@ -1132,11 +1073,11 @@
 "q": "What is the currency of Australia?",
 "a": "Australian dollar",
 "alt": [
-"dollars",
 "the Australian dollar",
-"Aussie dollar",
+"dollar",
+"dollars",
 "AU$",
-"dollar"
+"Aussie dollar"
 ],
 "d": 2,
 "src": "wikidata:Q408 P38"
@@ -1217,30 +1158,27 @@
 "id": "geo-cur-Q574",
 "t": "Currencies",
 "q": "What is the currency of Timor-Leste?",
-"a": "East Timor centavo coins or United States dollar",
+"a": "United States dollar",
 "alt": [
-"East Timor centavo coins",
-"coins",
-"United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q574 P38"
@@ -1263,9 +1201,9 @@
 "q": "What is the currency of New Zealand?",
 "a": "New Zealand dollar",
 "alt": [
-"dollars",
+"dollar",
 "NZ$",
-"dollar"
+"dollars"
 ],
 "d": 2,
 "src": "wikidata:Q664 P38"
@@ -1276,8 +1214,8 @@
 "q": "What is the currency of India?",
 "a": "Indian rupee",
 "alt": [
-"Rupee",
 "Rupaya",
+"Rupee",
 "rupee"
 ],
 "d": 2,
@@ -1287,17 +1225,17 @@
 "id": "geo-cur-Q672",
 "t": "Currencies",
 "q": "What is the currency of Tuvalu?",
-"a": "Tuvaluan dollar or Australian dollar",
+"a": "Australian dollar or Tuvaluan dollar",
 "alt": [
+"Australian dollar",
+"the Australian dollar",
+"dollar",
+"dollars",
+"AU$",
+"Aussie dollar",
 "Tuvaluan dollar",
 "TV$",
-"Tuvalu dollar",
-"dollar",
-"Australian dollar",
-"dollars",
-"the Australian dollar",
-"Aussie dollar",
-"AU$"
+"Tuvalu dollar"
 ],
 "d": 2,
 "src": "wikidata:Q672 P38"
@@ -1308,11 +1246,11 @@
 "q": "What is the currency of Tonga?",
 "a": "Tongan paʻanga",
 "alt": [
-"Tonga paʻanga",
-"Tongan pa`anga",
-"Pa'anga",
-"Tonga pa`anga",
 "Pa anga",
+"Tonga paʻanga",
+"Tonga pa`anga",
+"Pa'anga",
+"Tongan pa`anga",
 "paʻanga"
 ],
 "d": 2,
@@ -1324,9 +1262,9 @@
 "q": "What is the currency of Samoa?",
 "a": "Samoan tālā",
 "alt": [
-"Tala",
-"Tālā",
 "WS$",
+"Tālā",
+"Tala",
 "tālā"
 ],
 "d": 2,
@@ -1373,25 +1311,25 @@
 "q": "What is the currency of Palau?",
 "a": "United States dollar",
 "alt": [
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q695 P38"
@@ -1402,11 +1340,11 @@
 "q": "What is the currency of Nauru?",
 "a": "Australian dollar",
 "alt": [
-"dollars",
 "the Australian dollar",
-"Aussie dollar",
+"dollar",
+"dollars",
 "AU$",
-"dollar"
+"Aussie dollar"
 ],
 "d": 2,
 "src": "wikidata:Q697 P38"
@@ -1417,25 +1355,25 @@
 "q": "What is the currency of Micronesia?",
 "a": "United States dollar",
 "alt": [
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q702 P38"
@@ -1444,29 +1382,27 @@
 "id": "geo-cur-Q709",
 "t": "Currencies",
 "q": "What is the currency of the Marshall Islands?",
-"a": "SOV or United States dollar",
+"a": "United States dollar",
 "alt": [
-"SOV",
-"United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q709 P38"
@@ -1478,11 +1414,11 @@
 "a": "Australian dollar or Kiribati dollar",
 "alt": [
 "Australian dollar",
-"dollars",
 "the Australian dollar",
-"Aussie dollar",
-"AU$",
 "dollar",
+"dollars",
+"AU$",
+"Aussie dollar",
 "Kiribati dollar"
 ],
 "d": 2,
@@ -1494,8 +1430,8 @@
 "q": "What is the currency of Mongolia?",
 "a": "Mongolian tögrög",
 "alt": [
-"Mongolian tugrik",
 "Mongolian tughrik",
+"Mongolian tugrik",
 "tögrög"
 ],
 "d": 2,
@@ -1507,8 +1443,8 @@
 "q": "What is the currency of Fiji?",
 "a": "Fijian dollar",
 "alt": [
-"Fiji Dollar",
 "Fijan dollar",
+"Fiji Dollar",
 "dollar"
 ],
 "d": 2,
@@ -1518,13 +1454,10 @@
 "id": "geo-cur-Q717",
 "t": "Currencies",
 "q": "What is the currency of Venezuela?",
-"a": "digital bolívar or sovereign bolivar",
+"a": "sovereign bolivar",
 "alt": [
-"digital bolívar",
-"bolívar",
-"sovereign bolivar",
-"bolivar",
-"Bs.S"
+"Bs.S",
+"bolivar"
 ],
 "d": 2,
 "src": "wikidata:Q717 P38"
@@ -1569,25 +1502,25 @@
 "q": "What is the currency of Ecuador?",
 "a": "United States dollar",
 "alt": [
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q736 P38"
@@ -1599,10 +1532,10 @@
 "a": "Colombian peso",
 "alt": [
 "CO $",
-"Colomb peso",
-"COL$",
+"CO$",
 "peso",
-"CO$"
+"COL$",
+"Colomb peso"
 ],
 "d": 2,
 "src": "wikidata:Q739 P38"
@@ -1634,12 +1567,12 @@
 "id": "geo-cur-Q756617",
 "t": "Currencies",
 "q": "What is the currency of Denmark?",
-"a": "Faroese króna or Danish krone",
+"a": "Danish krone or Faroese króna",
 "alt": [
-"Faroese króna",
-"króna",
 "Danish krone",
-"krone"
+"krone",
+"Faroese króna",
+"króna"
 ],
 "d": 3,
 "src": "wikidata:Q756617 P38"
@@ -1772,8 +1705,8 @@
 "q": "What is the currency of the Dominican Republic?",
 "a": "Dominican peso",
 "alt": [
-"peso oro",
 "Dominican peso oro",
+"peso oro",
 "peso"
 ],
 "d": 2,
@@ -1797,25 +1730,25 @@
 "a": "United States dollar or gourde",
 "alt": [
 "United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
 "American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar",
 "gourde",
 "Haitian Gourde"
 ],
@@ -1826,29 +1759,27 @@
 "id": "geo-cur-Q792",
 "t": "Currencies",
 "q": "What is the currency of El Salvador?",
-"a": "Bitcoin or United States dollar",
+"a": "United States dollar",
 "alt": [
-"Bitcoin",
-"United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
-"American dollars"
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
+"American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar"
 ],
 "d": 1,
 "src": "wikidata:Q792 P38"
@@ -1892,12 +1823,12 @@
 "q": "What is the currency of Israel?",
 "a": "new shekel",
 "alt": [
-"Israeli new shekel",
-"new sheqel",
-"shekel",
-"new Israeli shekel",
 "Israeli new sheqel",
-"new Israeli sheqel"
+"new sheqel",
+"Israeli new shekel",
+"new Israeli shekel",
+"new Israeli sheqel",
+"shekel"
 ],
 "d": 2,
 "src": "wikidata:Q801 P38"
@@ -1909,25 +1840,25 @@
 "a": "United States dollar or Panamanian balboa",
 "alt": [
 "United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
+"American money",
 "$USD",
 "USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
 "United States dollars",
+"US dollars",
+"dollars",
+"U. S. Dollar",
+"buck",
 "American dollars",
+"USD$",
+"US$",
+"dollar",
+"US dollar",
+"US $",
+"USA dollars",
+"US-$",
+"U.S. Dollar",
+"greenback",
+"American dollar",
 "Panamanian balboa",
 "balboa"
 ],
@@ -1962,8 +1893,8 @@
 "q": "What is the currency of Nicaragua?",
 "a": "Nicaraguan córdoba",
 "alt": [
-"Cordoba Oro",
 "Mariana Montserrat",
+"Cordoba Oro",
 "córdoba"
 ],
 "d": 2,
@@ -2110,10 +2041,10 @@
 "q": "What is the currency of Sri Lanka?",
 "a": "Sri Lankan rupee",
 "alt": [
-"Sri Lanka Rupee",
 "Tamil rupee",
-"SLRs",
 "Sri Lankan rupees",
+"SLRs",
+"Sri Lanka Rupee",
 "rupee"
 ],
 "d": 2,
@@ -2137,9 +2068,9 @@
 "q": "What is the currency of Tajikistan?",
 "a": "Tajikistani somoni",
 "alt": [
-"Somoni",
-"currency of Tajikistan",
 "Tajik Somoni",
+"currency of Tajikistan",
+"Somoni",
 "somoni"
 ],
 "d": 2,
@@ -2163,9 +2094,9 @@
 "q": "What is the currency of Thailand?",
 "a": "baht",
 "alt": [
-"Thai baht",
 "Siamese tical",
-"tical"
+"tical",
+"Thai baht"
 ],
 "d": 2,
 "src": "wikidata:Q869 P38"
@@ -2189,8 +2120,8 @@
 "a": "United Arab Emirates dirham",
 "alt": [
 "U.A.E. dirham",
-"UAE dirham",
 "Emirati dirham",
+"UAE dirham",
 "dirham"
 ],
 "d": 2,
@@ -2293,9 +2224,9 @@
 "q": "What is the currency of Tanzania?",
 "a": "Tanzanian shilling",
 "alt": [
+"Tanzanian shilingi",
 "TSh",
 "Shilingi",
-"Tanzanian shilingi",
 "Tanzanian schilling",
 "shilling"
 ],
@@ -2364,69 +2295,6 @@
 "src": "wikidata:Q953 P38"
 },
 {
-"id": "geo-cur-Q954",
-"t": "Currencies",
-"q": "What is the currency of Zimbabwe?",
-"a": "United States dollar, pound sterling, Indian rupee, renminbi, Zimbabwean dollar, euro, Australian dollar, Zimbabwe ZiG, yen or rand",
-"alt": [
-"United States dollar",
-"US dollars",
-"U.S. Dollar",
-"USA dollars",
-"greenback",
-"dollars",
-"US dollar",
-"USD$",
-"US $",
-"US-$",
-"buck",
-"$USD",
-"USA dollar",
-"U. S. Dollar",
-"dollar",
-"American money",
-"American dollar",
-"US$",
-"United States dollars",
-"American dollars",
-"pound sterling",
-"sterling",
-"British pound",
-"pounds",
-"pence",
-"Great British pound",
-"pound",
-"penny",
-"quid",
-"livre sterling",
-"Indian rupee",
-"Rupee",
-"Rupaya",
-"rupee",
-"renminbi",
-"yuan RMB",
-"yuan renminbi",
-"Chinese Yuan",
-"yuan",
-"Zimbabwean dollar",
-"Zimdollar",
-"euro",
-"Australian dollar",
-"the Australian dollar",
-"Aussie dollar",
-"AU$",
-"Zimbabwe ZiG",
-"ZiG",
-"Zimbabwean gold",
-"yen",
-"Japanese yen",
-"rand",
-"South African rand"
-],
-"d": 1,
-"src": "wikidata:Q954 P38"
-},
-{
 "id": "geo-cur-Q958",
 "t": "Currencies",
 "q": "What is the currency of South Sudan?",
@@ -2443,12 +2311,12 @@
 "q": "What is the currency of Mexico?",
 "a": "peso",
 "alt": [
-"Mexican peso",
-"Mexican centavo",
 "MX$",
-"Mexican new peso",
+"Mexican centavo",
 "Mexican nuevo peso",
-"currency of Mexico"
+"Mexican peso",
+"currency of Mexico",
+"Mexican new peso"
 ],
 "d": 2,
 "src": "wikidata:Q96 P38"
@@ -2565,8 +2433,8 @@
 "q": "What is the currency of Eritrea?",
 "a": "nakfa",
 "alt": [
-"Eritrean nakfa",
-"Nkf"
+"Nkf",
+"Eritrean nakfa"
 ],
 "d": 2,
 "src": "wikidata:Q986 P38"

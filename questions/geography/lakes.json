@@ -6,24 +6,24 @@
 "a": "India or China",
 "alt": [
 "India",
-"Bharata",
-"Indostan",
-"Republic of India",
-"Tianzhu",
 "Hindoostan",
-"Bharatvarsh",
-"Bharat Ganarajya",
+"Tianzhu",
+"Bharata",
 "Tenjiku",
 "Al Hind",
+"Bharatvarsh",
+"Republic of India",
+"Bharat Ganarajya",
+"Indostan",
 "Hindustan",
 "China",
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q1032254 P17"
@@ -32,31 +32,31 @@
 "id": "geo-lake-Q1062",
 "t": "Lakes",
 "q": "In which country is Lake Ontario?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 2,
 "src": "wikidata:Q1062 P17"
@@ -65,31 +65,31 @@
 "id": "geo-lake-Q1066",
 "t": "Lakes",
 "q": "In which country is Lake Superior?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 2,
 "src": "wikidata:Q1066 P17"
@@ -127,26 +127,26 @@
 "q": "In which country is Lake Michigan?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 2,
@@ -158,10 +158,10 @@
 "q": "In which country is Paravani Lake?",
 "a": "Georgia",
 "alt": [
-"Georgia (Sakartvelo)",
 "Georgia (country)",
 "Sakartvelo",
-"Republic of Georgia"
+"Republic of Georgia",
+"Georgia (Sakartvelo)"
 ],
 "d": 3,
 "src": "wikidata:Q120352 P17"
@@ -170,23 +170,23 @@
 "id": "geo-lake-Q125211",
 "t": "Lakes",
 "q": "In which country is Lake Edward?",
-"a": "Uganda or Democratic Republic of the Congo",
+"a": "Democratic Republic of the Congo or Uganda",
 "alt": [
-"Uganda",
-"The Republic of Uganda",
-"Pearl of Africa",
-"Republic of Uganda",
-"Ouganda",
-"Ugandah",
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
-"Congo Kinshasa"
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
+"Congo Kinshasa",
+"Uganda",
+"The Republic of Uganda",
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ugandah"
 ],
 "d": 3,
 "src": "wikidata:Q125211 P17"
@@ -195,23 +195,23 @@
 "id": "geo-lake-Q125888",
 "t": "Lakes",
 "q": "In which country is Lake Albert?",
-"a": "Uganda or Democratic Republic of the Congo",
+"a": "Democratic Republic of the Congo or Uganda",
 "alt": [
-"Uganda",
-"The Republic of Uganda",
-"Pearl of Africa",
-"Republic of Uganda",
-"Ouganda",
-"Ugandah",
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
-"Congo Kinshasa"
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
+"Congo Kinshasa",
+"Uganda",
+"The Republic of Uganda",
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ugandah"
 ],
 "d": 2,
 "src": "wikidata:Q125888 P17"
@@ -223,17 +223,17 @@
 "a": "Democratic Republic of the Congo or Rwanda",
 "alt": [
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
 "Congo Kinshasa",
 "Rwanda",
-"The Land of a Thousand Hills",
-"Republic of Rwanda"
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
 ],
 "d": 2,
 "src": "wikidata:Q125912 P17"
@@ -255,11 +255,11 @@
 "q": "In which country is Lake Moeris?",
 "a": "Egypt",
 "alt": [
-"Misr",
-"Rep. Egypt",
 "Arab Republic of Egypt",
+"Arab Rep. Egypt",
 "Republic of Egypt",
-"Arab Rep. Egypt"
+"Rep. Egypt",
+"Misr"
 ],
 "d": 3,
 "src": "wikidata:Q1330952 P17"
@@ -283,8 +283,8 @@
 "q": "In which country is Lake Balkhash?",
 "a": "Kazakhstan",
 "alt": [
-"Republic of Qazaqstan",
-"Republic of Kazakhstan"
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
 ],
 "d": 2,
 "src": "wikidata:Q134485 P17"
@@ -306,11 +306,11 @@
 "q": "In which country is Lake Texcocan?",
 "a": "Mexico",
 "alt": [
-"United Mexican States",
 "United States of Mexico",
-"Mexican Republic",
+"United Mexican States",
 "Mexican United States",
-"US of M"
+"US of M",
+"Mexican Republic"
 ],
 "d": 3,
 "src": "wikidata:Q13700 P17"
@@ -319,31 +319,31 @@
 "id": "geo-lake-Q1383",
 "t": "Lakes",
 "q": "In which country is Lake Huron?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 2,
 "src": "wikidata:Q1383 P17"
@@ -365,13 +365,13 @@
 "q": "In which country is Lake Tai?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q140712 P17"
@@ -395,8 +395,8 @@
 "q": "In which country is Lake Neuchâtel?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -406,15 +406,15 @@
 "id": "geo-lake-Q14379",
 "t": "Lakes",
 "q": "In which country is Lake Maggiore?",
-"a": "Switzerland or Italy",
+"a": "Italy or Switzerland",
 "alt": [
-"Switzerland",
-"Confoederatio Helvetica",
-"Swiss",
-"Swiss Confederation",
 "Italy",
+"Republic of Italy",
 "Italian Republic",
-"Republic of Italy"
+"Switzerland",
+"Swiss",
+"Confoederatio Helvetica",
+"Swiss Confederation"
 ],
 "d": 2,
 "src": "wikidata:Q14379 P17"
@@ -425,8 +425,8 @@
 "q": "In which country is Lake Lucerne?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -438,8 +438,8 @@
 "q": "In which country is Lake Zurich?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -449,15 +449,15 @@
 "id": "geo-lake-Q14418",
 "t": "Lakes",
 "q": "In which country is Lake Lugano?",
-"a": "Switzerland or Italy",
+"a": "Italy or Switzerland",
 "alt": [
-"Switzerland",
-"Confoederatio Helvetica",
-"Swiss",
-"Swiss Confederation",
 "Italy",
+"Republic of Italy",
 "Italian Republic",
-"Republic of Italy"
+"Switzerland",
+"Swiss",
+"Confoederatio Helvetica",
+"Swiss Confederation"
 ],
 "d": 3,
 "src": "wikidata:Q14418 P17"
@@ -468,8 +468,8 @@
 "q": "In which country is Lake Thun?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -481,8 +481,8 @@
 "q": "In which country is Lake Biel?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -494,8 +494,8 @@
 "q": "In which country is Lake Zug?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -507,8 +507,8 @@
 "q": "In which country is Lake Brienz?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -520,8 +520,8 @@
 "q": "In which country is Walensee?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -533,8 +533,8 @@
 "q": "In which country is Lake Murten?",
 "a": "Switzerland",
 "alt": [
-"Confoederatio Helvetica",
 "Swiss",
+"Confoederatio Helvetica",
 "Swiss Confederation"
 ],
 "d": 3,
@@ -555,22 +555,22 @@
 "id": "geo-lake-Q156258",
 "t": "Lakes",
 "q": "In which country is Lake Ohrid?",
-"a": "North Macedonia or Albania",
+"a": "Albania or North Macedonia",
 "alt": [
+"Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania",
 "North Macedonia",
 "Macedonia",
-"FYR Macedonia",
-"Republic of Macedonia",
 "Republic of North Macedonia",
 "Makedonia",
+"Republic of Macedonia",
 "Former Yugoslav Republic of Macedonia",
-"Albania",
-"Republic of Albania",
-"People's Socialist Republic of Albania",
-"People's Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise",
-"Shqipërisë",
-"Republika Popullore e Shqiperise"
+"FYR Macedonia"
 ],
 "d": 3,
 "src": "wikidata:Q156258 P17"
@@ -581,8 +581,8 @@
 "q": "In which country is Lake Iseo?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q15648 P17"
@@ -602,19 +602,19 @@
 "id": "geo-lake-Q158077",
 "t": "Lakes",
 "q": "In which country is Dojran Lake?",
-"a": "North Macedonia or Greece",
+"a": "Greece or North Macedonia",
 "alt": [
-"North Macedonia",
-"Macedonia",
-"FYR Macedonia",
-"Republic of Macedonia",
-"Republic of North Macedonia",
-"Makedonia",
-"Former Yugoslav Republic of Macedonia",
 "Greece",
 "Hellas, Greece",
 "Greek Republic",
-"Hellenic Republic"
+"Hellenic Republic",
+"North Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia"
 ],
 "d": 3,
 "src": "wikidata:Q158077 P17"
@@ -636,8 +636,8 @@
 "q": "In which country is Vänern?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q173596 P17"
@@ -648,17 +648,17 @@
 "q": "In which country is Kati Thanda–Lake Eyre?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q179970 P17"
@@ -681,8 +681,8 @@
 "a": "Venezuela",
 "alt": [
 "Bolivarian Republic of Venezuela",
-"BR Venezuela",
-"Republic of Venezuela"
+"Republic of Venezuela",
+"BR Venezuela"
 ],
 "d": 3,
 "src": "wikidata:Q182137 P17"
@@ -693,8 +693,8 @@
 "q": "In which country is Mälaren?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q184492 P17"
@@ -716,8 +716,8 @@
 "q": "In which country is Vättern?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q188195 P17"
@@ -728,8 +728,8 @@
 "q": "In which country is Lake Trasimeno?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q188487 P17"
@@ -738,14 +738,14 @@
 "id": "geo-lake-Q19253",
 "t": "Lakes",
 "q": "In which country is Lake Peipus?",
-"a": "Estonia or Russia",
+"a": "Russia or Estonia",
 "alt": [
+"Russia",
+"Russian Federation",
 "Estonia",
-"Republic of Estonia",
 "Estland",
 "Eesti Vabariik",
-"Russia",
-"Russian Federation"
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q19253 P17"
@@ -757,10 +757,10 @@
 "a": "Finland",
 "alt": [
 "Land of Thousand Lakes",
-"Republiken Finland",
 "Republic of Finland",
+"Finnia",
 "Suomen tasavalta",
-"Finnia"
+"Republiken Finland"
 ],
 "d": 3,
 "src": "wikidata:Q192770 P17"
@@ -771,12 +771,12 @@
 "q": "In which country is Tonle Sap?",
 "a": "Cambodia",
 "alt": [
-"Camboya",
 "Kamboja",
-"Kampuchea",
+"Kingdom of Cambodia",
+"Camboya",
 "Campuchia",
 "Kambodzha",
-"Kingdom of Cambodia"
+"Kampuchea"
 ],
 "d": 3,
 "src": "wikidata:Q199938 P17"
@@ -798,13 +798,13 @@
 "q": "In which country is Qinghai Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q201294 P17"
@@ -818,13 +818,13 @@
 "Russia",
 "Russian Federation",
 "China",
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q201843 P17"
@@ -835,26 +835,26 @@
 "q": "In which country is Lake Okeechobee?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -867,10 +867,10 @@
 "a": "Finland",
 "alt": [
 "Land of Thousand Lakes",
-"Republiken Finland",
 "Republic of Finland",
+"Finnia",
 "Suomen tasavalta",
-"Finnia"
+"Republiken Finland"
 ],
 "d": 3,
 "src": "wikidata:Q203137 P17"
@@ -893,12 +893,12 @@
 "a": "Albania or Montenegro",
 "alt": [
 "Albania",
-"Republic of Albania",
-"People's Socialist Republic of Albania",
-"People's Republic of Albania",
 "Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
 "Shqipërisë",
+"People's Republic of Albania",
 "Republika Popullore e Shqiperise",
+"Republic of Albania",
 "Montenegro",
 "Republic of Montenegro",
 "Cernogoria"
@@ -910,26 +910,26 @@
 "id": "geo-lake-Q204392",
 "t": "Lakes",
 "q": "In which country is Lake Prespa?",
-"a": "North Macedonia, Greece or Albania",
+"a": "Albania, Greece or North Macedonia",
 "alt": [
-"North Macedonia",
-"Macedonia",
-"FYR Macedonia",
-"Republic of Macedonia",
-"Republic of North Macedonia",
-"Makedonia",
-"Former Yugoslav Republic of Macedonia",
+"Albania",
+"Republika Popullore Socialiste e Shqiperise",
+"People's Socialist Republic of Albania",
+"Shqipërisë",
+"People's Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republic of Albania",
 "Greece",
 "Hellas, Greece",
 "Greek Republic",
 "Hellenic Republic",
-"Albania",
-"Republic of Albania",
-"People's Socialist Republic of Albania",
-"People's Republic of Albania",
-"Republika Popullore Socialiste e Shqiperise",
-"Shqipërisë",
-"Republika Popullore e Shqiperise"
+"North Macedonia",
+"Macedonia",
+"Republic of North Macedonia",
+"Makedonia",
+"Republic of Macedonia",
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia"
 ],
 "d": 3,
 "src": "wikidata:Q204392 P17"
@@ -940,14 +940,14 @@
 "q": "In which country is Lough Neagh?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -959,13 +959,13 @@
 "q": "In which country is Poyang Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q207690 P17"
@@ -976,14 +976,14 @@
 "q": "In which country is Loch Lomond?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -995,8 +995,8 @@
 "q": "In which country is Hjälmaren?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q211425 P17"
@@ -1007,9 +1007,9 @@
 "q": "In which country is Võrtsjärv?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q211516 P17"
@@ -1020,10 +1020,10 @@
 "q": "In which country is Mývatn?",
 "a": "Iceland",
 "alt": [
-"Icelandic republic",
 "Isl.",
+"Ysland",
 "Republic of Iceland",
-"Ysland"
+"Icelandic republic"
 ],
 "d": 3,
 "src": "wikidata:Q212051 P17"
@@ -1046,10 +1046,10 @@
 "a": "Finland",
 "alt": [
 "Land of Thousand Lakes",
-"Republiken Finland",
 "Republic of Finland",
+"Finnia",
 "Suomen tasavalta",
-"Finnia"
+"Republiken Finland"
 ],
 "d": 3,
 "src": "wikidata:Q213769 P17"
@@ -1060,13 +1060,13 @@
 "q": "In which country is Dongting Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q216083 P17"
@@ -1077,8 +1077,8 @@
 "q": "In which country is Lake Zaysan?",
 "a": "Kazakhstan",
 "alt": [
-"Republic of Qazaqstan",
-"Republic of Kazakhstan"
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
 ],
 "d": 3,
 "src": "wikidata:Q216621 P17"
@@ -1098,18 +1098,18 @@
 "id": "geo-lake-Q226748",
 "t": "Lakes",
 "q": "In which country is Zorkul?",
-"a": "Tajikistan or Afghanistan",
+"a": "Afghanistan or Tajikistan",
 "alt": [
-"Tajikistan",
-"Republic of Tajikistan",
 "Afghanistan",
-"Affghaunistan",
-"Afghaunistaun",
-"Affghanistan",
-"Afghanisthan",
 "Affghanisthan",
 "Afghaunistan",
-"Afghania"
+"Afghanisthan",
+"Affghanistan",
+"Afghaunistaun",
+"Affghaunistan",
+"Afghania",
+"Tajikistan",
+"Republic of Tajikistan"
 ],
 "d": 3,
 "src": "wikidata:Q226748 P17"
@@ -1120,13 +1120,13 @@
 "q": "In which country is Lake Manasarovar?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q233627 P17"
@@ -1135,12 +1135,12 @@
 "id": "geo-lake-Q257416",
 "t": "Lakes",
 "q": "In which country is Sarygamysh Lake?",
-"a": "Turkmenistan or Uzbekistan",
+"a": "Uzbekistan or Turkmenistan",
 "alt": [
-"Turkmenistan",
-"Turkmenia",
 "Uzbekistan",
-"Republic of Uzbekistan"
+"Republic of Uzbekistan",
+"Turkmenistan",
+"Turkmenia"
 ],
 "d": 3,
 "src": "wikidata:Q257416 P17"
@@ -1214,8 +1214,8 @@
 "q": "In which country is Lake Alakol?",
 "a": "Kazakhstan",
 "alt": [
-"Republic of Qazaqstan",
-"Republic of Kazakhstan"
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
 ],
 "d": 3,
 "src": "wikidata:Q310547 P17"
@@ -1226,11 +1226,11 @@
 "q": "In which country is Lake Chapala?",
 "a": "Mexico",
 "alt": [
-"United Mexican States",
 "United States of Mexico",
-"Mexican Republic",
+"United Mexican States",
 "Mexican United States",
-"US of M"
+"US of M",
+"Mexican Republic"
 ],
 "d": 3,
 "src": "wikidata:Q318350 P17"
@@ -1241,15 +1241,15 @@
 "q": "In which country is Dal Lake?",
 "a": "India",
 "alt": [
-"Bharata",
-"Indostan",
-"Republic of India",
-"Tianzhu",
 "Hindoostan",
-"Bharatvarsh",
-"Bharat Ganarajya",
+"Tianzhu",
+"Bharata",
 "Tenjiku",
 "Al Hind",
+"Bharatvarsh",
+"Republic of India",
+"Bharat Ganarajya",
+"Indostan",
 "Hindustan"
 ],
 "d": 3,
@@ -1269,26 +1269,26 @@
 "q": "In which country is Crater Lake?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1311,9 +1311,9 @@
 "q": "In which country is Lake Ülemiste?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q334761 P17"
@@ -1324,10 +1324,10 @@
 "q": "In which country is Þingvallavatn?",
 "a": "Iceland",
 "alt": [
-"Icelandic republic",
 "Isl.",
+"Ysland",
 "Republic of Iceland",
-"Ysland"
+"Icelandic republic"
 ],
 "d": 3,
 "src": "wikidata:Q335432 P17"
@@ -1349,26 +1349,26 @@
 "q": "In which country is Lake Chaubunagungamaug?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1378,16 +1378,16 @@
 "id": "geo-lake-Q35342",
 "t": "Lakes",
 "q": "In which country is Titicaca?",
-"a": "Bolivia or Peru",
+"a": "Peru or Bolivia",
 "alt": [
-"Bolivia",
-"Republic of Bolivia",
-"Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia",
 "Peru",
 "Republica del Peru",
 "Republic of Peru",
-"per"
+"per",
+"Bolivia",
+"Plurinational State of Bolivia",
+"Republic of Bolivia",
+"Bolivia (Plurinational State of)"
 ],
 "d": 2,
 "src": "wikidata:Q35342 P17"
@@ -1422,14 +1422,14 @@
 "q": "In which country is Windermere?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -1463,9 +1463,9 @@
 "q": "In which country is Poopó Lake?",
 "a": "Bolivia",
 "alt": [
+"Plurinational State of Bolivia",
 "Republic of Bolivia",
-"Bolivia (Plurinational State of)",
-"Plurinational State of Bolivia"
+"Bolivia (Plurinational State of)"
 ],
 "d": 3,
 "src": "wikidata:Q464945 P17"
@@ -1476,14 +1476,14 @@
 "q": "In which country is Loch Ness?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 2,
@@ -1495,17 +1495,17 @@
 "q": "In which country is Lake Hillier?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q498671 P17"
@@ -1516,13 +1516,13 @@
 "q": "In which country is West Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q502371 P17"
@@ -1531,14 +1531,14 @@
 "id": "geo-lake-Q503842",
 "t": "Lakes",
 "q": "In which country is Lake General Carrera/Buenos Aires?",
-"a": "Argentina or Chile",
+"a": "Chile or Argentina",
 "alt": [
+"Chile",
+"Republic of Chile",
 "Argentina",
-"Argentine Republic",
 "Republica Argentina",
 "Republic of Argentina",
-"Chile",
-"Republic of Chile"
+"Argentine Republic"
 ],
 "d": 3,
 "src": "wikidata:Q503842 P17"
@@ -1547,20 +1547,20 @@
 "id": "geo-lake-Q504433",
 "t": "Lakes",
 "q": "In which country is Lake Mweru?",
-"a": "Zambia or Democratic Republic of the Congo",
+"a": "Democratic Republic of the Congo or Zambia",
 "alt": [
-"Zambia",
-"Republic of Zambia",
-"Zed",
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
-"Congo Kinshasa"
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
+"Congo Kinshasa",
+"Zambia",
+"Zed",
+"Republic of Zambia"
 ],
 "d": 3,
 "src": "wikidata:Q504433 P17"
@@ -1571,11 +1571,11 @@
 "q": "In which country is Great Bitter Lake?",
 "a": "Egypt",
 "alt": [
-"Misr",
-"Rep. Egypt",
 "Arab Republic of Egypt",
+"Arab Rep. Egypt",
 "Republic of Egypt",
-"Arab Rep. Egypt"
+"Rep. Egypt",
+"Misr"
 ],
 "d": 3,
 "src": "wikidata:Q526440 P17"
@@ -1586,13 +1586,13 @@
 "q": "In which country is Hulun Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q537374 P17"
@@ -1612,31 +1612,31 @@
 "id": "geo-lake-Q5492",
 "t": "Lakes",
 "q": "In which country is Lake Erie?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 2,
 "src": "wikidata:Q5492 P17"
@@ -1645,21 +1645,21 @@
 "id": "geo-lake-Q5505",
 "t": "Lakes",
 "q": "In which country is Lake Victoria?",
-"a": "Uganda, Kenya or Tanzania",
+"a": "Kenya, Tanzania or Uganda",
 "alt": [
-"Uganda",
-"The Republic of Uganda",
-"Pearl of Africa",
-"Republic of Uganda",
-"Ouganda",
-"Ugandah",
 "Kenya",
 "Republic of Kenya",
 "Tanzania",
+"United Republic of Tanzania",
+"Tanzania, United Republic of",
 "United Republic of Tanganyika and Zanzibar",
 "tza",
-"United Republic of Tanzania",
-"Tanzania, United Republic of"
+"Uganda",
+"The Republic of Uganda",
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"Ugandah"
 ],
 "d": 2,
 "src": "wikidata:Q5505 P17"
@@ -1668,29 +1668,29 @@
 "id": "geo-lake-Q5511",
 "t": "Lakes",
 "q": "In which country is Lake Tanganyika?",
-"a": "Zambia, Democratic Republic of the Congo, Tanzania or Burundi",
+"a": "Democratic Republic of the Congo, Tanzania, Zambia or Burundi",
 "alt": [
-"Zambia",
-"Republic of Zambia",
-"Zed",
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
 "Congo Kinshasa",
 "Tanzania",
-"United Republic of Tanganyika and Zanzibar",
-"tza",
 "United Republic of Tanzania",
 "Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"tza",
+"Zambia",
+"Zed",
+"Republic of Zambia",
 "Burundi",
-"Republika y'Uburundi",
 "Republic of Burundi",
-"Gouvernement du Burundi"
+"Gouvernement du Burundi",
+"Republika y'Uburundi"
 ],
 "d": 2,
 "src": "wikidata:Q5511 P17"
@@ -1720,8 +1720,8 @@
 "q": "In which country is Lake Alaotra?",
 "a": "Madagascar",
 "alt": [
-"Malagaskar",
 "Malagascar",
+"Malagaskar",
 "Republic of Madagascar"
 ],
 "d": 3,
@@ -1734,10 +1734,10 @@
 "a": "Finland",
 "alt": [
 "Land of Thousand Lakes",
-"Republiken Finland",
 "Republic of Finland",
+"Finnia",
 "Suomen tasavalta",
-"Finnia"
+"Republiken Finland"
 ],
 "d": 3,
 "src": "wikidata:Q580019 P17"
@@ -1748,13 +1748,13 @@
 "q": "In which country is Bosten Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q611206 P17"
@@ -1765,13 +1765,13 @@
 "q": "In which country is Lake Rakshastal?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q628327 P17"
@@ -1782,8 +1782,8 @@
 "q": "In which country is Storsjön?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q629354 P17"
@@ -1794,8 +1794,8 @@
 "q": "In which country is Lake Orta?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q63141 P17"
@@ -1814,8 +1814,8 @@
 "q": "In which country is Lake Garda?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 2,
 "src": "wikidata:Q6414 P17"
@@ -1836,8 +1836,8 @@
 "alt": [
 "svn",
 "Slovenija",
-"slo",
-"Republic of Slovenia"
+"Republic of Slovenia",
+"slo"
 ],
 "d": 3,
 "src": "wikidata:Q648902 P17"
@@ -1848,13 +1848,13 @@
 "q": "In which country is Namtso?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q651294 P17"
@@ -1876,8 +1876,8 @@
 "q": "In which country is Lake Bangweulu?",
 "a": "Zambia",
 "alt": [
-"Republic of Zambia",
-"Zed"
+"Zed",
+"Republic of Zambia"
 ],
 "d": 3,
 "src": "wikidata:Q673169 P17"
@@ -1888,13 +1888,13 @@
 "q": "In which country is Lake Mai-Ndombe?",
 "a": "Democratic Republic of the Congo",
 "alt": [
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
 "Congo Kinshasa"
 ],
 "d": 3,
@@ -1904,31 +1904,31 @@
 "id": "geo-lake-Q68467",
 "t": "Lakes",
 "q": "In which country is Lake Champlain?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 3,
 "src": "wikidata:Q68467 P17"
@@ -1952,15 +1952,15 @@
 "alt": [
 "Chinese Taipei",
 "Republic of China (Taiwan)",
-"Republic of China",
-"Chunghwa Minkuo",
-"Chunghwa Minkwo",
 "Chinese Republic",
+"Taiwan ROC",
+"China, Republic of",
 "The ROC",
 "Nationalist China",
 "Free China",
-"China, Republic of",
-"Taiwan ROC"
+"Chunghwa Minkwo",
+"Chunghwa Minkuo",
+"Republic of China"
 ],
 "d": 3,
 "src": "wikidata:Q716206 P17"
@@ -1980,31 +1980,31 @@
 "id": "geo-lake-Q736707",
 "t": "Lakes",
 "q": "In which country is Lake Saint Clair?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 3,
 "src": "wikidata:Q736707 P17"
@@ -2037,16 +2037,16 @@
 "q": "In which country is Narač?",
 "a": "Belarus",
 "alt": [
-"Bielorussia",
-"White Russia",
 "Byelorussia",
-"Byeloruss",
-"Respublika Belarus'",
+"White Ruthenia",
 "Bielaruś",
+"Bielorussia",
+"Byeloruss",
 "Belorussia",
-"Respublika Bielaruś",
 "Republic of Belarus",
-"White Ruthenia"
+"Respublika Belarus'",
+"White Russia",
+"Respublika Bielaruś"
 ],
 "d": 3,
 "src": "wikidata:Q747554 P17"
@@ -2058,21 +2058,21 @@
 "a": "Democratic Republic of the Congo or Republic of the Congo",
 "alt": [
 "Democratic Republic of the Congo",
-"Democratic Republic of Congo",
-"Dem. Rep. Congo",
 "Congo (Kinshasa)",
-"D.R.C.",
 "DR Congo",
 "Dem. Republic of the Congo",
 "Dem. Republic of Congo",
+"Dem. Rep. Congo",
+"D.R.C.",
+"Democratic Republic of Congo",
 "Congo Kinshasa",
 "Republic of the Congo",
-"Republic of Congo",
-"Congo (Brazzaville)",
-"République du Congo",
 "Congo Republic",
 "Republique du Congo",
+"Republic of Congo",
 "Rep. Congo",
+"République du Congo",
+"Congo (Brazzaville)",
 "Congo",
 "Congo Brazzaville"
 ],
@@ -2120,8 +2120,8 @@
 "alt": [
 "svn",
 "Slovenija",
-"slo",
-"Republic of Slovenia"
+"Republic of Slovenia",
+"slo"
 ],
 "d": 3,
 "src": "wikidata:Q831903 P17"
@@ -2141,31 +2141,31 @@
 "id": "geo-lake-Q845876",
 "t": "Lakes",
 "q": "In which country is Lake of the Woods?",
-"a": "Canada or United States",
+"a": "United States or Canada",
 "alt": [
-"Canada",
 "United States",
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
-"America"
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
+"America",
+"Canada"
 ],
 "d": 3,
 "src": "wikidata:Q845876 P17"
@@ -2176,8 +2176,8 @@
 "q": "In which country is Lough Corrib?",
 "a": "Ireland",
 "alt": [
-"Southern Ireland",
 "Irish Republic",
+"Southern Ireland",
 "Éire"
 ],
 "d": 3,
@@ -2189,10 +2189,10 @@
 "q": "In which country is Blue Lagoon?",
 "a": "Iceland",
 "alt": [
-"Icelandic republic",
 "Isl.",
+"Ysland",
 "Republic of Iceland",
-"Ysland"
+"Icelandic republic"
 ],
 "d": 3,
 "src": "wikidata:Q886946 P17"
@@ -2214,8 +2214,8 @@
 "q": "In which country is Lake Tengiz?",
 "a": "Kazakhstan",
 "alt": [
-"Republic of Qazaqstan",
-"Republic of Kazakhstan"
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
 ],
 "d": 3,
 "src": "wikidata:Q931708 P17"
@@ -2234,13 +2234,13 @@
 "q": "In which country is Yamdrok Lake?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q939604 P17"
@@ -2251,10 +2251,10 @@
 "q": "In which country is Ritsa?",
 "a": "Georgia",
 "alt": [
-"Georgia (Sakartvelo)",
 "Georgia (country)",
 "Sakartvelo",
-"Republic of Georgia"
+"Republic of Georgia",
+"Georgia (Sakartvelo)"
 ],
 "d": 3,
 "src": "wikidata:Q946194 P17"

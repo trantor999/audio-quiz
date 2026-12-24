@@ -5,8 +5,8 @@
 "q": "Which country does the island of Gotland belong to?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 2,
 "src": "wikidata:Q1027830 P17"
@@ -17,17 +17,17 @@
 "q": "Which country does Lord Howe Island belong to?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q104784 P17"
@@ -60,8 +60,8 @@
 "q": "Which country does the island of Lampedusa belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q107338 P17"
@@ -72,14 +72,14 @@
 "q": "Which country does the island of Isle of Skye belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -102,9 +102,9 @@
 "q": "Which country does the island of Santiago belong to?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cabo Verde",
-"Cape Verde Islands",
 "Republic of Cape Verde",
+"Cape Verde Islands",
+"Republic of Cabo Verde",
 "Cabo Verde"
 ],
 "d": 3,
@@ -116,9 +116,9 @@
 "q": "Which country does the island of Boa Vista belong to?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cabo Verde",
-"Cape Verde Islands",
 "Republic of Cape Verde",
+"Cape Verde Islands",
+"Republic of Cabo Verde",
 "Cabo Verde"
 ],
 "d": 3,
@@ -130,14 +130,14 @@
 "q": "Which country does the island of Isle of Mull belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -149,9 +149,9 @@
 "q": "Which country does the island of Sal belong to?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cabo Verde",
-"Cape Verde Islands",
 "Republic of Cape Verde",
+"Cape Verde Islands",
+"Republic of Cabo Verde",
 "Cabo Verde"
 ],
 "d": 3,
@@ -163,14 +163,14 @@
 "q": "Which country does the island of South Georgia belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -193,8 +193,8 @@
 "q": "Which country does North Island belong to?",
 "a": "New Zealand",
 "alt": [
-"Aotearoa New Zealand",
-"Dominion of New Zealand"
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
 ],
 "d": 2,
 "src": "wikidata:Q118863 P17"
@@ -205,8 +205,8 @@
 "q": "Which country does South Island belong to?",
 "a": "New Zealand",
 "alt": [
-"Aotearoa New Zealand",
-"Dominion of New Zealand"
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
 ],
 "d": 3,
 "src": "wikidata:Q120755 P17"
@@ -230,9 +230,9 @@
 "q": "Which country does the island of Ruhnu belong to?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q1240598 P17"
@@ -243,9 +243,9 @@
 "q": "Which country does the island of Mindanao belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 2,
 "src": "wikidata:Q124873 P17"
@@ -256,9 +256,9 @@
 "q": "Which country does the island of Luzon belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 2,
 "src": "wikidata:Q125384 P17"
@@ -269,15 +269,15 @@
 "q": "Which country does North Sentinel Island belong to?",
 "a": "India",
 "alt": [
-"Bharata",
-"Indostan",
-"Republic of India",
-"Tianzhu",
 "Hindoostan",
-"Bharatvarsh",
-"Bharat Ganarajya",
+"Tianzhu",
+"Bharata",
 "Tenjiku",
 "Al Hind",
+"Bharatvarsh",
+"Republic of India",
+"Bharat Ganarajya",
+"Indostan",
 "Hindustan"
 ],
 "d": 3,
@@ -327,8 +327,8 @@
 "q": "Which country does the island of Stromboli belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q131148 P17"
@@ -339,26 +339,26 @@
 "q": "Which country does Howland Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -370,26 +370,26 @@
 "q": "Which country does the island of Oahu belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -401,26 +401,26 @@
 "q": "Which country does Alcatraz Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -454,14 +454,14 @@
 "q": "Which country does the island of Montserrat belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 2,
@@ -481,17 +481,17 @@
 "q": "Which country does the island of K'gari belong to?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q134905 P17"
@@ -502,9 +502,9 @@
 "q": "Which country does the island of Catanduanes belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q13778 P17"
@@ -515,13 +515,13 @@
 "q": "Which country does the island of Kyushu belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 2,
 "src": "wikidata:Q13987 P17"
@@ -532,13 +532,13 @@
 "q": "Which country does the island of Shikoku belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 2,
 "src": "wikidata:Q13991 P17"
@@ -592,9 +592,9 @@
 "q": "Which country does the island of Hiiumaa belong to?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q146530 P17"
@@ -636,9 +636,9 @@
 "q": "Which country does Snake Island belong to?",
 "a": "Ukraine",
 "alt": [
-"Ukr.",
+"Ukraïna",
 "Ukrainia",
-"Ukraïna"
+"Ukr."
 ],
 "d": 3,
 "src": "wikidata:Q155868 P17"
@@ -689,59 +689,17 @@
 "src": "wikidata:Q160483 P17"
 },
 {
-"id": "geo-isl-Q161258",
-"t": "Islands",
-"q": "Which country does Clipperton Island belong to?",
-"a": "France",
-"alt": [
-"French Republic"
-],
-"d": 3,
-"src": "wikidata:Q161258 P17"
-},
-{
-"id": "geo-isl-Q16635",
-"t": "Islands",
-"q": "Which country does the island of Guam belong to?",
-"a": "United States",
-"alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
-"the U.S. of A",
-"U. S. A.",
-"the U.S.",
-"U.S. of America",
-"the United States of America",
-"the U.S. of America",
-"America"
-],
-"d": 2,
-"src": "wikidata:Q16635 P17"
-},
-{
 "id": "geo-isl-Q1674067",
 "t": "Islands",
 "q": "Which country does the island of Isla Grande de Tierra del Fuego belong to?",
-"a": "Argentina or Chile",
+"a": "Chile or Argentina",
 "alt": [
+"Chile",
+"Republic of Chile",
 "Argentina",
-"Argentine Republic",
 "Republica Argentina",
 "Republic of Argentina",
-"Chile",
-"Republic of Chile"
+"Argentine Republic"
 ],
 "d": 3,
 "src": "wikidata:Q1674067 P17"
@@ -752,14 +710,14 @@
 "q": "Which country does the island of Anglesey belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -783,17 +741,6 @@
 ],
 "d": 3,
 "src": "wikidata:Q170488 P17"
-},
-{
-"id": "geo-isl-Q17070",
-"t": "Islands",
-"q": "Which country does the island of Réunion belong to?",
-"a": "France",
-"alt": [
-"French Republic"
-],
-"d": 2,
-"src": "wikidata:Q17070 P17"
 },
 {
 "id": "geo-isl-Q173096",
@@ -827,8 +774,8 @@
 "q": "Which country does the island of Capri belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q173292 P17"
@@ -839,9 +786,9 @@
 "q": "Which country does the island of Kihnu belong to?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q1741199 P17"
@@ -852,10 +799,10 @@
 "q": "Which country does the island of Kilwa Kisiwani belong to?",
 "a": "Tanzania",
 "alt": [
-"United Republic of Tanganyika and Zanzibar",
-"tza",
 "United Republic of Tanzania",
-"Tanzania, United Republic of"
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"tza"
 ],
 "d": 3,
 "src": "wikidata:Q1741475 P17"
@@ -879,9 +826,9 @@
 "q": "Which country does the island of Muhu belong to?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q1778301 P17"
@@ -892,10 +839,10 @@
 "q": "Which country does the island of Surtsey belong to?",
 "a": "Iceland",
 "alt": [
-"Icelandic republic",
 "Isl.",
+"Ysland",
 "Republic of Iceland",
-"Ysland"
+"Icelandic republic"
 ],
 "d": 3,
 "src": "wikidata:Q178124 P17"
@@ -930,14 +877,14 @@
 "q": "Which country does the island of Alderney belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -971,26 +918,26 @@
 "q": "Which country does Long Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1057,26 +1004,26 @@
 "q": "Which country does the island of Lanai belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1133,26 +1080,26 @@
 "q": "Which country does the island of Maui belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1164,8 +1111,8 @@
 "q": "Which country does the island of Djerba belong to?",
 "a": "Tunisia",
 "alt": [
-"Republic of Tunisia",
-"Tunisian Republic"
+"Tunisian Republic",
+"Republic of Tunisia"
 ],
 "d": 3,
 "src": "wikidata:Q188938 P17"
@@ -1263,9 +1210,9 @@
 "q": "Which country does Robben Island belong to?",
 "a": "South Africa",
 "alt": [
-"zaf",
 "R.S.A.",
-"Republic of South Africa"
+"Republic of South Africa",
+"zaf"
 ],
 "d": 3,
 "src": "wikidata:Q192493 P17"
@@ -1296,14 +1243,14 @@
 "id": "geo-isl-Q193089",
 "t": "Islands",
 "q": "Which country does Europa Island belong to?",
-"a": "Madagascar or France",
+"a": "France or Madagascar",
 "alt": [
-"Madagascar",
-"Malagaskar",
-"Malagascar",
-"Republic of Madagascar",
 "France",
-"French Republic"
+"French Republic",
+"Madagascar",
+"Malagascar",
+"Malagaskar",
+"Republic of Madagascar"
 ],
 "d": 3,
 "src": "wikidata:Q193089 P17"
@@ -1314,26 +1261,26 @@
 "q": "Which country does the island of Molokaʻi belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1400,13 +1347,13 @@
 "q": "Which country does Hong Kong Island belong to?",
 "a": "China",
 "alt": [
+"PR China",
+"China PR",
+"the People's Republic of China",
 "Red China",
 "P.R.C.",
-"PR China",
-"Communist China",
 "The PRC",
-"the People's Republic of China",
-"China PR"
+"Communist China"
 ],
 "d": 3,
 "src": "wikidata:Q19483 P17"
@@ -1425,26 +1372,26 @@
 "q": "Which country does the island of Kauaʻi belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1456,11 +1403,11 @@
 "q": "Which country does Cozumel Island belong to?",
 "a": "Mexico",
 "alt": [
-"United Mexican States",
 "United States of Mexico",
-"Mexican Republic",
+"United Mexican States",
 "Mexican United States",
-"US of M"
+"US of M",
+"Mexican Republic"
 ],
 "d": 3,
 "src": "wikidata:Q20119933 P17"
@@ -1506,14 +1453,14 @@
 "q": "Which country does the island of Herm belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -1525,26 +1472,26 @@
 "q": "Which country does Ellis Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1619,26 +1566,26 @@
 "q": "Which country does Kodiak Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -1674,15 +1621,15 @@
 "q": "Which country does the island of Saint Kitts belong to?",
 "a": "Saint Kitts and Nevis",
 "alt": [
-"Kitts and Nevis",
+"St Kitts and Nevis",
 "St. Kitts & Nevis",
-"Federation of Saint Christopher and Nevis",
-"St. Kitts and Nevis",
-"Saint Christopher and Nevis",
-"St Kitts & Nevis",
 "Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"St. Kitts and Nevis",
+"Kitts and Nevis",
 "Federation of Saint Kitts and Nevis",
-"St Kitts and Nevis"
+"Saint Christopher and Nevis"
 ],
 "d": 3,
 "src": "wikidata:Q204989 P17"
@@ -1715,8 +1662,8 @@
 "q": "Which country does the island of Skellig Michael belong to?",
 "a": "Ireland",
 "alt": [
-"Southern Ireland",
 "Irish Republic",
+"Southern Ireland",
 "Éire"
 ],
 "d": 3,
@@ -1768,15 +1715,15 @@
 "q": "Which country does the island of Nevis belong to?",
 "a": "Saint Kitts and Nevis",
 "alt": [
-"Kitts and Nevis",
+"St Kitts and Nevis",
 "St. Kitts & Nevis",
-"Federation of Saint Christopher and Nevis",
-"St. Kitts and Nevis",
-"Saint Christopher and Nevis",
-"St Kitts & Nevis",
 "Kitts & Nevis",
+"Federation of Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"St. Kitts and Nevis",
+"Kitts and Nevis",
 "Federation of Saint Kitts and Nevis",
-"St Kitts and Nevis"
+"Saint Christopher and Nevis"
 ],
 "d": 3,
 "src": "wikidata:Q207794 P17"
@@ -1806,10 +1753,10 @@
 "q": "Which country does the island of Viti Levu belong to?",
 "a": "Fiji",
 "alt": [
-"Matanitu Tugalala o Viti",
-"Viti",
+"Republic of Fiji",
 "Republic of the Fiji Islands",
-"Republic of Fiji"
+"Matanitu Tugalala o Viti",
+"Viti"
 ],
 "d": 3,
 "src": "wikidata:Q208198 P17"
@@ -1859,10 +1806,10 @@
 "q": "Which country does Pemba Island belong to?",
 "a": "Tanzania",
 "alt": [
-"United Republic of Tanganyika and Zanzibar",
-"tza",
 "United Republic of Tanzania",
-"Tanzania, United Republic of"
+"Tanzania, United Republic of",
+"United Republic of Tanganyika and Zanzibar",
+"tza"
 ],
 "d": 3,
 "src": "wikidata:Q208664 P17"
@@ -1873,9 +1820,9 @@
 "q": "Which country does the island of Rodrigues belong to?",
 "a": "Mauritius",
 "alt": [
-"Maurice",
+"Moris",
 "Republic of Mauritius",
-"Moris"
+"Maurice"
 ],
 "d": 3,
 "src": "wikidata:Q208668 P17"
@@ -1921,17 +1868,17 @@
 "q": "Which country does Kangaroo Island belong to?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q210371 P17"
@@ -1942,9 +1889,9 @@
 "q": "Which country does the island of Príncipe belong to?",
 "a": "São Tomé and Príncipe",
 "alt": [
-"São Tomé og Príncipe",
+"Democratic Republic of São Tomé and Príncipe",
 "Sao Tome & Principe",
-"Democratic Republic of São Tomé and Príncipe"
+"São Tomé og Príncipe"
 ],
 "d": 3,
 "src": "wikidata:Q210636 P17"
@@ -2003,9 +1950,9 @@
 "q": "Which country does the island of Leyte belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q211377 P17"
@@ -2027,9 +1974,9 @@
 "q": "Which country does the island of Mindoro belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q211800 P17"
@@ -2053,14 +2000,14 @@
 "q": "Which country does the island of Isle of Arran belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -2085,9 +2032,9 @@
 "q": "Which country does the island of Negros belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q212777 P17"
@@ -2200,9 +2147,9 @@
 "q": "Which country does Samar Island belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q219737 P17"
@@ -2213,8 +2160,8 @@
 "q": "Which country does Kish Island belong to?",
 "a": "Iran",
 "alt": [
-"Islamic Rep. Iran",
-"Islamic Republic of Iran"
+"Islamic Republic of Iran",
+"Islamic Rep. Iran"
 ],
 "d": 3,
 "src": "wikidata:Q221883 P17"
@@ -2225,9 +2172,9 @@
 "q": "Which country does São Tomé Island belong to?",
 "a": "São Tomé and Príncipe",
 "alt": [
-"São Tomé og Príncipe",
+"Democratic Republic of São Tomé and Príncipe",
 "Sao Tome & Principe",
-"Democratic Republic of São Tomé and Príncipe"
+"São Tomé og Príncipe"
 ],
 "d": 3,
 "src": "wikidata:Q233124 P17"
@@ -2249,14 +2196,14 @@
 "q": "Which country does the island of Great Britain belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 2,
@@ -2266,14 +2213,14 @@
 "id": "geo-isl-Q237034",
 "t": "Islands",
 "q": "Which country does Juan de Nova Island belong to?",
-"a": "Madagascar or France",
+"a": "France or Madagascar",
 "alt": [
-"Madagascar",
-"Malagaskar",
-"Malagascar",
-"Republic of Madagascar",
 "France",
-"French Republic"
+"French Republic",
+"Madagascar",
+"Malagascar",
+"Malagaskar",
+"Republic of Madagascar"
 ],
 "d": 3,
 "src": "wikidata:Q237034 P17"
@@ -2296,8 +2243,8 @@
 "q": "Which country does the island of Öland belong to?",
 "a": "Sweden",
 "alt": [
-"Kingdom of Sweden",
-"Swedish Kingdom"
+"Swedish Kingdom",
+"Kingdom of Sweden"
 ],
 "d": 3,
 "src": "wikidata:Q239276 P17"
@@ -2308,8 +2255,8 @@
 "q": "Which country does Qeshm Island belong to?",
 "a": "Iran",
 "alt": [
-"Islamic Rep. Iran",
-"Islamic Republic of Iran"
+"Islamic Republic of Iran",
+"Islamic Rep. Iran"
 ],
 "d": 3,
 "src": "wikidata:Q240719 P17"
@@ -2331,13 +2278,13 @@
 "q": "Which country does the island of Yakushima belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 3,
 "src": "wikidata:Q242176 P17"
@@ -2371,10 +2318,10 @@
 "a": "Haiti or Dominican Republic",
 "alt": [
 "Haiti",
-"Hayti",
-"Republic of Haiti",
-"Haitian Republic",
 "Ayiti",
+"Hayti",
+"Haitian Republic",
+"Republic of Haiti",
 "Dominican Republic",
 "República Dominicana",
 "Republica Dominicana",
@@ -2390,26 +2337,26 @@
 "q": "Which country does Navassa Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 2,
@@ -2432,13 +2379,13 @@
 "q": "Which country does the island of Ko Samui belong to?",
 "a": "Thailand",
 "alt": [
-"Thai",
-"Prathet Thai",
-"Kingdom of Thailand",
 "The Kingdom of Thailand",
+"Kingdom of Thailand",
+"Prathet Thai",
+"Ratcha-anachak Thai",
 "Kingdom of Siam",
-"The Kingdom of Siam",
-"Ratcha-anachak Thai"
+"Thai",
+"The Kingdom of Siam"
 ],
 "d": 3,
 "src": "wikidata:Q270375 P17"
@@ -2455,39 +2402,19 @@
 "src": "wikidata:Q271030 P17"
 },
 {
-"id": "geo-isl-Q271287",
-"t": "Islands",
-"q": "Which country does the island of Kavaratti belong to?",
-"a": "India",
-"alt": [
-"Bharata",
-"Indostan",
-"Republic of India",
-"Tianzhu",
-"Hindoostan",
-"Bharatvarsh",
-"Bharat Ganarajya",
-"Tenjiku",
-"Al Hind",
-"Hindustan"
-],
-"d": 3,
-"src": "wikidata:Q271287 P17"
-},
-{
 "id": "geo-isl-Q273",
 "t": "Islands",
 "q": "Which country does the island of Islay belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -2499,8 +2426,8 @@
 "q": "Which country does the island of Upolu belong to?",
 "a": "Samoa",
 "alt": [
-"Western Samoa",
-"Independent State of Samoa"
+"Independent State of Samoa",
+"Western Samoa"
 ],
 "d": 3,
 "src": "wikidata:Q274569 P17"
@@ -2511,13 +2438,13 @@
 "q": "Which country does Hashima Island belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 3,
 "src": "wikidata:Q285468 P17"
@@ -2528,40 +2455,19 @@
 "q": "Which country does Jeju Island belong to?",
 "a": "South Korea",
 "alt": [
-"Rep. Korea",
-"Silla",
-"Daehanminguk",
-"Hanguk",
-"S. Korea",
-"Korea (South)",
 "Korea Republic",
-"Choson",
+"Korea (South)",
+"S. Korea",
+"Hanguk",
+"Silla",
+"Rep. Korea",
+"Republic of Korea",
 "Daehan Minguk",
-"Republic of Korea"
+"Daehanminguk",
+"Choson"
 ],
 "d": 3,
 "src": "wikidata:Q29151 P17"
-},
-{
-"id": "geo-isl-Q31063",
-"t": "Islands",
-"q": "Which country does Christmas Island belong to?",
-"a": "Australia",
-"alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
-"Aussieland",
-"'Straya",
-"Nova Hollandia"
-],
-"d": 2,
-"src": "wikidata:Q31063 P17"
 },
 {
 "id": "geo-isl-Q3107",
@@ -2592,26 +2498,26 @@
 "q": "Which country does Liberty Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -2648,10 +2554,10 @@
 "q": "Which country does the island of Vanua Levu belong to?",
 "a": "Fiji",
 "alt": [
-"Matanitu Tugalala o Viti",
-"Viti",
+"Republic of Fiji",
 "Republic of the Fiji Islands",
-"Republic of Fiji"
+"Matanitu Tugalala o Viti",
+"Viti"
 ],
 "d": 3,
 "src": "wikidata:Q327733 P17"
@@ -2662,9 +2568,9 @@
 "q": "Which country does the island of Panay belong to?",
 "a": "Philippines",
 "alt": [
+"The Philippines",
 "Republic of the Philippines",
-"Philippine Islands",
-"The Philippines"
+"Philippine Islands"
 ],
 "d": 3,
 "src": "wikidata:Q332359 P17"
@@ -2676,8 +2582,8 @@
 "a": "Venezuela",
 "alt": [
 "Bolivarian Republic of Venezuela",
-"BR Venezuela",
-"Republic of Venezuela"
+"Republic of Venezuela",
+"BR Venezuela"
 ],
 "d": 3,
 "src": "wikidata:Q334738 P17"
@@ -2688,8 +2594,8 @@
 "q": "Which country does the island of Savaiʻi belong to?",
 "a": "Samoa",
 "alt": [
-"Western Samoa",
-"Independent State of Samoa"
+"Independent State of Samoa",
+"Western Samoa"
 ],
 "d": 3,
 "src": "wikidata:Q337519 P17"
@@ -2700,14 +2606,14 @@
 "q": "Which country does the island of Sark belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -2741,16 +2647,16 @@
 "id": "geo-isl-Q36117",
 "t": "Islands",
 "q": "Which country does the island of Borneo belong to?",
-"a": "Malaysia, Indonesia or Brunei",
+"a": "Indonesia, Malaysia or Brunei",
 "alt": [
+"Indonesia",
+"Republic of Indonesia",
 "Malaysia",
 "Malaysia Federation",
 "Federation of Malaysia",
-"Indonesia",
-"Republic of Indonesia",
 "Brunei",
-"Nation of Brunei, the Abode of Peace",
-"Negara Brunei Darussalam"
+"Negara Brunei Darussalam",
+"Nation of Brunei, the Abode of Peace"
 ],
 "d": 2,
 "src": "wikidata:Q36117 P17"
@@ -2772,12 +2678,12 @@
 "q": "Which country does the island of Saint Vincent belong to?",
 "a": "Saint Vincent and the Grenadines",
 "alt": [
-"St Vincent and the Grenadines",
-"St. Vincent and the Grenadines",
+"St Vincent",
 "vct",
 "Saint Vincent",
-"St Vincent",
-"St. Vincent"
+"St. Vincent",
+"St Vincent and the Grenadines",
+"St. Vincent and the Grenadines"
 ],
 "d": 3,
 "src": "wikidata:Q379656 P17"
@@ -2788,14 +2694,14 @@
 "q": "Which country does Henderson Island belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -2816,12 +2722,12 @@
 "id": "geo-isl-Q40285",
 "t": "Islands",
 "q": "Which country does the island of New Guinea belong to?",
-"a": "Papua New Guinea or Indonesia",
+"a": "Indonesia or Papua New Guinea",
 "alt": [
-"Papua New Guinea",
-"Independent State of Papua New Guinea",
 "Indonesia",
-"Republic of Indonesia"
+"Republic of Indonesia",
+"Papua New Guinea",
+"Independent State of Papua New Guinea"
 ],
 "d": 2,
 "src": "wikidata:Q40285 P17"
@@ -2832,8 +2738,8 @@
 "q": "Which country does the island of Stewart Island/Rakiura belong to?",
 "a": "New Zealand",
 "alt": [
-"Aotearoa New Zealand",
-"Dominion of New Zealand"
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
 ],
 "d": 3,
 "src": "wikidata:Q41684 P17"
@@ -2855,9 +2761,9 @@
 "q": "Which country does the island of Fogo belong to?",
 "a": "Cape Verde",
 "alt": [
-"Republic of Cabo Verde",
-"Cape Verde Islands",
 "Republic of Cape Verde",
+"Cape Verde Islands",
+"Republic of Cabo Verde",
 "Cabo Verde"
 ],
 "d": 3,
@@ -2882,8 +2788,8 @@
 "q": "Which country does the island of Elba belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 2,
 "src": "wikidata:Q45328 P17"
@@ -2906,9 +2812,9 @@
 "q": "Which country does the island of Kosrae belong to?",
 "a": "Micronesia",
 "alt": [
+"Fed. Sts. of Micronesia",
 "Fed. Sts. Micronesia",
-"Federated States of Micronesia, FSM",
-"Fed. Sts. of Micronesia"
+"Federated States of Micronesia, FSM"
 ],
 "d": 3,
 "src": "wikidata:Q459848 P17"
@@ -2930,17 +2836,17 @@
 "q": "Which country does Macquarie Island belong to?",
 "a": "Australia",
 "alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
 "Aussieland",
+"Stralia",
+"Stria",
+"New Hollandia",
+"Commonwealth of Australia",
+"Straya",
+"Nova Hollandia",
+"The Commonwealth of Australia",
+"New Holland",
 "'Straya",
-"Nova Hollandia"
+"Down Under"
 ],
 "d": 3,
 "src": "wikidata:Q46650 P17"
@@ -2954,52 +2860,31 @@
 "src": "wikidata:Q48335 P17"
 },
 {
-"id": "geo-isl-Q48675",
-"t": "Islands",
-"q": "Which country does West Island belong to?",
-"a": "Australia",
-"alt": [
-"New Hollandia",
-"New Holland",
-"Stralia",
-"Straya",
-"Down Under",
-"The Commonwealth of Australia",
-"Stria",
-"Commonwealth of Australia",
-"Aussieland",
-"'Straya",
-"Nova Hollandia"
-],
-"d": 3,
-"src": "wikidata:Q48675 P17"
-},
-{
 "id": "geo-isl-Q49149",
 "t": "Islands",
 "q": "Which country does the island of Nantucket belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -3011,8 +2896,8 @@
 "q": "Which country does the island of Linosa belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q497321 P17"
@@ -3034,14 +2919,14 @@
 "q": "Which country does Gough Island belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -3053,26 +2938,26 @@
 "q": "Which country does the island of Saipan belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -3084,13 +2969,13 @@
 "q": "Which country does Tsushima Island belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 3,
 "src": "wikidata:Q52051 P17"
@@ -3101,8 +2986,8 @@
 "q": "Which country does the island of Murano belong to?",
 "a": "Italy",
 "alt": [
-"Italian Republic",
-"Republic of Italy"
+"Republic of Italy",
+"Italian Republic"
 ],
 "d": 3,
 "src": "wikidata:Q52437 P17"
@@ -3157,13 +3042,13 @@
 "q": "Which country does the island of Okinawa belong to?",
 "a": "Japan",
 "alt": [
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
 "Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
 "State of Japan",
-"Iapan",
-"Land of Rising Sun"
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 3,
 "src": "wikidata:Q600614 P17"
@@ -3185,14 +3070,14 @@
 "q": "Which country does the island of Iona belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 3,
@@ -3204,26 +3089,26 @@
 "q": "Which country does Jarvis Island belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -3248,8 +3133,8 @@
 "q": "Which country does Hormuz Island belong to?",
 "a": "Iran",
 "alt": [
-"Islamic Rep. Iran",
-"Islamic Republic of Iran"
+"Islamic Republic of Iran",
+"Islamic Rep. Iran"
 ],
 "d": 3,
 "src": "wikidata:Q695265 P17"
@@ -3260,26 +3145,26 @@
 "q": "Which country does the island of Vieques belong to?",
 "a": "United States",
 "alt": [
-"'Murica",
-"US of A",
-"the US",
-"Merica",
-"United States of America",
-"the USA",
-"U. S.",
-"the United States",
-"the States",
-"Murica",
-"US of America",
-"the US of A",
-"the US of America",
-"the U.S.A.",
 "the U.S. of A",
+"US of America",
+"Murica",
 "U. S. A.",
-"the U.S.",
-"U.S. of America",
+"the US",
+"US of A",
+"the U.S.A.",
+"the US of America",
+"'Murica",
+"the United States",
+"Merica",
 "the United States of America",
+"the States",
+"U. S.",
+"the USA",
 "the U.S. of America",
+"U.S. of America",
+"United States of America",
+"the U.S.",
+"the US of A",
 "America"
 ],
 "d": 3,
@@ -3346,18 +3231,18 @@
 "id": "geo-isl-Q847285",
 "t": "Islands",
 "q": "Which country does Kunashir Island belong to?",
-"a": "Japan or Russia",
+"a": "Russia or Japan",
 "alt": [
-"Japan",
-"Nihon-koku",
-"Nippon-koku",
-"Iapon",
-"Land of the Rising Sun",
-"State of Japan",
-"Iapan",
-"Land of Rising Sun",
 "Russia",
-"Russian Federation"
+"Russian Federation",
+"Japan",
+"Land of the Rising Sun",
+"Iapon",
+"Nippon-koku",
+"Nihon-koku",
+"State of Japan",
+"Land of Rising Sun",
+"Iapan"
 ],
 "d": 3,
 "src": "wikidata:Q847285 P17"
@@ -3368,11 +3253,11 @@
 "q": "Which country does the island of Sentosa belong to?",
 "a": "Singapore",
 "alt": [
-"Republic of Singapore",
+"Garden City",
+"S'pore",
 "Lion City",
 "Singapore City",
-"S'pore",
-"Garden City"
+"Republic of Singapore"
 ],
 "d": 3,
 "src": "wikidata:Q870844 P17"
@@ -3405,9 +3290,9 @@
 "q": "Which country does the island of Saaremaa belong to?",
 "a": "Estonia",
 "alt": [
-"Republic of Estonia",
 "Estland",
-"Eesti Vabariik"
+"Eesti Vabariik",
+"Republic of Estonia"
 ],
 "d": 3,
 "src": "wikidata:Q951302 P17"
@@ -3418,14 +3303,14 @@
 "q": "Which country does the island of Isle of Wight belong to?",
 "a": "United Kingdom",
 "alt": [
-"G B",
 "United Kingdom of Great Britain and Northern Ireland",
+"G B",
 "the United Kingdom of Great Britain and Northern Ireland",
-"the UK",
-"Great Britain",
 "U K",
-"the United Kingdom",
+"Great Britain",
 "Great Britain and Northern Ireland",
+"the United Kingdom",
+"the UK",
 "Britain"
 ],
 "d": 2,

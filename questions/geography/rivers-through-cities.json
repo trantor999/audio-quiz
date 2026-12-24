@@ -1,693 +1,30 @@
 [
 {
-"id": "geo-rivc-Q1022",
+"id": "geo-rivc-Q90",
 "t": "Rivers",
-"q": "Which river flows through Stuttgart?",
-"a": "Neckar",
+"q": "Which river flows through Paris?",
+"a": "Seine",
 "alt": [
-"Nesenbach",
-"NSU-Fiat"
+"the Seine",
+"Seine River",
+"river Seine"
 ],
 "d": 2,
-"src": "wikidata:Q1022 P206"
+"src": "wikidata:Q90 P206"
 },
 {
-"id": "geo-rivc-Q1040",
+"id": "geo-rivc-Q84",
 "t": "Rivers",
-"q": "Which river flows through Karlsruhe?",
-"a": "Rhine",
+"q": "Which river flows through London?",
+"a": "River Thames",
 "alt": [
-"Alb",
-"Pfinz",
-"Rhine River"
-],
-"d": 3,
-"src": "wikidata:Q1040 P206"
-},
-{
-"id": "geo-rivc-Q1085",
-"t": "Rivers",
-"q": "Which river flows through Prague?",
-"a": "Vltava",
-"alt": [
-"Veltava"
+"Thames",
+"Tamesis",
+"the Thames",
+"the River Thames"
 ],
 "d": 2,
-"src": "wikidata:Q1085 P206"
-},
-{
-"id": "geo-rivc-Q11725",
-"t": "Rivers",
-"q": "Which river flows through Chongqing?",
-"a": "Yangtze River",
-"alt": [
-"Jialing River",
-"Wu River",
-"Jialing",
-"Yangtze",
-"Wu",
-"Jialing Jiang",
-"Kyang",
-"Chang Jiang River",
-"Changjiang River",
-"Yan-tse-kian",
-"Yang-tse-kiang",
-"Kiang",
-"Jiang River",
-"Jiang",
-"Yangtsze River",
-"Yang-tsze-kiang",
-"Yang-tsze",
-"Yang-tse River",
-"Yangtse River",
-"Yantse Kiang",
-"Kyang River",
-"Kiang River",
-"Yangtzekiang",
-"Changjiang",
-"Yangzi River",
-"Blue River",
-"Yang-tze",
-"Yangtse-chiang",
-"Yangzi",
-"Ch'ang Chiang",
-"Kian",
-"Chang Jiang",
-"Yang-tze River",
-"Yang-tse",
-"Yan-tse",
-"Wu Jiang"
-],
-"d": 3,
-"src": "wikidata:Q11725 P206"
-},
-{
-"id": "geo-rivc-Q11746",
-"t": "Rivers",
-"q": "Which river flows through Wuhan?",
-"a": "Yangtze River",
-"alt": [
-"Yangtze",
-"Kyang",
-"Chang Jiang River",
-"Changjiang River",
-"Yan-tse-kian",
-"Yang-tse-kiang",
-"Kiang",
-"Jiang River",
-"Jiang",
-"Yangtsze River",
-"Yang-tsze-kiang",
-"Yang-tsze",
-"Yang-tse River",
-"Yangtse River",
-"Yantse Kiang",
-"Kyang River",
-"Kiang River",
-"Yangtzekiang",
-"Changjiang",
-"Yangzi River",
-"Blue River",
-"Yang-tze",
-"Yangtse-chiang",
-"Yangzi",
-"Ch'ang Chiang",
-"Kian",
-"Chang Jiang",
-"Yang-tze River",
-"Yang-tse",
-"Yan-tse"
-],
-"d": 2,
-"src": "wikidata:Q11746 P206"
-},
-{
-"id": "geo-rivc-Q1209",
-"t": "Rivers",
-"q": "Which river flows through Bremen?",
-"a": "Weser",
-"alt": [
-"Werser"
-],
-"d": 3,
-"src": "wikidata:Q1209 P206"
-},
-{
-"id": "geo-rivc-Q12892",
-"t": "Rivers",
-"q": "Which river flows through Antwerp?",
-"a": "Scheldt",
-"alt": [
-"Le Sceau"
-],
-"d": 3,
-"src": "wikidata:Q12892 P206"
-},
-{
-"id": "geo-rivc-Q1295",
-"t": "Rivers",
-"q": "Which river flows through Dortmund?",
-"a": "Ruhr",
-"alt": [
-"Emscher"
-],
-"d": 3,
-"src": "wikidata:Q1295 P206"
-},
-{
-"id": "geo-rivc-Q1296",
-"t": "Rivers",
-"q": "Which river flows through Ghent?",
-"a": "Scheldt",
-"alt": [
-"Lys",
-"Zuidlede",
-"Leie",
-"Goudne Riviere",
-"Golden River",
-"Le Sceau"
-],
-"d": 3,
-"src": "wikidata:Q1296 P206"
-},
-{
-"id": "geo-rivc-Q1309",
-"t": "Rivers",
-"q": "Which river flows through Maastricht?",
-"a": "Meuse",
-"alt": [
-"Mosa",
-"Meuse River",
-"Moûze",
-"Maos",
-"Mouze",
-"Maas"
-],
-"d": 3,
-"src": "wikidata:Q1309 P206"
-},
-{
-"id": "geo-rivc-Q1342",
-"t": "Rivers",
-"q": "Which river flows through Pittsburgh?",
-"a": "Ohio River",
-"alt": [
-"Allegheny River",
-"Monongahela River",
-"Allegheny",
-"Monongahela",
-"Ohio",
-"Mon River"
-],
-"d": 3,
-"src": "wikidata:Q1342 P206"
-},
-{
-"id": "geo-rivc-Q1435",
-"t": "Rivers",
-"q": "Which river flows through Zagreb?",
-"a": "Sava",
-"alt": [
-"Save"
-],
-"d": 2,
-"src": "wikidata:Q1435 P206"
-},
-{
-"id": "geo-rivc-Q1479",
-"t": "Rivers",
-"q": "Which river flows through Bordeaux?",
-"a": "Garonne",
-"alt": [
-"Garonne river"
-],
-"d": 2,
-"src": "wikidata:Q1479 P206"
-},
-{
-"id": "geo-rivc-Q1520",
-"t": "Rivers",
-"q": "Which river flows through Astana?",
-"a": "Ishim",
-"alt": [
-"Yessil"
-],
-"d": 2,
-"src": "wikidata:Q1520 P206"
-},
-{
-"id": "geo-rivc-Q1530",
-"t": "Rivers",
-"q": "Which river flows through Baghdad?",
-"a": "Tigris",
-"alt": [
-"Tigris River"
-],
-"d": 2,
-"src": "wikidata:Q1530 P206"
-},
-{
-"id": "geo-rivc-Q156732",
-"t": "Rivers",
-"q": "Which river flows through Kherson?",
-"a": "Dnieper",
-"alt": [
-"Dnepr",
-"Dnieper River",
-"Dnipro River",
-"Dnipro"
-],
-"d": 3,
-"src": "wikidata:Q156732 P206"
-},
-{
-"id": "geo-rivc-Q157835",
-"t": "Rivers",
-"q": "Which river flows through Zaporizhzhia?",
-"a": "Dnieper",
-"alt": [
-"Dnepr",
-"Dnieper River",
-"Dnipro River",
-"Dnipro"
-],
-"d": 3,
-"src": "wikidata:Q157835 P206"
-},
-{
-"id": "geo-rivc-Q16562",
-"t": "Rivers",
-"q": "Which river flows through El Paso?",
-"a": "Rio Grande",
-"alt": [
-"Grande",
-"Río Bravo del Norte",
-"Rio Bravo",
-"Río Bravo",
-"Rio Grande River",
-"Rio Bravo del Norte"
-],
-"d": 3,
-"src": "wikidata:Q16562 P206"
-},
-{
-"id": "geo-rivc-Q16563",
-"t": "Rivers",
-"q": "Which river flows through Memphis?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q16563 P206"
-},
-{
-"id": "geo-rivc-Q16572",
-"t": "Rivers",
-"q": "Which river flows through Guangzhou?",
-"a": "Pearl River",
-"alt": [
-"Pearl",
-"River Canton",
-"Da River",
-"River Yue",
-"Chu River",
-"Zhujiang River",
-"Zhu Jiang",
-"Chu Kiang",
-"River Chu",
-"Canton River",
-"Great River",
-"Chu-kiang River",
-"Ta River",
-"Yue River",
-"Zhu River",
-"River Ta",
-"River Zhu",
-"Chu Chiang"
-],
-"d": 3,
-"src": "wikidata:Q16572 P206"
-},
-{
-"id": "geo-rivc-Q16666",
-"t": "Rivers",
-"q": "Which river flows through Nanjing?",
-"a": "Yangtze River",
-"alt": [
-"Yangtze",
-"Kyang",
-"Chang Jiang River",
-"Changjiang River",
-"Yan-tse-kian",
-"Yang-tse-kiang",
-"Kiang",
-"Jiang River",
-"Jiang",
-"Yangtsze River",
-"Yang-tsze-kiang",
-"Yang-tsze",
-"Yang-tse River",
-"Yangtse River",
-"Yantse Kiang",
-"Kyang River",
-"Kiang River",
-"Yangtzekiang",
-"Changjiang",
-"Yangzi River",
-"Blue River",
-"Yang-tze",
-"Yangtse-chiang",
-"Yangzi",
-"Ch'ang Chiang",
-"Kian",
-"Chang Jiang",
-"Yang-tze River",
-"Yang-tse",
-"Yan-tse"
-],
-"d": 3,
-"src": "wikidata:Q16666 P206"
-},
-{
-"id": "geo-rivc-Q1711",
-"t": "Rivers",
-"q": "Which river flows through Potsdam?",
-"a": "Havel",
-"alt": [
-"Nuthe",
-"Wublitz"
-],
-"d": 3,
-"src": "wikidata:Q1711 P206"
-},
-{
-"id": "geo-rivc-Q1718",
-"t": "Rivers",
-"q": "Which river flows through Düsseldorf?",
-"a": "Rhine",
-"alt": [
-"Düssel",
-"Rhine River"
-],
-"d": 3,
-"src": "wikidata:Q1718 P206"
-},
-{
-"id": "geo-rivc-Q1720",
-"t": "Rivers",
-"q": "Which river flows through Mainz?",
-"a": "Rhine or Main",
-"alt": [
-"Rhine",
-"Main",
-"Rhine River"
-],
-"d": 3,
-"src": "wikidata:Q1720 P206"
-},
-{
-"id": "geo-rivc-Q1721",
-"t": "Rivers",
-"q": "Which river flows through Wiesbaden?",
-"a": "Rhine",
-"alt": [
-"Rhine River"
-],
-"d": 3,
-"src": "wikidata:Q1721 P206"
-},
-{
-"id": "geo-rivc-Q1726",
-"t": "Rivers",
-"q": "Which river flows through Munich?",
-"a": "Isar",
-"alt": [
-"Schwabinger Bach",
-"Würm",
-"Iser"
-],
-"d": 2,
-"src": "wikidata:Q1726 P206"
-},
-{
-"id": "geo-rivc-Q1733",
-"t": "Rivers",
-"q": "Which river flows through Magdeburg?",
-"a": "Elbe",
-"alt": [
-"Alte Elbe",
-"Labe",
-"Elbe River",
-"Łaba",
-"Elba",
-"Łobjo"
-],
-"d": 3,
-"src": "wikidata:Q1733 P206"
-},
-{
-"id": "geo-rivc-Q1735",
-"t": "Rivers",
-"q": "Which river flows through Innsbruck?",
-"a": "Inn",
-"alt": [
-"Inn river",
-"Inn River"
-],
-"d": 3,
-"src": "wikidata:Q1735 P206"
-},
-{
-"id": "geo-rivc-Q1780",
-"t": "Rivers",
-"q": "Which river flows through Bratislava?",
-"a": "Danube",
-"alt": [
-"River Danube",
-"Danube River",
-"Donau"
-],
-"d": 2,
-"src": "wikidata:Q1780 P206"
-},
-{
-"id": "geo-rivc-Q1781",
-"t": "Rivers",
-"q": "Which river flows through Budapest?",
-"a": "Danube",
-"alt": [
-"River Danube",
-"Danube River",
-"Donau"
-],
-"d": 2,
-"src": "wikidata:Q1781 P206"
-},
-{
-"id": "geo-rivc-Q1792",
-"t": "Rivers",
-"q": "Which river flows through Gdańsk?",
-"a": "Vistula",
-"alt": [
-"Visla",
-"Wisła",
-"Weichsel",
-"Wisla"
-],
-"d": 3,
-"src": "wikidata:Q1792 P206"
-},
-{
-"id": "geo-rivc-Q1794",
-"t": "Rivers",
-"q": "Which river flows through Frankfurt?",
-"a": "Main",
-"d": 2,
-"src": "wikidata:Q1794 P206"
-},
-{
-"id": "geo-rivc-Q1844",
-"t": "Rivers",
-"q": "Which river flows through Vaduz?",
-"a": "Rhine",
-"alt": [
-"Rhine River"
-],
-"d": 2,
-"src": "wikidata:Q1844 P206"
-},
-{
-"id": "geo-rivc-Q1850",
-"t": "Rivers",
-"q": "Which river flows through Phnom Penh?",
-"a": "Mekong River",
-"alt": [
-"Bassac River",
-"Mekong",
-"Bassac",
-"Lantzan River",
-"Lancang River",
-"Mekhong",
-"Lancang R.",
-"Lantzan R.",
-"Mekhong R.",
-"Lantzan-kiang",
-"Lantzan Kiang",
-"Mekong R.",
-"Mékong",
-"Lancang Jiang"
-],
-"d": 2,
-"src": "wikidata:Q1850 P206"
-},
-{
-"id": "geo-rivc-Q1858",
-"t": "Rivers",
-"q": "Which river flows through Hanoi?",
-"a": "Red River",
-"alt": [
-"Red",
-"Hong River",
-"Yuan River",
-"Song Cai",
-"Sông Cái"
-],
-"d": 2,
-"src": "wikidata:Q1858 P206"
-},
-{
-"id": "geo-rivc-Q1861",
-"t": "Rivers",
-"q": "Which river flows through Bangkok?",
-"a": "Chao Phraya River",
-"alt": [
-"Chao Phraya",
-"Maenam Chao Praya",
-"Mae Nam Chao Phraya"
-],
-"d": 2,
-"src": "wikidata:Q1861 P206"
-},
-{
-"id": "geo-rivc-Q1899",
-"t": "Rivers",
-"q": "Which river flows through Kyiv?",
-"a": "Dnieper",
-"alt": [
-"Dnepr",
-"Dnieper River",
-"Dnipro River",
-"Dnipro"
-],
-"d": 2,
-"src": "wikidata:Q1899 P206"
-},
-{
-"id": "geo-rivc-Q1947",
-"t": "Rivers",
-"q": "Which river flows through Juba?",
-"a": "Nile",
-"alt": [
-"Nahr an Nīl",
-"Bahr en Nīl",
-"Shihor",
-"The Nile",
-"Nilus River",
-"River Nile",
-"Nīl River",
-"Nile River",
-"Nahr an Nil"
-],
-"d": 3,
-"src": "wikidata:Q1947 P206"
-},
-{
-"id": "geo-rivc-Q1963",
-"t": "Rivers",
-"q": "Which river flows through Khartoum?",
-"a": "Nile, Blue Nile or White Nile",
-"alt": [
-"White Nile",
-"Blue Nile",
-"Nile",
-"Mountain Nile",
-"Albert Nile",
-"White Nile River",
-"El Bahr el Abyad River",
-"El Bahr el Azraq River",
-"Al-Bahr al-azraq",
-"Abai river",
-"Abbai River",
-"Al-bahr al-Azraq",
-"Abai (river)",
-"Blue Nile River",
-"El Bahr el Azraq",
-"Abbay River",
-"Abay River",
-"Abay (river)",
-"Abai River",
-"Nahr an Nīl",
-"Bahr en Nīl",
-"Shihor",
-"The Nile",
-"Nilus River",
-"River Nile",
-"Nīl River",
-"Nile River",
-"Nahr an Nil"
-],
-"d": 2,
-"src": "wikidata:Q1963 P206"
-},
-{
-"id": "geo-rivc-Q2028",
-"t": "Rivers",
-"q": "Which river flows through Verona?",
-"a": "Adige",
-"alt": [
-"Adige River",
-"Atesis",
-"Etsch"
-],
-"d": 3,
-"src": "wikidata:Q2028 P206"
-},
-{
-"id": "geo-rivc-Q2066",
-"t": "Rivers",
-"q": "Which river flows through Essen?",
-"a": "Ruhr",
-"d": 3,
-"src": "wikidata:Q2066 P206"
-},
-{
-"id": "geo-rivc-Q2119",
-"t": "Rivers",
-"q": "Which river flows through Mannheim?",
-"a": "Rhine or Neckar",
-"alt": [
-"Rhine",
-"Neckar",
-"Rhine River",
-"NSU-Fiat"
-],
-"d": 3,
-"src": "wikidata:Q2119 P206"
-},
-{
-"id": "geo-rivc-Q2145",
-"t": "Rivers",
-"q": "Which river flows through Quebec City?",
-"a": "St. Lawrence River",
-"alt": [
-"St. Lawrence",
-"Saint Lawrence River",
-"Fleuve Saint-Laurent"
-],
-"d": 3,
-"src": "wikidata:Q2145 P206"
+"src": "wikidata:Q84 P206"
 },
 {
 "id": "geo-rivc-Q220",
@@ -696,847 +33,41 @@
 "a": "Tiber",
 "alt": [
 "Aniene",
-"Rumon",
-"Tiberis",
-"Tevere",
 "Anius",
-"Anio"
+"Anio",
+"Rumon",
+"Tevere",
+"Tiberis"
 ],
 "d": 2,
 "src": "wikidata:Q220 P206"
 },
 {
-"id": "geo-rivc-Q22690",
+"id": "geo-rivc-Q649",
 "t": "Rivers",
-"q": "Which river flows through Metz?",
-"a": "Moselle",
+"q": "Which river flows through Moscow?",
+"a": "Moskva River",
 "alt": [
-"Seille",
-"Mosel",
-"Moselle River",
-"Mosella River",
-"Mosel River"
-],
-"d": 3,
-"src": "wikidata:Q22690 P206"
-},
-{
-"id": "geo-rivc-Q23154",
-"t": "Rivers",
-"q": "Which river flows through Bristol?",
-"a": "River Severn",
-"alt": [
-"River Avon",
-"Avon",
-"Severn",
-"Lower Avon",
-"Bristol Avon",
-"River Avon (Bristol)",
-"Afon Hafren"
-],
-"d": 3,
-"src": "wikidata:Q23154 P206"
-},
-{
-"id": "geo-rivc-Q2337",
-"t": "Rivers",
-"q": "Which river flows through Smolensk?",
-"a": "Dnieper",
-"alt": [
-"Dnepr",
-"Dnieper River",
-"Dnipro River",
-"Dnipro"
-],
-"d": 3,
-"src": "wikidata:Q2337 P206"
-},
-{
-"id": "geo-rivc-Q2423",
-"t": "Rivers",
-"q": "Which river flows through Yaroslavl?",
-"a": "Volga",
-"alt": [
-"Kotorosl",
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)",
-"Kotorosl River"
-],
-"d": 3,
-"src": "wikidata:Q2423 P206"
-},
-{
-"id": "geo-rivc-Q24861",
-"t": "Rivers",
-"q": "Which river flows through Albany?",
-"a": "Hudson River",
-"alt": [
-"Hudson"
-],
-"d": 3,
-"src": "wikidata:Q24861 P206"
-},
-{
-"id": "geo-rivc-Q268",
-"t": "Rivers",
-"q": "Which river flows through Poznań?",
-"a": "Warta",
-"d": 3,
-"src": "wikidata:Q268 P206"
-},
-{
-"id": "geo-rivc-Q270",
-"t": "Rivers",
-"q": "Which river flows through Warsaw?",
-"a": "Vistula",
-"alt": [
-"Visla",
-"Wisła",
-"Weichsel",
-"Wisla"
+"Yauza",
+"Moskva",
+"Yauza River"
 ],
 "d": 2,
-"src": "wikidata:Q270 P206"
+"src": "wikidata:Q649 P206"
 },
 {
-"id": "geo-rivc-Q2814",
+"id": "geo-rivc-Q64",
 "t": "Rivers",
-"q": "Which river flows through Halle (Saale)?",
-"a": "Saale",
+"q": "Which river flows through Berlin?",
+"a": "Spree or Havel",
 "alt": [
-"White Elster",
-"Weisse Elster",
-"Bílý Halštrov",
-"Běły Halštrow",
-"Weiße Elster",
-"Thuringian Saale",
-"Saxon Saale"
-],
-"d": 3,
-"src": "wikidata:Q2814 P206"
-},
-{
-"id": "geo-rivc-Q28180",
-"t": "Rivers",
-"q": "Which river flows through Jefferson City?",
-"a": "Missouri River",
-"alt": [
-"Missouri",
-"The Missouri"
-],
-"d": 3,
-"src": "wikidata:Q28180 P206"
-},
-{
-"id": "geo-rivc-Q28218",
-"t": "Rivers",
-"q": "Which river flows through Baton Rouge?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q28218 P206"
-},
-{
-"id": "geo-rivc-Q28848",
-"t": "Rivers",
-"q": "Which river flows through Saint Paul?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q28848 P206"
-},
-{
-"id": "geo-rivc-Q2933",
-"t": "Rivers",
-"q": "Which river flows through Asunción?",
-"a": "Paraguay River",
-"alt": [
-"Paraguay"
-],
-"d": 3,
-"src": "wikidata:Q2933 P206"
-},
-{
-"id": "geo-rivc-Q2966",
-"t": "Rivers",
-"q": "Which river flows through Heidelberg?",
-"a": "Neckar",
-"alt": [
-"NSU-Fiat"
-],
-"d": 3,
-"src": "wikidata:Q2966 P206"
-},
-{
-"id": "geo-rivc-Q2978",
-"t": "Rivers",
-"q": "Which river flows through Regensburg?",
-"a": "Danube",
-"alt": [
-"Regen",
-"Naab",
-"River Danube",
-"Danube River",
-"Donau"
-],
-"d": 3,
-"src": "wikidata:Q2978 P206"
-},
-{
-"id": "geo-rivc-Q2999",
-"t": "Rivers",
-"q": "Which river flows through Würzburg?",
-"a": "Main",
-"d": 3,
-"src": "wikidata:Q2999 P206"
-},
-{
-"id": "geo-rivc-Q3012",
-"t": "Rivers",
-"q": "Which river flows through Ulm?",
-"a": "Danube",
-"alt": [
-"Iller",
-"River Danube",
-"Danube River",
-"Donau",
-"River Iller",
-"Iller River"
-],
-"d": 3,
-"src": "wikidata:Q3012 P206"
-},
-{
-"id": "geo-rivc-Q30974",
-"t": "Rivers",
-"q": "Which river flows through Rouen?",
-"a": "Seine",
-"alt": [
-"Seine River",
-"river Seine",
-"the Seine"
-],
-"d": 3,
-"src": "wikidata:Q30974 P206"
-},
-{
-"id": "geo-rivc-Q3138",
-"t": "Rivers",
-"q": "Which river flows through Trier?",
-"a": "Moselle",
-"alt": [
-"Mosel",
-"Moselle River",
-"Mosella River",
-"Mosel River"
-],
-"d": 3,
-"src": "wikidata:Q3138 P206"
-},
-{
-"id": "geo-rivc-Q31487",
-"t": "Rivers",
-"q": "Which river flows through Kraków?",
-"a": "Vistula",
-"alt": [
-"Visla",
-"Wisła",
-"Weichsel",
-"Wisla"
+"Spree",
+"Havel",
+"Dahme",
+"Dahme (river)"
 ],
 "d": 2,
-"src": "wikidata:Q31487 P206"
-},
-{
-"id": "geo-rivc-Q33405",
-"t": "Rivers",
-"q": "Which river flows through Little Rock?",
-"a": "Arkansas River",
-"alt": [
-"Arkansas"
-],
-"d": 3,
-"src": "wikidata:Q33405 P206"
-},
-{
-"id": "geo-rivc-Q340",
-"t": "Rivers",
-"q": "Which river flows through Montreal?",
-"a": "St. Lawrence River",
-"alt": [
-"St. Lawrence",
-"Saint Lawrence River",
-"Fleuve Saint-Laurent"
-],
-"d": 2,
-"src": "wikidata:Q340 P206"
-},
-{
-"id": "geo-rivc-Q34217",
-"t": "Rivers",
-"q": "Which river flows through Oxford?",
-"a": "River Thames",
-"alt": [
-"River Cherwell",
-"Thames",
-"Cherwell",
-"the River Thames",
-"the Thames",
-"Tamesis"
-],
-"d": 3,
-"src": "wikidata:Q34217 P206"
-},
-{
-"id": "geo-rivc-Q34404",
-"t": "Rivers",
-"q": "Which river flows through New Orleans?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q34404 P206"
-},
-{
-"id": "geo-rivc-Q34804",
-"t": "Rivers",
-"q": "Which river flows through Albuquerque?",
-"a": "Rio Grande",
-"alt": [
-"Grande",
-"Río Bravo del Norte",
-"Rio Bravo",
-"Río Bravo",
-"Rio Grande River",
-"Rio Bravo del Norte"
-],
-"d": 3,
-"src": "wikidata:Q34804 P206"
-},
-{
-"id": "geo-rivc-Q36091",
-"t": "Rivers",
-"q": "Which river flows through Minneapolis?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q36091 P206"
-},
-{
-"id": "geo-rivc-Q36433",
-"t": "Rivers",
-"q": "Which river flows through Porto?",
-"a": "Douro",
-"alt": [
-"Duero",
-"Duero River",
-"Douro River"
-],
-"d": 3,
-"src": "wikidata:Q36433 P206"
-},
-{
-"id": "geo-rivc-Q3646",
-"t": "Rivers",
-"q": "Which river flows through Krasnodar?",
-"a": "Kuban",
-"alt": [
-"Kuban River",
-"Hypanis"
-],
-"d": 2,
-"src": "wikidata:Q3646 P206"
-},
-{
-"id": "geo-rivc-Q365",
-"t": "Rivers",
-"q": "Which river flows through Cologne?",
-"a": "Rhine",
-"alt": [
-"Rhine River"
-],
-"d": 2,
-"src": "wikidata:Q365 P206"
-},
-{
-"id": "geo-rivc-Q3659",
-"t": "Rivers",
-"q": "Which river flows through N'Djamena?",
-"a": "Chari River",
-"alt": [
-"Chari",
-"Shari River"
-],
-"d": 3,
-"src": "wikidata:Q3659 P206"
-},
-{
-"id": "geo-rivc-Q3674",
-"t": "Rivers",
-"q": "Which river flows through Niamey?",
-"a": "Niger River",
-"alt": [
-"Niger",
-"Quorra",
-"fleuve Niger",
-"River Niger"
-],
-"d": 3,
-"src": "wikidata:Q3674 P206"
-},
-{
-"id": "geo-rivc-Q3703",
-"t": "Rivers",
-"q": "Which river flows through Bamako?",
-"a": "Niger River",
-"alt": [
-"Niger",
-"Quorra",
-"fleuve Niger",
-"River Niger"
-],
-"d": 3,
-"src": "wikidata:Q3703 P206"
-},
-{
-"id": "geo-rivc-Q3711",
-"t": "Rivers",
-"q": "Which river flows through Belgrade?",
-"a": "Danube or Sava",
-"alt": [
-"Sava",
-"Danube",
-"Save",
-"River Danube",
-"Danube River",
-"Donau"
-],
-"d": 2,
-"src": "wikidata:Q3711 P206"
-},
-{
-"id": "geo-rivc-Q3726",
-"t": "Rivers",
-"q": "Which river flows through Banjul?",
-"a": "Gambia River",
-"alt": [
-"Gambia",
-"River Gambra",
-"River Gambia"
-],
-"d": 3,
-"src": "wikidata:Q3726 P206"
-},
-{
-"id": "geo-rivc-Q38022",
-"t": "Rivers",
-"q": "Which river flows through St. Louis?",
-"a": "Mississippi River",
-"alt": [
-"Mississippi",
-"The Mississippi"
-],
-"d": 3,
-"src": "wikidata:Q38022 P206"
-},
-{
-"id": "geo-rivc-Q3832",
-"t": "Rivers",
-"q": "Which river flows through Bangui?",
-"a": "Ubangi River",
-"alt": [
-"Ubangi",
-"Oubangui"
-],
-"d": 3,
-"src": "wikidata:Q3832 P206"
-},
-{
-"id": "geo-rivc-Q3838",
-"t": "Rivers",
-"q": "Which river flows through Kinshasa?",
-"a": "Congo River",
-"alt": [
-"Congo",
-"Zaire River",
-"River Congo",
-"Zaire"
-],
-"d": 2,
-"src": "wikidata:Q3838 P206"
-},
-{
-"id": "geo-rivc-Q384",
-"t": "Rivers",
-"q": "Which river flows through Skopje?",
-"a": "Vardar",
-"alt": [
-"Axios"
-],
-"d": 2,
-"src": "wikidata:Q384 P206"
-},
-{
-"id": "geo-rivc-Q3844",
-"t": "Rivers",
-"q": "Which river flows through Brazzaville?",
-"a": "Congo River",
-"alt": [
-"Congo",
-"Zaire River",
-"River Congo",
-"Zaire"
-],
-"d": 3,
-"src": "wikidata:Q3844 P206"
-},
-{
-"id": "geo-rivc-Q3927",
-"t": "Rivers",
-"q": "Which river flows through Astrakhan?",
-"a": "Volga",
-"alt": [
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
-],
-"d": 3,
-"src": "wikidata:Q3927 P206"
-},
-{
-"id": "geo-rivc-Q3992",
-"t": "Rivers",
-"q": "Which river flows through Liège?",
-"a": "Meuse",
-"alt": [
-"Ourthe",
-"Mosa",
-"Meuse River",
-"Moûze",
-"Maos",
-"Mouze",
-"Maas"
-],
-"d": 3,
-"src": "wikidata:Q3992 P206"
-},
-{
-"id": "geo-rivc-Q40236",
-"t": "Rivers",
-"q": "Which river flows through Manaus?",
-"a": "Amazon River or Rio Negro",
-"alt": [
-"Rio Negro",
-"Amazon River",
-"Negro",
-"Amazon",
-"Negro River",
-"The Amazon River",
-"River Amazon",
-"The Amazon",
-"Amazonian River"
-],
-"d": 3,
-"src": "wikidata:Q40236 P206"
-},
-{
-"id": "geo-rivc-Q40747",
-"t": "Rivers",
-"q": "Which river flows through Pierre?",
-"a": "Missouri River",
-"alt": [
-"Missouri",
-"The Missouri"
-],
-"d": 3,
-"src": "wikidata:Q40747 P206"
-},
-{
-"id": "geo-rivc-Q4093",
-"t": "Rivers",
-"q": "Which river flows through Glasgow?",
-"a": "River Clyde",
-"alt": [
-"River Kelvin",
-"Kelvin",
-"Clyde",
-"Kelvin Water",
-"Abhainn Chluaidh",
-"The River Clyde",
-"Uisge Chluaidh",
-"The Clyde",
-"Clyde River",
-"Cluaidh"
-],
-"d": 3,
-"src": "wikidata:Q4093 P206"
-},
-{
-"id": "geo-rivc-Q4115712",
-"t": "Rivers",
-"q": "Which river flows through Kaunas?",
-"a": "Neman",
-"alt": [
-"Neman River",
-"Memel",
-"Nyoman",
-"Niemen",
-"Nemunas",
-"Nioman"
-],
-"d": 3,
-"src": "wikidata:Q4115712 P206"
-},
-{
-"id": "geo-rivc-Q41329",
-"t": "Rivers",
-"q": "Which river flows through Linz?",
-"a": "Danube",
-"alt": [
-"River Danube",
-"Danube River",
-"Donau"
-],
-"d": 3,
-"src": "wikidata:Q41329 P206"
-},
-{
-"id": "geo-rivc-Q41819",
-"t": "Rivers",
-"q": "Which river flows through Kansas City?",
-"a": "Missouri River",
-"alt": [
-"Missouri",
-"The Missouri"
-],
-"d": 3,
-"src": "wikidata:Q41819 P206"
-},
-{
-"id": "geo-rivc-Q42716",
-"t": "Rivers",
-"q": "Which river flows through Saint-Étienne?",
-"a": "Loire",
-"alt": [
-"Furan",
-"River Loire",
-"Loire River"
-],
-"d": 3,
-"src": "wikidata:Q42716 P206"
-},
-{
-"id": "geo-rivc-Q42810",
-"t": "Rivers",
-"q": "Which river flows through Le Havre?",
-"a": "Seine",
-"alt": [
-"Seine River",
-"river Seine",
-"the Seine"
-],
-"d": 3,
-"src": "wikidata:Q42810 P206"
-},
-{
-"id": "geo-rivc-Q43196",
-"t": "Rivers",
-"q": "Which river flows through Cincinnati?",
-"a": "Ohio River",
-"alt": [
-"Ohio"
-],
-"d": 3,
-"src": "wikidata:Q43196 P206"
-},
-{
-"id": "geo-rivc-Q43199",
-"t": "Rivers",
-"q": "Which river flows through Omaha?",
-"a": "Missouri River",
-"alt": [
-"Missouri",
-"The Missouri"
-],
-"d": 3,
-"src": "wikidata:Q43199 P206"
-},
-{
-"id": "geo-rivc-Q437",
-"t": "Rivers",
-"q": "Which river flows through Ljubljana?",
-"a": "Sava",
-"alt": [
-"Ljubljanica",
-"Save"
-],
-"d": 2,
-"src": "wikidata:Q437 P206"
-},
-{
-"id": "geo-rivc-Q4454",
-"t": "Rivers",
-"q": "Which river flows through Khabarovsk?",
-"a": "Amur River",
-"alt": [
-"Amur",
-"Saghalien-Oula",
-"Saghalien Oula",
-"Black Dragon River",
-"Heilongjiang River",
-"Heilong River",
-"Black River",
-"Saghalien River",
-"Heilong Jiang"
-],
-"d": 3,
-"src": "wikidata:Q4454 P206"
-},
-{
-"id": "geo-rivc-Q456",
-"t": "Rivers",
-"q": "Which river flows through Lyon?",
-"a": "Rhône or Saône",
-"alt": [
-"Saône",
-"Rhône",
-"Rhone River",
-"Rhône River"
-],
-"d": 2,
-"src": "wikidata:Q456 P206"
-},
-{
-"id": "geo-rivc-Q459",
-"t": "Rivers",
-"q": "Which river flows through Plovdiv?",
-"a": "Maritsa",
-"alt": [
-"Evros"
-],
-"d": 3,
-"src": "wikidata:Q459 P206"
-},
-{
-"id": "geo-rivc-Q48256",
-"t": "Rivers",
-"q": "Which river flows through Dnipro?",
-"a": "Dnieper",
-"alt": [
-"Dnepr",
-"Dnieper River",
-"Dnipro River",
-"Dnipro"
-],
-"d": 3,
-"src": "wikidata:Q48256 P206"
-},
-{
-"id": "geo-rivc-Q495",
-"t": "Rivers",
-"q": "Which river flows through Turin?",
-"a": "Po",
-"alt": [
-"Dora Riparia",
-"Stura di Lanzo",
-"Duria",
-"River Po",
-"Po River"
-],
-"d": 2,
-"src": "wikidata:Q495 P206"
-},
-{
-"id": "geo-rivc-Q5332",
-"t": "Rivers",
-"q": "Which river flows through Saratov?",
-"a": "Volga",
-"alt": [
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
-],
-"d": 3,
-"src": "wikidata:Q5332 P206"
-},
-{
-"id": "geo-rivc-Q5838",
-"t": "Rivers",
-"q": "Which river flows through Kabul?",
-"a": "Kabul River",
-"alt": [
-"Kabul",
-"Cophes",
-"Cophen River"
-],
-"d": 2,
-"src": "wikidata:Q5838 P206"
-},
-{
-"id": "geo-rivc-Q586",
-"t": "Rivers",
-"q": "Which river flows through Bonn?",
-"a": "Rhine",
-"alt": [
-"Melbbach",
-"Rhine River"
-],
-"d": 3,
-"src": "wikidata:Q586 P206"
-},
-{
-"id": "geo-rivc-Q597",
-"t": "Rivers",
-"q": "Which river flows through Lisbon?",
-"a": "Tagus",
-"alt": [
-"Tajo River",
-"Tajo",
-"Tejo River",
-"Tejo",
-"Tagus River"
-],
-"d": 2,
-"src": "wikidata:Q597 P206"
+"src": "wikidata:Q64 P206"
 },
 {
 "id": "geo-rivc-Q60",
@@ -1557,113 +88,253 @@
 "q": "Which river flows through Washington, D.C.?",
 "a": "Potomac River",
 "alt": [
-"Rock Creek",
 "Anacostia River",
-"Anacostia",
+"Rock Creek",
 "Potomac",
-"Rock Creek (Potomac River tributary)",
-"Rock Creek (Potomac River)",
-"Eastern Branch of the Potomac",
+"Anacostia",
 "Patawomeck River",
 "Potowmac River",
 "Co-hon-go-roo-ta River",
-"Patawmeck River"
+"Patawmeck River",
+"Eastern Branch of the Potomac",
+"Rock Creek (Potomac River tributary)",
+"Rock Creek (Potomac River)"
 ],
 "d": 2,
 "src": "wikidata:Q61 P206"
 },
 {
-"id": "geo-rivc-Q6106",
+"id": "geo-rivc-Q270",
 "t": "Rivers",
-"q": "Which river flows through Portland?",
-"a": "Columbia River",
+"q": "Which river flows through Warsaw?",
+"a": "Vistula",
 "alt": [
-"Willamette River",
-"Columbia",
-"Willamette"
-],
-"d": 3,
-"src": "wikidata:Q6106 P206"
-},
-{
-"id": "geo-rivc-Q6397",
-"t": "Rivers",
-"q": "Which river flows through Avignon?",
-"a": "Rhône",
-"alt": [
-"Durance",
-"Durença",
-"Durènço",
-"Rhone River",
-"Rhône River"
-],
-"d": 3,
-"src": "wikidata:Q6397 P206"
-},
-{
-"id": "geo-rivc-Q64",
-"t": "Rivers",
-"q": "Which river flows through Berlin?",
-"a": "Spree or Havel",
-"alt": [
-"Spree",
-"Havel",
-"Dahme",
-"Dahme (river)"
+"Wisla",
+"Visla",
+"Wisła",
+"Weichsel"
 ],
 "d": 2,
-"src": "wikidata:Q64 P206"
+"src": "wikidata:Q270 P206"
 },
 {
-"id": "geo-rivc-Q649",
+"id": "geo-rivc-Q727",
 "t": "Rivers",
-"q": "Which river flows through Moscow?",
-"a": "Moskva River",
+"q": "Which river flows through Amsterdam?",
+"a": "Amstel",
+"d": 2,
+"src": "wikidata:Q727 P206"
+},
+{
+"id": "geo-rivc-Q1899",
+"t": "Rivers",
+"q": "Which river flows through Kyiv?",
+"a": "Dnieper",
 "alt": [
-"Yauza",
-"Moskva",
-"Yauza River"
+"Dnepr",
+"Dnipro",
+"Dnipro River",
+"Dnieper River"
 ],
 "d": 2,
-"src": "wikidata:Q649 P206"
+"src": "wikidata:Q1899 P206"
 },
 {
-"id": "geo-rivc-Q6548",
+"id": "geo-rivc-Q1085",
 "t": "Rivers",
-"q": "Which river flows through Orléans?",
-"a": "Loire",
+"q": "Which river flows through Prague?",
+"a": "Vltava",
 "alt": [
-"Loiret",
-"River Loire",
-"Loire River"
-],
-"d": 3,
-"src": "wikidata:Q6548 P206"
-},
-{
-"id": "geo-rivc-Q6576",
-"t": "Rivers",
-"q": "Which river flows through Irkutsk?",
-"a": "Angara",
-"alt": [
-"Ushakovka",
-"Irkut",
-"Angara River"
-],
-"d": 3,
-"src": "wikidata:Q6576 P206"
-},
-{
-"id": "geo-rivc-Q6602",
-"t": "Rivers",
-"q": "Which river flows through Strasbourg?",
-"a": "Rhine",
-"alt": [
-"Ill",
-"Rhine River"
+"Veltava"
 ],
 "d": 2,
-"src": "wikidata:Q6602 P206"
+"src": "wikidata:Q1085 P206"
+},
+{
+"id": "geo-rivc-Q597",
+"t": "Rivers",
+"q": "Which river flows through Lisbon?",
+"a": "Tagus",
+"alt": [
+"Tagus River",
+"Tejo River",
+"Tajo",
+"Tejo",
+"Tajo River"
+],
+"d": 2,
+"src": "wikidata:Q597 P206"
+},
+{
+"id": "geo-rivc-Q1861",
+"t": "Rivers",
+"q": "Which river flows through Bangkok?",
+"a": "Chao Phraya River",
+"alt": [
+"Chao Phraya",
+"Mae Nam Chao Phraya",
+"Maenam Chao Praya"
+],
+"d": 2,
+"src": "wikidata:Q1861 P206"
+},
+{
+"id": "geo-rivc-Q85",
+"t": "Rivers",
+"q": "Which river flows through Cairo?",
+"a": "Nile",
+"alt": [
+"River Nile",
+"Nīl River",
+"Nahr an Nīl",
+"Shihor",
+"Bahr en Nīl",
+"The Nile",
+"Nahr an Nil",
+"Nilus River",
+"Nile River"
+],
+"d": 2,
+"src": "wikidata:Q85 P206"
+},
+{
+"id": "geo-rivc-Q1781",
+"t": "Rivers",
+"q": "Which river flows through Budapest?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Donau",
+"Danube River"
+],
+"d": 2,
+"src": "wikidata:Q1781 P206"
+},
+{
+"id": "geo-rivc-Q1530",
+"t": "Rivers",
+"q": "Which river flows through Baghdad?",
+"a": "Tigris",
+"alt": [
+"Tigris River"
+],
+"d": 2,
+"src": "wikidata:Q1530 P206"
+},
+{
+"id": "geo-rivc-Q3711",
+"t": "Rivers",
+"q": "Which river flows through Belgrade?",
+"a": "Danube or Sava",
+"alt": [
+"Danube",
+"Sava",
+"River Danube",
+"Donau",
+"Danube River",
+"Save"
+],
+"d": 2,
+"src": "wikidata:Q3711 P206"
+},
+{
+"id": "geo-rivc-Q994",
+"t": "Rivers",
+"q": "Which river flows through Tbilisi?",
+"a": "Kura River",
+"alt": [
+"Kura",
+"Kür çayı",
+"Kür",
+"Kura Nehri",
+"Mtkvari"
+],
+"d": 2,
+"src": "wikidata:Q994 P206"
+},
+{
+"id": "geo-rivc-Q5838",
+"t": "Rivers",
+"q": "Which river flows through Kabul?",
+"a": "Kabul River",
+"alt": [
+"Kabul",
+"Cophes",
+"Cophen River"
+],
+"d": 2,
+"src": "wikidata:Q5838 P206"
+},
+{
+"id": "geo-rivc-Q1780",
+"t": "Rivers",
+"q": "Which river flows through Bratislava?",
+"a": "Danube",
+"alt": [
+"River Danube",
+"Donau",
+"Danube River"
+],
+"d": 2,
+"src": "wikidata:Q1780 P206"
+},
+{
+"id": "geo-rivc-Q987",
+"t": "Rivers",
+"q": "Which river flows through New Delhi?",
+"a": "Yamuna",
+"alt": [
+"Jumna river",
+"Jamna",
+"Jumna",
+"Yamuna River"
+],
+"d": 2,
+"src": "wikidata:Q987 P206"
+},
+{
+"id": "geo-rivc-Q1520",
+"t": "Rivers",
+"q": "Which river flows through Astana?",
+"a": "Ishim",
+"alt": [
+"Yessil"
+],
+"d": 2,
+"src": "wikidata:Q1520 P206"
+},
+{
+"id": "geo-rivc-Q1435",
+"t": "Rivers",
+"q": "Which river flows through Zagreb?",
+"a": "Sava",
+"alt": [
+"Save"
+],
+"d": 2,
+"src": "wikidata:Q1435 P206"
+},
+{
+"id": "geo-rivc-Q1794",
+"t": "Rivers",
+"q": "Which river flows through Frankfurt?",
+"a": "Main",
+"d": 2,
+"src": "wikidata:Q1794 P206"
+},
+{
+"id": "geo-rivc-Q3838",
+"t": "Rivers",
+"q": "Which river flows through Kinshasa?",
+"a": "Congo River",
+"alt": [
+"Congo",
+"River Congo",
+"Zaire River",
+"Zaire"
+],
+"d": 2,
+"src": "wikidata:Q3838 P206"
 },
 {
 "id": "geo-rivc-Q70",
@@ -1677,48 +348,455 @@
 "src": "wikidata:Q70 P206"
 },
 {
-"id": "geo-rivc-Q71",
+"id": "geo-rivc-Q437",
 "t": "Rivers",
-"q": "Which river flows through Geneva?",
-"a": "Rhône",
+"q": "Which river flows through Ljubljana?",
+"a": "Sava",
 "alt": [
-"Arve",
-"Rhone River",
-"Rhône River"
+"Ljubljanica",
+"Save"
 ],
 "d": 2,
-"src": "wikidata:Q71 P206"
+"src": "wikidata:Q437 P206"
 },
 {
-"id": "geo-rivc-Q727",
+"id": "geo-rivc-Q1858",
 "t": "Rivers",
-"q": "Which river flows through Amsterdam?",
-"a": "Amstel",
+"q": "Which river flows through Hanoi?",
+"a": "Red River",
+"alt": [
+"Red",
+"Song Cai",
+"Hong River",
+"Yuan River",
+"Sông Cái"
+],
 "d": 2,
-"src": "wikidata:Q727 P206"
+"src": "wikidata:Q1858 P206"
 },
 {
-"id": "geo-rivc-Q78",
+"id": "geo-rivc-Q384",
 "t": "Rivers",
-"q": "Which river flows through Basel?",
+"q": "Which river flows through Skopje?",
+"a": "Vardar",
+"alt": [
+"Axios"
+],
+"d": 2,
+"src": "wikidata:Q384 P206"
+},
+{
+"id": "geo-rivc-Q340",
+"t": "Rivers",
+"q": "Which river flows through Montreal?",
+"a": "St. Lawrence River",
+"alt": [
+"St. Lawrence",
+"Saint Lawrence River",
+"Fleuve Saint-Laurent"
+],
+"d": 2,
+"src": "wikidata:Q340 P206"
+},
+{
+"id": "geo-rivc-Q365",
+"t": "Rivers",
+"q": "Which river flows through Cologne?",
 "a": "Rhine",
 "alt": [
-"Birs",
+"Rhine River"
+],
+"d": 2,
+"src": "wikidata:Q365 P206"
+},
+{
+"id": "geo-rivc-Q1844",
+"t": "Rivers",
+"q": "Which river flows through Vaduz?",
+"a": "Rhine",
+"alt": [
+"Rhine River"
+],
+"d": 2,
+"src": "wikidata:Q1844 P206"
+},
+{
+"id": "geo-rivc-Q1963",
+"t": "Rivers",
+"q": "Which river flows through Khartoum?",
+"a": "Nile, Blue Nile or White Nile",
+"alt": [
+"Nile",
+"Blue Nile",
+"White Nile",
+"River Nile",
+"Nīl River",
+"Nahr an Nīl",
+"Shihor",
+"Bahr en Nīl",
+"The Nile",
+"Nahr an Nil",
+"Nilus River",
+"Nile River",
+"Abai (river)",
+"El Bahr el Azraq",
+"Abay (river)",
+"Abai river",
+"El Bahr el Azraq River",
+"Blue Nile River",
+"Al-Bahr al-azraq",
+"Al-bahr al-Azraq",
+"Abay River",
+"Abbay River",
+"Abai River",
+"Abbai River",
+"Albert Nile",
+"White Nile River",
+"El Bahr el Abyad River",
+"Mountain Nile"
+],
+"d": 2,
+"src": "wikidata:Q1963 P206"
+},
+{
+"id": "geo-rivc-Q1850",
+"t": "Rivers",
+"q": "Which river flows through Phnom Penh?",
+"a": "Mekong River",
+"alt": [
+"Bassac River",
+"Bassac",
+"Mekong",
+"Mékong",
+"Lancang R.",
+"Mekong R.",
+"Mekhong",
+"Lantzan Kiang",
+"Lantzan-kiang",
+"Mekhong R.",
+"Lantzan River",
+"Lancang Jiang",
+"Lantzan R.",
+"Lancang River"
+],
+"d": 2,
+"src": "wikidata:Q1850 P206"
+},
+{
+"id": "geo-rivc-Q2933",
+"t": "Rivers",
+"q": "Which river flows through Asunción?",
+"a": "Paraguay River",
+"alt": [
+"Paraguay"
+],
+"d": 3,
+"src": "wikidata:Q2933 P206"
+},
+{
+"id": "geo-rivc-Q3703",
+"t": "Rivers",
+"q": "Which river flows through Bamako?",
+"a": "Niger River",
+"alt": [
+"Niger",
+"fleuve Niger",
+"River Niger",
+"Quorra"
+],
+"d": 3,
+"src": "wikidata:Q3703 P206"
+},
+{
+"id": "geo-rivc-Q4093",
+"t": "Rivers",
+"q": "Which river flows through Glasgow?",
+"a": "River Clyde",
+"alt": [
+"River Kelvin",
+"Clyde",
+"Kelvin",
+"Clyde River",
+"Uisge Chluaidh",
+"Abhainn Chluaidh",
+"The River Clyde",
+"Cluaidh",
+"The Clyde",
+"Kelvin Water"
+],
+"d": 3,
+"src": "wikidata:Q4093 P206"
+},
+{
+"id": "geo-rivc-Q34404",
+"t": "Rivers",
+"q": "Which river flows through New Orleans?",
+"a": "Mississippi River",
+"alt": [
+"Mississippi",
+"The Mississippi"
+],
+"d": 3,
+"src": "wikidata:Q34404 P206"
+},
+{
+"id": "geo-rivc-Q9326",
+"t": "Rivers",
+"q": "Which river flows through Vientiane?",
+"a": "Mekong River",
+"alt": [
+"Mekong",
+"Mékong",
+"Lancang R.",
+"Mekong R.",
+"Mekhong",
+"Lantzan Kiang",
+"Lantzan-kiang",
+"Mekhong R.",
+"Lantzan River",
+"Lancang Jiang",
+"Lantzan R.",
+"Lancang River"
+],
+"d": 3,
+"src": "wikidata:Q9326 P206"
+},
+{
+"id": "geo-rivc-Q3844",
+"t": "Rivers",
+"q": "Which river flows through Brazzaville?",
+"a": "Congo River",
+"alt": [
+"Congo",
+"River Congo",
+"Zaire River",
+"Zaire"
+],
+"d": 3,
+"src": "wikidata:Q3844 P206"
+},
+{
+"id": "geo-rivc-Q3659",
+"t": "Rivers",
+"q": "Which river flows through N'Djamena?",
+"a": "Chari River",
+"alt": [
+"Chari",
+"Shari River"
+],
+"d": 3,
+"src": "wikidata:Q3659 P206"
+},
+{
+"id": "geo-rivc-Q12892",
+"t": "Rivers",
+"q": "Which river flows through Antwerp?",
+"a": "Scheldt",
+"alt": [
+"Le Sceau"
+],
+"d": 3,
+"src": "wikidata:Q12892 P206"
+},
+{
+"id": "geo-rivc-Q3726",
+"t": "Rivers",
+"q": "Which river flows through Banjul?",
+"a": "Gambia River",
+"alt": [
+"Gambia",
+"River Gambia",
+"River Gambra"
+],
+"d": 3,
+"src": "wikidata:Q3726 P206"
+},
+{
+"id": "geo-rivc-Q3674",
+"t": "Rivers",
+"q": "Which river flows through Niamey?",
+"a": "Niger River",
+"alt": [
+"Niger",
+"fleuve Niger",
+"River Niger",
+"Quorra"
+],
+"d": 3,
+"src": "wikidata:Q3674 P206"
+},
+{
+"id": "geo-rivc-Q586",
+"t": "Rivers",
+"q": "Which river flows through Bonn?",
+"a": "Rhine",
+"alt": [
+"Melbbach",
 "Rhine River"
 ],
 "d": 3,
-"src": "wikidata:Q78 P206"
+"src": "wikidata:Q586 P206"
 },
 {
-"id": "geo-rivc-Q7880",
+"id": "geo-rivc-Q3832",
 "t": "Rivers",
-"q": "Which river flows through Toulouse?",
-"a": "Garonne",
+"q": "Which river flows through Bangui?",
+"a": "Ubangi River",
 "alt": [
-"Garonne river"
+"Ubangi",
+"Oubangui"
 ],
 "d": 3,
-"src": "wikidata:Q7880 P206"
+"src": "wikidata:Q3832 P206"
+},
+{
+"id": "geo-rivc-Q1295",
+"t": "Rivers",
+"q": "Which river flows through Dortmund?",
+"a": "Ruhr",
+"alt": [
+"Emscher"
+],
+"d": 3,
+"src": "wikidata:Q1295 P206"
+},
+{
+"id": "geo-rivc-Q1947",
+"t": "Rivers",
+"q": "Which river flows through Juba?",
+"a": "Nile",
+"alt": [
+"River Nile",
+"Nīl River",
+"Nahr an Nīl",
+"Shihor",
+"Bahr en Nīl",
+"The Nile",
+"Nahr an Nil",
+"Nilus River",
+"Nile River"
+],
+"d": 3,
+"src": "wikidata:Q1947 P206"
+},
+{
+"id": "geo-rivc-Q34217",
+"t": "Rivers",
+"q": "Which river flows through Oxford?",
+"a": "River Thames",
+"alt": [
+"River Cherwell",
+"Cherwell",
+"Thames",
+"Tamesis",
+"the Thames",
+"the River Thames"
+],
+"d": 3,
+"src": "wikidata:Q34217 P206"
+},
+{
+"id": "geo-rivc-Q1342",
+"t": "Rivers",
+"q": "Which river flows through Pittsburgh?",
+"a": "Ohio River",
+"alt": [
+"Monongahela River",
+"Allegheny River",
+"Monongahela",
+"Allegheny",
+"Ohio",
+"Mon River"
+],
+"d": 3,
+"src": "wikidata:Q1342 P206"
+},
+{
+"id": "geo-rivc-Q1296",
+"t": "Rivers",
+"q": "Which river flows through Ghent?",
+"a": "Scheldt",
+"alt": [
+"Zuidlede",
+"Lys",
+"Le Sceau",
+"Leie",
+"Goudne Riviere",
+"Golden River"
+],
+"d": 3,
+"src": "wikidata:Q1296 P206"
+},
+{
+"id": "geo-rivc-Q36091",
+"t": "Rivers",
+"q": "Which river flows through Minneapolis?",
+"a": "Mississippi River",
+"alt": [
+"Mississippi",
+"The Mississippi"
+],
+"d": 3,
+"src": "wikidata:Q36091 P206"
+},
+{
+"id": "geo-rivc-Q4115712",
+"t": "Rivers",
+"q": "Which river flows through Kaunas?",
+"a": "Neman",
+"alt": [
+"Neman River",
+"Nyoman",
+"Nioman",
+"Memel",
+"Nemunas",
+"Niemen"
+],
+"d": 3,
+"src": "wikidata:Q4115712 P206"
+},
+{
+"id": "geo-rivc-Q23154",
+"t": "Rivers",
+"q": "Which river flows through Bristol?",
+"a": "River Severn",
+"alt": [
+"River Avon",
+"Avon",
+"Severn",
+"River Avon (Bristol)",
+"Bristol Avon",
+"Lower Avon",
+"Afon Hafren"
+],
+"d": 3,
+"src": "wikidata:Q23154 P206"
+},
+{
+"id": "geo-rivc-Q36433",
+"t": "Rivers",
+"q": "Which river flows through Porto?",
+"a": "Douro",
+"alt": [
+"Duero River",
+"Duero",
+"Douro River"
+],
+"d": 3,
+"src": "wikidata:Q36433 P206"
+},
+{
+"id": "geo-rivc-Q2028",
+"t": "Rivers",
+"q": "Which river flows through Verona?",
+"a": "Adige",
+"alt": [
+"Etsch",
+"Atesis",
+"Adige River"
+],
+"d": 3,
+"src": "wikidata:Q2028 P206"
 },
 {
 "id": "geo-rivc-Q79980",
@@ -1728,8 +806,8 @@
 "alt": [
 "Varuna River",
 "Varuna",
-"Ganga Nadi",
 "Ganges River",
+"Ganga Nadi",
 "Ganga",
 "River Ganges"
 ],
@@ -1737,357 +815,72 @@
 "src": "wikidata:Q79980 P206"
 },
 {
-"id": "geo-rivc-Q84",
+"id": "geo-rivc-Q3992",
 "t": "Rivers",
-"q": "Which river flows through London?",
-"a": "River Thames",
+"q": "Which river flows through Liège?",
+"a": "Meuse",
 "alt": [
-"Thames",
-"the River Thames",
-"the Thames",
-"Tamesis"
-],
-"d": 2,
-"src": "wikidata:Q84 P206"
-},
-{
-"id": "geo-rivc-Q85",
-"t": "Rivers",
-"q": "Which river flows through Cairo?",
-"a": "Nile",
-"alt": [
-"Nahr an Nīl",
-"Bahr en Nīl",
-"Shihor",
-"The Nile",
-"Nilus River",
-"River Nile",
-"Nīl River",
-"Nile River",
-"Nahr an Nil"
-],
-"d": 2,
-"src": "wikidata:Q85 P206"
-},
-{
-"id": "geo-rivc-Q8686",
-"t": "Rivers",
-"q": "Which river flows through Shanghai?",
-"a": "Yangtze River",
-"alt": [
-"Huangpu River",
-"Suzhou Creek",
-"Huangpu",
-"Yangtze",
-"Hwang Pu",
-"Shenjiang",
-"Pu Jiang",
-"Huang Pu",
-"Hwangpoo",
-"Pujiang",
-"Whangpoo River",
-"Hwang Poo",
-"Hoang-pu",
-"Chunshen Jiang",
-"Hoang-pu River",
-"Hoangpu River",
-"Hoangpu",
-"Shen Jiang",
-"Huang Poo",
-"Whangpoo",
-"Huangpoo",
-"Hwangpu",
-"Kyang",
-"Chang Jiang River",
-"Changjiang River",
-"Yan-tse-kian",
-"Yang-tse-kiang",
-"Kiang",
-"Jiang River",
-"Jiang",
-"Yangtsze River",
-"Yang-tsze-kiang",
-"Yang-tsze",
-"Yang-tse River",
-"Yangtse River",
-"Yantse Kiang",
-"Kyang River",
-"Kiang River",
-"Yangtzekiang",
-"Changjiang",
-"Yangzi River",
-"Blue River",
-"Yang-tze",
-"Yangtse-chiang",
-"Yangzi",
-"Ch'ang Chiang",
-"Kian",
-"Chang Jiang",
-"Yang-tze River",
-"Yang-tse",
-"Yan-tse",
-"Su-chou Creek",
-"Sung River",
-"Wusong River",
-"Wusong Creek",
-"Suchow Creek",
-"Song River"
-],
-"d": 2,
-"src": "wikidata:Q8686 P206"
-},
-{
-"id": "geo-rivc-Q883",
-"t": "Rivers",
-"q": "Which river flows through Novosibirsk?",
-"a": "Ob",
-"alt": [
-"Inya",
-"Ob River",
-"R. Ob",
-"R. Obi",
-"River Ob",
-"Ob R.",
-"River Obi",
-"Obi R.",
-"Obi",
-"Obi River"
+"Ourthe",
+"Meuse River",
+"Moûze",
+"Mouze",
+"Maas",
+"Mosa",
+"Maos"
 ],
 "d": 3,
-"src": "wikidata:Q883 P206"
+"src": "wikidata:Q3992 P206"
 },
 {
-"id": "geo-rivc-Q891",
+"id": "geo-rivc-Q42810",
 "t": "Rivers",
-"q": "Which river flows through Nizhny Novgorod?",
-"a": "Volga or Oka",
-"alt": [
-"Oka",
-"Pochayna",
-"Volga",
-"Oka River",
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
-],
-"d": 3,
-"src": "wikidata:Q891 P206"
-},
-{
-"id": "geo-rivc-Q894",
-"t": "Rivers",
-"q": "Which river flows through Samara?",
-"a": "Volga",
-"alt": [
-"Samara",
-"Samara River",
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
-],
-"d": 3,
-"src": "wikidata:Q894 P206"
-},
-{
-"id": "geo-rivc-Q898",
-"t": "Rivers",
-"q": "Which river flows through Omsk?",
-"a": "Irtysh",
-"alt": [
-"Om",
-"Irtish",
-"River Irtysh",
-"River Irtish",
-"R. Irtish",
-"Irtysh R.",
-"Irtysh River",
-"Ertix River",
-"Ertix R.",
-"R. Irtysh",
-"R. Ertix",
-"River Ertix",
-"Irtish River",
-"Irtish R.",
-"Om River"
-],
-"d": 3,
-"src": "wikidata:Q898 P206"
-},
-{
-"id": "geo-rivc-Q90",
-"t": "Rivers",
-"q": "Which river flows through Paris?",
+"q": "Which river flows through Le Havre?",
 "a": "Seine",
 "alt": [
+"the Seine",
 "Seine River",
-"river Seine",
-"the Seine"
-],
-"d": 2,
-"src": "wikidata:Q90 P206"
-},
-{
-"id": "geo-rivc-Q900",
-"t": "Rivers",
-"q": "Which river flows through Kazan?",
-"a": "Volga",
-"alt": [
-"Kazanka",
-"Kazanka River",
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
+"river Seine"
 ],
 "d": 3,
-"src": "wikidata:Q900 P206"
+"src": "wikidata:Q42810 P206"
 },
 {
-"id": "geo-rivc-Q908",
+"id": "geo-rivc-Q42716",
 "t": "Rivers",
-"q": "Which river flows through Rostov-on-Don?",
-"a": "Don",
+"q": "Which river flows through Saint-Étienne?",
+"a": "Loire",
 "alt": [
-"River Don",
-"Tanais",
-"Tanaïs",
-"Don River"
+"Furan",
+"River Loire",
+"Loire River"
 ],
 "d": 3,
-"src": "wikidata:Q908 P206"
+"src": "wikidata:Q42716 P206"
 },
 {
-"id": "geo-rivc-Q914",
+"id": "geo-rivc-Q6397",
 "t": "Rivers",
-"q": "Which river flows through Volgograd?",
-"a": "Volga",
+"q": "Which river flows through Avignon?",
+"a": "Rhône",
 "alt": [
-"Volga River",
-"Wolga R.",
-"Wolga",
-"Volga R.",
-"River Wolga",
-"R. Volga",
-"Wolga River",
-"River Volga",
-"R. Wolga",
-"Oares (in Greek)",
-"Rha river (in Scythian)",
-"Rā (in Scythian)"
+"Durance",
+"Rhone River",
+"Rhône River",
+"Durènço",
+"Durença"
 ],
 "d": 3,
-"src": "wikidata:Q914 P206"
+"src": "wikidata:Q6397 P206"
 },
 {
-"id": "geo-rivc-Q915",
+"id": "geo-rivc-Q459",
 "t": "Rivers",
-"q": "Which river flows through Perm?",
-"a": "Kama",
+"q": "Which river flows through Plovdiv?",
+"a": "Maritsa",
 "alt": [
-"Kama River"
+"Evros"
 ],
 "d": 3,
-"src": "wikidata:Q915 P206"
-},
-{
-"id": "geo-rivc-Q919",
-"t": "Rivers",
-"q": "Which river flows through Krasnoyarsk?",
-"a": "Yenisei",
-"alt": [
-"Enisei River",
-"Yenisey",
-"River Enisei",
-"River Enisey",
-"River Jenisej",
-"Enisei",
-"Enisey River",
-"River Yenisey",
-"Yenisei River",
-"Enisey",
-"River Yenisei",
-"Jenisej River",
-"Jenisej",
-"Yenisey River"
-],
-"d": 3,
-"src": "wikidata:Q919 P206"
-},
-{
-"id": "geo-rivc-Q9326",
-"t": "Rivers",
-"q": "Which river flows through Vientiane?",
-"a": "Mekong River",
-"alt": [
-"Mekong",
-"Lantzan River",
-"Lancang River",
-"Mekhong",
-"Lancang R.",
-"Lantzan R.",
-"Mekhong R.",
-"Lantzan-kiang",
-"Lantzan Kiang",
-"Mekong R.",
-"Mékong",
-"Lancang Jiang"
-],
-"d": 3,
-"src": "wikidata:Q9326 P206"
-},
-{
-"id": "geo-rivc-Q987",
-"t": "Rivers",
-"q": "Which river flows through New Delhi?",
-"a": "Yamuna",
-"alt": [
-"Jumna",
-"Yamuna River",
-"Jumna river",
-"Jamna"
-],
-"d": 2,
-"src": "wikidata:Q987 P206"
-},
-{
-"id": "geo-rivc-Q994",
-"t": "Rivers",
-"q": "Which river flows through Tbilisi?",
-"a": "Kura River",
-"alt": [
-"Kura",
-"Mtkvari",
-"Kür çayı",
-"Kür",
-"Kura Nehri"
-],
-"d": 2,
-"src": "wikidata:Q994 P206"
+"src": "wikidata:Q459 P206"
 }
 ]
